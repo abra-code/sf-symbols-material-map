@@ -1,0 +1,4 @@
+# --- sf-name        proposed material(s) to compare against current mapping
+# annotate material names with fill and weight, for example:
+# lightbulb.fill  lightbulb.fill@light
+

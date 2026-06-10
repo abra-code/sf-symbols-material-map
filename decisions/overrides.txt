@@ -1,0 +1,274 @@
+# Manual, human-reviewed overrides. Format: <sf> <material>[.fill][@<weight>] <score> [| note]
+# score  = re-scored VISUAL similarity (note when it's a conceptual-over-visual pick).
+# @weight = optional Material wght axis 100-700 (omit for regular 400); thinner
+#           strokes match SF's lighter glyphs, e.g. applepencil stylus.fill@100.
+# .fill   = force the Material FILL axis ON even when the SF name has no .fill
+#           suffix (e.g. applepencil -> stylus.fill, a SOLID pencil). .nofill
+#           forces it OFF. Omit to auto-detect fill from the SF name's .fill.
+#
+# APPEND-ONLY LEDGER: add new entries at the end. No need to edit or remove existing
+# entries. If a change is needed, just add a new line for the same sf-name
+# (the latest entry wins when apply_overrides.py processes the file).
+
+# Started: 2026-06-06
+info            info_i        90  | SF info is a bare "i"; info_i is bare "i" too (material info adds a circle SF lacks)
+key             key_vertical  88  | SF key is vertical (head top, teeth down); key_vertical matches orientation
+key.horizontal  key           88  | SF is a horizontal key, ring head left; material key fits better than vpn_key
+
+# 2026-06-06 batch: speaker-cone family + a few others.
+# Material `speaker` is a hi-fi CABINET (box w/ woofer+tweeter); SF speaker* are
+# bare cones -> the volume_* glyphs are the real visual match. .fill auto-detected.
+speaker              volume_mute   95  | SF speaker is a bare cone (no waves); volume_mute is the cone, material speaker is a cabinet box
+speaker.fill         volume_mute   95  | filled cone == filled volume_mute; was cabinet
+speaker.wave.1       volume_down   90  | cone + 1 wave; was cabinet
+speaker.wave.1.fill  volume_down   90  | filled cone + 1 wave; was cabinet
+speaker.wave.2.fill  volume_up     88  | filled cone + waves; base already volume_up, .fill was cabinet
+speaker.wave.3       volume_up     88  | cone + 3 waves -> volume_up (Material has no finer gradation); was cabinet
+speaker.wave.3.fill  volume_up     88  | filled; was cabinet
+waveform.path.ecg    vital_signs   85  | clean ECG trace; current `ecg` renders framed/with heart
+wallet.pass          mobile_ticket 75  | SF is a portrait pass; mobile_ticket matches orientation+ticket, wallet is a landscape billfold
+wallet.pass.fill     mobile_ticket 75  | filled portrait pass
+water.waves          waves         90  | 3 stacked wavy lines == waves (confirm; was 80)
+flame                mode_heat     74  | user pick: flame-with-droplet; conceptual (heat) over best-visual local_fire_department; current whatshot reads as a swoosh
+flame.fill           mode_heat     74  | filled flame -> filled mode_heat
+
+# 2026-06-07 batch: recovered tier:none device/digit icons + weight axis.
+# Thin (@100) chosen for the detailed Apple-hardware line glyphs whose SF strokes
+# are thin (remotes, pencils, cable car); regular for the bold/medium ones.
+# Corrections vs override_proposals.txt: cellbars -> cellularbars (real SF name),
+# y.circle -> y_circle (proposal said x_circle by mistake).
+waveform.path.ecg.rectangle       monitor_heart  88  | rect+pulse, NO heart; current ecg adds a heart SF lacks
+waveform.path.ecg.rectangle.fill  monitor_heart  86  | filled rect+pulse, no heart
+0.circle  counter_0  92  | digit in circle
+1.circle  counter_1  92  | digit in circle
+2.circle  counter_2  92  | digit in circle
+3.circle  counter_3  92  | digit in circle
+4.circle  counter_4  92  | digit in circle
+5.circle  counter_5  92  | digit in circle
+6.circle  counter_6  92  | digit in circle
+7.circle  counter_7  92  | digit in circle
+8.circle  counter_8  92  | digit in circle
+9.circle  counter_9  92  | digit in circle
+b.circle  b_circle   92  | letter in circle
+x.circle  x_circle   92  | letter in circle
+y.circle  y_circle   92  | letter in circle (proposal x_circle was a typo)
+0.circle.fill  counter_0  92  | filled digit in circle
+1.circle.fill  counter_1  92  | filled digit in circle
+2.circle.fill  counter_2  92  | filled digit in circle
+3.circle.fill  counter_3  92  | filled digit in circle
+4.circle.fill  counter_4  92  | filled digit in circle
+5.circle.fill  counter_5  92  | filled digit in circle
+6.circle.fill  counter_6  92  | filled digit in circle
+7.circle.fill  counter_7  92  | filled digit in circle
+8.circle.fill  counter_8  92  | filled digit in circle
+9.circle.fill  counter_9  92  | filled digit in circle
+b.circle.fill  b_circle   92  | filled letter in circle
+x.circle.fill  x_circle   92  | filled letter in circle
+y.circle.fill  y_circle   92  | filled letter in circle
+airplaneseat  flight_class  75  | reclined airplane seat
+airpods  earbuds_2  82  | pair of earbuds
+airpods.gen3  earbuds_2  80  | pair of earbuds
+airpods.gen4  earbuds_2  80  | pair of earbuds
+airpods.chargingcase  earbud_case  80  | earbud charging case
+airpods.chargingcase.fill  earbud_case  80  | filled earbud charging case
+cellularbars  android_cell_4_bar  85  | ascending signal bars (SF name is cellularbars, not cellbars)
+chineseyuanrenminbisign  currency_yuan  92  | yuan sign
+aspectratio  aspect_ratio  65  | proportions rect; weight made no diff -> regular
+aspectratio.fill  aspect_ratio  63  | filled; regular weight
+bitcoinsign  currency_bitcoin  88  | bitcoin sign; SF stroke bold -> regular weight
+cablecar  cable_car@100  75  | thin tram outline matches SF stroke
+cablecar.fill  cable_car@100  75  | filled thin tram
+applepencil  stylus.fill@100  86  | SF pencil is SOLID -> FILLED stylus (unfilled was a hollow outline); thin weight. .fill forces FILL even though SF name has no .fill
+applepencil.gen1  stylus.fill@100  86  | solid pencil -> filled thin stylus
+applepencil.gen2  stylus.fill@100  86  | solid pencil -> filled thin stylus
+applepencil.and.scribble  stylus_note.fill@100  66  | solid pencil + scribble -> filled thin stylus_note
+applepencil.tip  stylus_pencil.fill@100  72  | solid pencil tip/cone -> filled thin stylus_pencil; current privacy_tip (shield) was a keyword coincidence
+
+# 2026-06-07 batch 2: icloud family, hi-fi audio, switches, circles + weight tests.
+# Weight: only circlebadge (circle@500, thick ring) and environments (terrain@100,
+# thin -> outline mountains) won; the @300 "light" candidates showed no gain (SF
+# strokes are medium/bold) so regular. Correction: assigment_ind -> assignment_ind.
+circle  circle  95  | plain ring == plain ring
+circle.circle  circle_circle  92  | ring-in-ring
+francsign  currency_franc  92  | franc sign
+hifispeaker  speaker  92  | SF hifispeaker is a speaker CABINET; material speaker is the cabinet (unlike bare-cone speaker*)
+hifispeaker.2  speaker_group  88  | two cabinets
+hifispeaker.fill  speaker  92  | filled cabinet
+hifispeaker.2.fill  speaker_group  88  | two filled cabinets
+icloud.circle  cloud_circle  85  | cloud in circle
+icloud.circle.fill  cloud_circle  88  | filled cloud in circle
+indianrupeesign  currency_rupee  92  | rupee sign
+indianrupeesign.circle  currency_rupee_circle  92  | rupee in circle
+indianrupeesign.circle.fill  currency_rupee_circle  92  | filled rupee in circle
+lineweight  line_weight  90  | stacked lines of varying weight
+environments  terrain@100  72  | thin weight makes terrain an OUTLINE matching SF outline mountains (SF adds a sparkle); regular terrain is solid-filled
+circle.on.square  shapes  80  | circle overlapping square
+computermouse  mouse  88  | mouse outline
+computermouse.fill  mouse  88  | filled mouse
+curlybraces  data_object  90  | curly braces { }
+directcurrent  power_input  75  | DC dashed lines
+earpods  earbuds_2  65  | SF earpods are wired buds; earbuds_2 is wireless pods -> conceptual earbud match
+faxmachine  fax  80  | fax machine
+faxmachine.fill  fax  80  | filled fax
+greaterthan  chevron_right  85  | bold ">"; SF stroke is bold so regular weight
+lessthan  chevron_left  85  | bold "<"; regular weight
+hifireceiver  audio_video_receiver  85  | horizontal AV receiver box
+hifireceiver.fill  audio_video_receiver  85  | filled AV receiver
+tv.and.hifispeaker.fill  google_home_devices  78  | TV + speaker; current `tv` dropped the speaker
+icloud  cloud  92  | cloud outline
+icloud.fill  cloud  92  | filled cloud
+icloud.and.arrow.down  cloud_download  90  | cloud + down arrow
+icloud.and.arrow.down.fill  cloud_download  90  | filled cloud + down arrow
+icloud.and.arrow.up  cloud_upload  90  | cloud + up arrow
+icloud.and.arrow.up.fill  cloud_upload  90  | filled cloud + up arrow
+icloud.slash  cloud_off  90  | cloud with slash
+icloud.slash.fill  cloud_off  90  | filled cloud with slash
+lock.icloud  cloud_lock  85  | cloud + lock; current `lock` dropped the cloud
+lock.icloud.fill  cloud_lock  85  | filled cloud + lock
+checkmark.icloud  cloud_done  90  | cloud + checkmark
+checkmark.icloud.fill  cloud_done  90  | filled cloud + checkmark
+exclamationmark.icloud  cloud_alert  88  | cloud + "!"; current `priority` was wrong
+exclamationmark.icloud.fill  cloud_alert  88  | filled cloud + "!"
+lanyardcard  assignment_ind  60  | SF is a blank lanyard ID card; assignment_ind (person/ID) is closest conceptual (proposal typo assigment_ind)
+lanyardcard.fill  assignment_ind  60  | filled lanyard ID card
+lightrail  tram  88  | light-rail/tram front
+lightrail.fill  tram  88  | filled tram front
+lightswitch.on  switch  75  | material switch renders as wall switch plate, toggle up
+lightswitch.on.fill  switch  75  | filled switch plate, toggle up
+lightswitch.off  switch_off  75  | wall plate toggle down; current highlight_off (X) was wrong
+lightswitch.off.fill  switch_off  75  | filled plate toggle down
+circlebadge  circle@500  88  | SF ring is thick; medium weight matches the stroke
+circlebadge.fill  circle  90  | filled disc (weight irrelevant when solid)
+circle.fill  circle  95  | filled disc
+
+# 2026-06-09 batch: 90s band overrides (visual similarity rescoring).
+# Skipped: speaker (already volume_mute@95), speaker.wave.1 (already volume_down@90),
+# water.waves (already waves@90). No-match: numbers, suit.diamond.
+accessibility                       accessibility_new  82
+accessibility.fill                  accessibility_new.fill  82
+power                               power_rounded  95
+stairs                              stairs_2  88
+character                           font_download  85
+gauge.with.needle                   speed_2  85
+diamond                             stat_0@200  92
+star                                star@200  95
+eject                               eject@200  95
+equal                               equal@200  95
+location.north                      near_me@200  78
+stop                                stop@200  95
+eyeglasses                          eyeglasses_2@200  88
+chair                               chair_alt@300  82
+delete.backward                     backspace@300  85
+gamecontroller                      sports_esports@300  95
+hexagon                             hexagon@300  95
+homepod                             home_speaker@300  82
+internaldrive                       hard_drive@300  85
+keyboard                            keyboard@300  95
+parkingsign                         local_parking@300  95
+timer                               av_timer@300  88
+ellipsis                            more_horiz@300  95
+takeoutbag.and.cup.and.straw        takeout_dining_2@300  78
+repeat.1                            repeat_one@300  95
+clock                               access_time@300  88
+wineglass                           wine_bar@300  95
+view.2d                             2d_2@300  95
+view.3d                             3d_2@300  95
+square.grid.3x3                     grid_on@300  88
+location.slash                      near_me_disabled@300  82
+globe                               language@300  85
+key.horizontal.fill                 key.fill  95
+diamond.fill                        stat_0.fill  95
+pencil                              edit.fill@100  88  | ultralight matches SF stroke
+chair.fill                          chair_alt.fill@300  88
+delete.backward.fill                backspace.fill@300  85
+lightbulb.fill                      lightbulb.fill@300  95
+
+# Weight corrections (existing entries had wrong weight):
+speaker.wave.1                     volume_down@200  85  | weight change: @90 -> @200 (thin)
+speaker                            volume_mute@200  82  | weight change: @95 -> @200 (thin)
+
+# No-match entries (material has no equivalent):
+numbers                            none  10  | numbers=123 is not visual match with numbers=# (hash/number sign)
+suit.diamond                       none  10  | cards diamond != diamond gem - different universes
+
+# Weight corrections for remotes, cable_car, terrain:
+appletvremote.gen1                 tv_remote@300  80  | weight: @100 -> @300 (light)
+appletvremote.gen2                 tv_remote@300  80  | weight: @100 -> @300 (light)
+appletvremote.gen3                 remote_gen@300  80  | weight: @100 -> @300 (light)
+appletvremote.gen4                 remote_gen@300  80  | weight: @100 -> @300 (light)
+appletvremote.gen1.fill            tv_remote@300  75  | weight: @100 -> @300 (light)
+appletvremote.gen2.fill            tv_remote@300  75  | weight: @100 -> @300 (light)
+appletvremote.gen3.fill            remote_gen@300  78  | weight: @100 -> @300 (light)
+appletvremote.gen4.fill            remote_gen@300  78  | weight: @100 -> @300 (light)
+cablecar                           cable_car@200  75  | weight: @100 -> @200 (thin)
+cablecar.fill                      cable_car@200  75  | weight: @100 -> @200 (thin)
+environments                       terrain@200  72  | weight: @100 -> @200 (thin)
+
+# 2026-06-09 batch: no-match proposals - rescued matches.
+# Regular/default weight variants:
+safari                              explore  92
+smallcircle.circle                  circle_circle  95
+square                              square  95
+square.circle                       square_circle  95
+staroflife                          emergency  85
+staroflife.fill                     emergency.fill  85
+yensign                             currency_yen  95
+paintpalette                        palette@300  92
+paragraphsign                       format_paragraph@300  92
+
+# Light weight variants:
+menubar.rectangle                   toolbar@300  65  | low - different concepts
+menucard                            menu_book@300  72  | low - card vs book
+pianokeys                           piano@300  85
+powercord                           electrical_services@300  82
+powermeter                          speed_2@300  82
+puzzlepiece                         toys_and_games@300  65  | low - puzzle vs gamepad
+puzzlepiece.extension               extension@300  82
+rectangle                           rectangle@300  95
+rectangle.on.rectangle              select_window_2@300  92
+rugbyball                           sports_rugby@300  95
+scalemass                           weight@300  92
+soccerball                          sports_soccer@300  95
+squareshape                         square@300  95
+tablecells                          table@300  92
+theatermasks                        theater_comedy@300  92
+triangleshape                       change_history@300  92
+tropicalstorm                       storm@300  92
+testtube.2                          labs@300  78  | low - test tube vs flask
+togglepower                         highlight_keyboard_focus@300  55  | low - power button vs focus
+tshirt                              apparel@300  92
+waterbottle                         water_bottle@300  95
+
+# Medium weight variant:
+playpause.fill                      play_pause.fill@500  92  | both are play+pause icons, nearly identical
+
+# Fill variants:
+safari.fill                         explore.fill  92
+square.fill                         square.fill  95
+
+# Fill + light weight:
+mediastick                          chromecast_device.fill@300  82
+menucard.fill                       menu_book.fill@300  72  | low - card vs book
+paintpalette.fill                   palette.fill@300  92
+powercord.fill                      electrical_services.fill@300  82
+puzzlepiece.fill                    toys_and_games.fill@300  65  | low - puzzle vs gamepad
+puzzlepiece.extension.fill          extension.fill@300  82
+rectangle.fill                      rectangle.fill@300  95
+rugbyball.fill                      sports_rugby.fill@300  95
+scalemass.fill                      weight.fill@300  92
+squareshape.fill                    square.fill@300  95
+theatermasks.fill                   theater_comedy.fill@300  92
+triangleshape.fill                  change_history.fill@300  92
+tshirt.fill                         apparel.fill@300  92
+waterbottle.fill                    water_bottle.fill@300  95
+
+# Score corrections (was scoring by name, not by picture):
+togglepower                         highlight_keyboard_focus@300  95  | corrected: both are power button icons, identical
+puzzlepiece                         toys_and_games@300  88  | corrected: both are puzzle pieces, minor rotation diff
+puzzlepiece.fill                    toys_and_games.fill@300  88  | corrected: both filled puzzle pieces
+
+# Manual override:
+stopwatch                           timer@300  88  | stopwatch matches timer better than current mapping
+
+# No-match: card suit diamond has no Material equivalent:
+suit.diamond.fill                   none  10  | cards diamond fill != diamond gem - different universes

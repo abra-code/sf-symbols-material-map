@@ -1,0 +1,373 @@
+#!/usr/bin/env python3
+"""Tag-driven candidate generation for SF Symbols -> Material Symbols matching.
+
+Primary signal is Google's per-symbol search metadata (tags), not the Material
+name. SF is shape-descriptive (gearshape, magnifyingglass, xmark); Material is
+semantic (settings, search, close). A small synonym SEED bridges SF stems to
+plain-English concept words, which are then looked up in Material's tag index
+and ranked by popularity. Name-substring matching is a secondary fallback.
+
+CLI:
+  python3 gen_candidates.py names.txt > candidates.json   # generate for a list
+  python3 gen_candidates.py --validate                    # recall vs the pilot
+"""
+import json
+import os
+import sys
+
+import render
+
+STYLE = "Rounded"
+MAX_CANDS = 5
+
+# Tokens that mark a variant rather than a concept.
+DROP = {"fill", "slash", "circle", "square", "rectangle", "badge"}
+STOP = {"and", "on", "of", "to", "the", "with", "a"}
+
+# SF stem -> plain concept words that appear in Material tags/names.
+# Keyed by single SF tokens unless a dotted phrase is needed to disambiguate.
+SEED = {
+    "house": ["home", "house", "cottage"], "gearshape": ["settings", "gear"],
+    "gear": ["settings"], "magnifyingglass": ["search", "zoom"],
+    "line.3.horizontal": ["menu"], "ellipsis": ["more", "pending"],
+    "xmark": ["close", "clear", "cancel"], "plus": ["add"], "minus": ["remove"],
+    "checkmark": ["check", "done", "task"], "chevron": ["chevron", "expand"],
+    "arrow": ["arrow"], "up": ["upward", "up"], "down": ["downward", "down"],
+    "left": ["back", "left", "west"], "right": ["forward", "right", "east"],
+    "clockwise": ["refresh", "sync", "rotate", "autorenew"],
+    "trianglehead": ["sync", "autorenew"], "circlepath": ["sync", "autorenew"],
+    "trash": ["delete", "trash"], "pencil": ["edit", "create"],
+    "arrowshape": ["arrow"], "paperplane": ["send"], "paperclip": ["attach", "attachment"],
+    "doc": ["description", "document", "file", "draft", "drive"],
+    "document": ["description", "document", "file", "draft", "drive"],
+    "folder": ["folder"], "link": ["link"], "slider": ["tune", "filter"],
+    "bookmark": ["bookmark"], "star": ["star", "grade"], "heart": ["favorite", "heart"],
+    "hand": ["hand"], "thumbsup": ["thumb up"], "thumbsdown": ["thumb down"],
+    "flag": ["flag"], "tag": ["sell", "label", "offer", "tag"], "gift": ["gift"],
+    "envelope": ["mail", "email"], "bell": ["notifications", "bell"],
+    "phone": ["call", "phone"], "message": ["chat", "message", "comment"],
+    "bubble": ["chat", "comment"], "person": ["person", "account"],
+    "person.2": ["group", "people"], "person.3": ["group", "people"],
+    "document.on.document": ["copy", "content copy"],
+    "play": ["play"], "pause": ["pause"], "stop": ["stop"], "forward": ["fast forward", "forward"],
+    "backward": ["rewind", "back"], "speaker": ["volume", "sound"], "wave": ["volume"],
+    "mic": ["mic", "microphone"], "microphone": ["mic", "microphone"],
+    "camera": ["camera", "photo camera"], "photo": ["image", "photo"], "video": ["video", "videocam"],
+    "eye": ["visibility", "eye"], "lock": ["lock"], "open": ["open"],
+    "calendar": ["calendar", "event", "date"], "clock": ["schedule", "time", "clock"],
+    "map": ["map"], "location": ["near me", "navigation", "location", "place"],
+    "mappin": ["location", "place", "pin"], "cart": ["cart", "shopping"],
+    "creditcard": ["credit card", "payment"], "info": ["info"],
+    "questionmark": ["help"], "exclamationmark": ["warning", "error", "priority"],
+    "triangle": ["warning"], "wifi": ["wifi"], "sun": ["light", "sunny", "brightness"],
+    "moon": ["dark", "night", "bedtime"], "bolt": ["flash", "bolt", "energy"],
+    "cloud": ["cloud"], "gauge": ["speed", "gauge"], "bag": ["bag", "shopping"],
+    "bin": ["delete"], "power": ["power"], "wrench": ["build", "settings"],
+    "hammer": ["build", "construction"], "printer": ["print"], "key": ["key", "password"],
+    "globe": ["language", "public", "globe"], "bookmark.fill": ["bookmark"],
+    "cart.fill": ["shopping cart"], "battery": ["battery"], "wifi.slash": ["wifi off"],
+    "scissors": ["cut", "content cut"], "doc.on.doc": ["copy"], "square.and.arrow.up": ["share", "ios share"],
+    "square.and.arrow.down": ["download"], "square.and.pencil": ["edit", "edit square", "compose"],
+    "text": ["text", "format"], "textformat": ["format", "text"], "bold": ["bold", "format bold"],
+    "italic": ["italic"], "list": ["list"], "checklist": ["checklist", "list"],
+    "calendar.badge.plus": ["event"], "cross": ["medical", "health"], "heart.text.square": ["health"],
+    "pills": ["medication", "pharmacy"], "stethoscope": ["health"], "bandage": ["healing"],
+    "figure.walk": ["walk", "directions walk"], "car": ["car", "directions car"],
+    "bus": ["bus", "directions bus"], "tram": ["tram"], "airplane": ["flight", "airplane"],
+    "bicycle": ["bike", "directions bike"], "fuelpump": ["gas", "fuel"],
+    "fork.knife": ["restaurant", "dining"], "cup.and.saucer": ["coffee", "cafe"],
+    "cart.badge.plus": ["add shopping cart"], "bag.fill": ["shopping bag"],
+    "thermometer": ["thermostat", "temperature"], "drop": ["water", "humidity", "drop"],
+    "snowflake": ["ac unit", "cold"], "flame": ["fire", "whatshot"], "leaf": ["eco", "leaf"],
+    "speaker.slash": ["volume off"], "headphones": ["headphones"], "tv": ["tv"],
+    "desktopcomputer": ["computer", "desktop"], "laptopcomputer": ["laptop"],
+    "keyboard": ["keyboard"], "display": ["monitor", "desktop"], "iphone": ["smartphone", "phone"],
+    "gamecontroller": ["games", "sports esports"], "wifi.router": ["router"],
+    "antenna.radiowaves.left.and.right": ["signal", "broadcast"], "dot.radiowaves": ["signal"],
+    "qrcode": ["qr code"], "barcode": ["barcode"], "creditcard.fill": ["credit card"],
+    "banknote": ["payments", "money"], "dollarsign": ["attach money", "dollar"],
+    "percent": ["percent"], "chart.bar": ["bar chart", "chart"], "chart.pie": ["pie chart"],
+    "chart.line.uptrend.xyaxis": ["trending up", "analytics"], "function": ["functions"],
+    "sum": ["functions", "sum"], "at": ["alternate email", "at"], "number": ["tag", "number"],
+    "bell.badge": ["notifications active"], "shippingbox": ["package", "inventory"],
+    "shippingbox.fill": ["package"], "archivebox": ["archive", "inventory"],
+    "tray": ["inbox", "tray"], "externaldrive": ["storage", "hard drive"],
+    "internaldrive": ["storage"], "server.rack": ["dns", "storage"],
+    "square.grid.2x2": ["apps", "grid", "dashboard"], "rectangle.grid.1x2": ["dashboard"],
+    "list.bullet": ["list", "format list bulleted"], "list.number": ["format list numbered"],
+    "arrow.up.arrow.down": ["swap vert", "sort", "import export"], "arrow.left.arrow.right": ["swap horiz"],
+    "arrow.uturn.left": ["undo"], "arrow.uturn.right": ["redo"], "arrow.uturn.backward": ["undo"],
+    "arrow.uturn.forward": ["redo"], "arrow.up.left.and.arrow.down.right": ["fullscreen", "open in full"],
+    "arrow.down.right.and.arrow.up.left": ["close fullscreen", "fullscreen exit"],
+    "shuffle": ["shuffle"], "repeat": ["repeat"], "backward.end": ["skip previous"],
+    "forward.end": ["skip next"], "powersleep": ["power"], "bolt.fill": ["flash on", "bolt"],
+    "bolt.slash": ["flash off"], "wand.and.stars": ["auto fix", "magic"],
+    "sparkles": ["auto awesome", "sparkle"], "crown": ["crown", "premium"],
+    "trophy": ["trophy", "emoji events"], "medal": ["medal", "military tech"],
+    "rosette": ["verified", "workspace premium"], "shield": ["shield", "security"],
+    "checkmark.shield": ["verified user", "security"], "exclamationmark.shield": ["gpp maybe"],
+    "lock.shield": ["security", "privacy"], "faceid": ["face", "face id"], "touchid": ["fingerprint"],
+    "eye.slash": ["visibility off"], "bell.slash": ["notifications off"],
+    "mic.slash": ["mic off"], "video.slash": ["videocam off"], "location.slash": ["location off"],
+    "hand.raised": ["front hand", "block"], "nosign": ["block", "do not disturb"],
+    "power.circle": ["power"], "play.circle": ["play circle"], "pause.circle": ["pause circle"],
+    "stop.circle": ["stop circle"], "questionmark.circle": ["help"], "info.circle": ["info"],
+    "exclamationmark.circle": ["error"], "checkmark.circle": ["check circle"],
+    "xmark.circle": ["cancel"], "plus.circle": ["add circle"], "minus.circle": ["remove circle"],
+    "person.circle": ["account circle"], "globe.americas": ["public", "language"],
+    "calendar.badge.clock": ["schedule", "event"], "clock.arrow.circlepath": ["history", "restore"],
+    "arrow.counterclockwise": ["history", "undo", "restore"], "deskclock": ["alarm"],
+    "alarm": ["alarm"], "timer": ["timer"], "stopwatch": ["timer", "av timer"],
+    "hourglass": ["hourglass"], "calendar.day.timeline.left": ["timeline"],
+    # extensions added while running the bigger pilot (recoverable no-candidates)
+    "applewatch": ["watch"], "homepod": ["speaker"], "powerplug": ["power", "electrical"],
+    "memorychip": ["memory"], "opticaldisc": ["album", "disc"], "simcard": ["sim card"],
+    "sdcard": ["sd card", "sd storage"], "personalhotspot": ["wifi tethering", "hotspot"],
+    "eurosign": ["euro"], "pawprint": ["pets"], "parkingsign": ["local parking", "parking"],
+    "facemask": ["masks", "mask"], "paintbrush": ["brush"], "graduationcap": ["school"],
+    "binoculars": ["binoculars", "search"], "umbrella": ["umbrella", "beach access"],
+    "briefcase": ["work", "business center"], "suitcase": ["luggage", "work"],
+    "backpack": ["backpack"], "book": ["book", "menu book"], "books": ["library books"],
+    "newspaper": ["newspaper", "feed"], "lightbulb": ["lightbulb", "tips and updates"],
+    "ruler": ["straighten", "design services"], "pin": ["push pin", "place"],
+    "binocular": ["search"], "syringe": ["vaccines"], "lungs": ["pulmonology"],
+    "facemask.fill": ["masks"], "ferry": ["directions boat"], "sailboat": ["sailing", "directions boat"],
+    "scooter": ["electric scooter", "moped"], "tram": ["tram"], "carrot": ["nutrition"],
+    "birthday": ["cake"], "cake": ["cake"], "wineglass": ["wine bar", "local bar"],
+    "tree": ["park", "forest", "nature"], "bird": ["raven"], "fish": ["set meal", "phishing"],
+    "tortoise": ["pets"], "smoke": ["detector smoke", "smoke free"], "wind": ["air", "wind power"],
+    "tornado": ["storm", "cyclone"], "snowflake": ["ac unit", "weather snowy"],
+    "humidity": ["humidity percentage", "water drop"], "sunrise": ["wb twilight"],
+    "sunset": ["wb twilight"], "metronome": ["music note"], "music": ["music note", "library music"],
+    "headphones": ["headphones"], "keyboard": ["keyboard"], "printer": ["print"],
+    "ear": ["hearing", "ear"], "eyeglasses": ["eyeglasses", "visibility"],
+    "shield": ["shield", "security"], "key": ["key", "vpn key"], "nosign": ["block", "do not disturb"],
+    "qrcode": ["qr code", "qr code 2"], "barcode": ["barcode"], "globe": ["public", "language"],
+    # gaps surfaced by the 194-icon bigger pilot: seed the target's space-form so it
+    # both token-overlaps and exact-matches (exact treats underscore == space).
+    "arrow.up.right.square": ["open in new"], "bubble.left.and.bubble.right": ["forum", "question answer"],
+    "camera.viewfinder": ["center focus weak", "center focus"], "character": ["text fields"],
+    "checkmark.seal": ["verified"], "seal": ["verified"], "cloud.bolt": ["thunderstorm"],
+    "cloud.rain": ["rainy"], "cloud.snow": ["weather snowy"], "cpu": ["memory"],
+    "dollarsign.circle": ["monetization on"], "dot.radiowaves.left.and.right": ["sensors"],
+    "envelope.open": ["drafts"], "figure.2": ["group"], "line.3.horizontal.decrease": ["filter list"],
+    "music.note.list": ["queue music", "playlist play"], "network": ["hub", "lan"],
+    "phone.down": ["call end"], "rectangle.portrait.and.arrow.right": ["logout"],
+    "sidebar.left": ["left panel open"], "sidebar": ["view sidebar", "left panel open"],
+    "takeoutbag.and.cup.and.straw": ["takeout dining"], "aligncenter": ["format align center"],
+    "alignleft": ["format align left"], "alignright": ["format align right"],
+    "tray.and.arrow.down": ["move to inbox"], "tray.and.arrow.up": ["outbox"],
+    "truck.box": ["local shipping"], "truck": ["local shipping"], "xmark.octagon": ["dangerous"],
+    # --- SF base stems that produced ZERO candidates (tier:none) because the
+    # stem is neither a Material tag word nor a Material name token, so nothing
+    # was rendered or reviewed. Surfaced by the `hifispeaker -> speaker` gap.
+    # Seed each to its target's SPACE-form so it exact-matches (underscore==space).
+    "hifispeaker": ["speaker"], "hifireceiver": ["audio video receiver", "speaker"],
+    "airpods": ["earbuds"], "earpods": ["earbuds"], "airpodspro": ["earbuds"],
+    "airpodsmax": ["headphones"],
+    "soccerball": ["sports soccer"], "tennisball": ["sports tennis"],
+    "rugbyball": ["sports rugby"], "basketball": ["sports basketball"],
+    "baseball": ["sports baseball"], "volleyball": ["sports volleyball"],
+    "football": ["sports football"], "sportscourt": ["stadium"],
+    "snowboard": ["snowboarding"], "surfboard": ["surfing"],
+    "theatermasks": ["comedy mask", "domino mask"], "tshirt": ["apparel", "checkroom"],
+    "teddybear": ["toys"], "puzzlepiece": ["extension"],
+    "paintpalette": ["palette", "color lens"], "swatchpalette": ["palette"],
+    "computermouse": ["mouse"], "magicmouse": ["mouse"],
+    "faxmachine": ["fax"], "cablecar": ["cable car"], "lightrail": ["tram"],
+    "ant": ["bug report", "emoji nature"], "staroflife": ["medical services", "emergency"],
+    "helm": ["sailing", "directions boat"], "sailboat": ["sailing"],
+    "oilcan": ["oil barrel"], "lizard": ["pets"], "tortoise": ["pets"], "hare": ["pets"],
+    "siri": ["mic", "assistant"], "moonrise": ["wb twilight"], "moonset": ["wb twilight"],
+    "moonphase": ["nightlight"], "dehumidifier": ["humidity high", "water drop"],
+    "humidifier": ["humidity high", "water drop"], "magsafe": ["battery charging full"],
+    "batteryblock": ["battery full"], "powercord": ["power settings new"],
+    "poweron": ["power settings new"], "poweroff": ["power settings new"],
+    "togglepower": ["power settings new"], "macmini": ["computer"],
+    "macstudio": ["computer"], "macpro": ["computer", "dns"],
+    "xserve": ["dns", "storage"], "studentdesk": ["school"],
+    "allergens": ["allergy"], "lanyardcard": ["badge"], "pianokeys": ["piano"],
+    "guitars": ["music note"], "arrowkeys": ["keyboard"],
+    "safari": ["travel explore", "explore"], "livephoto": ["motion photos on"],
+    "slowmo": ["slow motion video"], "playpause": ["play pause"],
+    "recordingtape": ["album"], "applepencil": ["stylus note", "edit"],
+    "digitalcrown": ["watch button press", "settings"], "opticaldiscdrive": ["album"],
+    "mediastick": ["cast", "smart display"], "videoprojector": ["cast", "smart display"],
+    "lifepreserver": ["support agent", "help"], "steeringwheel": ["steering wheel heat"],
+    "scalemass": ["scale", "monitor weight"], "parkinglight": ["local parking"],
+    "warninglight": ["warning"], "brakesignal": ["warning"], "tablecells": ["table chart"],
+    "computer": ["computer"], "macwindow": ["web asset", "browser updated"],
+}
+
+# Multi-word seed phrases checked against the dotted base before single tokens.
+PHRASES = sorted([k for k in SEED if "." in k], key=lambda s: -s.count("."))
+
+
+def normalize(sf):
+    toks = [t for t in sf.split(".") if t]
+    flags = {
+        "fill": "fill" in toks,
+        "off": "slash" in toks,
+        "enclosed": any(t in ("circle", "square", "rectangle") for t in toks),
+    }
+    concept = [t for t in toks if t not in DROP and t not in STOP]
+    return toks, concept, flags
+
+
+def expand(sf, concept):
+    terms = set(concept)
+    # dotted-phrase seeds (longest first)
+    for ph in PHRASES:
+        if ("." + sf + ".").find("." + ph + ".") >= 0 or sf == ph or sf.startswith(ph + "."):
+            terms.update(SEED[ph])
+    # per-token seeds
+    for t in concept:
+        terms.update(SEED.get(t, []))
+    # split any multi-word terms into words too (tags are indexed by word)
+    out = set()
+    for t in terms:
+        out.add(t)
+        out.update(t.split())
+    return {t for t in out if len(t) > 1}
+
+
+def load_meta():
+    p = os.path.join(render.REPO, "material", "material_symbols_metadata.json")
+    icons = json.load(open(p))["icons"]
+    pop = {ic["name"]: ic.get("popularity", 0) for ic in icons}
+    maxpop = max(pop.values()) if pop else 1
+    tag_index = {}
+    for ic in icons:
+        for tag in ic.get("tags", []):
+            tl = tag.lower()
+            for key in (tl, *tl.split()):
+                tag_index.setdefault(key, set()).add(ic["name"])
+    return pop, maxpop, tag_index
+
+
+def renderable():
+    cp = os.path.join(render.REPO, "material", "MaterialSymbols%s.codepoints" % STYLE)
+    return set(l.split()[0] for l in open(cp) if l.split())
+
+
+def ranked_for(sf, pop, maxpop, tag_index, ok):
+    """Full ranked [(name, score), ...] candidate list (highest score first).
+
+    `terms` is the expanded concept query; carried out so the tier logic can
+    reuse it without recomputing.
+    """
+    _, concept, flags = normalize(sf)
+    terms = expand(sf, concept)
+
+    # How many query terms each candidate matches in its tags.
+    tag_hits = {}
+    for term in terms:
+        for name in tag_index.get(term, ()):
+            if name in ok:
+                tag_hits[name] = tag_hits.get(name, 0) + 1
+    # Candidate pool: tag matches + name-token matches.
+    pool = set(tag_hits)
+    for name in ok:
+        if set(name.split("_")) & terms:
+            pool.add(name)
+
+    score = {}
+    for name in pool:
+        ntok = set(name.split("_"))
+        overlap = len(ntok & terms)                      # name token == concept
+        exact = 1 if (name in terms or                   # whole name == concept
+                      name.replace("_", " ") in terms) else 0  # (underscore==space)
+        s = 8000 * exact + 5000 * overlap + 1000 * tag_hits.get(name, 0)
+        s += pop.get(name, 0) / (maxpop + 1.0)           # popularity: tiebreak only
+        score[name] = s
+
+    if flags["off"]:                                     # ".slash" -> *_off
+        for t in terms:
+            cand = t.replace(" ", "_") + "_off"
+            if cand in ok:
+                score[cand] = score.get(cand, 0) + 20000
+        for n in list(score):
+            if n.endswith("_off") and (set(n[:-4].split("_")) & terms):
+                score[n] += 8000
+    if flags["enclosed"]:                                # ".circle"/".square"
+        for n in list(score):
+            if n.endswith("_circle") or n in ("cancel", "pending", "account_circle"):
+                score[n] += 6000
+
+    ranked = sorted(score.items(), key=lambda kv: (-kv[1], kv[0]))
+    return ranked, terms
+
+
+# Margin (in score units; one name-token overlap == 5000) by which the top
+# candidate must beat the runner-up to count as an unambiguous "strong" match.
+STRONG_MARGIN = 5000
+
+
+def tier_for(ranked, terms):
+    """Classify an icon by how confidently the script resolved it.
+
+    strong    - top name is fully explained by the concept (every name token is
+                a query term) AND it clears the runner-up by STRONG_MARGIN. These
+                only need a glance-confirm, so they get a dense 2-up layout.
+    ambiguous - has candidates but the top one is contested (e.g. house vs home,
+                both exact-name matches) -> full row, careful visual scoring.
+    none      - no candidate at all -> flagged, not rendered.
+    """
+    if not ranked:
+        return "none"
+    (top, s0) = ranked[0]
+    s1 = ranked[1][1] if len(ranked) > 1 else 0.0
+    subset = set(top.split("_")) <= terms          # name says nothing extra
+    if subset and (s0 - s1) >= STRONG_MARGIN:
+        return "strong"
+    return "ambiguous"
+
+
+def candidates_for(sf, pop, maxpop, tag_index, ok):
+    ranked, _ = ranked_for(sf, pop, maxpop, tag_index, ok)
+    return [n for n, _ in ranked[:MAX_CANDS]]
+
+
+def gen_for_names(names):
+    pop, maxpop, tag_index = load_meta()
+    ok = renderable()
+    out = []
+    for sf in names:
+        out.append({
+            "sf": sf,
+            "fill": sf.endswith(".fill"),
+            "candidates": candidates_for(sf, pop, maxpop, tag_index, ok),
+        })
+    return out
+
+
+def validate_against_pilot():
+    pop, maxpop, tag_index = load_meta()
+    ok = renderable()
+    mp = json.load(open(os.path.join(render.OUT_DIR, "sf_to_material.json")))["map"]
+    hit = miss = 0
+    misses = []
+    for sf, e in mp.items():
+        chosen = e["material"]
+        if not chosen:
+            continue
+        cands = candidates_for(sf, pop, maxpop, tag_index, ok)
+        if chosen in cands:
+            hit += 1
+        else:
+            miss += 1
+            misses.append((sf, chosen, cands))
+    total = hit + miss
+    print("recall: %d/%d = %.1f%%" % (hit, total, 100.0 * hit / total))
+    for sf, chosen, cands in misses:
+        print("  MISS %-34s want %-26s got %s" % (sf, chosen, cands))
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "--validate":
+        validate_against_pilot()
+    elif len(sys.argv) > 1:
+        names = [l.strip() for l in open(sys.argv[1]) if l.strip()]
+        json.dump(gen_for_names(names), sys.stdout, indent=2)
+    else:
+        print(__doc__)
