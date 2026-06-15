@@ -272,3 +272,155 @@ stopwatch                           timer@300  88  | stopwatch matches timer bet
 
 # No-match: card suit diamond has no Material equivalent:
 suit.diamond.fill                   none  10  | cards diamond fill != diamond gem - different universes
+
+# 2026-06-14: rectangle.split.3x1 is a 3-column rectangle; view_column is 3 columns,
+# a near-identical match. Current vertical_split (single divider, renders as bars) was
+# weak (55, below the 60 web/Android cutoff so the icon was dropped). @light matches SF stroke.
+rectangle.split.3x1                 view_column@light  92  | SF 3-column rect == view_column 3 columns; vertical_split was a poor 2-pane match
+rectangle.split.3x1.fill            view_column@light  85  | filled 3-column variant; view_column.fill is 3 bars, still clearly 3 columns
+
+# 2026-06-15: quick wins surfaced while reviewing the 80s band (consistency fixes).
+lightbulb                           lightbulb  95  | SF is a plain bulb; tips_and_updates adds a sparkle/star. Consistent with lightbulb.fill->lightbulb
+key.fill                            key_vertical.fill  88  | SF key.fill is a vertical key (head top, teeth down); key_vertical matches orientation. Consistent with key->key_vertical (vpn_key is horizontal)
+
+# 2026-06-15: find_better.py pilot - 50-59 band rescues (broad recall + visual pick).
+# Clear remaps (flip dropped icons above the 60 cutoff):
+lamp.ceiling                        light  85  | SF is a ceiling/pendant lamp; light is a hanging pendant. Current floor_lamp is a standing floor lamp (wrong fixture)
+figure.racquetball                  sports_tennis  75  | racket-sport icon; current `person` was a generic bust dropping the activity
+rectangle.badge.checkmark           select_check_box  78  | box + checkmark; current bare `check` dropped the rectangle
+exclamationmark.2                   priority_high  75  | SF is "!!"; priority_high is a bold "!" (Material has no double-!). Current `priority` rendered as a checkbox - wrong symbol
+# Modest/conceptual rescues (better than current, which dropped the defining element):
+figure.climbing                     hiking  65  | active full-body figure beats generic `person` bust; pose differs (climbing vs hiking)
+heart.gauge.open                    monitor_heart  68  | heart-monitoring glyph; current `favorite` was a plain heart dropping the gauge. conceptual over visual
+folder.fill.badge.minus             folder_delete.fill  62  | folder + removal; current plain `folder` dropped the minus. trash != minus badge, conceptual
+
+# 2026-06-15: find_better.py CALIBRATION - random 50-59 slice (seed=1, 30 icons).
+# Sonnet mechanical pass flagged candidates; Opus keyword-injection (--q) + visual pick rescued these.
+air.conditioner.horizontal          climate_mini_split  82  | SF is a horizontal wall AC unit; climate_mini_split is a wall-mounted mini-split. Current `air` was just airflow lines
+character.square                     font_download  88  | SF is "A" in a rounded square; font_download is exactly that. Current text_fields was a "T"
+waveform.slash                      graphic_eq_off  90  | SF is audio bars + slash (muted); graphic_eq_off is the slashed equalizer. Current graphic_eq had no slash
+figure.squash                       sports_tennis  75  | racket-sport figure; current `person` was a generic bust (same call as figure.racquetball)
+figure.hand.cycling.circle          directions_bike  70  | cycling figure; current run_circle was a RUNNER (wrong activity)
+arcade.stick.and.arrow.up           game_stick_left  68  | SF is an arcade joystick + up arrow; game_stick_left is a joystick (minor "L" label). Current arrow_upward dropped the stick
+smoke                               cloud  68  | SF is puffy smoke clouds; cloud matches the puff shape. Current detector_smoke was a ceiling DEVICE (wrong object). visual over semantic
+apple.haptics.and.exclamationmark.triangle  warning  68  | rescore-in-place: warning triangle+! is a solid match; haptics ring is badge noise Material can't show. was 55/dropped (warning_amber is identical, no remap)
+
+# 2026-06-15: find_better.py TWO-PASS batch (seed=2, 100 icons) - Opus-audited rescues.
+# Dropped 4 of 35 Sonnet picks (sun.haze, signpost.r&l.circle, film.stack, truck.side.hill) as not-better;
+# fixed figure.indoor.cycle (directions_bike, not riderless pedal_bike); some scores trimmed.
+airpod.left                                          earbud_left            85  | earbud_left = single left earbud with stem, close visual match to AirPod
+airpods.gen4.left                                    earbud_left            75  | earbud_left is closest single-earbud icon available
+app.gift                                             redeem                 72  | redeem = gift card/bag with ribbon bow, closer than card_giftcard
+arrow.down.app.dashed                                mobile_arrow_down      65  | device+down arrow; SF dashed app-square not captured
+captions.bubble                                      comment                75  | comment shows speech bubble with horizontal lines, matches captions-in-bubble
+car.badge.gearshape                                  car_gear               82  | car_gear = car with gear icon, direct visual match
+cloud.heavyrain.circle                               rainy_heavy            80  | rainy_heavy = cloud with heavy rain lines, excellent match
+distribute.horizontal.right                          align_horizontal_right 68  | visual: bars pushed right (distribute vs align concept)
+earbuds.stemless.left                                earbud_left            62  | earbud_left is closest single-earbud icon, stemless aspect unmatched
+figure.arms.open                                     accessibility_new      75  | accessibility_new = person with arms open wide, good match
+figure.indoor.cycle                                  directions_bike        72  | audit fix: directions_bike has the RIDER (pedal_bike was a bare bike)
+figure.martial.arts.circle                           sports_martial_arts    78  | sports_martial_arts matches the martial arts figure concept
+figure.roll.circle                                   accessible             75  | accessible = wheelchair person icon, matches rolling-figure in circle
+figure.rolling                                       accessible             78  | accessible = wheelchair person, direct visual match for rolling figure
+figure.stand                                         accessibility_new      72  | accessibility_new = standing figure with arms slightly raised
+figure.strengthtraining.functional                   exercise               62  | activity match (dumbbells); conceptual over a person bust
+folder.badge.minus                                   folder_delete          70  | folder + removal (trash != minus badge), like folder.fill.badge.minus
+info.circle.text.page                                page_info              78  | page_info = page with info circle overlay, direct match
+ipad.landscape                                       stay_current_landscape 70  | landscape device orientation (phone vs tablet size)
+iphone.gen1.badge.exclamationmark                    security_update_warning 68  | phone + ! warning
+light.max                                            light_mode             75  | light_mode = sun icon, closer to max-brightness than current light symbol
+link.icloud                                          cloud_sync             65  | cloud + connection (chain vs sync arrows); current link dropped the cloud
+memories.badge.checkmark                             photo_album            65  | memories=photo collection; current bare check was wrong
+moon.dust                                            moon_stars             72  | crescent + particles
+network.badge.shield.half.filled                     network_wifi_locked    62  | network + lock/shield badge
+person.text.rectangle.trianglebadge.exclamationmark  person_text            75  | person_text = rectangle with person and text lines
+questionmark.folder                                  folder_info            68  | folder + info/query marker (? ~ i)
+return.right                                         subdirectory_arrow_right 90  | subdirectory_arrow_right = L-shaped turn-right arrow, near-perfect match
+speaker.wave.2.bubble                                voice_chat             70  | bubble + sound
+toilet.circle                                        bathroom               68  | toilet/WC; current wc was the people sign
+web.camera.fill                                      camera_video           80  | camera_video = round video camera icon, excellent match for round webcam
+
+# 2026-06-15 OVERNIGHT batch b3 (100 icons) - Opus-audited. 29 raw rescues -> 18 applied
+# (dropped 11 lateral/wrong-element swaps; fixed 3 mispicks + trimmed 1 score).
+airplane.up.forward.app                              flight_takeoff         72  | SF shows plane angled up-forward; flight_takeoff (#2) matches better than flight
+bolt.horizontal.circle                               offline_bolt           70  | SF shows horizontal bolt in circle; offline_bolt (#1) is bolt in circle, better than bolt (now)
+earbuds.in.ear.left                                  earbud_left            72  | SF shows single left earbud in ear; earbud_left (now candidate #2) is exact match; earbuds (now) less specific
+envelope.stack                                       stacked_email          75  | SF shows stacked envelopes; stacked_email (#0) is exact concept match, better than email (now)
+ev.charger.arrowtriangle.right                       ev_charger             75  | SF shows EV charger with arrow; ev_charger (#0) shows the charging station, better than charger (now)
+figure.cooldown                                      nordic_walking         62  | nordic_walking shows walking figure with poles, closest to cool-down walk
+figure.handball.circle                               sports_handball        72  | SF shows handball figure in circle; sports_handball (#1) is exact sport match; run_circle (now) is wrong sport
+figure.mind.and.body.circle                          self_improvement       78  | AUDIT FIX: lotus meditation pose (agent's mindfulness was a head profile)
+iphone.rear.camera                                   camera_rear            65  | phone rear-camera concept; visual so-so
+macwindow.badge.plus                                 web_asset              65  | SF shows macOS window with plus badge; web_asset (#0) shows browser window; better than add (now)
+mail.stack                                           stacked_email          75  | SF shows stacked envelopes; stacked_email (#0) is exact concept match, better than mail (now)
+photo.tv                                             image                  65  | SF shows photo/image on TV screen; tv (now) is screen without photo; image (#1) is better shape match for photo concept
+play.desktopcomputer                                 desktop_windows        65  | SF shows desktop computer with play button; computer (now) is generic desktop; desktop_windows (#0) or desktop_mac (#1) similar
+plus.square.dashed                                   add_box                62  | SF shows dashed square with plus; add_box (#5) shows plus in box; add (now) is bare plus sign
+rectangle.fill.badge.checkmark                       select_check_box       68  | AUDIT FIX: box+check matches the rectangle (agent's check_circle was a circle)
+rectangle.grid.1x2                                   view_agenda            75  | AUDIT FIX: two stacked rows = 1x2 (agent's grid_view was 2x2)
+squares.below.rectangle                              add_row_below          65  | SF shows squares below a rectangle; add_row_below (#0) shows exactly this layout; better than grid_view (now)
+sun.rain                                             partly_cloudy_day      62  | partly_cloudy_day shows sun+cloud/precipitation, best approximation of sun+rain
+
+# 2026-06-15 OVERNIGHT batch b4 (100 icons) - Opus-audited. 24 raw rescues -> 21 applied
+# (dropped 3: bolt.house/memories/sink.fill mispicks; fixed 2 waveforms to graphic_eq).
+airpod.right                                             earbud_right           82  | earbud_right shows single right earbud matching SF airpod.right
+applewatch.and.arrow.forward                             watch_arrow            82  | watch_arrow shows watch with forward arrow
+arrowkeys.right.filled                                   gamepad_right          80  | gamepad_right shows filled right direction on dpad
+arrowkeys.up.filled                                      gamepad_up             80  | gamepad_up shows filled up direction on dpad
+beats.solobuds                                           earbuds_2              72  | earbuds_2 shows two round wireless earbuds matching solobuds
+door.sliding.left.hand.closed                            door_sliding           82  | door_sliding shows sliding door, matches better than door_back
+dot.scope                                                target                 85  | target shows crosshair/scope which matches SF dot scope perfectly
+earbuds.bone.conduction.left                             hearing_aid_left       65  | hearing_aid_left is closest to bone conduction ear device
+figure.child                                             account_child          75  | account_child shows child figure silhouette
+figure.core.training                                     exercise               65  | conceptual: gym/training (loses the plank figure)
+figure.kickboxing                                        sports_martial_arts    72  | sports_martial_arts shows martial arts kicking figure
+figure.mixed.cardio                                      exercise               65  | conceptual: workout (loses the figure)
+figure.stair.stepper                                     stairs                 70  | stairs shows staircase steps, closer than person
+figure.waterpolo                                         pool                   65  | pool shows swimming pool with person, closest to waterpolo
+forward.end.circle                                       skip_next              80  | skip_next is forward-to-end track button matching SF circle skip-end icon
+gearshape.arrow.trianglehead.2.clockwise.rotate.90       reset_settings         80  | reset_settings shows gear with rotation arrows
+pencil.and.list.clipboard                                edit_note              72  | edit_note shows pencil on lined document, closer than plain edit
+rectangle.ratio.9.to.16                                  crop_9_16              80  | crop_9_16 is exactly a 9:16 portrait crop frame
+thermometer.gauge.open                                   thermostat             72  | thermostat shows gauge+temperature dial, closer than plain thermometer
+waveform.low                                             graphic_eq             68  | AUDIT FIX: clean equalizer waveform (agent's audio_capture added a mic)
+waveform.mid                                             graphic_eq             68  | AUDIT FIX: clean equalizer waveform (agent's audio_capture added a mic)
+
+# 2026-06-15 OVERNIGHT batch b5 (100 icons) - Opus-audited. 20 raw rescues -> 17 applied
+# (dropped 3: apps.ipad.landscape/macpro.gen3.server/photo.artframe.circle lateral/lossy; fixed 3 for consistency).
+arrowkeys.down.filled                                    gamepad_down               80  | AUDIT FIX: filled d-pad down, consistent with arrowkeys.up/right->gamepad_* (agent's keyboard_arrow_down was a bare chevron)
+bolt.ring.closed                                         offline_bolt               82  | lightning bolt in ring/circle; offline_bolt has bolt in circle
+chevron.right.circle                                     expand_circle_right        80  | right chevron in circle; expand_circle_right shows chevron in circle
+cloud.hail.circle                                        weather_hail               75  | cloud with hail in circle; weather_hail shows cloud with hail drops
+dog                                                      sound_detection_dog_barking 65  | dog glyph (head) beats the paw print; has barking waves
+dog.circle                                               sound_detection_dog_barking 65  | dog in circle; sound_detection_dog_barking shows a dog shape
+figure.lacrosse                                          sports_hockey              62  | lacrosse player; sports_hockey shows stick sport closest to lacrosse
+figure.pilates                                           exercise                   65  | pilates exercise figure; exercise shows workout figure
+figure.skiing.crosscountry.circle                        downhill_skiing            65  | cross-country skier in circle; downhill_skiing is closest skiing figure
+figure.wave.circle                                       person_raised_hand         62  | waving person in circle; person_raised_hand shows person with hand raised
+figure.wrestling.circle                                  sports_kabaddi             65  | wrestling figure in circle; sports_kabaddi shows wrestling/grappling
+inset.filled.rectangle.and.person.filled.circle          account_box                65  | rectangle with person circle inset; account_box shows person in box frame
+iphone.badge.checkmark                                   mobile_check               78  | iPhone with checkmark badge; mobile_check shows phone+check
+iphone.landscape                                         stay_current_landscape     70  | iPhone in landscape; stay_current_landscape is landscape device
+lightbulb.min.badge.exclamationmark.fill                 lightbulb                  65  | AUDIT FIX: clean filled bulb (agent's tips_and_updates adds sparkles we rejected for lightbulb); ! badge not representable
+screwdriver.fill                                         tools_phillips             65  | screwdriver-specific tool vs current handyman (hammer+wrench); CHECK render
+stove                                                    cooking                    65  | AUDIT FIX: cooking is a pan/burner (agent's kitchen is a fridge); consistent with stove.fill->cooking
+
+# 2026-06-15: USER REVIEW corrections (Tom's pass over rescues.html). These follow the rescue
+# lines above, so apply_overrides' last-wins ordering makes them the final state.
+# -- Reverts: older mapping was better; restore prior material + score (drops back below 60, intended):
+photo.tv                                                 tv                         50  | user revert: `image` lost the photo-on-screen; tv (a screen) was the better read
+network.badge.shield.half.filled                         security                   50  | user revert: network_wifi_locked not better than `security`
+screwdriver.fill                                         handyman                   55  | user revert: tools_phillips not better than `handyman`
+inset.filled.rectangle.and.person.filled.circle          account_circle             55  | user revert: account_box not better than `account_circle`
+link.icloud                                              link                       55  | user revert: cloud_sync not better than `link`
+# -- Manual picks (user-chosen), scored by eye off build/sheets/manual_00.png:
+figure.mixed.cardio                                      sports_gymnastics          68  | user pick: gymnast figure beats the dumbbells (exercise) for mixed cardio
+stove                                                    oven                       85  | user pick: `oven` is a range/oven == the appliance; cooking was just a pan
+stove.fill                                               oven.fill                  85  | user pick: filled range/oven; cooking.fill was a pan
+macwindow.badge.plus                                     add_ad                     75  | user pick: window + plus badge; add_ad is a window with a +; web_asset had no plus
+dot.scope                                                adjust@light               78  | user pick: circle + center dot reads as a scope reticle better than the bullseye (target)
+# -- Move to no match: force-fitting a low-similarity icon loses the meaning; admit no Material equivalent:
+squares.below.rectangle                                  none                       0   | user: no match; add_row_below is not a faithful equivalent
+memories.badge.checkmark                                 none                       0   | user: no match; photo_album dropped the checkmark badge
+figure.rolling                                           none                       0   | user: no match; accessible (wheelchair) is a different concept
+heart.gauge.open                                         none                       0   | user: no match; monitor_heart is not a faithful equivalent

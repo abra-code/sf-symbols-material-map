@@ -1,4 +1,7 @@
-# --- sf-name        proposed material(s) to compare against current mapping
+# find_better.py --pass2=b5_results.txt
+# <sf>  <cand0..candN>   # now=<current> score=<old>
+# manual format:
+# sf-name        proposed material
 # annotate material names with fill and weight, for example:
 # lightbulb.fill  lightbulb.fill@light
 

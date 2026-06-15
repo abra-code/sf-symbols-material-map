@@ -345,7 +345,7 @@
 {"sf": "air.car.side", "material": "directions_car", "score": 85, "fill": false, "alts": ["air", "directions", "directions_car_filled"], "note": "air.car.side → directions_car (car shape, air lines differ)", "tier": "strong"}
 {"sf": "air.car.side.fill", "material": "directions_car", "score": 85, "fill": true, "alts": ["air", "directions", "directions_car_filled"], "note": "air.car.side.fill → directions_car", "tier": "strong"}
 {"sf": "air.conditioner", "material": "ac_unit", "score": 60, "fill": false, "alts": ["air", "air_freshener", "air_purifier_gen"], "note": "AC unit ~ ac_unit", "tier": "strong"}
-{"sf": "air.conditioner.horizontal", "material": "air", "score": 50, "fill": false, "alts": ["horizontal_rule", "swap_horizontal_circle", "horizontal_split"], "note": "AC horizontal", "tier": "strong"}
+{"sf": "air.conditioner.horizontal", "material": "climate_mini_split", "score": 82, "fill": false, "alts": ["air", "horizontal_rule", "swap_horizontal_circle"], "note": "SF is a horizontal wall AC unit; climate_mini_split is a wall-mounted mini-split. Current `air` was just airflow lines", "tier": "manual"}
 {"sf": "air.conditioner.horizontal.fill", "material": "air", "score": 50, "fill": true, "alts": ["horizontal_rule", "swap_horizontal_circle", "horizontal_split"], "note": "", "tier": "strong"}
 {"sf": "air.conditioner.slash", "material": "air", "score": 50, "fill": false, "alts": ["air_freshener", "air_purifier_gen", "air_purifier"], "note": "AC slash", "tier": "strong"}
 {"sf": "air.conditioner.vertical", "material": "air", "score": 50, "fill": false, "alts": ["vertical_align_bottom", "vertical_split", "vertical_align_top"], "note": "AC vertical", "tier": "strong"}
@@ -369,7 +369,7 @@
 {"sf": "airplane.ticket", "material": "airplane_ticket", "score": 90, "fill": false, "alts": ["flight", "flight_takeoff", "flight_land"], "note": "airplane_ticket exact", "tier": "ambiguous"}
 {"sf": "airplane.ticket.fill", "material": "airplane_ticket", "score": 90, "fill": true, "alts": ["flight", "flight_takeoff", "flight_land"], "note": "", "tier": "ambiguous"}
 {"sf": "airplane.up.forward", "material": "flight", "score": 68, "fill": false, "alts": ["fast_forward", "forward", "keyboard_double_arrow_up"], "note": "airplane up -> flight", "tier": "ambiguous"}
-{"sf": "airplane.up.forward.app", "material": "flight", "score": 55, "fill": false, "alts": ["fast_forward", "forward", "keyboard_double_arrow_up"], "note": "plane in app square -> flight", "tier": "ambiguous"}
+{"sf": "airplane.up.forward.app", "material": "flight_takeoff", "score": 72, "fill": false, "alts": ["flight", "fast_forward", "forward"], "note": "SF shows plane angled up-forward; flight_takeoff (#2) matches better than flight", "tier": "manual"}
 {"sf": "airplane.up.forward.app.fill", "material": "flight", "score": 55, "fill": true, "alts": ["fast_forward", "forward", "keyboard_double_arrow_up"], "note": "", "tier": "ambiguous"}
 {"sf": "airplane.up.right", "material": "flight", "score": 65, "fill": false, "alts": ["east", "forward", "mobile_arrow_up_right"], "note": "plane -> flight", "tier": "ambiguous"}
 {"sf": "airplane.up.right.app", "material": "flight", "score": 55, "fill": false, "alts": ["east", "forward", "mobile_arrow_up_right"], "note": "", "tier": "ambiguous"}
@@ -385,8 +385,8 @@
 {"sf": "airplay.video.circle.fill", "material": "airplay", "score": 68, "fill": true, "alts": ["videocam", "play_circle", "pause_circle"], "note": "", "tier": "ambiguous"}
 {"sf": "airpod.gen3.left", "material": "earbuds", "score": 55, "fill": false, "alts": ["west", "arrow_top_left", "arrow_back"], "note": "airpod ~ earbuds", "tier": "strong"}
 {"sf": "airpod.gen3.right", "material": "earbuds", "score": 55, "fill": false, "alts": ["east", "forward", "arrow_right_alt"], "note": "single airpod ~ earbuds", "tier": "ambiguous"}
-{"sf": "airpod.left", "material": "earbuds", "score": 55, "fill": false, "alts": ["west", "arrow_top_left", "arrow_back"], "note": "", "tier": "strong"}
-{"sf": "airpod.right", "material": "earbuds", "score": 55, "fill": false, "alts": ["east", "forward", "arrow_right_alt"], "note": "", "tier": "ambiguous"}
+{"sf": "airpod.left", "material": "earbud_left", "score": 85, "fill": false, "alts": ["earbuds", "west", "arrow_top_left"], "note": "earbud_left = single left earbud with stem, close visual match to AirPod", "tier": "manual"}
+{"sf": "airpod.right", "material": "earbud_right", "score": 82, "fill": false, "alts": ["earbuds", "east", "forward"], "note": "earbud_right shows single right earbud matching SF airpod.right", "tier": "manual"}
 {"sf": "airpods", "material": "earbuds_2", "score": 82, "fill": false, "alts": [], "note": "pair of earbuds", "tier": "manual"}
 {"sf": "airpods.chargingcase", "material": "earbud_case", "score": 80, "fill": false, "alts": [], "note": "earbud charging case", "tier": "manual"}
 {"sf": "airpods.chargingcase.fill", "material": "earbud_case", "score": 80, "fill": true, "alts": [], "note": "filled earbud charging case", "tier": "manual"}
@@ -398,7 +398,7 @@
 {"sf": "airpods.gen4", "material": "earbuds_2", "score": 80, "fill": false, "alts": [], "note": "pair of earbuds", "tier": "manual"}
 {"sf": "airpods.gen4.chargingcase.wireless", "material": "wifi", "score": 25, "fill": false, "alts": ["signal_cellular_alt", "phone_android", "sensors"], "note": "", "tier": "ambiguous"}
 {"sf": "airpods.gen4.chargingcase.wireless.fill", "material": "wifi", "score": 25, "fill": true, "alts": ["signal_cellular_alt", "phone_android", "sensors"], "note": "", "tier": "ambiguous"}
-{"sf": "airpods.gen4.left", "material": "earbuds", "score": 55, "fill": false, "alts": ["west", "arrow_top_left", "arrow_back"], "note": "", "tier": "strong"}
+{"sf": "airpods.gen4.left", "material": "earbud_left", "score": 75, "fill": false, "alts": ["earbuds", "west", "arrow_top_left"], "note": "earbud_left is closest single-earbud icon available", "tier": "manual"}
 {"sf": "airpods.gen4.right", "material": "earbuds", "score": 50, "fill": false, "alts": ["east", "forward", "arrow_right_alt"], "note": "single airpod ~ earbuds", "tier": "ambiguous"}
 {"sf": "airpods.max", "material": "headphones", "score": 70, "fill": false, "alts": ["home_max", "nest_display_max", "vo2_max"], "note": "airpods.max = over-ear headphones", "tier": "ambiguous"}
 {"sf": "airpods.pro", "material": "earbuds", "score": 55, "fill": false, "alts": ["nest_wifi_pro", "nest_wifi_pro_2"], "note": "airpods pro = earbuds", "tier": "ambiguous"}
@@ -466,7 +466,7 @@
 {"sf": "app.connected.to.app.below.fill", "material": "touch_app", "score": 30, "fill": true, "alts": ["exit_to_app", "get_app", "app_registration"], "note": "two-apps-connected; no equiv", "tier": "ambiguous"}
 {"sf": "app.dashed", "material": "square", "score": 45, "fill": false, "alts": ["touch_app", "exit_to_app", "get_app"], "note": "dashed variant", "tier": "ambiguous"}
 {"sf": "app.fill", "material": "square", "score": 70, "fill": true, "alts": ["touch_app", "exit_to_app", "get_app"], "note": "filled rounded square", "tier": "ambiguous"}
-{"sf": "app.gift", "material": "card_giftcard", "score": 50, "fill": false, "alts": ["touch_app", "exit_to_app", "get_app"], "note": "app + gift", "tier": "ambiguous"}
+{"sf": "app.gift", "material": "redeem", "score": 72, "fill": false, "alts": ["card_giftcard", "touch_app", "exit_to_app"], "note": "redeem = gift card/bag with ribbon bow, closer than card_giftcard", "tier": "manual"}
 {"sf": "app.gift.fill", "material": "card_giftcard", "score": 50, "fill": true, "alts": ["touch_app", "exit_to_app", "get_app"], "note": "", "tier": "ambiguous"}
 {"sf": "app.grid", "material": "grid_view", "score": 82, "fill": false, "alts": ["touch_app", "exit_to_app", "get_app"], "note": "app.grid -> grid_view", "tier": "ambiguous"}
 {"sf": "app.shadow", "material": "shadow", "score": 80, "fill": false, "alts": ["reset_shadow", "touch_app", "exit_to_app"], "note": "app.shadow → shadow", "tier": "strong"}
@@ -479,7 +479,7 @@
 {"sf": "apple.books.pages.fill", "material": "library_books", "score": 85, "fill": true, "alts": ["pages", "local_library", "books_movies_and_music"], "note": "apple.books.pages.fill → library_books", "tier": "strong"}
 {"sf": "apple.classical.pages", "material": "pages", "score": 45, "fill": false, "alts": ["content_copy", "menu_book", "picture_as_pdf"], "note": "classical pages", "tier": "strong"}
 {"sf": "apple.classical.pages.fill", "material": "pages", "score": 45, "fill": true, "alts": ["content_copy", "menu_book", "picture_as_pdf"], "note": "", "tier": "strong"}
-{"sf": "apple.haptics.and.exclamationmark.triangle", "material": "warning", "score": 55, "fill": false, "alts": ["priority", "error", "priority_high"], "note": "warning triangle (haptics dropped)", "tier": "ambiguous"}
+{"sf": "apple.haptics.and.exclamationmark.triangle", "material": "warning", "score": 68, "fill": false, "alts": ["priority", "error", "priority_high"], "note": "rescore-in-place: warning triangle+! is a solid match; haptics ring is badge noise Material can't show. was 55/dropped (warning_amber is identical, no remap)", "tier": "manual"}
 {"sf": "apple.haptics.and.music.note", "material": "music_note", "score": 60, "fill": false, "alts": ["library_music", "note", "music_note_add"], "note": "music_note (haptics dropped)", "tier": "ambiguous"}
 {"sf": "apple.haptics.and.music.note.slash", "material": "music_off", "score": 65, "fill": false, "alts": ["music_note", "library_music", "note"], "note": "music_off (note + slash)", "tier": "ambiguous"}
 {"sf": "apple.homekit", "material": "home", "score": 55, "fill": false, "alts": ["ios_share", "tablet_mac", "keyboard_command_key"], "note": "HomeKit house logo", "tier": "ambiguous"}
@@ -529,7 +529,7 @@
 {"sf": "appletvremote.gen4", "material": "remote_gen", "score": 80, "fill": false, "alts": [], "note": "weight: @100 -> @300 (light)", "tier": "manual", "weight": 300}
 {"sf": "appletvremote.gen4.fill", "material": "remote_gen", "score": 78, "fill": true, "alts": [], "note": "weight: @100 -> @300 (light)", "tier": "manual", "weight": 300}
 {"sf": "applewatch", "material": "watch", "score": 90, "fill": false, "alts": ["watch_later", "watch_off", "aod_watch"], "note": "applewatch vs watch: slight proportion diff", "tier": "strong"}
-{"sf": "applewatch.and.arrow.forward", "material": "watch", "score": 50, "fill": false, "alts": ["fast_forward", "forward", "watch_arrow"], "note": "watch+arrow", "tier": "strong"}
+{"sf": "applewatch.and.arrow.forward", "material": "watch_arrow", "score": 82, "fill": false, "alts": ["watch", "fast_forward", "forward"], "note": "watch_arrow shows watch with forward arrow", "tier": "manual"}
 {"sf": "applewatch.badge.checkmark", "material": "check", "score": 42, "fill": false, "alts": ["task", "done", "watch"], "note": "watch + checkmark", "tier": "ambiguous"}
 {"sf": "applewatch.badge.exclamationmark", "material": "priority", "score": 42, "fill": false, "alts": ["warning", "error", "watch"], "note": "watch + exclamation", "tier": "ambiguous"}
 {"sf": "applewatch.case.sizes", "material": "watch", "score": 65, "fill": false, "alts": ["watch_later", "watch_off", "match_case"], "note": "watch sizes ~ watch", "tier": "strong"}
@@ -556,7 +556,7 @@
 {"sf": "arcade.stick.and.arrow.left", "material": "west", "score": 45, "fill": false, "alts": ["arrow_top_left", "arrow_back", "arrow_back_ios"], "note": "joystick + left", "tier": "ambiguous"}
 {"sf": "arcade.stick.and.arrow.left.and.arrow.right.outward", "material": "east", "score": 40, "fill": false, "alts": ["west", "forward", "arrow_left"], "note": "joystick + bidirectional", "tier": "ambiguous"}
 {"sf": "arcade.stick.and.arrow.right", "material": "east", "score": 45, "fill": false, "alts": ["forward", "arrow_right_alt", "arrow_forward_ios"], "note": "joystick + right", "tier": "ambiguous"}
-{"sf": "arcade.stick.and.arrow.up", "material": "arrow_upward", "score": 50, "fill": false, "alts": ["keyboard_double_arrow_up", "arrow_upward_alt", "arrow_warm_up"], "note": "joystick + up", "tier": "ambiguous"}
+{"sf": "arcade.stick.and.arrow.up", "material": "game_stick_left", "score": 68, "fill": false, "alts": ["arrow_upward", "keyboard_double_arrow_up", "arrow_upward_alt"], "note": "SF is an arcade joystick + up arrow; game_stick_left is a joystick (minor \"L\" label). Current arrow_upward dropped the stick", "tier": "manual"}
 {"sf": "arcade.stick.and.arrow.up.and.arrow.down", "material": "arrow_upward", "score": 40, "fill": false, "alts": ["edit_arrow_up", "thermostat_arrow_up", "arrow_downward"], "note": "joystick + up/down", "tier": "ambiguous"}
 {"sf": "arcade.stick.console", "material": "game_stick_left", "score": 55, "fill": false, "alts": ["game_stick_l3", "game_stick_right", "game_stick_r3"], "note": "arcade console + stick", "tier": "ambiguous"}
 {"sf": "arcade.stick.console.fill", "material": "game_stick_left", "score": 55, "fill": true, "alts": ["game_stick_l3", "game_stick_right", "game_stick_r3"], "note": "", "tier": "ambiguous"}
@@ -593,7 +593,7 @@
 {"sf": "arrow.down", "material": "arrow_downward", "score": 96, "fill": false, "alts": ["south"], "note": "", "tier": "pilot"}
 {"sf": "arrow.down.and.line.horizontal.and.arrow.up", "material": "arrow_upward_alt", "score": 45, "fill": false, "alts": ["arrow_downward_alt", "arrow_cool_down", "edit_arrow_up"], "note": "down+line+up composite", "tier": "ambiguous"}
 {"sf": "arrow.down.app", "material": "arrow_downward", "score": 60, "fill": false, "alts": ["arrow_drop_down", "arrow_drop_down_circle", "arrow_downward_alt"], "note": "down arrow in app square", "tier": "ambiguous"}
-{"sf": "arrow.down.app.dashed", "material": "arrow_downward", "score": 50, "fill": false, "alts": ["arrow_cool_down", "arrow_drop_down", "arrow_drop_down_circle"], "note": "dashed square", "tier": "ambiguous"}
+{"sf": "arrow.down.app.dashed", "material": "mobile_arrow_down", "score": 65, "fill": false, "alts": ["arrow_downward", "arrow_cool_down", "arrow_drop_down"], "note": "device+down arrow; SF dashed app-square not captured", "tier": "manual"}
 {"sf": "arrow.down.app.dashed.trianglebadge.exclamationmark", "material": "warning", "score": 45, "fill": false, "alts": ["priority", "error", "arrow_downward"], "note": "warning triangle (down-app context lost)", "tier": "ambiguous"}
 {"sf": "arrow.down.app.fill", "material": "arrow_downward", "score": 55, "fill": true, "alts": ["arrow_drop_down", "arrow_drop_down_circle", "arrow_downward_alt"], "note": "filled app + down arrow", "tier": "ambiguous"}
 {"sf": "arrow.down.applewatch", "material": "watch_arrow_down", "score": 80, "fill": false, "alts": ["watch", "arrow_downward", "arrow_downward_alt"], "note": "watch_arrow_down", "tier": "ambiguous"}
@@ -932,11 +932,11 @@
 {"sf": "arrow.uturn.up.square", "material": "arrow_upward", "score": 48, "fill": false, "alts": ["keyboard_double_arrow_up", "arrow_upward_alt", "arrow_warm_up"], "note": "square", "tier": "ambiguous"}
 {"sf": "arrow.uturn.up.square.fill", "material": "arrow_upward", "score": 48, "fill": true, "alts": ["keyboard_double_arrow_up", "arrow_upward_alt", "arrow_warm_up"], "note": "uturn up, square", "tier": "ambiguous"}
 {"sf": "arrowkeys", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
-{"sf": "arrowkeys.down.filled", "material": "gamepad", "score": 50, "fill": false, "alts": ["thumb_down_filled", "arrow_downward", "trending_down"], "note": "arrow-key cluster ~ d-pad", "tier": "ambiguous"}
+{"sf": "arrowkeys.down.filled", "material": "gamepad_down", "score": 80, "fill": false, "alts": ["gamepad", "thumb_down_filled", "arrow_downward"], "note": "AUDIT FIX: filled d-pad down, consistent with arrowkeys.up/right->gamepad_* (agent's keyboard_arrow_down was a bare chevron)", "tier": "manual"}
 {"sf": "arrowkeys.fill", "material": null, "score": 0, "fill": true, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "arrowkeys.left.filled", "material": "west", "score": 85, "fill": false, "alts": ["arrow_top_left", "arrow_back", "arrow_back_ios"], "note": "arrowkeys.left.filled → west: direction key ≈ left arrow", "tier": "strong"}
-{"sf": "arrowkeys.right.filled", "material": "gamepad", "score": 50, "fill": false, "alts": ["east", "forward", "arrow_right_alt"], "note": "", "tier": "ambiguous"}
-{"sf": "arrowkeys.up.filled", "material": "gamepad", "score": 50, "fill": false, "alts": ["thumb_up_filled", "arrow_upward", "keyboard_double_arrow_up"], "note": "", "tier": "ambiguous"}
+{"sf": "arrowkeys.right.filled", "material": "gamepad_right", "score": 80, "fill": false, "alts": ["gamepad", "east", "forward"], "note": "gamepad_right shows filled right direction on dpad", "tier": "manual"}
+{"sf": "arrowkeys.up.filled", "material": "gamepad_up", "score": 80, "fill": false, "alts": ["gamepad", "thumb_up_filled", "arrow_upward"], "note": "gamepad_up shows filled up direction on dpad", "tier": "manual"}
 {"sf": "arrowshape.backward", "material": "arrow_back", "score": 72, "fill": false, "alts": ["arrow_back_ios", "arrow_back_ios_new", "arrow_back_2"], "note": "block backward arrow -> arrow_back", "tier": "ambiguous"}
 {"sf": "arrowshape.backward.circle", "material": "arrow_circle_left", "score": 70, "fill": false, "alts": ["arrow_back_ios", "arrow_back_ios_new", "arrow_back"], "note": "block back in circle", "tier": "ambiguous"}
 {"sf": "arrowshape.backward.circle.fill", "material": "arrow_circle_left", "score": 70, "fill": true, "alts": ["arrow_back_ios", "arrow_back_ios_new", "arrow_back"], "note": "", "tier": "ambiguous"}
@@ -1221,7 +1221,7 @@
 {"sf": "beats.powerbeats3", "material": "earbuds", "score": 55, "fill": false, "alts": ["cadence"], "note": "powerbeats3", "tier": "ambiguous"}
 {"sf": "beats.powerbeats3.left", "material": "earbuds", "score": 50, "fill": false, "alts": ["west", "arrow_top_left", "arrow_back"], "note": "", "tier": "strong"}
 {"sf": "beats.powerbeats3.right", "material": "earbuds", "score": 45, "fill": false, "alts": ["east", "forward", "arrow_right_alt"], "note": "", "tier": "ambiguous"}
-{"sf": "beats.solobuds", "material": "earbuds", "score": 52, "fill": false, "alts": ["cadence"], "note": "solobuds", "tier": "ambiguous"}
+{"sf": "beats.solobuds", "material": "earbuds_2", "score": 72, "fill": false, "alts": ["earbuds", "cadence"], "note": "earbuds_2 shows two round wireless earbuds matching solobuds", "tier": "manual"}
 {"sf": "beats.solobuds.chargingcase", "material": "earbuds", "score": 30, "fill": false, "alts": ["cadence"], "note": "case", "tier": "ambiguous"}
 {"sf": "beats.solobuds.chargingcase.fill", "material": "earbuds", "score": 30, "fill": true, "alts": ["cadence"], "note": "", "tier": "ambiguous"}
 {"sf": "beats.solobuds.left", "material": "earbuds", "score": 50, "fill": false, "alts": ["west", "arrow_top_left", "arrow_back"], "note": "", "tier": "strong"}
@@ -1325,14 +1325,14 @@
 {"sf": "bolt.heart", "material": "bolt", "score": 48, "fill": false, "alts": ["energy", "favorite", "flash_on"], "note": "bolt + heart", "tier": "ambiguous"}
 {"sf": "bolt.heart.fill", "material": "bolt", "score": 48, "fill": true, "alts": ["energy", "favorite", "flash_on"], "note": "", "tier": "ambiguous"}
 {"sf": "bolt.horizontal", "material": "bolt", "score": 65, "fill": false, "alts": ["energy", "flash_on", "offline_bolt"], "note": "horizontal bolt -> bolt", "tier": "ambiguous"}
-{"sf": "bolt.horizontal.circle", "material": "bolt", "score": 55, "fill": false, "alts": ["energy", "swap_horizontal_circle", "flash_on"], "note": "circle", "tier": "ambiguous"}
+{"sf": "bolt.horizontal.circle", "material": "offline_bolt", "score": 70, "fill": false, "alts": ["bolt", "energy", "swap_horizontal_circle"], "note": "SF shows horizontal bolt in circle; offline_bolt (#1) is bolt in circle, better than bolt (now)", "tier": "manual"}
 {"sf": "bolt.horizontal.circle.fill", "material": "bolt", "score": 55, "fill": true, "alts": ["energy", "swap_horizontal_circle", "flash_on"], "note": "", "tier": "ambiguous"}
 {"sf": "bolt.horizontal.fill", "material": "bolt", "score": 65, "fill": true, "alts": ["energy", "flash_on", "offline_bolt"], "note": "", "tier": "ambiguous"}
 {"sf": "bolt.horizontal.icloud", "material": "bolt", "score": 45, "fill": false, "alts": ["energy", "flash_on", "offline_bolt"], "note": "bolt + icloud", "tier": "ambiguous"}
 {"sf": "bolt.horizontal.icloud.fill", "material": "bolt", "score": 45, "fill": true, "alts": ["energy", "flash_on", "offline_bolt"], "note": "", "tier": "ambiguous"}
 {"sf": "bolt.house", "material": "cottage", "score": 52, "fill": false, "alts": ["bolt", "energy", "home"], "note": "house + bolt -> cottage", "tier": "ambiguous"}
 {"sf": "bolt.house.fill", "material": "cottage", "score": 52, "fill": true, "alts": ["bolt", "energy", "home"], "note": "", "tier": "ambiguous"}
-{"sf": "bolt.ring.closed", "material": "bolt", "score": 55, "fill": false, "alts": ["energy", "flash_on", "offline_bolt"], "note": "bolt in ring", "tier": "ambiguous"}
+{"sf": "bolt.ring.closed", "material": "offline_bolt", "score": 82, "fill": false, "alts": ["bolt", "energy", "flash_on"], "note": "lightning bolt in ring/circle; offline_bolt has bolt in circle", "tier": "manual"}
 {"sf": "bolt.shield", "material": "security", "score": 58, "fill": false, "alts": ["bolt", "energy", "shield"], "note": "shield + bolt -> security", "tier": "ambiguous"}
 {"sf": "bolt.shield.fill", "material": "security", "score": 58, "fill": true, "alts": ["bolt", "energy", "shield"], "note": "", "tier": "ambiguous"}
 {"sf": "bolt.slash", "material": "flash_off", "score": 95, "fill": false, "alts": ["bolt", "energy", "no_flash"], "note": "", "tier": "strong"}
@@ -1553,12 +1553,12 @@
 {"sf": "capsule.portrait.tophalf.filled", "material": "portrait", "score": 30, "fill": false, "alts": ["pause_circle_filled", "home_filled", "directions_bus_filled"], "note": "", "tier": "strong"}
 {"sf": "capsule.righthalf.filled", "material": "pause_circle_filled", "score": 40, "fill": false, "alts": ["home_filled", "directions_bus_filled", "replay_circle_filled"], "note": "capsule half-filled", "tier": "ambiguous"}
 {"sf": "capsule.tophalf.filled", "material": "pause_circle_filled", "score": 40, "fill": false, "alts": ["home_filled", "directions_bus_filled", "replay_circle_filled"], "note": "", "tier": "ambiguous"}
-{"sf": "captions.bubble", "material": "chat", "score": 55, "fill": false, "alts": ["comment", "bubble", "chat_bubble_outline"], "note": "captions bubble -> chat", "tier": "ambiguous"}
+{"sf": "captions.bubble", "material": "comment", "score": 75, "fill": false, "alts": ["chat", "bubble", "chat_bubble_outline"], "note": "comment shows speech bubble with horizontal lines, matches captions-in-bubble", "tier": "manual"}
 {"sf": "captions.bubble.fill", "material": "chat", "score": 55, "fill": true, "alts": ["comment", "bubble", "chat_bubble_outline"], "note": "", "tier": "ambiguous"}
 {"sf": "car", "material": "directions_car", "score": 95, "fill": false, "alts": ["directions", "directions_car_filled", "directions_bus"], "note": "", "tier": "strong"}
 {"sf": "car.2", "material": "directions_car", "score": 55, "fill": false, "alts": ["directions", "directions_car_filled", "directions_bus"], "note": "two cars ~ directions_car", "tier": "strong"}
 {"sf": "car.2.fill", "material": "directions_car", "score": 55, "fill": true, "alts": ["directions", "directions_car_filled", "directions_bus"], "note": "", "tier": "strong"}
-{"sf": "car.badge.gearshape", "material": "directions_car", "score": 58, "fill": false, "alts": ["settings", "directions", "car_gear"], "note": "car + gear -> directions_car", "tier": "ambiguous"}
+{"sf": "car.badge.gearshape", "material": "car_gear", "score": 82, "fill": false, "alts": ["directions_car", "settings", "directions"], "note": "car_gear = car with gear icon, direct visual match", "tier": "manual"}
 {"sf": "car.badge.gearshape.fill", "material": "directions_car", "score": 58, "fill": true, "alts": ["settings", "directions", "car_gear"], "note": "", "tier": "ambiguous"}
 {"sf": "car.circle", "material": "directions_car", "score": 80, "fill": false, "alts": ["directions", "directions_car_filled", "directions_bus"], "note": "car.circle", "tier": "strong"}
 {"sf": "car.circle.fill", "material": "directions_car", "score": 75, "fill": true, "alts": ["directions", "directions_car_filled", "directions_bus"], "note": "car = directions_car", "tier": "strong"}
@@ -1853,7 +1853,7 @@
 {"sf": "character.duployan", "material": "text_fields", "score": 45, "fill": false, "alts": ["text_fields_alt", "text_select_move_forward_character", "text_select_move_back_character"], "note": "character script", "tier": "strong"}
 {"sf": "character.magnify", "material": "text_fields", "score": 45, "fill": false, "alts": ["text_fields_alt", "text_select_move_forward_character", "text_select_move_back_character"], "note": "character magnify", "tier": "strong"}
 {"sf": "character.phonetic", "material": "text_fields", "score": 45, "fill": false, "alts": ["text_fields_alt", "text_select_move_forward_character", "text_select_move_back_character"], "note": "phonetic char", "tier": "strong"}
-{"sf": "character.square", "material": "text_fields", "score": 55, "fill": false, "alts": ["text_fields_alt", "text_select_move_forward_character", "text_select_move_back_character"], "note": "character in square", "tier": "strong"}
+{"sf": "character.square", "material": "font_download", "score": 88, "fill": false, "alts": ["text_fields", "text_fields_alt", "text_select_move_forward_character"], "note": "SF is \"A\" in a rounded square; font_download is exactly that. Current text_fields was a \"T\"", "tier": "manual"}
 {"sf": "character.square.fill", "material": "text_fields", "score": 55, "fill": true, "alts": ["text_fields_alt", "text_select_move_forward_character", "text_select_move_back_character"], "note": "", "tier": "strong"}
 {"sf": "character.sutton", "material": "text_fields", "score": 45, "fill": false, "alts": ["text_fields_alt", "text_select_move_forward_character", "text_select_move_back_character"], "note": "sutton sign", "tier": "strong"}
 {"sf": "character.text.justify", "material": "format_align_justify", "score": 55, "fill": false, "alts": ["text_fields", "text_format", "text_fields_alt"], "note": "char justify", "tier": "strong"}
@@ -1977,7 +1977,7 @@
 {"sf": "chevron.left.to.line", "material": "first_page", "score": 65, "fill": false, "alts": ["west", "expand", "chevron_left"], "note": "chevron-to-line left", "tier": "ambiguous"}
 {"sf": "chevron.right", "material": "chevron_right", "score": 97, "fill": false, "alts": ["arrow_forward_ios"], "note": "", "tier": "pilot"}
 {"sf": "chevron.right.2", "material": "keyboard_double_arrow_right", "score": 78, "fill": false, "alts": ["east", "forward", "chevron_right"], "note": ">>", "tier": "ambiguous"}
-{"sf": "chevron.right.circle", "material": "chevron_right", "score": 55, "fill": false, "alts": ["east", "forward", "expand"], "note": "right chevron circle", "tier": "ambiguous"}
+{"sf": "chevron.right.circle", "material": "expand_circle_right", "score": 80, "fill": false, "alts": ["chevron_right", "east", "forward"], "note": "right chevron in circle; expand_circle_right shows chevron in circle", "tier": "manual"}
 {"sf": "chevron.right.circle.fill", "material": "chevron_right", "score": 55, "fill": true, "alts": ["east", "forward", "expand"], "note": "", "tier": "ambiguous"}
 {"sf": "chevron.right.dotted.chevron.right", "material": "keyboard_double_arrow_right", "score": 55, "fill": false, "alts": ["east", "forward", "chevron_right"], "note": "dotted >>", "tier": "ambiguous"}
 {"sf": "chevron.right.square", "material": "chevron_right", "score": 55, "fill": false, "alts": ["east", "forward", "expand"], "note": "right chevron square", "tier": "ambiguous"}
@@ -2134,11 +2134,11 @@
 {"sf": "cloud.fog.circle.fill", "material": "cloud_circle", "score": 58, "fill": true, "alts": ["cloud", "cloud_upload", "cloud_download"], "note": "", "tier": "ambiguous"}
 {"sf": "cloud.fog.fill", "material": "cloud", "score": 80, "fill": true, "alts": ["cloud_upload", "cloud_download", "cloud_done"], "note": "cloud.fog.fill → cloud", "tier": "strong"}
 {"sf": "cloud.hail", "material": "weather_hail", "score": 65, "fill": false, "alts": ["cloud", "hail", "cloud_upload"], "note": "cloud hail -> weather_hail", "tier": "ambiguous"}
-{"sf": "cloud.hail.circle", "material": "cloud_circle", "score": 58, "fill": false, "alts": ["cloud", "hail", "weather_hail"], "note": "circle -> cloud_circle", "tier": "ambiguous"}
+{"sf": "cloud.hail.circle", "material": "weather_hail", "score": 75, "fill": false, "alts": ["cloud_circle", "cloud", "hail"], "note": "cloud with hail in circle; weather_hail shows cloud with hail drops", "tier": "manual"}
 {"sf": "cloud.hail.circle.fill", "material": "cloud_circle", "score": 58, "fill": true, "alts": ["cloud", "hail", "weather_hail"], "note": "", "tier": "ambiguous"}
 {"sf": "cloud.hail.fill", "material": "weather_hail", "score": 65, "fill": true, "alts": ["cloud", "hail", "cloud_upload"], "note": "weather_hail", "tier": "ambiguous"}
 {"sf": "cloud.heavyrain", "material": "cloud", "score": 80, "fill": false, "alts": ["cloud_upload", "cloud_download", "cloud_done"], "note": "cloud.heavyrain → cloud", "tier": "strong"}
-{"sf": "cloud.heavyrain.circle", "material": "cloud_circle", "score": 58, "fill": false, "alts": ["cloud", "cloud_upload", "cloud_download"], "note": "heavyrain circle -> cloud_circle", "tier": "ambiguous"}
+{"sf": "cloud.heavyrain.circle", "material": "rainy_heavy", "score": 80, "fill": false, "alts": ["cloud_circle", "cloud", "cloud_upload"], "note": "rainy_heavy = cloud with heavy rain lines, excellent match", "tier": "manual"}
 {"sf": "cloud.heavyrain.circle.fill", "material": "cloud_circle", "score": 58, "fill": true, "alts": ["cloud", "cloud_upload", "cloud_download"], "note": "", "tier": "ambiguous"}
 {"sf": "cloud.heavyrain.fill", "material": "cloud", "score": 80, "fill": true, "alts": ["cloud_upload", "cloud_download", "cloud_done"], "note": "cloud.heavyrain.fill → cloud", "tier": "strong"}
 {"sf": "cloud.moon", "material": "partly_cloudy_night", "score": 72, "fill": false, "alts": ["bedtime", "cloud", "dark_mode"], "note": "cloud + moon", "tier": "ambiguous"}
@@ -2413,7 +2413,7 @@
 {"sf": "distribute.horizontal.fill", "material": "horizontal_distribute", "score": 90, "fill": true, "alts": ["horizontal_align_center", "horizontal_rule", "swap_horizontal_circle"], "note": "distribute.horizontal.fill → horizontal_distribute", "tier": "strong"}
 {"sf": "distribute.horizontal.left", "material": "align_horizontal_left", "score": 60, "fill": false, "alts": ["west", "horizontal_distribute", "horizontal_align_left"], "note": "distribute left -> align_horizontal_left", "tier": "ambiguous"}
 {"sf": "distribute.horizontal.left.fill", "material": "align_horizontal_left", "score": 60, "fill": true, "alts": ["west", "horizontal_distribute", "horizontal_align_left"], "note": "", "tier": "ambiguous"}
-{"sf": "distribute.horizontal.right", "material": "horizontal_distribute", "score": 55, "fill": false, "alts": ["east", "forward", "align_horizontal_right"], "note": "distribute right -> horizontal_distribute", "tier": "ambiguous"}
+{"sf": "distribute.horizontal.right", "material": "align_horizontal_right", "score": 68, "fill": false, "alts": ["horizontal_distribute", "east", "forward"], "note": "visual: bars pushed right (distribute vs align concept)", "tier": "manual"}
 {"sf": "distribute.horizontal.right.fill", "material": "horizontal_distribute", "score": 55, "fill": true, "alts": ["east", "forward", "align_horizontal_right"], "note": "", "tier": "ambiguous"}
 {"sf": "distribute.vertical", "material": "vertical_distribute", "score": 72, "fill": false, "alts": ["vertical_align_bottom", "vertical_align_center", "align_vertical_bottom"], "note": "distribute vertical -> vertical_distribute", "tier": "ambiguous"}
 {"sf": "distribute.vertical.bottom", "material": "align_vertical_bottom", "score": 58, "fill": false, "alts": ["vertical_align_bottom", "vertical_distribute", "vertical_align_center"], "note": "distribute bottom -> align_vertical_bottom", "tier": "ambiguous"}
@@ -2453,8 +2453,8 @@
 {"sf": "document.on.trash.fill", "material": "delete", "score": 50, "fill": true, "alts": ["description", "draft", "insert_drive_file"], "note": "", "tier": "ambiguous"}
 {"sf": "document.viewfinder", "material": "document_scanner", "score": 72, "fill": false, "alts": ["description", "draft", "insert_drive_file"], "note": "document in viewfinder", "tier": "ambiguous"}
 {"sf": "document.viewfinder.fill", "material": "document_scanner", "score": 72, "fill": true, "alts": ["description", "draft", "insert_drive_file"], "note": "", "tier": "ambiguous"}
-{"sf": "dog", "material": "pets", "score": 55, "fill": false, "alts": ["sound_detection_dog_barking", "pet_supplies"], "note": "dog -> pets", "tier": "ambiguous"}
-{"sf": "dog.circle", "material": "pets", "score": 50, "fill": false, "alts": ["sound_detection_dog_barking", "pet_supplies"], "note": "circle", "tier": "ambiguous"}
+{"sf": "dog", "material": "sound_detection_dog_barking", "score": 65, "fill": false, "alts": ["pets", "pet_supplies"], "note": "dog glyph (head) beats the paw print; has barking waves", "tier": "manual"}
+{"sf": "dog.circle", "material": "sound_detection_dog_barking", "score": 65, "fill": false, "alts": ["pets", "pet_supplies"], "note": "dog in circle; sound_detection_dog_barking shows a dog shape", "tier": "manual"}
 {"sf": "dog.circle.fill", "material": "pets", "score": 50, "fill": true, "alts": ["sound_detection_dog_barking", "pet_supplies"], "note": "", "tier": "ambiguous"}
 {"sf": "dog.fill", "material": "pets", "score": 55, "fill": true, "alts": ["sound_detection_dog_barking", "pet_supplies"], "note": "", "tier": "ambiguous"}
 {"sf": "dollarsign", "material": "attach_money", "score": 88, "fill": false, "alts": ["money", "money_bag", "garage_money"], "note": "dollarsign → attach_money", "tier": "strong"}
@@ -2495,7 +2495,7 @@
 {"sf": "door.left.hand.open", "material": "door_back", "score": 52, "fill": false, "alts": ["west", "back_hand", "door_open"], "note": "door open + hand -> door_back", "tier": "ambiguous"}
 {"sf": "door.right.hand.closed", "material": "door_front", "score": 50, "fill": false, "alts": ["east", "forward", "arrow_right_alt"], "note": "door + hand (no door candidate)", "tier": "ambiguous"}
 {"sf": "door.right.hand.open", "material": "door_open", "score": 58, "fill": false, "alts": ["east", "forward", "lock_open_right"], "note": "door open + hand -> door_open", "tier": "ambiguous"}
-{"sf": "door.sliding.left.hand.closed", "material": "door_back", "score": 52, "fill": false, "alts": ["west", "back_hand", "door_sliding"], "note": "sliding door -> door_back", "tier": "ambiguous"}
+{"sf": "door.sliding.left.hand.closed", "material": "door_sliding", "score": 82, "fill": false, "alts": ["door_back", "west", "back_hand"], "note": "door_sliding shows sliding door, matches better than door_back", "tier": "manual"}
 {"sf": "door.sliding.left.hand.open", "material": "door_sliding", "score": 62, "fill": false, "alts": ["west", "back_hand", "door_back"], "note": "sliding door open -> door_sliding", "tier": "ambiguous"}
 {"sf": "door.sliding.right.hand.closed", "material": "door_sliding", "score": 60, "fill": false, "alts": ["east", "forward", "arrow_right_alt"], "note": "sliding door -> door_sliding", "tier": "ambiguous"}
 {"sf": "door.sliding.right.hand.open", "material": "door_sliding", "score": 62, "fill": false, "alts": ["east", "forward", "door_open"], "note": "", "tier": "ambiguous"}
@@ -2510,7 +2510,7 @@
 {"sf": "dot.radiowaves.left.and.right", "material": "sensors", "score": 85, "fill": false, "alts": ["east", "west", "forward"], "note": "", "tier": "ambiguous"}
 {"sf": "dot.radiowaves.right", "material": "east", "score": 42, "fill": false, "alts": ["forward", "arrow_right_alt", "swipe_right_alt"], "note": "dot + waves right", "tier": "ambiguous"}
 {"sf": "dot.radiowaves.up.forward", "material": "sensors", "score": 45, "fill": false, "alts": ["fast_forward", "forward", "keyboard_double_arrow_up"], "note": "", "tier": "strong"}
-{"sf": "dot.scope", "material": "center_focus_strong", "score": 55, "fill": false, "alts": ["square_dot", "background_dot_small", "background_dot_large"], "note": "dot scope", "tier": "ambiguous"}
+{"sf": "dot.scope", "material": "adjust", "score": 78, "fill": false, "alts": ["target", "center_focus_strong", "square_dot"], "note": "user pick: circle + center dot reads as a scope reticle better than the bullseye (target)", "tier": "manual", "weight": 300}
 {"sf": "dot.scope.display", "material": "monitor", "score": 80, "fill": false, "alts": ["desktop_windows", "desktop_mac", "display_settings"], "note": "dot.scope.display → monitor: crosshair overlay", "tier": "strong"}
 {"sf": "dot.scope.laptopcomputer", "material": "laptop", "score": 80, "fill": false, "alts": ["laptop_mac", "laptop_chromebook", "laptop_windows"], "note": "dot.scope.laptopcomputer → laptop: crosshair overlay", "tier": "strong"}
 {"sf": "dot.square", "material": "line_end_circle", "score": 42, "fill": false, "alts": ["line_start_circle", "output_circle", "b_circle"], "note": "dot in square", "tier": "ambiguous"}
@@ -2563,15 +2563,15 @@
 {"sf": "earbud.right", "material": "earbud_right", "score": 80, "fill": false, "alts": ["east", "forward", "arrow_right_alt"], "note": "earbud.right -> earbud_right", "tier": "ambiguous"}
 {"sf": "earbuds", "material": "earbuds", "score": 80, "fill": false, "alts": ["earbuds_battery", "earbuds_2", "earbud_left"], "note": "earbuds → earbuds: stem earbuds vs cord-style", "tier": "strong"}
 {"sf": "earbuds.bone.conduction", "material": "earbuds", "score": 70, "fill": false, "alts": ["earbuds_battery", "earbuds_2", "personal_injury"], "note": "earbuds", "tier": "strong"}
-{"sf": "earbuds.bone.conduction.left", "material": "earbuds", "score": 55, "fill": false, "alts": ["west", "arrow_top_left", "arrow_back"], "note": "bone conduction -> earbuds", "tier": "ambiguous"}
+{"sf": "earbuds.bone.conduction.left", "material": "hearing_aid_left", "score": 65, "fill": false, "alts": ["earbuds", "west", "arrow_top_left"], "note": "hearing_aid_left is closest to bone conduction ear device", "tier": "manual"}
 {"sf": "earbuds.bone.conduction.right", "material": "earbuds", "score": 55, "fill": false, "alts": ["east", "forward", "arrow_right_alt"], "note": "", "tier": "ambiguous"}
 {"sf": "earbuds.case", "material": "earbud_case", "score": 65, "fill": false, "alts": ["earbuds", "earbuds_battery", "match_case"], "note": "earbuds case", "tier": "strong"}
 {"sf": "earbuds.case.fill", "material": "earbud_case", "score": 65, "fill": true, "alts": ["earbuds", "earbuds_battery", "match_case"], "note": "", "tier": "strong"}
 {"sf": "earbuds.in.ear", "material": "earbuds", "score": 65, "fill": false, "alts": ["hearing", "hearing_disabled", "ear_sound"], "note": "earbuds in ear -> earbuds", "tier": "ambiguous"}
-{"sf": "earbuds.in.ear.left", "material": "earbuds", "score": 58, "fill": false, "alts": ["west", "hearing", "hearing_aid_left"], "note": "", "tier": "ambiguous"}
+{"sf": "earbuds.in.ear.left", "material": "earbud_left", "score": 72, "fill": false, "alts": ["earbuds", "west", "hearing"], "note": "SF shows single left earbud in ear; earbud_left (now candidate #2) is exact match; earbuds (now) less specific", "tier": "manual"}
 {"sf": "earbuds.in.ear.right", "material": "earbuds", "score": 55, "fill": false, "alts": ["east", "hearing", "forward"], "note": "earbuds right", "tier": "ambiguous"}
 {"sf": "earbuds.stemless", "material": "earbuds", "score": 65, "fill": false, "alts": ["earbuds_battery", "earbuds_2", "earbud_left"], "note": "earbuds", "tier": "strong"}
-{"sf": "earbuds.stemless.left", "material": "earbuds", "score": 55, "fill": false, "alts": ["west", "arrow_top_left", "arrow_back"], "note": "stemless earbuds -> earbuds", "tier": "ambiguous"}
+{"sf": "earbuds.stemless.left", "material": "earbud_left", "score": 62, "fill": false, "alts": ["earbuds", "west", "arrow_top_left"], "note": "earbud_left is closest single-earbud icon, stemless aspect unmatched", "tier": "manual"}
 {"sf": "earbuds.stemless.right", "material": "earbuds", "score": 55, "fill": false, "alts": ["east", "forward", "arrow_right_alt"], "note": "", "tier": "ambiguous"}
 {"sf": "earpods", "material": "earbuds_2", "score": 65, "fill": false, "alts": [], "note": "SF earpods are wired buds; earbuds_2 is wireless pods -> conceptual earbud match", "tier": "manual"}
 {"sf": "eject", "material": "eject", "score": 95, "fill": false, "alts": ["no_sim", "usb_off"], "note": "", "tier": "manual", "weight": 200}
@@ -2638,7 +2638,7 @@
 {"sf": "envelope.open.badge.clock", "material": "drafts", "score": 65, "fill": false, "alts": ["email", "schedule", "mail"], "note": "open envelope + clock -> drafts", "tier": "ambiguous"}
 {"sf": "envelope.open.badge.clock.fill", "material": "drafts", "score": 65, "fill": true, "alts": ["email", "schedule", "mail"], "note": "", "tier": "ambiguous"}
 {"sf": "envelope.open.fill", "material": "drafts", "score": 78, "fill": true, "alts": ["email", "mail", "mail_outline"], "note": "open envelope -> drafts", "tier": "ambiguous"}
-{"sf": "envelope.stack", "material": "email", "score": 50, "fill": false, "alts": ["mail", "stack", "mail_outline"], "note": "envelope stack -> email", "tier": "ambiguous"}
+{"sf": "envelope.stack", "material": "stacked_email", "score": 75, "fill": false, "alts": ["email", "mail", "stack"], "note": "SF shows stacked envelopes; stacked_email (#0) is exact concept match, better than email (now)", "tier": "manual"}
 {"sf": "envelope.stack.fill", "material": "email", "score": 50, "fill": true, "alts": ["mail", "stack", "mail_outline"], "note": "", "tier": "ambiguous"}
 {"sf": "environments", "material": "terrain", "score": 72, "fill": false, "alts": [], "note": "weight: @100 -> @200 (thin)", "tier": "manual", "weight": 200}
 {"sf": "environments.circle", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
@@ -2693,7 +2693,7 @@
 {"sf": "ev.charger", "material": "ev_charger", "score": 65, "fill": false, "alts": ["charger", "ev_station", "ev_shadow"], "note": "ev charger", "tier": "strong"}
 {"sf": "ev.charger.arrowtriangle.left", "material": "ev_charger", "score": 60, "fill": false, "alts": ["west", "charger", "arrow_top_left"], "note": "ev charger+left", "tier": "ambiguous"}
 {"sf": "ev.charger.arrowtriangle.left.fill", "material": "ev_charger", "score": 60, "fill": true, "alts": ["west", "charger", "arrow_top_left"], "note": "", "tier": "ambiguous"}
-{"sf": "ev.charger.arrowtriangle.right", "material": "charger", "score": 55, "fill": false, "alts": ["east", "forward", "ev_charger"], "note": "ev charger+right", "tier": "ambiguous"}
+{"sf": "ev.charger.arrowtriangle.right", "material": "ev_charger", "score": 75, "fill": false, "alts": ["charger", "east", "forward"], "note": "SF shows EV charger with arrow; ev_charger (#0) shows the charging station, better than charger (now)", "tier": "manual"}
 {"sf": "ev.charger.arrowtriangle.right.fill", "material": "charger", "score": 55, "fill": true, "alts": ["east", "forward", "ev_charger"], "note": "", "tier": "ambiguous"}
 {"sf": "ev.charger.exclamationmark", "material": "warning", "score": 35, "fill": false, "alts": ["priority", "error", "charger"], "note": "ev charger+warning", "tier": "ambiguous"}
 {"sf": "ev.charger.exclamationmark.fill", "material": "warning", "score": 35, "fill": true, "alts": ["priority", "error", "charger"], "note": "", "tier": "ambiguous"}
@@ -2717,7 +2717,7 @@
 {"sf": "ev.plug.dc.nacs", "material": "ev_station", "score": 55, "fill": false, "alts": ["ev_shadow", "plug_connect", "ev_shadow_add"], "note": "", "tier": "ambiguous"}
 {"sf": "ev.plug.dc.nacs.fill", "material": "ev_station", "score": 55, "fill": true, "alts": ["ev_shadow", "plug_connect", "ev_shadow_add"], "note": "", "tier": "ambiguous"}
 {"sf": "exclamationmark", "material": "priority", "score": 85, "fill": false, "alts": ["warning", "error", "priority_high"], "note": "bare exclamation", "tier": "ambiguous"}
-{"sf": "exclamationmark.2", "material": "priority", "score": 50, "fill": false, "alts": ["warning", "error", "priority_high"], "note": "two marks", "tier": "ambiguous"}
+{"sf": "exclamationmark.2", "material": "priority_high", "score": 75, "fill": false, "alts": ["priority", "warning", "error"], "note": "SF is \"!!\"; priority_high is a bold \"!\" (Material has no double-!). Current `priority` rendered as a checkbox - wrong symbol", "tier": "manual"}
 {"sf": "exclamationmark.3", "material": "priority", "score": 45, "fill": false, "alts": ["warning", "error", "priority_high"], "note": "three marks", "tier": "ambiguous"}
 {"sf": "exclamationmark.applewatch", "material": "priority", "score": 30, "fill": false, "alts": ["warning", "error", "watch"], "note": "watch+!, no equiv", "tier": "ambiguous"}
 {"sf": "exclamationmark.arrow.trianglehead.2.clockwise.rotate.90", "material": "refresh", "score": 30, "fill": false, "alts": ["autorenew", "sync", "priority"], "note": "!+refresh composite", "tier": "ambiguous"}
@@ -2859,7 +2859,7 @@
 {"sf": "figure.archery", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "archery figure -> person", "tier": "ambiguous"}
 {"sf": "figure.archery.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "person-in-circle", "tier": "ambiguous"}
 {"sf": "figure.archery.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
-{"sf": "figure.arms.open", "material": "person", "score": 50, "fill": false, "alts": ["open_in_new", "lock_open", "menu_open"], "note": "arms-open figure", "tier": "ambiguous"}
+{"sf": "figure.arms.open", "material": "accessibility_new", "score": 75, "fill": false, "alts": ["person", "open_in_new", "lock_open"], "note": "accessibility_new = person with arms open wide, good match", "tier": "manual"}
 {"sf": "figure.australian.football", "material": "sports_football", "score": 58, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "aussie football", "tier": "ambiguous"}
 {"sf": "figure.australian.football.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "sports_football", "person"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.australian.football.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "sports_football", "person"], "note": "", "tier": "ambiguous"}
@@ -2881,20 +2881,20 @@
 {"sf": "figure.boxing", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "boxing -> person", "tier": "ambiguous"}
 {"sf": "figure.boxing.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.boxing.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
-{"sf": "figure.child", "material": "person", "score": 50, "fill": false, "alts": ["child_friendly", "parent_child_dining", "child_care"], "note": "child figure", "tier": "ambiguous"}
+{"sf": "figure.child", "material": "account_child", "score": 75, "fill": false, "alts": ["person", "child_friendly", "parent_child_dining"], "note": "account_child shows child figure silhouette", "tier": "manual"}
 {"sf": "figure.child.and.lock", "material": "lock_person", "score": 55, "fill": false, "alts": ["lock", "child_friendly", "parent_child_dining"], "note": "child+lock ~ lock_person", "tier": "strong"}
 {"sf": "figure.child.and.lock.fill", "material": "lock_person", "score": 55, "fill": true, "alts": ["lock", "child_friendly", "parent_child_dining"], "note": "", "tier": "strong"}
 {"sf": "figure.child.and.lock.open", "material": "lock_open", "score": 30, "fill": false, "alts": ["lock", "lock_open_right", "lock_open_circle"], "note": "child+open lock composite", "tier": "ambiguous"}
 {"sf": "figure.child.and.lock.open.fill", "material": "lock_open", "score": 30, "fill": true, "alts": ["lock", "lock_open_right", "lock_open_circle"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.child.circle", "material": "child_friendly", "score": 50, "fill": false, "alts": ["supervised_user_circle", "run_circle", "parent_child_dining"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.child.circle.fill", "material": "child_friendly", "score": 50, "fill": true, "alts": ["supervised_user_circle", "run_circle", "parent_child_dining"], "note": "", "tier": "ambiguous"}
-{"sf": "figure.climbing", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "climbing -> person", "tier": "ambiguous"}
+{"sf": "figure.climbing", "material": "hiking", "score": 65, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "active full-body figure beats generic `person` bust; pose differs (climbing vs hiking)", "tier": "manual"}
 {"sf": "figure.climbing.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.climbing.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
-{"sf": "figure.cooldown", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "cooldown -> person", "tier": "ambiguous"}
+{"sf": "figure.cooldown", "material": "nordic_walking", "score": 62, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "nordic_walking shows walking figure with poles, closest to cool-down walk", "tier": "manual"}
 {"sf": "figure.cooldown.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.cooldown.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
-{"sf": "figure.core.training", "material": "directions_run", "score": 55, "fill": false, "alts": ["model_training", "on_device_training", "sports"], "note": "core training ~ directions_run", "tier": "ambiguous"}
+{"sf": "figure.core.training", "material": "exercise", "score": 65, "fill": false, "alts": ["directions_run", "model_training", "on_device_training"], "note": "conceptual: gym/training (loses the plank figure)", "tier": "manual"}
 {"sf": "figure.core.training.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "model_training", "on_device_training"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.core.training.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "model_training", "on_device_training"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.cricket", "material": "sports_cricket", "score": 58, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "cricket figure", "tier": "ambiguous"}
@@ -2940,10 +2940,10 @@
 {"sf": "figure.gymnastics.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "sports_gymnastics", "person"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.gymnastics.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "sports_gymnastics", "person"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.hand.cycling", "material": "person_raised_hand", "score": 35, "fill": false, "alts": ["back_hand", "waving_hand", "front_hand"], "note": "hand-cycling, no equiv", "tier": "ambiguous"}
-{"sf": "figure.hand.cycling.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person_raised_hand", "back_hand"], "note": "", "tier": "ambiguous"}
+{"sf": "figure.hand.cycling.circle", "material": "directions_bike", "score": 70, "fill": false, "alts": ["run_circle", "supervised_user_circle", "person_raised_hand"], "note": "cycling figure; current run_circle was a RUNNER (wrong activity)", "tier": "manual"}
 {"sf": "figure.hand.cycling.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person_raised_hand", "back_hand"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.handball", "material": "sports_handball", "score": 62, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "handball figure", "tier": "ambiguous"}
-{"sf": "figure.handball.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "sports_handball", "person"], "note": "", "tier": "ambiguous"}
+{"sf": "figure.handball.circle", "material": "sports_handball", "score": 72, "fill": false, "alts": ["run_circle", "supervised_user_circle", "person"], "note": "SF shows handball figure in circle; sports_handball (#1) is exact sport match; run_circle (now) is wrong sport", "tier": "manual"}
 {"sf": "figure.handball.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "sports_handball", "person"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.highintensity.intervaltraining", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "HIIT -> person", "tier": "ambiguous"}
 {"sf": "figure.highintensity.intervaltraining.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
@@ -2963,7 +2963,7 @@
 {"sf": "figure.ice.skating", "material": "ice_skating", "score": 75, "fill": false, "alts": ["roller_skating", "shaved_ice", "person"], "note": "ice skating", "tier": "strong"}
 {"sf": "figure.ice.skating.circle", "material": "ice_skating", "score": 60, "fill": false, "alts": ["supervised_user_circle", "run_circle", "roller_skating"], "note": "", "tier": "strong"}
 {"sf": "figure.ice.skating.circle.fill", "material": "ice_skating", "score": 60, "fill": true, "alts": ["supervised_user_circle", "run_circle", "roller_skating"], "note": "", "tier": "strong"}
-{"sf": "figure.indoor.cycle", "material": "directions_bike", "score": 55, "fill": false, "alts": ["cycle", "camera_indoor", "nest_cam_indoor"], "note": "indoor cycle", "tier": "strong"}
+{"sf": "figure.indoor.cycle", "material": "directions_bike", "score": 72, "fill": false, "alts": ["cycle", "camera_indoor", "nest_cam_indoor"], "note": "audit fix: directions_bike has the RIDER (pedal_bike was a bare bike)", "tier": "manual"}
 {"sf": "figure.indoor.cycle.circle", "material": "directions_bike", "score": 50, "fill": false, "alts": ["cycle", "supervised_user_circle", "change_circle"], "note": "", "tier": "strong"}
 {"sf": "figure.indoor.cycle.circle.fill", "material": "directions_bike", "score": 50, "fill": true, "alts": ["cycle", "supervised_user_circle", "change_circle"], "note": "", "tier": "strong"}
 {"sf": "figure.indoor.rowing", "material": "rowing", "score": 82, "fill": false, "alts": ["camera_indoor", "nest_cam_indoor", "aq_indoor"], "note": "figure.indoor.rowing → rowing: rowing motion matches", "tier": "strong"}
@@ -2975,19 +2975,19 @@
 {"sf": "figure.jumprope", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "jumprope -> person", "tier": "ambiguous"}
 {"sf": "figure.jumprope.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.jumprope.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
-{"sf": "figure.kickboxing", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "kickboxing -> person", "tier": "ambiguous"}
+{"sf": "figure.kickboxing", "material": "sports_martial_arts", "score": 72, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "sports_martial_arts shows martial arts kicking figure", "tier": "manual"}
 {"sf": "figure.kickboxing.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.kickboxing.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
-{"sf": "figure.lacrosse", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "lacrosse -> person", "tier": "ambiguous"}
+{"sf": "figure.lacrosse", "material": "sports_hockey", "score": 62, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "lacrosse player; sports_hockey shows stick sport closest to lacrosse", "tier": "manual"}
 {"sf": "figure.lacrosse.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.lacrosse.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.martial.arts", "material": "sports_martial_arts", "score": 65, "fill": false, "alts": ["sports_mma", "person", "manage_accounts"], "note": "martial arts figure", "tier": "ambiguous"}
-{"sf": "figure.martial.arts.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["sports_martial_arts", "supervised_user_circle", "sports_mma"], "note": "", "tier": "ambiguous"}
+{"sf": "figure.martial.arts.circle", "material": "sports_martial_arts", "score": 78, "fill": false, "alts": ["run_circle", "supervised_user_circle", "sports_mma"], "note": "sports_martial_arts matches the martial arts figure concept", "tier": "manual"}
 {"sf": "figure.martial.arts.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["sports_martial_arts", "supervised_user_circle", "sports_mma"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.mind.and.body", "material": "self_improvement", "score": 70, "fill": false, "alts": ["body_system", "body_fat", "relax"], "note": "meditation", "tier": "ambiguous"}
-{"sf": "figure.mind.and.body.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "body_system", "body_fat"], "note": "", "tier": "ambiguous"}
+{"sf": "figure.mind.and.body.circle", "material": "self_improvement", "score": 78, "fill": false, "alts": ["run_circle", "supervised_user_circle", "body_system"], "note": "AUDIT FIX: lotus meditation pose (agent's mindfulness was a head profile)", "tier": "manual"}
 {"sf": "figure.mind.and.body.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "body_system", "body_fat"], "note": "", "tier": "ambiguous"}
-{"sf": "figure.mixed.cardio", "material": "person", "score": 50, "fill": false, "alts": ["cardio_load", "manage_accounts", "person_outline"], "note": "mixed cardio running figure", "tier": "ambiguous"}
+{"sf": "figure.mixed.cardio", "material": "sports_gymnastics", "score": 68, "fill": false, "alts": ["exercise", "person", "cardio_load"], "note": "user pick: gymnast figure beats the dumbbells (exercise) for mixed cardio", "tier": "manual"}
 {"sf": "figure.mixed.cardio.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "cardio_load", "person"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.mixed.cardio.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "cardio_load", "person"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.open.water.swim", "material": "pool", "score": 60, "fill": false, "alts": ["water", "open_in_new", "lock_open"], "note": "open water swim ~ pool", "tier": "strong"}
@@ -3005,7 +3005,7 @@
 {"sf": "figure.pickleball", "material": "pickleball", "score": 75, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "pickleball", "tier": "strong"}
 {"sf": "figure.pickleball.circle", "material": "pickleball", "score": 60, "fill": false, "alts": ["supervised_user_circle", "run_circle", "person"], "note": "", "tier": "strong"}
 {"sf": "figure.pickleball.circle.fill", "material": "pickleball", "score": 60, "fill": true, "alts": ["supervised_user_circle", "run_circle", "person"], "note": "", "tier": "strong"}
-{"sf": "figure.pilates", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "pilates -> person", "tier": "ambiguous"}
+{"sf": "figure.pilates", "material": "exercise", "score": 65, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "pilates exercise figure; exercise shows workout figure", "tier": "manual"}
 {"sf": "figure.pilates.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.pilates.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.play", "material": "person", "score": 45, "fill": false, "alts": ["play_arrow", "play_circle", "playlist_play"], "note": "activity figure", "tier": "ambiguous"}
@@ -3014,16 +3014,16 @@
 {"sf": "figure.pool.swim", "material": "pool", "score": 75, "fill": false, "alts": ["waves", "person", "manage_accounts"], "note": "pool swim = pool", "tier": "strong"}
 {"sf": "figure.pool.swim.circle", "material": "pool", "score": 60, "fill": false, "alts": ["supervised_user_circle", "run_circle", "waves"], "note": "", "tier": "strong"}
 {"sf": "figure.pool.swim.circle.fill", "material": "pool", "score": 60, "fill": true, "alts": ["supervised_user_circle", "run_circle", "waves"], "note": "", "tier": "strong"}
-{"sf": "figure.racquetball", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "racquetball -> person", "tier": "ambiguous"}
+{"sf": "figure.racquetball", "material": "sports_tennis", "score": 75, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "racket-sport icon; current `person` was a generic bust dropping the activity", "tier": "manual"}
 {"sf": "figure.racquetball.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.racquetball.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.roll", "material": "accessible", "score": 65, "fill": false, "alts": ["camera_roll", "settings_b_roll", "person"], "note": "wheelchair = accessible", "tier": "ambiguous"}
-{"sf": "figure.roll.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "camera_roll", "settings_b_roll"], "note": "", "tier": "ambiguous"}
+{"sf": "figure.roll.circle", "material": "accessible", "score": 75, "fill": false, "alts": ["run_circle", "supervised_user_circle", "camera_roll"], "note": "accessible = wheelchair person icon, matches rolling-figure in circle", "tier": "manual"}
 {"sf": "figure.roll.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "camera_roll", "settings_b_roll"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.roll.runningpace", "material": "accessible", "score": 55, "fill": false, "alts": ["camera_roll", "settings_b_roll", "person"], "note": "wheelchair pace", "tier": "ambiguous"}
 {"sf": "figure.roll.runningpace.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "camera_roll", "settings_b_roll"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.roll.runningpace.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "camera_roll", "settings_b_roll"], "note": "", "tier": "ambiguous"}
-{"sf": "figure.rolling", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "rolling -> person", "tier": "ambiguous"}
+{"sf": "figure.rolling", "material": null, "score": 0, "fill": false, "alts": ["accessible", "person", "manage_accounts"], "note": "user: no match; accessible (wheelchair) is a different concept", "tier": "manual"}
 {"sf": "figure.rolling.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.rolling.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.rugby", "material": "sports_rugby", "score": 58, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "rugby figure", "tier": "ambiguous"}
@@ -3130,7 +3130,7 @@
 {"sf": "figure.skateboarding.circle", "material": "skateboarding", "score": 82, "fill": false, "alts": ["supervised_user_circle", "run_circle", "person"], "note": "figure.skateboarding.circle → skateboarding", "tier": "strong"}
 {"sf": "figure.skateboarding.circle.fill", "material": "skateboarding", "score": 80, "fill": true, "alts": ["supervised_user_circle", "run_circle", "person"], "note": "figure.skateboarding.circle.fill → skateboarding", "tier": "strong"}
 {"sf": "figure.skiing.crosscountry", "material": "downhill_skiing", "score": 60, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "cross-country skiing ~ downhill_skiing", "tier": "ambiguous"}
-{"sf": "figure.skiing.crosscountry.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "downhill_skiing", "person"], "note": "", "tier": "ambiguous"}
+{"sf": "figure.skiing.crosscountry.circle", "material": "downhill_skiing", "score": 65, "fill": false, "alts": ["run_circle", "supervised_user_circle", "person"], "note": "cross-country skier in circle; downhill_skiing is closest skiing figure", "tier": "manual"}
 {"sf": "figure.skiing.crosscountry.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "downhill_skiing", "person"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.skiing.downhill", "material": "downhill_skiing", "score": 92, "fill": false, "alts": ["snowboarding", "person", "manage_accounts"], "note": "figure.skiing.downhill → downhill_skiing", "tier": "strong"}
 {"sf": "figure.skiing.downhill.circle", "material": "downhill_skiing", "score": 82, "fill": false, "alts": ["supervised_user_circle", "run_circle", "snowboarding"], "note": "figure.skiing.downhill.circle → downhill_skiing", "tier": "strong"}
@@ -3144,23 +3144,23 @@
 {"sf": "figure.softball", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "softball -> person", "tier": "ambiguous"}
 {"sf": "figure.softball.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.softball.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
-{"sf": "figure.squash", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "squash -> person", "tier": "ambiguous"}
+{"sf": "figure.squash", "material": "sports_tennis", "score": 75, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "racket-sport figure; current `person` was a generic bust (same call as figure.racquetball)", "tier": "manual"}
 {"sf": "figure.squash.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.squash.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
-{"sf": "figure.stair.stepper", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "stair stepper -> person", "tier": "ambiguous"}
+{"sf": "figure.stair.stepper", "material": "stairs", "score": 70, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "stairs shows staircase steps, closer than person", "tier": "manual"}
 {"sf": "figure.stair.stepper.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.stair.stepper.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.stairs", "material": "stairs", "score": 88, "fill": false, "alts": ["stairs_2", "person", "manage_accounts"], "note": "figure.stairs → stairs", "tier": "strong"}
 {"sf": "figure.stairs.circle", "material": "stairs", "score": 82, "fill": false, "alts": ["supervised_user_circle", "run_circle", "stairs_2"], "note": "figure.stairs.circle → stairs", "tier": "strong"}
 {"sf": "figure.stairs.circle.fill", "material": "stairs", "score": 80, "fill": true, "alts": ["supervised_user_circle", "run_circle", "stairs_2"], "note": "figure.stairs.circle.fill → stairs", "tier": "strong"}
-{"sf": "figure.stand", "material": "person", "score": 50, "fill": false, "alts": ["nest_cam_wired_stand", "nest_cam_stand", "lightning_stand"], "note": "standing figure", "tier": "ambiguous"}
+{"sf": "figure.stand", "material": "accessibility_new", "score": 72, "fill": false, "alts": ["person", "nest_cam_wired_stand", "nest_cam_stand"], "note": "accessibility_new = standing figure with arms slightly raised", "tier": "manual"}
 {"sf": "figure.stand.dress", "material": "woman", "score": 50, "fill": false, "alts": ["nest_cam_wired_stand", "nest_cam_stand", "lightning_stand"], "note": "standing figure (dress)", "tier": "ambiguous"}
 {"sf": "figure.stand.dress.line.vertical.figure", "material": "social_distance", "score": 55, "fill": false, "alts": ["vertical_align_top", "vertical_align_center", "format_line_spacing"], "note": "two figures + line", "tier": "ambiguous"}
 {"sf": "figure.stand.line.dotted.figure.stand", "material": "social_distance", "score": 60, "fill": false, "alts": ["line_style", "stacked_line_chart", "line_weight"], "note": "two figures spaced", "tier": "ambiguous"}
 {"sf": "figure.step.training", "material": "step", "score": 50, "fill": false, "alts": ["model_training", "do_not_step", "on_device_training"], "note": "step training ~ step", "tier": "strong"}
 {"sf": "figure.step.training.circle", "material": "step", "score": 45, "fill": false, "alts": ["supervised_user_circle", "run_circle", "line_end_circle"], "note": "", "tier": "strong"}
 {"sf": "figure.step.training.circle.fill", "material": "step", "score": 45, "fill": true, "alts": ["supervised_user_circle", "run_circle", "line_end_circle"], "note": "", "tier": "strong"}
-{"sf": "figure.strengthtraining.functional", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "functional strength -> person", "tier": "ambiguous"}
+{"sf": "figure.strengthtraining.functional", "material": "exercise", "score": 62, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "activity match (dumbbells); conceptual over a person bust", "tier": "manual"}
 {"sf": "figure.strengthtraining.functional.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.strengthtraining.functional.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.strengthtraining.traditional", "material": "fitness_center", "score": 60, "fill": false, "alts": ["sports_kabaddi", "person", "manage_accounts"], "note": "strength training", "tier": "ambiguous"}
@@ -3204,14 +3204,14 @@
 {"sf": "figure.water.fitness", "material": "pool", "score": 55, "fill": false, "alts": ["water", "water_bottle", "water_bottle_large"], "note": "water fitness ~ pool", "tier": "strong"}
 {"sf": "figure.water.fitness.circle", "material": "pool", "score": 50, "fill": false, "alts": ["water", "supervised_user_circle", "run_circle"], "note": "", "tier": "strong"}
 {"sf": "figure.water.fitness.circle.fill", "material": "pool", "score": 50, "fill": true, "alts": ["water", "supervised_user_circle", "run_circle"], "note": "", "tier": "strong"}
-{"sf": "figure.waterpolo", "material": "person", "score": 50, "fill": false, "alts": ["manage_accounts", "person_outline", "perm_identity"], "note": "waterpolo -> person", "tier": "ambiguous"}
+{"sf": "figure.waterpolo", "material": "pool", "score": 65, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "pool shows swimming pool with person, closest to waterpolo", "tier": "manual"}
 {"sf": "figure.waterpolo.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.waterpolo.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "person", "manage_accounts"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.wave", "material": "person", "score": 45, "fill": false, "alts": ["volume_up", "volume_down_alt", "volume_off"], "note": "waving figure", "tier": "ambiguous"}
-{"sf": "figure.wave.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["volume_up", "supervised_user_circle", "volume_down_alt"], "note": "", "tier": "ambiguous"}
+{"sf": "figure.wave.circle", "material": "person_raised_hand", "score": 62, "fill": false, "alts": ["run_circle", "volume_up", "supervised_user_circle"], "note": "waving person in circle; person_raised_hand shows person with hand raised", "tier": "manual"}
 {"sf": "figure.wave.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["volume_up", "supervised_user_circle", "volume_down_alt"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.wrestling", "material": "sports_kabaddi", "score": 62, "fill": false, "alts": ["person", "manage_accounts", "person_outline"], "note": "wrestling = sports_kabaddi", "tier": "ambiguous"}
-{"sf": "figure.wrestling.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "sports_kabaddi", "person"], "note": "", "tier": "ambiguous"}
+{"sf": "figure.wrestling.circle", "material": "sports_kabaddi", "score": 65, "fill": false, "alts": ["run_circle", "supervised_user_circle", "person"], "note": "wrestling figure in circle; sports_kabaddi shows wrestling/grappling", "tier": "manual"}
 {"sf": "figure.wrestling.circle.fill", "material": "run_circle", "score": 50, "fill": true, "alts": ["supervised_user_circle", "sports_kabaddi", "person"], "note": "", "tier": "ambiguous"}
 {"sf": "figure.yoga", "material": "self_improvement", "score": 65, "fill": false, "alts": ["relax", "person", "manage_accounts"], "note": "yoga = self_improvement", "tier": "ambiguous"}
 {"sf": "figure.yoga.circle", "material": "run_circle", "score": 50, "fill": false, "alts": ["supervised_user_circle", "relax", "person"], "note": "", "tier": "ambiguous"}
@@ -3299,7 +3299,7 @@
 {"sf": "fn", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "folder", "material": "folder", "score": 94, "fill": false, "alts": ["folder_open"], "note": "", "tier": "pilot"}
 {"sf": "folder.badge.gearshape", "material": "folder_managed", "score": 60, "fill": false, "alts": ["settings", "folder", "admin_panel_settings"], "note": "folder+gear ~ folder_managed", "tier": "ambiguous"}
-{"sf": "folder.badge.minus", "material": "folder", "score": 55, "fill": false, "alts": ["remove", "remove_circle_outline", "remove_circle"], "note": "folder+minus", "tier": "ambiguous"}
+{"sf": "folder.badge.minus", "material": "folder_delete", "score": 70, "fill": false, "alts": ["folder", "remove", "remove_circle_outline"], "note": "folder + removal (trash != minus badge), like folder.fill.badge.minus", "tier": "manual"}
 {"sf": "folder.badge.person.crop", "material": "folder_shared", "score": 70, "fill": false, "alts": ["person", "folder", "crop"], "note": "folder+person", "tier": "ambiguous"}
 {"sf": "folder.badge.plus", "material": "create_new_folder", "score": 80, "fill": false, "alts": ["add", "folder", "note_add"], "note": "folder+plus", "tier": "ambiguous"}
 {"sf": "folder.badge.questionmark", "material": "folder", "score": 55, "fill": false, "alts": ["help", "folder_info", "help_outline"], "note": "folder+?", "tier": "ambiguous"}
@@ -3307,7 +3307,7 @@
 {"sf": "folder.circle.fill", "material": "folder", "score": 85, "fill": true, "alts": ["folder_open", "create_new_folder", "folder_shared"], "note": "folder", "tier": "strong"}
 {"sf": "folder.fill", "material": "folder", "score": 92, "fill": true, "alts": [], "note": "", "tier": "pilot"}
 {"sf": "folder.fill.badge.gearshape", "material": "folder_managed", "score": 60, "fill": false, "alts": ["settings", "folder", "admin_panel_settings"], "note": "folder+gear ~ folder_managed", "tier": "ambiguous"}
-{"sf": "folder.fill.badge.minus", "material": "folder", "score": 55, "fill": false, "alts": ["remove", "remove_circle_outline", "remove_circle"], "note": "folder+minus", "tier": "ambiguous"}
+{"sf": "folder.fill.badge.minus", "material": "folder_delete", "score": 62, "fill": true, "alts": ["folder", "remove", "remove_circle_outline"], "note": "folder + removal; current plain `folder` dropped the minus. trash != minus badge, conceptual", "tier": "manual"}
 {"sf": "folder.fill.badge.person.crop", "material": "folder_shared", "score": 70, "fill": false, "alts": ["person", "folder", "crop"], "note": "folder+person", "tier": "ambiguous"}
 {"sf": "folder.fill.badge.plus", "material": "create_new_folder", "score": 80, "fill": false, "alts": ["add", "folder", "note_add"], "note": "folder+plus", "tier": "ambiguous"}
 {"sf": "folder.fill.badge.questionmark", "material": "folder", "score": 55, "fill": false, "alts": ["help", "folder_info", "help_outline"], "note": "folder+?", "tier": "ambiguous"}
@@ -3322,7 +3322,7 @@
 {"sf": "forward.end", "material": "skip_next", "score": 95, "fill": false, "alts": ["fast_forward", "forward", "forward_5"], "note": "", "tier": "ambiguous"}
 {"sf": "forward.end.alt", "material": "skip_next", "score": 85, "fill": false, "alts": ["fast_forward", "forward", "forward_5"], "note": "skip to end = skip_next", "tier": "ambiguous"}
 {"sf": "forward.end.alt.fill", "material": "skip_next", "score": 85, "fill": true, "alts": ["fast_forward", "forward", "forward_5"], "note": "", "tier": "ambiguous"}
-{"sf": "forward.end.circle", "material": "forward_circle", "score": 55, "fill": false, "alts": ["skip_next", "fast_forward", "forward"], "note": "skip-next in circle", "tier": "ambiguous"}
+{"sf": "forward.end.circle", "material": "skip_next", "score": 80, "fill": false, "alts": ["forward_circle", "fast_forward", "forward"], "note": "skip_next is forward-to-end track button matching SF circle skip-end icon", "tier": "manual"}
 {"sf": "forward.end.circle.fill", "material": "forward_circle", "score": 55, "fill": true, "alts": ["skip_next", "fast_forward", "forward"], "note": "", "tier": "ambiguous"}
 {"sf": "forward.end.fill", "material": "skip_next", "score": 85, "fill": true, "alts": ["fast_forward", "forward", "forward_5"], "note": "skip_next", "tier": "ambiguous"}
 {"sf": "forward.fill", "material": "fast_forward", "score": 93, "fill": true, "alts": ["forward", "forward_10", "forward_30"], "note": "forward.fill → fast_forward", "tier": "strong"}
@@ -3402,7 +3402,7 @@
 {"sf": "gearshape", "material": "settings", "score": 92, "fill": false, "alts": ["settings_applications", "tune"], "note": "", "tier": "pilot"}
 {"sf": "gearshape.2", "material": "settings", "score": 82, "fill": false, "alts": ["admin_panel_settings", "settings_suggest", "settings_applications"], "note": "gearshape.2 → settings: two gears", "tier": "strong"}
 {"sf": "gearshape.2.fill", "material": "settings", "score": 82, "fill": true, "alts": ["admin_panel_settings", "settings_suggest", "settings_applications"], "note": "gearshape.2.fill → settings", "tier": "strong"}
-{"sf": "gearshape.arrow.trianglehead.2.clockwise.rotate.90", "material": "settings", "score": 50, "fill": false, "alts": ["refresh", "autorenew", "sync"], "note": "gear+refresh", "tier": "ambiguous"}
+{"sf": "gearshape.arrow.trianglehead.2.clockwise.rotate.90", "material": "reset_settings", "score": 80, "fill": false, "alts": ["settings", "refresh", "autorenew"], "note": "reset_settings shows gear with rotation arrows", "tier": "manual"}
 {"sf": "gearshape.circle", "material": "settings", "score": 78, "fill": false, "alts": ["power_settings_circle", "build_circle", "account_circle"], "note": "gear = settings", "tier": "ambiguous"}
 {"sf": "gearshape.circle.fill", "material": "settings", "score": 78, "fill": true, "alts": ["power_settings_circle", "build_circle", "account_circle"], "note": "", "tier": "ambiguous"}
 {"sf": "gearshape.fill", "material": "settings", "score": 92, "fill": true, "alts": ["settings_applications"], "note": "", "tier": "pilot"}
@@ -3596,7 +3596,7 @@
 {"sf": "heart.circle", "material": "favorite", "score": 88, "fill": false, "alts": ["favorite_border", "heart_broken", "heart_plus"], "note": "heart.circle → favorite: circle wrapper", "tier": "strong"}
 {"sf": "heart.circle.fill", "material": "favorite", "score": 85, "fill": true, "alts": ["favorite_border", "heart_broken", "heart_plus"], "note": "heart.circle.fill → favorite", "tier": "strong"}
 {"sf": "heart.fill", "material": "favorite", "score": 95, "fill": true, "alts": [], "note": "", "tier": "pilot"}
-{"sf": "heart.gauge.open", "material": "favorite", "score": 50, "fill": false, "alts": ["speed", "favorite_border", "heart_broken"], "note": "heart+gauge", "tier": "ambiguous"}
+{"sf": "heart.gauge.open", "material": null, "score": 0, "fill": false, "alts": ["monitor_heart", "favorite", "speed"], "note": "user: no match; monitor_heart is not a faithful equivalent", "tier": "manual"}
 {"sf": "heart.rectangle", "material": "favorite", "score": 82, "fill": false, "alts": ["favorite_border", "heart_broken", "heart_plus"], "note": "heart.rectangle → favorite: rect wrapper", "tier": "strong"}
 {"sf": "heart.rectangle.fill", "material": "favorite", "score": 80, "fill": true, "alts": ["favorite_border", "heart_broken", "heart_plus"], "note": "heart.rectangle.fill → favorite", "tier": "strong"}
 {"sf": "heart.slash", "material": "heart_broken", "score": 50, "fill": false, "alts": ["favorite"], "note": "No Material 'slashed heart'. heart_broken is a different metaphor - needs a manual choice.", "tier": "pilot"}
@@ -3802,7 +3802,7 @@
 {"sf": "info.bubble.fill", "material": "bubble", "score": 45, "fill": true, "alts": ["chat", "comment", "info"], "note": "", "tier": "ambiguous"}
 {"sf": "info.circle", "material": "info", "score": 92, "fill": false, "alts": [], "note": "", "tier": "pilot"}
 {"sf": "info.circle.fill", "material": "info", "score": 95, "fill": true, "alts": [], "note": "", "tier": "pilot"}
-{"sf": "info.circle.text.page", "material": "info", "score": 55, "fill": false, "alts": ["format_text_overflow", "text_format", "format_color_text"], "note": "info+page", "tier": "ambiguous"}
+{"sf": "info.circle.text.page", "material": "page_info", "score": 78, "fill": false, "alts": ["info", "format_text_overflow", "text_format"], "note": "page_info = page with info circle overlay, direct match", "tier": "manual"}
 {"sf": "info.circle.text.page.fill", "material": "info", "score": 55, "fill": true, "alts": ["format_text_overflow", "text_format", "format_color_text"], "note": "", "tier": "ambiguous"}
 {"sf": "info.square", "material": "info", "score": 88, "fill": false, "alts": ["lightbulb_circle", "power_settings_circle", "page_info"], "note": "info.square → info: square wrapper", "tier": "strong"}
 {"sf": "info.square.fill", "material": "info", "score": 85, "fill": true, "alts": ["lightbulb_circle", "power_settings_circle", "page_info"], "note": "info.square.fill → info", "tier": "strong"}
@@ -3859,7 +3859,7 @@
 {"sf": "inset.filled.pano", "material": "pause_circle_filled", "score": 28, "fill": false, "alts": ["home_filled", "directions_bus_filled", "replay_circle_filled"], "note": "", "tier": "ambiguous"}
 {"sf": "inset.filled.rectangle", "material": "account_circle", "score": 28, "fill": false, "alts": ["check_circle", "pause_circle", "flag_circle"], "note": "", "tier": "ambiguous"}
 {"sf": "inset.filled.rectangle.and.person.filled", "material": "account_box", "score": 60, "fill": false, "alts": ["person", "account_circle", "person_pin_circle"], "note": "person in rectangle", "tier": "ambiguous"}
-{"sf": "inset.filled.rectangle.and.person.filled.circle", "material": "account_circle", "score": 55, "fill": false, "alts": ["person", "person_pin_circle", "account_circle_filled"], "note": "person in frame circle", "tier": "ambiguous"}
+{"sf": "inset.filled.rectangle.and.person.filled.circle", "material": "account_circle", "score": 55, "fill": false, "alts": ["account_box", "person", "person_pin_circle"], "note": "user revert: account_box not better than `account_circle`", "tier": "manual"}
 {"sf": "inset.filled.rectangle.and.person.filled.circle.fill", "material": "account_circle", "score": 55, "fill": true, "alts": ["person", "person_pin_circle", "account_circle_filled"], "note": "", "tier": "ambiguous"}
 {"sf": "inset.filled.rectangle.and.person.filled.slash", "material": "person_off", "score": 50, "fill": false, "alts": ["person", "account_circle_off", "account_circle"], "note": "person in frame, off", "tier": "ambiguous"}
 {"sf": "inset.filled.rectangle.and.pointer.arrow", "material": "arrow_drop_down_circle", "score": 28, "fill": false, "alts": ["pending", "flag_circle", "output_circle"], "note": "inset/region-fill glyph, no equiv", "tier": "ambiguous"}
@@ -3937,7 +3937,7 @@
 {"sf": "ipad.gen2.landscape.slash", "material": "tablet_mac", "score": 45, "fill": false, "alts": ["landscape", "landscape_2_off", "crop_landscape"], "note": "ipad landscape slash", "tier": "ambiguous"}
 {"sf": "ipad.gen2.sizes", "material": "tablet_mac", "score": 60, "fill": false, "alts": ["devices_other", "line_weight", "picture_in_picture"], "note": "ipad sizes", "tier": "ambiguous"}
 {"sf": "ipad.gen2.slash", "material": "tablet_mac", "score": 55, "fill": false, "alts": ["devices_other", "tablet_android", "tablet"], "note": "ipad slashed", "tier": "ambiguous"}
-{"sf": "ipad.landscape", "material": "tablet_mac", "score": 50, "fill": false, "alts": ["landscape", "crop_landscape", "stay_current_landscape"], "note": "ipad landscape", "tier": "strong"}
+{"sf": "ipad.landscape", "material": "stay_current_landscape", "score": 70, "fill": false, "alts": ["tablet_mac", "landscape", "crop_landscape"], "note": "landscape device orientation (phone vs tablet size)", "tier": "manual"}
 {"sf": "ipad.landscape.and.applewatch", "material": "watch", "score": 35, "fill": false, "alts": ["landscape", "watch_later", "crop_landscape"], "note": "ipad+watch", "tier": "ambiguous"}
 {"sf": "ipad.landscape.and.iphone", "material": "devices", "score": 55, "fill": false, "alts": ["smartphone", "phone", "landscape"], "note": "ipad+iphone", "tier": "ambiguous"}
 {"sf": "ipad.landscape.and.iphone.slash", "material": "devices", "score": 45, "fill": false, "alts": ["smartphone", "phone", "landscape"], "note": "devices slashed", "tier": "ambiguous"}
@@ -3956,7 +3956,7 @@
 {"sf": "iphone.and.ipod", "material": "smartphone", "score": 55, "fill": false, "alts": ["phone", "phone_iphone", "phone_android"], "note": "iphone+ipod", "tier": "ambiguous"}
 {"sf": "iphone.and.vision.pro", "material": "smartphone", "score": 40, "fill": false, "alts": ["phone", "phone_iphone", "phone_android"], "note": "iphone+vision pro", "tier": "ambiguous"}
 {"sf": "iphone.app.switcher", "material": "smartphone", "score": 50, "fill": false, "alts": ["phone", "phone_iphone", "app_settings_alt"], "note": "app switcher", "tier": "ambiguous"}
-{"sf": "iphone.badge.checkmark", "material": "smartphone", "score": 55, "fill": false, "alts": ["check", "task", "done"], "note": "iphone+check", "tier": "ambiguous"}
+{"sf": "iphone.badge.checkmark", "material": "mobile_check", "score": 78, "fill": false, "alts": ["smartphone", "check", "task"], "note": "iPhone with checkmark badge; mobile_check shows phone+check", "tier": "manual"}
 {"sf": "iphone.badge.exclamationmark", "material": "smartphone", "score": 55, "fill": false, "alts": ["priority", "warning", "error"], "note": "iphone+!", "tier": "ambiguous"}
 {"sf": "iphone.badge.location", "material": "smartphone", "score": 45, "fill": false, "alts": ["near_me", "place", "navigation"], "note": "phone+location", "tier": "strong"}
 {"sf": "iphone.badge.play", "material": "smartphone", "score": 55, "fill": false, "alts": ["phone", "phone_iphone", "phone_android"], "note": "iphone+play", "tier": "ambiguous"}
@@ -3967,7 +3967,7 @@
 {"sf": "iphone.dock.motorized.viewfinder", "material": "smartphone", "score": 35, "fill": false, "alts": ["dock", "phone", "phone_iphone"], "note": "iphone dock viewfinder", "tier": "ambiguous"}
 {"sf": "iphone.gen1", "material": "smartphone", "score": 80, "fill": false, "alts": ["phone", "phone_iphone", "phone_android"], "note": "iphone = smartphone", "tier": "ambiguous"}
 {"sf": "iphone.gen1.and.arrow.left", "material": "smartphone", "score": 45, "fill": false, "alts": ["west", "phone", "arrow_top_left"], "note": "iphone+left", "tier": "ambiguous"}
-{"sf": "iphone.gen1.badge.exclamationmark", "material": "smartphone", "score": 55, "fill": false, "alts": ["priority", "warning", "error"], "note": "iphone+!", "tier": "ambiguous"}
+{"sf": "iphone.gen1.badge.exclamationmark", "material": "security_update_warning", "score": 68, "fill": false, "alts": ["smartphone", "priority", "warning"], "note": "phone + ! warning", "tier": "manual"}
 {"sf": "iphone.gen1.badge.location", "material": "smartphone", "score": 45, "fill": false, "alts": ["near_me", "place", "navigation"], "note": "", "tier": "strong"}
 {"sf": "iphone.gen1.badge.play", "material": "smartphone", "score": 55, "fill": false, "alts": ["phone", "phone_iphone", "phone_android"], "note": "iphone+play", "tier": "ambiguous"}
 {"sf": "iphone.gen1.circle", "material": "smartphone", "score": 70, "fill": false, "alts": ["phone", "phone_iphone", "phone_android"], "note": "iphone = smartphone", "tier": "ambiguous"}
@@ -4020,14 +4020,14 @@
 {"sf": "iphone.gen3.slash", "material": "smartphone", "score": 55, "fill": false, "alts": ["phone", "phone_iphone", "phone_android"], "note": "iphone slashed", "tier": "ambiguous"}
 {"sf": "iphone.gen3.slash.circle", "material": "smartphone", "score": 50, "fill": false, "alts": ["phone", "phone_iphone", "phone_android"], "note": "", "tier": "ambiguous"}
 {"sf": "iphone.gen3.slash.circle.fill", "material": "smartphone", "score": 50, "fill": true, "alts": ["phone", "phone_iphone", "phone_android"], "note": "", "tier": "ambiguous"}
-{"sf": "iphone.landscape", "material": "smartphone", "score": 55, "fill": false, "alts": ["phone", "landscape", "phone_iphone"], "note": "iphone landscape", "tier": "ambiguous"}
+{"sf": "iphone.landscape", "material": "stay_current_landscape", "score": 70, "fill": false, "alts": ["smartphone", "phone", "landscape"], "note": "iPhone in landscape; stay_current_landscape is landscape device", "tier": "manual"}
 {"sf": "iphone.motion", "material": "smartphone", "score": 45, "fill": false, "alts": ["phone", "phone_iphone", "phone_android"], "note": "iphone motion", "tier": "ambiguous"}
 {"sf": "iphone.pattern.diagonalline", "material": "smartphone", "score": 40, "fill": false, "alts": ["phone", "pattern", "phone_iphone"], "note": "iphone pattern", "tier": "ambiguous"}
 {"sf": "iphone.pattern.diagonalline.on.rectangle.portrait.dashed", "material": "smartphone", "score": 35, "fill": false, "alts": ["phone", "portrait", "pattern"], "note": "iphone pattern dashed", "tier": "ambiguous"}
 {"sf": "iphone.radiowaves.left.and.right", "material": "vibration", "score": 60, "fill": false, "alts": ["east", "west", "smartphone"], "note": "phone+radiowaves", "tier": "ambiguous"}
 {"sf": "iphone.radiowaves.left.and.right.circle", "material": "arrows_left_right_circle", "score": 40, "fill": false, "alts": ["east", "west", "smartphone"], "note": "", "tier": "ambiguous"}
 {"sf": "iphone.radiowaves.left.and.right.circle.fill", "material": "arrows_left_right_circle", "score": 40, "fill": true, "alts": ["east", "west", "smartphone"], "note": "", "tier": "ambiguous"}
-{"sf": "iphone.rear.camera", "material": "photo_camera", "score": 50, "fill": false, "alts": ["smartphone", "camera", "photo"], "note": "phone camera", "tier": "strong"}
+{"sf": "iphone.rear.camera", "material": "camera_rear", "score": 65, "fill": false, "alts": ["photo_camera", "smartphone", "camera"], "note": "phone rear-camera concept; visual so-so", "tier": "manual"}
 {"sf": "iphone.sizes", "material": "smartphone", "score": 60, "fill": false, "alts": ["phone", "phone_iphone", "phone_android"], "note": "iphone sizes", "tier": "ambiguous"}
 {"sf": "iphone.slash", "material": "smartphone", "score": 55, "fill": false, "alts": ["phone", "phone_iphone", "phone_android"], "note": "iphone slashed", "tier": "ambiguous"}
 {"sf": "iphone.slash.circle", "material": "smartphone", "score": 50, "fill": false, "alts": ["phone", "phone_iphone", "phone_android"], "note": "", "tier": "ambiguous"}
@@ -4078,7 +4078,7 @@
 {"sf": "key.circle.fill", "material": "vpn_key", "score": 80, "fill": true, "alts": ["key", "vpn_key_off", "vpn_key_alert"], "note": "key.circle.fill → vpn_key", "tier": "strong"}
 {"sf": "key.convertible.side", "material": "vpn_key", "score": 50, "fill": false, "alts": ["key", "vpn_key_off", "vpn_key_alert"], "note": "car key", "tier": "strong"}
 {"sf": "key.convertible.side.fill", "material": "vpn_key", "score": 50, "fill": true, "alts": ["key", "vpn_key_off", "vpn_key_alert"], "note": "", "tier": "strong"}
-{"sf": "key.fill", "material": "vpn_key", "score": 82, "fill": true, "alts": ["key", "vpn_key_off", "vpn_key_alert"], "note": "key.fill → vpn_key", "tier": "strong"}
+{"sf": "key.fill", "material": "key_vertical", "score": 88, "fill": true, "alts": ["vpn_key", "key", "vpn_key_off"], "note": "SF key.fill is a vertical key (head top, teeth down); key_vertical matches orientation. Consistent with key->key_vertical (vpn_key is horizontal)", "tier": "manual"}
 {"sf": "key.horizontal", "material": "key", "score": 88, "fill": false, "alts": ["vpn_key", "vpn_key_off", "vpn_key_alert"], "note": "SF is a horizontal key, ring head left; material key fits better than vpn_key", "tier": "manual"}
 {"sf": "key.horizontal.fill", "material": "key", "score": 95, "fill": true, "alts": ["vpn_key", "vpn_key_off", "vpn_key_alert"], "note": "", "tier": "manual"}
 {"sf": "key.icloud", "material": "vpn_key", "score": 50, "fill": false, "alts": ["key", "vpn_key_off", "vpn_key_alert"], "note": "key+cloud", "tier": "strong"}
@@ -4168,7 +4168,7 @@
 {"sf": "ladybug.slash.circle", "material": "emoji_nature", "score": 50, "fill": false, "alts": [], "note": "", "tier": "ambiguous"}
 {"sf": "ladybug.slash.circle.fill", "material": "emoji_nature", "score": 50, "fill": true, "alts": [], "note": "", "tier": "ambiguous"}
 {"sf": "ladybug.slash.fill", "material": "emoji_nature", "score": 50, "fill": true, "alts": [], "note": "", "tier": "ambiguous"}
-{"sf": "lamp.ceiling", "material": "floor_lamp", "score": 50, "fill": false, "alts": ["table_lamp", "wall_lamp", "dine_lamp"], "note": "ceiling lamp ~ floor_lamp", "tier": "ambiguous"}
+{"sf": "lamp.ceiling", "material": "light", "score": 85, "fill": false, "alts": ["floor_lamp", "table_lamp", "wall_lamp"], "note": "SF is a ceiling/pendant lamp; light is a hanging pendant. Current floor_lamp is a standing floor lamp (wrong fixture)", "tier": "manual"}
 {"sf": "lamp.ceiling.fill", "material": "floor_lamp", "score": 50, "fill": true, "alts": ["table_lamp", "wall_lamp", "dine_lamp"], "note": "", "tier": "ambiguous"}
 {"sf": "lamp.ceiling.inverse", "material": "floor_lamp", "score": 50, "fill": false, "alts": ["table_lamp", "wall_lamp", "dine_lamp"], "note": "", "tier": "ambiguous"}
 {"sf": "lamp.desk", "material": "table_lamp", "score": 60, "fill": false, "alts": ["desk", "floor_lamp", "wall_lamp"], "note": "desk lamp ~ table_lamp", "tier": "strong"}
@@ -4240,7 +4240,7 @@
 {"sf": "light.cylindrical.ceiling", "material": "light", "score": 50, "fill": false, "alts": ["light_mode", "light_group", "light_off"], "note": "ceiling light ~ light", "tier": "strong"}
 {"sf": "light.cylindrical.ceiling.fill", "material": "light", "score": 50, "fill": true, "alts": ["light_mode", "light_group", "light_off"], "note": "", "tier": "strong"}
 {"sf": "light.cylindrical.ceiling.inverse", "material": "light", "score": 50, "fill": false, "alts": ["light_mode", "light_group", "light_off"], "note": "", "tier": "strong"}
-{"sf": "light.max", "material": "light", "score": 50, "fill": false, "alts": ["light_mode", "home_max", "light_group"], "note": "light max", "tier": "strong"}
+{"sf": "light.max", "material": "light_mode", "score": 75, "fill": false, "alts": ["light", "home_max", "light_group"], "note": "light_mode = sun icon, closer to max-brightness than current light symbol", "tier": "manual"}
 {"sf": "light.min", "material": "light", "score": 50, "fill": false, "alts": ["light_mode", "light_group", "light_off"], "note": "light min", "tier": "strong"}
 {"sf": "light.overhead.left", "material": "light", "score": 50, "fill": false, "alts": ["west", "arrow_top_left", "arrow_back"], "note": "overhead light", "tier": "ambiguous"}
 {"sf": "light.overhead.left.fill", "material": "light", "score": 50, "fill": true, "alts": ["west", "arrow_top_left", "arrow_back"], "note": "", "tier": "ambiguous"}
@@ -4258,7 +4258,7 @@
 {"sf": "light.ribbon.fill", "material": "light", "score": 45, "fill": true, "alts": ["light_mode", "light_group", "book_ribbon"], "note": "light fixture ~ light", "tier": "strong"}
 {"sf": "light.strip.2", "material": "light", "score": 45, "fill": false, "alts": ["light_mode", "light_group", "light_off"], "note": "light fixture ~ light", "tier": "strong"}
 {"sf": "light.strip.2.fill", "material": "light", "score": 45, "fill": true, "alts": ["light_mode", "light_group", "light_off"], "note": "light fixture ~ light", "tier": "strong"}
-{"sf": "lightbulb", "material": "tips_and_updates", "score": 82, "fill": false, "alts": ["lightbulb", "lightbulb_2", "health_and_safety"], "note": "lightbulb has extra elements in tips_and_updates", "tier": "strong"}
+{"sf": "lightbulb", "material": "lightbulb", "score": 95, "fill": false, "alts": ["tips_and_updates", "lightbulb_2", "health_and_safety"], "note": "SF is a plain bulb; tips_and_updates adds a sparkle/star. Consistent with lightbulb.fill->lightbulb", "tier": "manual"}
 {"sf": "lightbulb.2", "material": "tips_and_updates", "score": 82, "fill": false, "alts": ["lightbulb", "lightbulb_2", "health_and_safety"], "note": "lightbulb.2 → tips_and_updates", "tier": "strong"}
 {"sf": "lightbulb.2.fill", "material": "tips_and_updates", "score": 80, "fill": true, "alts": ["lightbulb", "lightbulb_2", "health_and_safety"], "note": "lightbulb.2.fill → tips_and_updates", "tier": "strong"}
 {"sf": "lightbulb.circle", "material": "tips_and_updates", "score": 88, "fill": false, "alts": ["lightbulb", "lightbulb_circle", "swap_horizontal_circle"], "note": "lightbulb.circle → tips_and_updates: circle wrapper", "tier": "strong"}
@@ -4272,7 +4272,7 @@
 {"sf": "lightbulb.max.fill", "material": "tips_and_updates", "score": 80, "fill": true, "alts": ["lightbulb", "lightbulb_2", "health_and_safety"], "note": "lightbulb.max.fill → tips_and_updates", "tier": "strong"}
 {"sf": "lightbulb.min", "material": "tips_and_updates", "score": 82, "fill": false, "alts": ["lightbulb", "lightbulb_2", "health_and_safety"], "note": "lightbulb.min → tips_and_updates", "tier": "strong"}
 {"sf": "lightbulb.min.badge.exclamationmark", "material": "tips_and_updates", "score": 80, "fill": false, "alts": ["priority", "warning", "error"], "note": "lightbulb.min.badge.exclamationmark → tips_and_updates", "tier": "strong"}
-{"sf": "lightbulb.min.badge.exclamationmark.fill", "material": "lightbulb", "score": 55, "fill": true, "alts": ["tips_and_updates", "priority", "warning"], "note": "lightbulb+!", "tier": "strong"}
+{"sf": "lightbulb.min.badge.exclamationmark.fill", "material": "lightbulb", "score": 65, "fill": true, "alts": ["tips_and_updates", "priority", "warning"], "note": "AUDIT FIX: clean filled bulb (agent's tips_and_updates adds sparkles we rejected for lightbulb); ! badge not representable", "tier": "manual"}
 {"sf": "lightbulb.min.fill", "material": "tips_and_updates", "score": 80, "fill": true, "alts": ["lightbulb", "lightbulb_2", "health_and_safety"], "note": "lightbulb.min.fill → tips_and_updates", "tier": "strong"}
 {"sf": "lightbulb.slash", "material": "lightbulb", "score": 55, "fill": false, "alts": ["tips_and_updates", "detection_and_zone_off", "lightbulb_2"], "note": "lightbulb slashed", "tier": "strong"}
 {"sf": "lightbulb.slash.fill", "material": "lightbulb", "score": 55, "fill": true, "alts": ["tips_and_updates", "detection_and_zone_off", "lightbulb_2"], "note": "", "tier": "strong"}
@@ -4311,7 +4311,7 @@
 {"sf": "link.badge.plus", "material": "add_link", "score": 85, "fill": false, "alts": ["add", "link", "leak_add"], "note": "link+plus = add_link", "tier": "ambiguous"}
 {"sf": "link.circle", "material": "link", "score": 88, "fill": false, "alts": ["swap_horizontal_circle", "link_off", "insert_link"], "note": "link.circle → link: circle wrapper", "tier": "strong"}
 {"sf": "link.circle.fill", "material": "link", "score": 85, "fill": true, "alts": ["swap_horizontal_circle", "link_off", "insert_link"], "note": "link.circle.fill → link", "tier": "strong"}
-{"sf": "link.icloud", "material": "link", "score": 55, "fill": false, "alts": ["link_off", "insert_link", "add_link"], "note": "link+cloud", "tier": "strong"}
+{"sf": "link.icloud", "material": "link", "score": 55, "fill": false, "alts": ["cloud_sync", "link_off", "insert_link"], "note": "user revert: cloud_sync not better than `link`", "tier": "manual"}
 {"sf": "link.icloud.fill", "material": "link", "score": 55, "fill": true, "alts": ["link_off", "insert_link", "add_link"], "note": "", "tier": "strong"}
 {"sf": "lirasign", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "lirasign.arrow.trianglehead.counterclockwise.rotate.90", "material": "autorenew", "score": 30, "fill": false, "alts": ["sync", "rotate_90_degrees_ccw", "rotate_90_degrees_cw"], "note": "lira+refresh composite", "tier": "ambiguous"}
@@ -4496,7 +4496,7 @@
 {"sf": "macstudio.fill", "material": null, "score": 0, "fill": true, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "macwindow", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "macwindow.and.pointer.arrow", "material": "web_asset", "score": 55, "fill": false, "alts": ["arrow_back", "arrow_forward_ios", "arrow_back_ios"], "note": "mac window+pointer", "tier": "ambiguous"}
-{"sf": "macwindow.badge.plus", "material": "add", "score": 50, "fill": false, "alts": ["add_circle_outline", "add_circle", "person_add"], "note": "window+plus", "tier": "strong"}
+{"sf": "macwindow.badge.plus", "material": "add_ad", "score": 75, "fill": false, "alts": ["web_asset", "add", "add_circle_outline"], "note": "user pick: window + plus badge; add_ad is a window with a +; web_asset had no plus", "tier": "manual"}
 {"sf": "macwindow.on.rectangle", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "macwindow.stack", "material": "stack", "score": 50, "fill": false, "alts": ["note_stack", "note_stack_add", "stack_star"], "note": "windows stack", "tier": "strong"}
 {"sf": "magazine", "material": "newspaper", "score": 65, "fill": false, "alts": ["auto_stories", "chrome_reader_mode", "newsmode"], "note": "magazine ~ newspaper", "tier": "ambiguous"}
@@ -4511,7 +4511,7 @@
 {"sf": "mail", "material": "mail", "score": 93, "fill": false, "alts": ["mail_outline", "contact_mail", "outgoing_mail"], "note": "mail → mail", "tier": "strong"}
 {"sf": "mail.and.text.magnifyingglass", "material": "mail", "score": 45, "fill": false, "alts": ["search", "text_format", "format_color_text"], "note": "mail+search", "tier": "ambiguous"}
 {"sf": "mail.fill", "material": "mail", "score": 90, "fill": true, "alts": ["mail_outline", "contact_mail", "outgoing_mail"], "note": "mail.fill → mail", "tier": "strong"}
-{"sf": "mail.stack", "material": "mail", "score": 55, "fill": false, "alts": ["stack", "mail_outline", "contact_mail"], "note": "mail stack", "tier": "ambiguous"}
+{"sf": "mail.stack", "material": "stacked_email", "score": 75, "fill": false, "alts": ["mail", "stack", "mail_outline"], "note": "SF shows stacked envelopes; stacked_email (#0) is exact concept match, better than mail (now)", "tier": "manual"}
 {"sf": "mail.stack.fill", "material": "mail", "score": 55, "fill": true, "alts": ["stack", "mail_outline", "contact_mail"], "note": "", "tier": "ambiguous"}
 {"sf": "malaysianringgitsign", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "malaysianringgitsign.arrow.trianglehead.counterclockwise.rotate.90", "material": "autorenew", "score": 30, "fill": false, "alts": ["sync", "rotate_90_degrees_ccw", "rotate_90_degrees_cw"], "note": "ringgit+refresh composite", "tier": "ambiguous"}
@@ -4564,7 +4564,7 @@
 {"sf": "megaphone", "material": "campaign", "score": 88, "fill": false, "alts": ["feedback", "announcement", "sms_failed"], "note": "megaphone = campaign", "tier": "ambiguous"}
 {"sf": "megaphone.fill", "material": "campaign", "score": 88, "fill": true, "alts": ["feedback", "announcement", "sms_failed"], "note": "", "tier": "ambiguous"}
 {"sf": "memories", "material": "photo_album", "score": 55, "fill": false, "alts": ["camera_roll", "photo_prints"], "note": "memories ~ photo_album", "tier": "ambiguous"}
-{"sf": "memories.badge.checkmark", "material": "check", "score": 50, "fill": false, "alts": ["task", "done", "check_circle"], "note": "memories+check", "tier": "ambiguous"}
+{"sf": "memories.badge.checkmark", "material": null, "score": 0, "fill": false, "alts": ["photo_album", "check", "task"], "note": "user: no match; photo_album dropped the checkmark badge", "tier": "manual"}
 {"sf": "memories.badge.minus", "material": "photo_album", "score": 50, "fill": false, "alts": ["remove", "remove_circle_outline", "remove_circle"], "note": "memories+minus", "tier": "strong"}
 {"sf": "memories.badge.plus", "material": "photo_album", "score": 50, "fill": false, "alts": ["add", "add_circle_outline", "add_circle"], "note": "memories+plus", "tier": "strong"}
 {"sf": "memories.badge.xmark", "material": "close", "score": 50, "fill": false, "alts": ["cancel", "clear", "cancel_presentation"], "note": "", "tier": "ambiguous"}
@@ -4669,7 +4669,7 @@
 {"sf": "moon", "material": "dark_mode", "score": 86, "fill": false, "alts": ["nightlight", "bedtime"], "note": "", "tier": "pilot"}
 {"sf": "moon.circle", "material": "bedtime", "score": 88, "fill": false, "alts": ["dark_mode", "moon_stars", "mode_night"], "note": "moon.circle → bedtime: circle wrapper", "tier": "strong"}
 {"sf": "moon.circle.fill", "material": "bedtime", "score": 85, "fill": true, "alts": ["dark_mode", "moon_stars", "mode_night"], "note": "moon.circle.fill → bedtime", "tier": "strong"}
-{"sf": "moon.dust", "material": "bedtime", "score": 55, "fill": false, "alts": ["dark_mode", "moon_stars", "mode_night"], "note": "moon ~ bedtime", "tier": "strong"}
+{"sf": "moon.dust", "material": "moon_stars", "score": 72, "fill": false, "alts": ["bedtime", "dark_mode", "mode_night"], "note": "crescent + particles", "tier": "manual"}
 {"sf": "moon.dust.circle", "material": "bedtime", "score": 85, "fill": false, "alts": ["dark_mode", "moon_stars", "mode_night"], "note": "moon.dust.circle → bedtime: circle wrapper", "tier": "strong"}
 {"sf": "moon.dust.circle.fill", "material": "bedtime", "score": 82, "fill": true, "alts": ["dark_mode", "moon_stars", "mode_night"], "note": "moon.dust.circle.fill → bedtime", "tier": "strong"}
 {"sf": "moon.dust.fill", "material": "bedtime", "score": 80, "fill": true, "alts": ["dark_mode", "moon_stars", "mode_night"], "note": "moon.dust.fill → bedtime", "tier": "strong"}
@@ -4771,7 +4771,7 @@
 {"sf": "nairasign.square", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "nairasign.square.fill", "material": null, "score": 0, "fill": true, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "network", "material": "hub", "score": 80, "fill": false, "alts": ["network_wifi", "network_check", "network_cell"], "note": "", "tier": "ambiguous"}
-{"sf": "network.badge.shield.half.filled", "material": "security", "score": 50, "fill": false, "alts": ["shield", "hub", "lan"], "note": "network+shield", "tier": "ambiguous"}
+{"sf": "network.badge.shield.half.filled", "material": "security", "score": 50, "fill": false, "alts": ["network_wifi_locked", "shield", "hub"], "note": "user revert: network_wifi_locked not better than `security`", "tier": "manual"}
 {"sf": "network.slash", "material": "lan", "score": 45, "fill": false, "alts": ["hub", "device_hub", "network_node"], "note": "network slashed", "tier": "ambiguous"}
 {"sf": "newspaper", "material": "newspaper", "score": 88, "fill": false, "alts": ["feed", "rss_feed", "dynamic_feed"], "note": "", "tier": "ambiguous"}
 {"sf": "newspaper.circle", "material": "newspaper", "score": 70, "fill": false, "alts": ["feed", "rss_feed", "dynamic_feed"], "note": "newspaper in circle", "tier": "ambiguous"}
@@ -4924,7 +4924,7 @@
 {"sf": "pedestrian.gate.open", "material": "gate", "score": 80, "fill": false, "alts": ["garage_door_open", "open_in_new", "lock_open"], "note": "pedestrian.gate.open → gate", "tier": "strong"}
 {"sf": "pedestrian.gate.open.trianglebadge.exclamationmark", "material": "warning", "score": 30, "fill": false, "alts": ["priority", "error", "gate"], "note": "", "tier": "ambiguous"}
 {"sf": "pencil", "material": "edit", "score": 88, "fill": true, "alts": ["create"], "note": "ultralight matches SF stroke", "tier": "manual", "weight": 100}
-{"sf": "pencil.and.list.clipboard", "material": "edit", "score": 50, "fill": false, "alts": ["create", "list", "contract_edit"], "note": "pencil+clipboard", "tier": "ambiguous"}
+{"sf": "pencil.and.list.clipboard", "material": "edit_note", "score": 72, "fill": false, "alts": ["edit", "create", "list"], "note": "edit_note shows pencil on lined document, closer than plain edit", "tier": "manual"}
 {"sf": "pencil.and.outline", "material": "mode_edit_outline", "score": 60, "fill": false, "alts": ["edit", "create", "mode_edit"], "note": "pencil+outline = mode_edit_outline", "tier": "ambiguous"}
 {"sf": "pencil.and.ruler", "material": "design_services", "score": 82, "fill": false, "alts": ["edit", "create", "straighten"], "note": "pencil.and.ruler → design_services", "tier": "strong"}
 {"sf": "pencil.and.ruler.fill", "material": "design_services", "score": 80, "fill": true, "alts": ["edit", "create", "straighten"], "note": "pencil.and.ruler.fill → design_services", "tier": "strong"}
@@ -5067,7 +5067,7 @@
 {"sf": "person.spatialaudio.stereo.fill", "material": "person", "score": 45, "fill": true, "alts": ["account_circle", "person_outline", "person_add"], "note": "", "tier": "strong"}
 {"sf": "person.text.rectangle", "material": "badge", "score": 65, "fill": false, "alts": ["person", "account_circle", "person_pin_circle"], "note": "person+text card = badge", "tier": "ambiguous"}
 {"sf": "person.text.rectangle.fill", "material": "badge", "score": 65, "fill": true, "alts": ["person", "account_circle", "person_pin_circle"], "note": "person+text = badge", "tier": "ambiguous"}
-{"sf": "person.text.rectangle.trianglebadge.exclamationmark", "material": "badge", "score": 50, "fill": false, "alts": ["priority", "person", "warning"], "note": "id card+!", "tier": "ambiguous"}
+{"sf": "person.text.rectangle.trianglebadge.exclamationmark", "material": "person_text", "score": 75, "fill": false, "alts": ["badge", "priority", "person"], "note": "person_text = rectangle with person and text lines", "tier": "manual"}
 {"sf": "person.text.rectangle.trianglebadge.exclamationmark.fill", "material": "badge", "score": 50, "fill": true, "alts": ["priority", "person", "warning"], "note": "", "tier": "ambiguous"}
 {"sf": "person.wave.2", "material": "record_voice_over", "score": 65, "fill": false, "alts": ["person", "account_circle", "person_outline"], "note": "person+waves", "tier": "strong"}
 {"sf": "person.wave.2.fill", "material": "record_voice_over", "score": 65, "fill": true, "alts": ["person", "account_circle", "person_outline"], "note": "", "tier": "strong"}
@@ -5176,7 +5176,7 @@
 {"sf": "photo.stack.fill", "material": "collections", "score": 70, "fill": true, "alts": ["image", "photo", "stack"], "note": "", "tier": "ambiguous"}
 {"sf": "photo.trianglebadge.exclamationmark", "material": "image", "score": 45, "fill": false, "alts": ["priority", "warning", "error"], "note": "photo+!", "tier": "ambiguous"}
 {"sf": "photo.trianglebadge.exclamationmark.fill", "material": "image", "score": 45, "fill": true, "alts": ["priority", "warning", "error"], "note": "", "tier": "ambiguous"}
-{"sf": "photo.tv", "material": "tv", "score": 50, "fill": false, "alts": ["image", "photo", "photo_camera"], "note": "photo+tv", "tier": "ambiguous"}
+{"sf": "photo.tv", "material": "tv", "score": 50, "fill": false, "alts": ["image", "photo", "photo_camera"], "note": "user revert: `image` lost the photo-on-screen; tv (a screen) was the better read", "tier": "manual"}
 {"sf": "pi", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "pi.circle", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "pi.circle.fill", "material": null, "score": 0, "fill": true, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
@@ -5224,7 +5224,7 @@
 {"sf": "play", "material": "play_arrow", "score": 92, "fill": false, "alts": ["play_circle"], "note": "", "tier": "pilot"}
 {"sf": "play.circle", "material": "play_circle", "score": 95, "fill": false, "alts": ["circle", "pause_circle", "stop_circle"], "note": "", "tier": "strong"}
 {"sf": "play.circle.fill", "material": "play_circle", "score": 90, "fill": true, "alts": ["circle", "pause_circle", "stop_circle"], "note": "play.circle.fill → play_circle", "tier": "strong"}
-{"sf": "play.desktopcomputer", "material": "computer", "score": 50, "fill": false, "alts": ["computer_sound", "desktop_windows", "desktop_mac"], "note": "play+desktop", "tier": "strong"}
+{"sf": "play.desktopcomputer", "material": "desktop_windows", "score": 65, "fill": false, "alts": ["computer", "computer_sound", "desktop_mac"], "note": "SF shows desktop computer with play button; computer (now) is generic desktop; desktop_windows (#0) or desktop_mac (#1) similar", "tier": "manual"}
 {"sf": "play.diamond", "material": "play_arrow", "score": 45, "fill": false, "alts": ["diamond", "play_circle", "playlist_play"], "note": "play in diamond", "tier": "strong"}
 {"sf": "play.diamond.fill", "material": "play_arrow", "score": 45, "fill": true, "alts": ["diamond", "play_circle", "playlist_play"], "note": "", "tier": "strong"}
 {"sf": "play.display", "material": "smart_display", "score": 55, "fill": false, "alts": ["monitor", "queue_play_next", "desktop_windows"], "note": "play+display = smart_display", "tier": "strong"}
@@ -5249,7 +5249,7 @@
 {"sf": "playpause", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "playpause.circle", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "playpause.circle.fill", "material": null, "score": 0, "fill": true, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
-{"sf": "playpause.fill", "material": "play_pause", "score": 92, "fill": true, "alts": [], "note": "corrected: both are play+pause icons, nearly identical", "tier": "manual", "weight": 500}
+{"sf": "playpause.fill", "material": "play_pause", "score": 92, "fill": true, "alts": [], "note": "both are play+pause icons, nearly identical", "tier": "manual", "weight": 500}
 {"sf": "playstation.logo", "material": "sports_esports", "score": 50, "fill": false, "alts": ["home_app_logo", "logo_dev", "android"], "note": "playstation ~ sports_esports", "tier": "ambiguous"}
 {"sf": "plus", "material": "add", "score": 97, "fill": false, "alts": [], "note": "", "tier": "pilot"}
 {"sf": "plus.app", "material": "add_box", "score": 60, "fill": false, "alts": ["add", "add_to_drive", "alarm_add"], "note": "plus app", "tier": "strong"}
@@ -5280,7 +5280,7 @@
 {"sf": "plus.rectangle.portrait", "material": "add", "score": 55, "fill": false, "alts": ["portrait", "add_circle", "playlist_add_circle"], "note": "plus in portrait", "tier": "ambiguous"}
 {"sf": "plus.rectangle.portrait.fill", "material": "add", "score": 55, "fill": true, "alts": ["portrait", "add_circle", "playlist_add_circle"], "note": "", "tier": "ambiguous"}
 {"sf": "plus.square", "material": "add_box", "score": 80, "fill": false, "alts": ["add", "add_circle", "playlist_add_circle"], "note": "plus in square", "tier": "ambiguous"}
-{"sf": "plus.square.dashed", "material": "add", "score": 55, "fill": false, "alts": ["add_circle", "playlist_add_circle", "encrypted_add_circle"], "note": "plus dashed square", "tier": "ambiguous"}
+{"sf": "plus.square.dashed", "material": "add_box", "score": 62, "fill": false, "alts": ["add", "add_circle", "playlist_add_circle"], "note": "SF shows dashed square with plus; add_box (#5) shows plus in box; add (now) is bare plus sign", "tier": "manual"}
 {"sf": "plus.square.fill", "material": "add_box", "score": 80, "fill": true, "alts": ["add", "add_circle", "playlist_add_circle"], "note": "", "tier": "ambiguous"}
 {"sf": "plus.square.fill.on.square.fill", "material": "library_add", "score": 60, "fill": true, "alts": ["add", "add_circle", "playlist_add_circle"], "note": "plus on square", "tier": "ambiguous"}
 {"sf": "plus.square.on.square", "material": "library_add", "score": 60, "fill": false, "alts": ["add", "add_circle", "playlist_add_circle"], "note": "", "tier": "ambiguous"}
@@ -5459,7 +5459,7 @@
 {"sf": "questionmark.circle.fill", "material": "help", "score": 88, "fill": true, "alts": ["help_outline", "help_center", "live_help"], "note": "questionmark.circle.fill → help", "tier": "strong"}
 {"sf": "questionmark.diamond", "material": "help", "score": 50, "fill": false, "alts": ["diamond", "help_outline", "help_center"], "note": "? in diamond", "tier": "ambiguous"}
 {"sf": "questionmark.diamond.fill", "material": "help", "score": 50, "fill": true, "alts": ["diamond", "help_outline", "help_center"], "note": "", "tier": "ambiguous"}
-{"sf": "questionmark.folder", "material": "folder", "score": 50, "fill": false, "alts": ["help", "folder_info", "help_outline"], "note": "?+folder", "tier": "ambiguous"}
+{"sf": "questionmark.folder", "material": "folder_info", "score": 68, "fill": false, "alts": ["folder", "help", "help_outline"], "note": "folder + info/query marker (? ~ i)", "tier": "manual"}
 {"sf": "questionmark.folder.fill", "material": "folder", "score": 50, "fill": true, "alts": ["help", "folder_info", "help_outline"], "note": "", "tier": "ambiguous"}
 {"sf": "questionmark.key.filled", "material": "vpn_key", "score": 50, "fill": false, "alts": ["help", "key", "vpn_key_off"], "note": "key+?", "tier": "strong"}
 {"sf": "questionmark.message", "material": "contact_support", "score": 70, "fill": false, "alts": ["chat", "message", "comment"], "note": "?+message", "tier": "ambiguous"}
@@ -5543,7 +5543,7 @@
 {"sf": "rectangle.and.text.magnifyingglass", "material": "search", "score": 50, "fill": false, "alts": ["text_format", "format_color_text", "format_text_overflow"], "note": "rect+text+search", "tier": "ambiguous"}
 {"sf": "rectangle.arrowtriangle.2.inward", "material": "close_fullscreen", "score": 70, "fill": false, "alts": ["unfold_less", "unfold_less_double", "collapse_all"], "note": "inward = close_fullscreen", "tier": "ambiguous"}
 {"sf": "rectangle.arrowtriangle.2.outward", "material": "open_in_full", "score": 65, "fill": false, "alts": ["arrow_outward", "arrows_outward", "open_with"], "note": "outward expand", "tier": "ambiguous"}
-{"sf": "rectangle.badge.checkmark", "material": "check", "score": 50, "fill": false, "alts": ["task", "done", "check_circle"], "note": "rect+check", "tier": "ambiguous"}
+{"sf": "rectangle.badge.checkmark", "material": "select_check_box", "score": 78, "fill": false, "alts": ["check", "task", "done"], "note": "box + checkmark; current bare `check` dropped the rectangle", "tier": "manual"}
 {"sf": "rectangle.badge.minus", "material": "remove", "score": 50, "fill": false, "alts": ["remove_circle", "encrypted_minus_circle", "cancel"], "note": "rect+minus", "tier": "ambiguous"}
 {"sf": "rectangle.badge.person.crop", "material": "account_box", "score": 60, "fill": false, "alts": ["person", "crop", "account_circle"], "note": "rect+person", "tier": "ambiguous"}
 {"sf": "rectangle.badge.plus", "material": "add_to_queue", "score": 60, "fill": false, "alts": ["add", "add_circle", "playlist_add_circle"], "note": "rect+plus", "tier": "ambiguous"}
@@ -5559,7 +5559,7 @@
 {"sf": "rectangle.expand.diagonal", "material": "expand", "score": 82, "fill": false, "alts": ["pending", "arrow_drop_down_circle", "expand_all"], "note": "rectangle.expand.diagonal → expand", "tier": "strong"}
 {"sf": "rectangle.expand.vertical", "material": "expand", "score": 65, "fill": false, "alts": ["swap_vertical_circle", "pending", "pause_circle"], "note": "expand", "tier": "ambiguous"}
 {"sf": "rectangle.fill", "material": "rectangle", "score": 95, "fill": true, "alts": [], "note": "", "tier": "manual", "weight": 300}
-{"sf": "rectangle.fill.badge.checkmark", "material": "check", "score": 50, "fill": false, "alts": ["task", "done", "check_circle"], "note": "rect+check", "tier": "ambiguous"}
+{"sf": "rectangle.fill.badge.checkmark", "material": "select_check_box", "score": 68, "fill": false, "alts": ["check", "task", "done"], "note": "AUDIT FIX: box+check matches the rectangle (agent's check_circle was a circle)", "tier": "manual"}
 {"sf": "rectangle.fill.badge.minus", "material": "remove", "score": 50, "fill": false, "alts": ["remove_circle", "encrypted_minus_circle", "cancel"], "note": "rect+minus", "tier": "ambiguous"}
 {"sf": "rectangle.fill.badge.person.crop", "material": "account_box", "score": 60, "fill": false, "alts": ["person", "crop", "account_circle"], "note": "rect+person", "tier": "ambiguous"}
 {"sf": "rectangle.fill.badge.plus", "material": "add_to_queue", "score": 60, "fill": false, "alts": ["add", "add_circle", "playlist_add_circle"], "note": "rect+plus", "tier": "ambiguous"}
@@ -5567,7 +5567,7 @@
 {"sf": "rectangle.fill.on.rectangle.angled.fill", "material": "filter_none", "score": 60, "fill": true, "alts": ["airline_seat_flat_angled", "label", "label_important"], "note": "stacked rects", "tier": "ambiguous"}
 {"sf": "rectangle.fill.on.rectangle.fill", "material": null, "score": 0, "fill": true, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "rectangle.filled.and.hand.point.up.left", "material": "back_hand", "score": 45, "fill": false, "alts": ["west", "arrows_left_right_circle", "mobile_hand_left"], "note": "rect+hand", "tier": "ambiguous"}
-{"sf": "rectangle.grid.1x2", "material": "dashboard", "score": 55, "fill": false, "alts": ["grid_view", "space_dashboard", "dashboard_customize"], "note": "grid 1x2 ~ dashboard", "tier": "strong"}
+{"sf": "rectangle.grid.1x2", "material": "view_agenda", "score": 75, "fill": false, "alts": ["dashboard", "grid_view", "space_dashboard"], "note": "AUDIT FIX: two stacked rows = 1x2 (agent's grid_view was 2x2)", "tier": "manual"}
 {"sf": "rectangle.grid.1x2.fill", "material": "dashboard", "score": 80, "fill": true, "alts": ["grid_view", "space_dashboard", "dashboard_customize"], "note": "rectangle.grid.1x2.fill → dashboard", "tier": "strong"}
 {"sf": "rectangle.grid.1x3", "material": "grid_view", "score": 55, "fill": false, "alts": ["grid_on", "grid_4x4", "grid_3x3"], "note": "grid 1x3", "tier": "ambiguous"}
 {"sf": "rectangle.grid.1x3.fill", "material": "grid_view", "score": 55, "fill": true, "alts": ["grid_on", "grid_4x4", "grid_3x3"], "note": "", "tier": "ambiguous"}
@@ -5632,7 +5632,7 @@
 {"sf": "rectangle.ratio.3.to.4.fill", "material": "aspect_ratio", "score": 60, "fill": true, "alts": ["image_aspect_ratio", "summarize", "fullscreen"], "note": "", "tier": "ambiguous"}
 {"sf": "rectangle.ratio.4.to.3", "material": "aspect_ratio", "score": 60, "fill": false, "alts": ["image_aspect_ratio", "summarize", "fullscreen"], "note": "4:3 ~ aspect_ratio", "tier": "ambiguous"}
 {"sf": "rectangle.ratio.4.to.3.fill", "material": "aspect_ratio", "score": 60, "fill": true, "alts": ["image_aspect_ratio", "summarize", "fullscreen"], "note": "", "tier": "ambiguous"}
-{"sf": "rectangle.ratio.9.to.16", "material": "aspect_ratio", "score": 55, "fill": false, "alts": ["crop_16_9", "image_aspect_ratio", "crop_9_16"], "note": "9:16 ratio", "tier": "ambiguous"}
+{"sf": "rectangle.ratio.9.to.16", "material": "crop_9_16", "score": 80, "fill": false, "alts": ["aspect_ratio", "crop_16_9", "image_aspect_ratio"], "note": "crop_9_16 is exactly a 9:16 portrait crop frame", "tier": "manual"}
 {"sf": "rectangle.ratio.9.to.16.fill", "material": "aspect_ratio", "score": 55, "fill": true, "alts": ["crop_16_9", "image_aspect_ratio", "crop_9_16"], "note": "", "tier": "ambiguous"}
 {"sf": "rectangle.righthalf.filled", "material": "account_circle", "score": 30, "fill": false, "alts": ["check_circle", "pause_circle", "flag_circle"], "note": "rect half-filled, no equiv", "tier": "ambiguous"}
 {"sf": "rectangle.slash", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
@@ -5645,8 +5645,8 @@
 {"sf": "rectangle.split.2x1.slash.fill", "material": "vertical_split", "score": 55, "fill": true, "alts": ["contrast_circle", "call_split", "horizontal_split"], "note": "", "tier": "ambiguous"}
 {"sf": "rectangle.split.2x2", "material": "grid_view", "score": 60, "fill": false, "alts": ["contrast_circle", "vertical_split", "call_split"], "note": "2x2 split", "tier": "ambiguous"}
 {"sf": "rectangle.split.2x2.fill", "material": "grid_view", "score": 60, "fill": true, "alts": ["contrast_circle", "vertical_split", "call_split"], "note": "", "tier": "ambiguous"}
-{"sf": "rectangle.split.3x1", "material": "vertical_split", "score": 55, "fill": false, "alts": ["contrast_circle", "call_split", "horizontal_split"], "note": "split 3x1", "tier": "ambiguous"}
-{"sf": "rectangle.split.3x1.fill", "material": "vertical_split", "score": 55, "fill": true, "alts": ["contrast_circle", "call_split", "horizontal_split"], "note": "", "tier": "ambiguous"}
+{"sf": "rectangle.split.3x1", "material": "view_column", "score": 92, "fill": false, "alts": ["vertical_split", "contrast_circle", "call_split"], "note": "SF 3-column rect == view_column 3 columns; vertical_split was a poor 2-pane match", "tier": "manual", "weight": 300}
+{"sf": "rectangle.split.3x1.fill", "material": "view_column", "score": 85, "fill": true, "alts": ["vertical_split", "contrast_circle", "call_split"], "note": "filled 3-column variant; view_column.fill is 3 bars, still clearly 3 columns", "tier": "manual", "weight": 300}
 {"sf": "rectangle.split.3x3", "material": "grid_3x3", "score": 65, "fill": false, "alts": ["contrast_circle", "vertical_split", "call_split"], "note": "3x3 split", "tier": "ambiguous"}
 {"sf": "rectangle.split.3x3.fill", "material": "grid_3x3", "score": 65, "fill": true, "alts": ["contrast_circle", "vertical_split", "call_split"], "note": "", "tier": "ambiguous"}
 {"sf": "rectangle.stack", "material": "stack", "score": 85, "fill": false, "alts": ["note_stack", "note_stack_add", "stack_star"], "note": "rectangle.stack → stack", "tier": "strong"}
@@ -5680,7 +5680,7 @@
 {"sf": "retarder.brakesignal.slash", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "return", "material": "keyboard_return", "score": 85, "fill": false, "alts": ["assignment_return", "arrow_back", "arrow_back_ios"], "note": "return = keyboard_return", "tier": "ambiguous"}
 {"sf": "return.left", "material": "west", "score": 80, "fill": false, "alts": ["arrow_top_left", "arrow_back", "arrow_back_ios"], "note": "return.left → west", "tier": "strong"}
-{"sf": "return.right", "material": "east", "score": 50, "fill": false, "alts": ["forward", "arrow_right_alt", "arrow_right"], "note": "return right", "tier": "ambiguous"}
+{"sf": "return.right", "material": "subdirectory_arrow_right", "score": 90, "fill": false, "alts": ["east", "forward", "arrow_right_alt"], "note": "subdirectory_arrow_right = L-shaped turn-right arrow, near-perfect match", "tier": "manual"}
 {"sf": "rhombus", "material": "diamond", "score": 75, "fill": false, "alts": ["add_diamond"], "note": "rhombus = diamond", "tier": "ambiguous"}
 {"sf": "rhombus.fill", "material": "diamond", "score": 75, "fill": true, "alts": ["add_diamond"], "note": "", "tier": "ambiguous"}
 {"sf": "richtext.page", "material": "article", "score": 65, "fill": false, "alts": ["contact_page", "find_in_page", "first_page"], "note": "rich text page = article", "tier": "ambiguous"}
@@ -5778,7 +5778,7 @@
 {"sf": "scooter", "material": "electric_scooter", "score": 88, "fill": false, "alts": ["scooter", "moped", "electric_moped"], "note": "", "tier": "ambiguous"}
 {"sf": "scope", "material": "center_focus_strong", "score": 60, "fill": false, "alts": ["search", "saved_search", "radar"], "note": "scope crosshair", "tier": "ambiguous"}
 {"sf": "screwdriver", "material": "handyman", "score": 65, "fill": false, "alts": ["home_repair_service", "tools_power_drill", "tools_installation_kit"], "note": "no lone screwdriver", "tier": "ambiguous"}
-{"sf": "screwdriver.fill", "material": "handyman", "score": 55, "fill": true, "alts": ["home_repair_service", "tools_power_drill", "tools_installation_kit"], "note": "screwdriver ~ handyman", "tier": "ambiguous"}
+{"sf": "screwdriver.fill", "material": "handyman", "score": 55, "fill": true, "alts": ["tools_phillips", "home_repair_service", "tools_power_drill"], "note": "user revert: tools_phillips not better than `handyman`", "tier": "manual"}
 {"sf": "scribble", "material": "gesture", "score": 70, "fill": false, "alts": ["draw", "draw_abstract", "source_notes"], "note": "scribble = gesture", "tier": "ambiguous"}
 {"sf": "scribble.variable", "material": "variable_add", "score": 45, "fill": false, "alts": ["variable_remove", "variable_insert", "code"], "note": "scribble variable", "tier": "ambiguous"}
 {"sf": "scroll", "material": "history_edu", "score": 60, "fill": false, "alts": ["arrow_forward_ios", "chevron_left", "expand_less"], "note": "scroll = history_edu", "tier": "ambiguous"}
@@ -5934,7 +5934,7 @@
 {"sf": "smallcircle.filled.circle", "material": "trip_origin", "score": 70, "fill": false, "alts": ["account_circle", "check_circle", "pause_circle"], "note": "dot in circle", "tier": "ambiguous"}
 {"sf": "smallcircle.filled.circle.fill", "material": "trip_origin", "score": 70, "fill": true, "alts": ["account_circle", "check_circle", "pause_circle"], "note": "", "tier": "ambiguous"}
 {"sf": "smartphone", "material": "smartphone", "score": 93, "fill": false, "alts": ["smartphone_camera", "phone_iphone", "qr_code_scanner"], "note": "smartphone → smartphone", "tier": "strong"}
-{"sf": "smoke", "material": "detector_smoke", "score": 55, "fill": false, "alts": ["smoke_free", "detector", "vape_free"], "note": "smoke puffs, weak", "tier": "ambiguous"}
+{"sf": "smoke", "material": "cloud", "score": 68, "fill": false, "alts": ["detector_smoke", "smoke_free", "detector"], "note": "SF is puffy smoke clouds; cloud matches the puff shape. Current detector_smoke was a ceiling DEVICE (wrong object). visual over semantic", "tier": "manual"}
 {"sf": "smoke.circle", "material": "detector_smoke", "score": 45, "fill": false, "alts": ["smoke_free", "detector", "vape_free"], "note": "smoke", "tier": "ambiguous"}
 {"sf": "smoke.circle.fill", "material": "detector_smoke", "score": 45, "fill": true, "alts": ["smoke_free", "detector", "vape_free"], "note": "", "tier": "ambiguous"}
 {"sf": "smoke.fill", "material": "detector_smoke", "score": 45, "fill": true, "alts": ["smoke_free", "detector", "vape_free"], "note": "smoke", "tier": "ambiguous"}
@@ -5997,7 +5997,7 @@
 {"sf": "speaker.wave.1.arrowtriangles.up.right.down.left", "material": "surround_sound", "score": 65, "fill": false, "alts": ["east", "west", "speaker"], "note": "speaker surround", "tier": "ambiguous"}
 {"sf": "speaker.wave.1.fill", "material": "volume_down", "score": 90, "fill": true, "alts": ["speaker", "volume_up", "volume_down_alt"], "note": "filled cone + 1 wave; was cabinet", "tier": "manual"}
 {"sf": "speaker.wave.2", "material": "volume_up", "score": 92, "fill": false, "alts": [], "note": "", "tier": "pilot"}
-{"sf": "speaker.wave.2.bubble", "material": "speaker", "score": 50, "fill": false, "alts": ["chat", "comment", "bubble"], "note": "speaker+bubble", "tier": "ambiguous"}
+{"sf": "speaker.wave.2.bubble", "material": "voice_chat", "score": 70, "fill": false, "alts": ["speaker", "chat", "comment"], "note": "bubble + sound", "tier": "manual"}
 {"sf": "speaker.wave.2.bubble.fill", "material": "speaker", "score": 50, "fill": true, "alts": ["chat", "comment", "bubble"], "note": "", "tier": "ambiguous"}
 {"sf": "speaker.wave.2.circle", "material": "speaker", "score": 85, "fill": false, "alts": ["volume_up", "volume_down_alt", "no_sound"], "note": "speaker.wave.2.circle → speaker: circle wrapper", "tier": "strong"}
 {"sf": "speaker.wave.2.circle.fill", "material": "speaker", "score": 82, "fill": true, "alts": ["volume_up", "volume_down_alt", "no_sound"], "note": "speaker.wave.2.circle.fill → speaker", "tier": "strong"}
@@ -6145,7 +6145,7 @@
 {"sf": "square.text.square.fill", "material": "text_format", "score": 45, "fill": true, "alts": ["format_color_text", "format_text_overflow", "format_text_wrap"], "note": "", "tier": "ambiguous"}
 {"sf": "square.tophalf.filled", "material": "account_circle", "score": 30, "fill": false, "alts": ["check_circle", "pause_circle", "flag_circle"], "note": "square half-filled, no equiv", "tier": "ambiguous"}
 {"sf": "squareroot", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
-{"sf": "squares.below.rectangle", "material": "grid_view", "score": 50, "fill": false, "alts": ["add_row_below", "apps", "checklist"], "note": "squares below rect", "tier": "ambiguous"}
+{"sf": "squares.below.rectangle", "material": null, "score": 0, "fill": false, "alts": ["add_row_below", "grid_view", "apps"], "note": "user: no match; add_row_below is not a faithful equivalent", "tier": "manual"}
 {"sf": "squares.leading.rectangle", "material": "apps", "score": 45, "fill": false, "alts": ["grid_view", "checklist", "space_dashboard"], "note": "squares leading rect", "tier": "ambiguous"}
 {"sf": "squares.leading.rectangle.fill", "material": "apps", "score": 45, "fill": true, "alts": ["grid_view", "checklist", "space_dashboard"], "note": "", "tier": "ambiguous"}
 {"sf": "squareshape", "material": "square", "score": 95, "fill": false, "alts": [], "note": "", "tier": "manual", "weight": 300}
@@ -6223,8 +6223,8 @@
 {"sf": "storefront.circle", "material": "storefront", "score": 88, "fill": false, "alts": ["shopping_bag", "store", "local_mall"], "note": "storefront.circle → storefront: circle wrapper", "tier": "strong"}
 {"sf": "storefront.circle.fill", "material": "storefront", "score": 85, "fill": true, "alts": ["shopping_bag", "store", "local_mall"], "note": "storefront.circle.fill → storefront", "tier": "strong"}
 {"sf": "storefront.fill", "material": "storefront", "score": 90, "fill": true, "alts": ["shopping_bag", "store", "local_mall"], "note": "storefront.fill → storefront", "tier": "strong"}
-{"sf": "stove", "material": "cooking", "score": 55, "fill": false, "alts": ["kitchen", "range_hood", "heat"], "note": "stove ~ cooking", "tier": "ambiguous"}
-{"sf": "stove.fill", "material": "cooking", "score": 55, "fill": true, "alts": ["kitchen", "range_hood", "heat"], "note": "", "tier": "ambiguous"}
+{"sf": "stove", "material": "oven", "score": 85, "fill": false, "alts": ["cooking", "kitchen", "range_hood"], "note": "user pick: `oven` is a range/oven == the appliance; cooking was just a pan", "tier": "manual"}
+{"sf": "stove.fill", "material": "oven", "score": 85, "fill": true, "alts": ["cooking", "kitchen", "range_hood"], "note": "user pick: filled range/oven; cooking.fill was a pan", "tier": "manual"}
 {"sf": "strikethrough", "material": "strikethrough_s", "score": 82, "fill": false, "alts": ["format_strikethrough", "format_italic", "media_bluetooth_off"], "note": "", "tier": "ambiguous"}
 {"sf": "strikethrough.double", "material": "format_strikethrough", "score": 60, "fill": false, "alts": ["double_arrow", "keyboard_double_arrow_right", "keyboard_double_arrow_left"], "note": "strikethrough", "tier": "ambiguous"}
 {"sf": "stroke.line.diagonal", "material": "diagonal_line", "score": 82, "fill": false, "alts": ["stroke_partial", "stroke_full", "line_weight"], "note": "stroke.line.diagonal → diagonal_line", "tier": "strong"}
@@ -6280,7 +6280,7 @@
 {"sf": "sun.max.trianglebadge.exclamationmark.fill", "material": "sunny", "score": 45, "fill": true, "alts": ["priority", "warning", "error"], "note": "", "tier": "ambiguous"}
 {"sf": "sun.min", "material": "sunny", "score": 55, "fill": false, "alts": ["light", "light_mode", "brightness_6"], "note": "sun min", "tier": "ambiguous"}
 {"sf": "sun.min.fill", "material": "sunny", "score": 55, "fill": true, "alts": ["light", "light_mode", "brightness_6"], "note": "", "tier": "ambiguous"}
-{"sf": "sun.rain", "material": "sunny", "score": 50, "fill": false, "alts": ["light", "light_mode", "brightness_6"], "note": "sun rain", "tier": "ambiguous"}
+{"sf": "sun.rain", "material": "partly_cloudy_day", "score": 62, "fill": false, "alts": ["sunny", "light", "light_mode"], "note": "partly_cloudy_day shows sun+cloud/precipitation, best approximation of sun+rain", "tier": "manual"}
 {"sf": "sun.rain.circle", "material": "sunny", "score": 45, "fill": false, "alts": ["light", "light_mode", "brightness_6"], "note": "", "tier": "ambiguous"}
 {"sf": "sun.rain.circle.fill", "material": "sunny", "score": 45, "fill": true, "alts": ["light", "light_mode", "brightness_6"], "note": "", "tier": "ambiguous"}
 {"sf": "sun.rain.fill", "material": "sunny", "score": 50, "fill": true, "alts": ["light", "light_mode", "brightness_6"], "note": "", "tier": "ambiguous"}
@@ -6501,7 +6501,7 @@
 {"sf": "thermometer.and.liquid.waves.snowflake", "material": "ac_unit", "score": 50, "fill": false, "alts": ["weather_snowy", "thermostat", "thermometer"], "note": "thermometer+snow", "tier": "ambiguous"}
 {"sf": "thermometer.and.liquid.waves.trianglebadge.exclamationmark", "material": "thermometer", "score": 50, "fill": false, "alts": ["thermostat", "priority", "warning"], "note": "thermometer+!", "tier": "ambiguous"}
 {"sf": "thermometer.brakesignal", "material": "thermometer", "score": 45, "fill": false, "alts": ["thermostat", "device_thermostat", "thermostat_auto"], "note": "thermometer brake", "tier": "ambiguous"}
-{"sf": "thermometer.gauge.open", "material": "thermometer", "score": 55, "fill": false, "alts": ["thermostat", "speed", "device_thermostat"], "note": "thermometer gauge", "tier": "ambiguous"}
+{"sf": "thermometer.gauge.open", "material": "thermostat", "score": 72, "fill": false, "alts": ["thermometer", "speed", "device_thermostat"], "note": "thermostat shows gauge+temperature dial, closer than plain thermometer", "tier": "manual"}
 {"sf": "thermometer.high", "material": "device_thermostat", "score": 70, "fill": false, "alts": ["thermostat", "thermometer", "thermometer_gain"], "note": "thermometer high", "tier": "ambiguous"}
 {"sf": "thermometer.low", "material": "device_thermostat", "score": 70, "fill": false, "alts": ["thermostat", "thermometer", "thermometer_loss"], "note": "thermometer low", "tier": "ambiguous"}
 {"sf": "thermometer.medium", "material": "thermostat", "score": 85, "fill": false, "alts": ["thermometer", "device_thermostat", "thermostat_auto"], "note": "", "tier": "ambiguous"}
@@ -6536,7 +6536,7 @@
 {"sf": "tirepressure", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "togglepower", "material": "highlight_keyboard_focus", "score": 95, "fill": false, "alts": [], "note": "corrected: both are power button icons, identical", "tier": "manual", "weight": 300}
 {"sf": "toilet", "material": "wc", "score": 60, "fill": false, "alts": ["family_restroom", "accessible", "bathroom"], "note": "toilet ~ wc", "tier": "ambiguous"}
-{"sf": "toilet.circle", "material": "wc", "score": 50, "fill": false, "alts": ["family_restroom", "accessible", "bathroom"], "note": "", "tier": "ambiguous"}
+{"sf": "toilet.circle", "material": "bathroom", "score": 68, "fill": false, "alts": ["wc", "family_restroom", "accessible"], "note": "toilet/WC; current wc was the people sign", "tier": "manual"}
 {"sf": "toilet.circle.fill", "material": "wc", "score": 50, "fill": true, "alts": ["family_restroom", "accessible", "bathroom"], "note": "", "tier": "ambiguous"}
 {"sf": "toilet.fill", "material": "wc", "score": 60, "fill": true, "alts": ["family_restroom", "accessible", "bathroom"], "note": "", "tier": "ambiguous"}
 {"sf": "tornado", "material": "tornado", "score": 88, "fill": false, "alts": ["cyclone", "storm", "bolt"], "note": "", "tier": "ambiguous"}
@@ -6849,8 +6849,8 @@
 {"sf": "waveform.badge.xmark", "material": "close", "score": 50, "fill": false, "alts": ["cancel", "clear", "cancel_presentation"], "note": "waveform+x", "tier": "ambiguous"}
 {"sf": "waveform.circle", "material": "graphic_eq", "score": 60, "fill": false, "alts": ["music_note", "monitoring", "audiotrack"], "note": "waveform in circle", "tier": "ambiguous"}
 {"sf": "waveform.circle.fill", "material": "graphic_eq", "score": 60, "fill": true, "alts": ["music_note", "monitoring", "audiotrack"], "note": "", "tier": "ambiguous"}
-{"sf": "waveform.low", "material": "low_priority", "score": 50, "fill": false, "alts": ["brightness_low", "edgesensor_low", "humidity_low"], "note": "waveform low", "tier": "ambiguous"}
-{"sf": "waveform.mid", "material": "humidity_mid", "score": 50, "fill": false, "alts": ["car_fan_mid_low_right", "car_fan_mid_right", "car_defrost_mid_right"], "note": "waveform mid", "tier": "ambiguous"}
+{"sf": "waveform.low", "material": "graphic_eq", "score": 68, "fill": false, "alts": ["low_priority", "brightness_low", "edgesensor_low"], "note": "AUDIT FIX: clean equalizer waveform (agent's audio_capture added a mic)", "tier": "manual"}
+{"sf": "waveform.mid", "material": "graphic_eq", "score": 68, "fill": false, "alts": ["humidity_mid", "car_fan_mid_low_right", "car_fan_mid_right"], "note": "AUDIT FIX: clean equalizer waveform (agent's audio_capture added a mic)", "tier": "manual"}
 {"sf": "waveform.path", "material": "conversion_path", "score": 45, "fill": false, "alts": ["conversion_path_off", "east", "explore"], "note": "waveform path", "tier": "ambiguous"}
 {"sf": "waveform.path.badge.minus", "material": "remove", "score": 40, "fill": false, "alts": ["remove_road", "remove_circle_outline", "remove_circle"], "note": "waveform.path.badge.minus -> remove", "tier": "strong"}
 {"sf": "waveform.path.badge.plus", "material": "add", "score": 40, "fill": false, "alts": ["add_road", "add_circle_outline", "add_circle"], "note": "waveform.path.badge.plus -> add", "tier": "strong"}
@@ -6863,9 +6863,9 @@
 {"sf": "waveform.path.ecg.text.clipboard.fill", "material": "ecg", "score": 55, "fill": true, "alts": ["text_format", "format_color_text", "format_text_overflow"], "note": "", "tier": "ambiguous"}
 {"sf": "waveform.path.ecg.text.page", "material": "ecg", "score": 55, "fill": false, "alts": ["format_text_overflow", "text_format", "format_color_text"], "note": "ecg+page", "tier": "ambiguous"}
 {"sf": "waveform.path.ecg.text.page.fill", "material": "ecg", "score": 55, "fill": true, "alts": ["format_text_overflow", "text_format", "format_color_text"], "note": "", "tier": "ambiguous"}
-{"sf": "waveform.slash", "material": "graphic_eq", "score": 55, "fill": false, "alts": ["music_note", "monitoring", "audiotrack"], "note": "waveform slashed", "tier": "ambiguous"}
+{"sf": "waveform.slash", "material": "graphic_eq_off", "score": 90, "fill": false, "alts": ["graphic_eq", "music_note", "monitoring"], "note": "SF is audio bars + slash (muted); graphic_eq_off is the slashed equalizer. Current graphic_eq had no slash", "tier": "manual"}
 {"sf": "web.camera", "material": "videocam", "score": 60, "fill": false, "alts": ["photo_camera", "camera", "photo"], "note": "web.camera -> videocam (webcam)", "tier": "strong"}
-{"sf": "web.camera.fill", "material": "videocam", "score": 58, "fill": true, "alts": ["photo_camera", "camera", "photo"], "note": ".fill -> videocam", "tier": "strong"}
+{"sf": "web.camera.fill", "material": "camera_video", "score": 80, "fill": true, "alts": ["videocam", "photo_camera", "camera"], "note": "camera_video = round video camera icon, excellent match for round webcam", "tier": "manual"}
 {"sf": "wheelchair", "material": "accessible", "score": 80, "fill": false, "alts": ["wheelchair_pickup", "accessibility", "accessible_forward"], "note": "wheelchair = accessible", "tier": "ambiguous"}
 {"sf": "widget.extralarge", "material": "widget_medium", "score": 55, "fill": false, "alts": ["widget_small", "widget_width", "widget_menu"], "note": "widget ~ widget_medium", "tier": "ambiguous"}
 {"sf": "widget.extralarge.badge.plus", "material": "add_box", "score": 55, "fill": false, "alts": ["add", "add_circle_outline", "add_circle"], "note": "widget.extralarge.badge.plus -> add_box", "tier": "strong"}
