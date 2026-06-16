@@ -84,7 +84,12 @@ def _clean_label(comment):
         ("directional-arrow enclosure bulk-bump", "Directional-arrow bulk-bump (enclosure variants)"),
         ("pool c1", "Pool c1 (252 of remaining 504)"),
         ("pool c2", "Pool c2 (final 252 of remaining 504)"),
+        ("Tom's manual review (40s borderlines, round 2)", "Tom's review (06-16) round 2: 40s borderline re-picks + drops"),
         ("Tom's manual review", "Tom's review (06-16): re-picks + arrow direction fixes"),
+        ("40s batch f1", "40s batch f1 (256 icons)"),
+        ("40s batch f2", "40s batch f2 (256 icons)"),
+        ("40s batch f3", "40s batch f3 (255 icons)"),
+        ("40s suv/truck vehicle verdict", "40s suv/truck vehicle verdict"),
     ):
         if key in comment:
             return lab
@@ -174,7 +179,12 @@ def main():
              "Directional-arrow bulk-bump (enclosure variants)",
              "Pool c1 (252 of remaining 504)",
              "Pool c2 (final 252 of remaining 504)",
-             "Tom's review (06-16): re-picks + arrow direction fixes"]
+             "Tom's review (06-16) round 2: 40s borderline re-picks + drops",
+             "Tom's review (06-16): re-picks + arrow direction fixes",
+             "40s batch f1 (256 icons)",
+             "40s batch f2 (256 icons)",
+             "40s batch f3 (255 icons)",
+             "40s suv/truck vehicle verdict"]
     groups = {}
     for c in changed:
         groups.setdefault(group_by_sf.get(c[0], "other"), []).append(c)

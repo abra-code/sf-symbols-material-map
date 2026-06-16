@@ -699,3 +699,396 @@ capsule.on.rectangle.fill  none  0  | user: no match (mirror of capsule.on.recta
 
 # 2026-06-16 Tom's manual review: person.fill.xmark weight/score bump
 person.fill.xmark  person_cancel.fill@light  80  | user: strong match at light weight - filled person + X upper-right in both, @light X stroke matches SF; differences minor
+
+# 2026-06-16 40s batch f1 (256 icons, Sonnet/LOW two-pass, Opus-audited). 19 raw -> 15 applied.
+# dropped 4: car.window.left/right->car_defrost_* (window != defrost+seat); clock.badge.checkmark{,.fill}->hourglass_check (clock != hourglass).
+# changed from Sonnet: airplay.video->cast_warning (screen-cast not camera); batteryblock->battery_alert (! not X); circle.grid.cross 70->62.
+airplay.audio.badge.exclamationmark  cast_warning  72  | airplay-audio broadcast arcs + alert; cast_warning has arcs+warning
+airplay.video.badge.exclamationmark  cast_warning  65  | airplay-video is a screen-cast (not a camera); beats videocam_alert
+applewatch.badge.checkmark  watch_check  75  | watch + check
+applewatch.badge.exclamationmark  watch_alert  70  | watch + alert
+apps.iphone.badge.checkmark  mobile_check  68  | phone + check (apps grid lost, dominant phone+check kept)
+batteryblock.stack.trianglebadge.exclamationmark  battery_alert  62  | battery + ! (matches the ! better than battery_error X)
+batteryblock.stack.trianglebadge.exclamationmark.fill  battery_alert  62  | battery + !
+calendar.day.timeline.right  calendar_view_day  65  | calendar day timeline
+calendar.day.timeline.right.circle  calendar_view_day  60  | calendar day (circle enclosure lost)
+calendar.day.timeline.right.circle.fill  calendar_view_day  60  | calendar day (circle enclosure lost)
+car.side.lock  car_lock  65  | car side + lock; car_lock exact
+checkmark.applewatch  watch_check  70  | watch + check
+circle.grid.cross  health_cross  62  | cross/plus gestalt (dots vs solid - borderline)
+circle.grid.cross.fill  health_cross  62  | cross/plus gestalt (borderline)
+digitalcrown.arrow.clockwise  watch_button_press  60  | watch crown interaction (borderline; no digital-crown glyph)
+
+# 2026-06-16 40s f1 vehicle consistency mirror (.fill of confirmed rep car.side.lock->car_lock)
+car.side.lock.fill  car_lock  65  | car side + lock (.fill mirror of car.side.lock)
+
+# 2026-06-16 40s batch f1 vehicle verdict (car.*/convertible.* only; suv/truck held for f2/f3).
+# Faithful borderline match: *.air.circulate -> car_fan_recirculate (recirculate arrows match; body-view differs).
+car.side.air.circulate  car_fan_recirculate  60  | user: faithful borderline; air recirculate arrows match (body-view differs)
+car.side.air.circulate.fill  car_fan_recirculate  60  | user: faithful borderline; air recirculate arrows match (body-view differs)
+convertible.side.air.circulate  car_fan_recirculate  60  | user: faithful borderline; air recirculate arrows match (body-view differs)
+convertible.side.air.circulate.fill  car_fan_recirculate  60  | user: faithful borderline; air recirculate arrows match (body-view differs)
+# User verdict: remaining f1-family vehicle variants have NO faithful Material equivalent -> no-match.
+car.front.waves.down  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.front.waves.down.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.front.waves.up  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.front.waves.up.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.and.collision.road.lane  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.and.collision.road.lane.slash  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.and.tire.marks  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.and.tire.marks.off  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.and.tire.marks.slash  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.hazardsign  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.hazardsign.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.road.lane.dashed.arrowtriangle.2.outward  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.road.lane.distance.1  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.road.lane.distance.2  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.road.lane.distance.3  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.road.lane.distance.4  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.road.lane.distance.5  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.road.lane.off  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.road.lane.wave.up  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.tilt.road.lanes.curved.right  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.waves.up  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.rear.waves.up.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.air.fresh  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.air.fresh.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.and.exclamationmark  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.and.exclamationmark.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.arrow.left.and.right  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.arrow.left.and.right.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.arrowtriangle.down  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.arrowtriangle.down.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.arrowtriangle.up  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.arrowtriangle.up.arrowtriangle.down  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.arrowtriangle.up.arrowtriangle.down.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.arrowtriangle.up.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.front.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.front.open.crop  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.front.open.crop.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.front.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.hill.descent.control  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.hill.descent.control.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.hill.down  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.hill.down.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.hill.up  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.hill.up.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.lock.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.lock.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.rear.and.collision.and.car.side.front  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.rear.and.collision.and.car.side.front.and.steeringwheel  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.rear.and.exclamationmark.and.car.side.front  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.rear.and.exclamationmark.and.car.side.front.off  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.rear.and.wave.3.and.car.side.front  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.rear.crop.trunk.partition  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.rear.crop.trunk.partition.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.rear.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.rear.open.crop  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.rear.open.crop.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.rear.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.rear.tow.hitch  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.rear.tow.hitch.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.roof.cargo.carrier  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.roof.cargo.carrier.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.roof.cargo.carrier.slash  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.side.roof.cargo.carrier.slash.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.arrowtriangle.front.left  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.arrowtriangle.front.left.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.arrowtriangle.front.right  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.arrowtriangle.front.right.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.arrowtriangle.rear.left  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.arrowtriangle.rear.left.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.arrowtriangle.rear.right  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.arrowtriangle.rear.right.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.and.front.right.and.rear.left.and.rear.right.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.and.front.right.and.rear.left.and.rear.right.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.and.front.right.and.rear.left.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.and.front.right.and.rear.left.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.and.front.right.and.rear.right.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.and.front.right.and.rear.right.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.and.front.right.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.and.front.right.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.and.rear.left.and.rear.right.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.and.rear.left.and.rear.right.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.and.rear.left.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.and.rear.left.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.and.rear.right.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.and.rear.right.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.left.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.right.and.rear.left.and.rear.right.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.right.and.rear.left.and.rear.right.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.right.and.rear.left.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.right.and.rear.left.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.right.and.rear.right.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.right.and.rear.right.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.right.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.front.right.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.rear.left.and.rear.right.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.rear.left.and.rear.right.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.rear.left.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.rear.left.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.rear.right.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.rear.right.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.sliding.left.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.sliding.left.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.sliding.right.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.door.sliding.right.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.front.radiowaves.front.left.and.front.and.front.right  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.front.radiowaves.front.left.and.front.and.front.right.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.lane.dashed.arrowtriangle.inward  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.lane.dashed.arrowtriangle.inward.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.lane.dashed.badge.steeringwheel  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.lane.dashed.badge.steeringwheel.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.lane.dashed.departure.left  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.lane.dashed.departure.left.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.lane.dashed.departure.left.slash  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.lane.dashed.departure.left.slash.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.lane.dashed.departure.right  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.lane.dashed.departure.right.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.lane.dashed.departure.right.slash  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.lane.dashed.departure.right.slash.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.2.front.left.front.front.right  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.2.front.left.front.front.right.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.2.rear.left.rear.rear.right  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.2.rear.left.rear.rear.right.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.front  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.front.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear.left  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear.left.and.rear.right  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear.left.and.rear.right.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear.left.car.top.front  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear.left.car.top.front.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear.left.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear.right  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear.right.badge.exclamationmark  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear.right.badge.exclamationmark.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear.right.badge.xmark  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear.right.badge.xmark.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear.right.car.top.front  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear.right.car.top.front.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.radiowaves.rear.right.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.rear.radiowaves.rear.left.and.rear.and.rear.right  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.rear.radiowaves.rear.left.and.rear.and.rear.right.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.video.rear.left  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.video.rear.left.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.video.rear.right  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.top.video.rear.right.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.window.left  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.window.left.badge.exclamationmark  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.window.left.badge.lock  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.window.left.badge.xmark  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.window.left.exclamationmark  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.window.left.xmark  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.window.right  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.window.right.badge.exclamationmark  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.window.right.badge.lock  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.window.right.badge.xmark  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.window.right.exclamationmark  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+car.window.right.xmark  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.air.fresh  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.air.fresh.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.and.exclamationmark  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.and.exclamationmark.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.arrow.left.and.right  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.arrow.left.and.right.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.arrow.trianglehead.backward  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.arrow.trianglehead.backward.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.arrow.trianglehead.forward  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.arrow.trianglehead.forward.and.backward  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.arrow.trianglehead.forward.and.backward.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.arrow.trianglehead.forward.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.arrowtriangle.down  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.arrowtriangle.down.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.arrowtriangle.up  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.arrowtriangle.up.arrowtriangle.down  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.arrowtriangle.up.arrowtriangle.down.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.arrowtriangle.up.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.front.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.front.open.crop  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.front.open.crop.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.front.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.hill.down  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.hill.down.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.hill.up  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.hill.up.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.lock  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.lock.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.lock.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+convertible.side.lock.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+
+# 2026-06-16 40s batch f2 (256 icons, Sonnet/LOW two-pass, Opus-audited). 51 raw -> 35 applied.
+# dropped 16: duffle->shopping_bag(bag shape); figure.seated.steeringwheel->steering_wheel_heat(adds heat);
+# flag.slash.circle{,.fill}->flag_circle(drops slash); hand.point.up.left{,.fill}->mobile_hand_left(adds phone);
+# headlight.low.beam{,.fill}->car_defrost(lamp!=car); key.truck.pickup.side{,.fill}->car_lock(key!=lock,truck!=car);
+# l3.button{,.fill}+lsb.button{,.fill}->game_bumper_left(L3/LSB stick-click != LB bumper); minus.diamond{,.fill}->diamond(drops minus).
+# changed from Sonnet: dpad.left.filled->gamepad_left (was arrow_left); exclamationmark.square{,.fill}->error (fill axis).
+digitalcrown.press  watch_button_press  65  | watch crown press (crown != full watch; consistent w/ digitalcrown.arrow)
+digitalcrown.press.fill  watch_button_press  65  | watch crown press
+dongsign.arrow.trianglehead.counterclockwise.rotate.90  rotate_90_degrees_ccw  62  | 90deg ccw rotation (currency sign secondary)
+dot.radiowaves.forward  sensors  60  | dot + waves
+dot.square  square_dot  65  | square with centered dot
+dot.square.fill  square_dot  62  | square with centered dot
+dpad.left.filled  gamepad_left  85  | d-pad left filled = gamepad_left exact (matches gamepad_right precedent)
+ellipsis.viewfinder  crop_free  62  | viewfinder corner brackets (ellipsis secondary)
+envelope.badge.shield.half.filled  mail_shield  70  | envelope + shield
+envelope.badge.shield.half.filled.fill  mail_shield  68  | envelope + shield
+exclamationmark.3  priority_high  60  | urgency (3 marks -> single bold !, borderline)
+exclamationmark.square  error  62  | ! in rounded container (square~circle via error; fill axis)
+exclamationmark.square.fill  error  62  | ! in rounded container (filled)
+figure.american.football.circle  sports_football  65  | football sport figure -> sports icon
+figure.american.football.circle.fill  sports_football  63  | football sport figure
+hand.point.down  swipe_down  62  | downward hand gesture (swipe adds slight motion)
+hand.point.down.fill  swipe_down  62  | downward hand gesture
+hand.point.right  swipe_right  62  | rightward hand gesture
+hand.point.right.fill  swipe_right  62  | rightward hand gesture
+info.bubble  chat_info  70  | speech bubble + i
+info.bubble.fill  chat_info  68  | speech bubble + i
+iphone.and.arrow.right.inward  mobile_arrow_right  62  | phone + right arrow
+lane  road  72  | road/lane with markings
+level  tools_level  68  | bubble level tool
+level.fill  tools_level  65  | bubble level tool
+lightswitch.off.square  toggle_off  60  | off switch -> toggle_off (box vs pill, borderline)
+lightswitch.off.square.fill  toggle_off  60  | off switch
+line.3.crossed.swirl.circle  wind_power  62  | 3-blade swirl ~ turbine (borderline)
+line.3.crossed.swirl.circle.fill  wind_power  62  | 3-blade swirl ~ turbine
+moonphase.full.moon  nightlight_round  70  | full moon -> round moon
+moonphase.full.moon.inverse  nightlight_round  68  | full moon (inverse) -> round moon
+mouth  lips  78  | mouth = lips (near-exact)
+mouth.fill  lips  75  | mouth = lips
+music.note.house  home_speaker  60  | home audio (house shape -> speaker device, borderline)
+music.note.house.fill  home_speaker  60  | home audio
+
+# 2026-06-16 40s batch f3 (255 icons, Sonnet/LOW two-pass, Opus-audited). 59 raw -> 34 applied.
+# dropped 25: 13 wave.3.*->volume_* (adds a SPEAKER the SF lacks - per b6 precedent); r3/rsb.button->game_*
+# (R3/RSB stick-clicks != ZR/RB); skis->downhill_skiing (adds figure); tire.badge.snowflake->tire_repair
+# (snowflake!=wrench); vent.heat->seat_vent (adds seat); road.lanes.curved->roundabout (!=); rectangle(.on.
+# rectangle).dashed->chat_dashed (adds bubble tail). Changed: viewfinder.rectangular->crop_free (was qr_code_scanner).
+person.2.shield  shield_person  62  | two people + shield -> person+shield (count 2->1 minor)
+person.2.shield.fill  shield_person  62  | people + shield
+phone.bubble  perm_phone_msg  70  | phone + message bubble
+phone.bubble.fill  perm_phone_msg  70  | phone + message bubble
+platter.2.filled.iphone  phone_iphone  62  | iphone (platter bar secondary)
+platter.filled.bottom.iphone  phone_iphone  62  | iphone (platter bar secondary)
+platter.filled.top.iphone  phone_iphone  62  | iphone (platter bar secondary)
+rectangle.and.hand.point.up.left  mobile_hand_left  65  | screen rectangle + hand gesture = mobile_hand (rectangle=screen)
+rectangle.and.hand.point.up.left.fill  mobile_hand_left  65  | screen + hand gesture
+rectangle.and.hand.point.up.left.filled  mobile_hand_left  65  | screen + hand gesture
+rectangle.filled.and.hand.point.up.left  mobile_hand_left  65  | screen + hand gesture
+rectangle.on.rectangle.button.angledtop.vertical.left  game_bumper_left  62  | left bumper shape -> LB (correct button)
+rectangle.on.rectangle.button.angledtop.vertical.left.fill  game_bumper_left  62  | left bumper -> LB
+rectangle.portrait.rotate  mobile_rotate  65  | portrait screen + rotate -> phone rotate
+rt.button.roundedtop.horizontal  game_trigger_right  65  | RT = right trigger (correct button)
+rt.button.roundedtop.horizontal.fill  game_trigger_right  65  | RT = right trigger
+sensor.tag.radiowaves.forward  local_offer  60  | tag shape -> price tag (radiowaves secondary, borderline)
+sensor.tag.radiowaves.forward.fill  local_offer  60  | tag shape (borderline)
+square.grid.3x1.folder.badge.plus  create_new_folder  65  | folder + plus (grid secondary)
+square.grid.3x1.folder.fill.badge.plus  create_new_folder  65  | folder + plus
+sun.max.trianglebadge.exclamationmark  brightness_alert  65  | sun/brightness + alert
+sun.max.trianglebadge.exclamationmark.fill  brightness_alert  65  | sun + alert
+sun.snow  sunny_snowing  68  | sun + snow
+sun.snow.fill  sunny_snowing  68  | sun + snow
+thermometer.brakesignal  thermometer_alert  62  | thermometer + alert (brakesignal->generic alert)
+vial.viewfinder  filter_center_focus  62  | viewfinder focus frame (vial secondary, borderline)
+viewfinder.rectangular  crop_free  65  | empty rectangular viewfinder brackets (was qr_code_scanner; no QR added)
+wave.3.down.car.side  car_defrost_left  65  | car side + downward climate waves -> car defrost
+wave.3.down.car.side.fill  car_defrost_left  65  | car + defrost
+wifi.exclamationmark  wifi_tethering_error  62  | wireless signal + error (fan vs tethering shape, borderline)
+wifi.exclamationmark.circle  wifi_tethering_error  60  | wireless + error (borderline)
+wifi.exclamationmark.circle.fill  wifi_tethering_error  60  | wireless + error (borderline)
+windshield.front.and.wiper.exclamationmark  windshield_defrost_front  62  | windshield+wiper -> defrost (! dropped); matches c2 precedent
+windshield.rear.and.wiper.exclamationmark  windshield_defrost_rear  62  | windshield+wiper rear -> defrost
+
+# 2026-06-16 40s suv/truck vehicle verdict (reps all KEEP'd in f3 -> no faithful match; same policy as f1).
+truck.pickup.side.air.circulate  car_fan_recirculate  60  | user: faithful borderline; air recirculate (body-view differs)
+truck.pickup.side.air.circulate.fill  car_fan_recirculate  60  | user: faithful borderline; air recirculate (body-view differs)
+# no faithful Material equivalent -> no-match (truck.pickup.side.lock rep KEEP'd; body mismatch per user policy):
+suv.side.and.exclamationmark  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.and.exclamationmark.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.arrow.left.and.right  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.arrow.left.and.right.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.arrowtriangle.down  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.arrowtriangle.down.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.arrowtriangle.up  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.arrowtriangle.up.arrowtriangle.down  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.arrowtriangle.up.arrowtriangle.down.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.arrowtriangle.up.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.front.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.front.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.hill.descent.control  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.hill.descent.control.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.hill.down  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.hill.down.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.hill.up  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.hill.up.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.lock.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.lock.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.rear.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.rear.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.roof.cargo.carrier  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.roof.cargo.carrier.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.roof.cargo.carrier.slash  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+suv.side.roof.cargo.carrier.slash.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.air.fresh  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.air.fresh.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.and.exclamationmark  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.and.exclamationmark.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.arrowtriangle.down  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.arrowtriangle.down.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.arrowtriangle.up  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.arrowtriangle.up.arrowtriangle.down  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.arrowtriangle.up.arrowtriangle.down.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.arrowtriangle.up.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.front.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.front.open.crop  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.front.open.crop.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.front.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.hill.down  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.hill.down.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.hill.up  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.hill.up.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.lock  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.lock.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.lock.open  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+truck.pickup.side.lock.open.fill  none  0  | user: no faithful Material equivalent (40s vehicle variant)
+
+# 2026-06-16 consistency fix: .fill sibling missed in Tom's 06-16 review (base was close_fullscreen, fill stale).
+arrow.down.forward.and.arrow.up.backward.square.fill  close_fullscreen  65  | .fill mirror of base (arrows inward = collapse)
+
+# 2026-06-16 Tom's manual review (40s borderlines, round 2): re-picks + no-match drops
+lightswitch.off.square  switch_off  74  | physical wall switch in a square (was toggle_off, a UI pill toggle)
+lightswitch.off.square.fill  switch_off.fill  74  | .fill mirror
+music.note.house  library_music@light  62  | keeps the music note (was home_speaker: kept house, dropped note)
+music.note.house.fill  library_music.fill@light  62  | .fill mirror
+sensor.tag.radiowaves.forward  nest_remote_comfort_sensor@light  68  | sensor broadcasting waves (was local_offer, a price tag)
+sensor.tag.radiowaves.forward.fill  nest_remote_comfort_sensor.fill@light  68  | .fill mirror (corrected from Tom's .filled typo: real SF is .fill)
+circle.grid.cross  none  0  | user: no match (circle-grid, not a medical cross; was health_cross)
+circle.grid.cross.fill  none  0  | user: no match
+circle.grid.cross.down.filled  none  0  | user: no match (whole family dropped for consistency; was health_cross @40)
+circle.grid.cross.up.filled  none  0  | user: no match (was health_cross @40)
+circle.grid.cross.left.filled  none  0  | user: no match (was west @40)
+circle.grid.cross.right.filled  none  0  | user: no match (was east @40)
+vial.viewfinder  none  0  | user: no match (vial is the subject and is lost; was filter_center_focus)
+rectangle.on.rectangle.button.angledtop.vertical.left  none  0  | user: no match (was game_bumper_left, an LB controller key)
+rectangle.on.rectangle.button.angledtop.vertical.left.fill  none  0  | user: no match
+hand.point.down  none  0  | user: no match (was swipe_down, which adds motion gesture)
+hand.point.down.fill  none  0  | user: no match
+hand.point.right  none  0  | user: no match (was swipe_right, which adds motion gesture)
+hand.point.right.fill  none  0  | user: no match
+dongsign.arrow.trianglehead.counterclockwise.rotate.90  none  0  | user: no match (dong currency sign lost; was rotate_90_degrees_ccw)
+rectangle.and.hand.point.up.left  trackpad_input@light  78  | trackpad + hand (was mobile_hand_left, a phone)
+rectangle.and.hand.point.up.left.fill  trackpad_input.fill@light  78  | .fill mirror
+rectangle.and.hand.point.up.left.filled  trackpad_input.fill@light  78  | .filled SF variant -> force fill on
+rectangle.filled.and.hand.point.up.left  trackpad_input.fill@light  78  | filled SF variant -> force fill on
+digitalcrown.press  watch_button@light  68  | crown press -> watch side button + press arrow (was watch_button_press, a full watch)
+digitalcrown.press.fill  watch_button.fill@light  68  | .fill mirror
+moonphase.full.moon  circle  72  | full moon = a circle outline (was nightlight_round, a crescent = wrong phase)
+moonphase.full.moon.inverse  circle.fill  72  | solid disc = inverse full moon (was nightlight_round, a crescent)

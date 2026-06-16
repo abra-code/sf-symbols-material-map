@@ -3,7 +3,7 @@
     "sf_symbols_version": "7.2",
     "material_style": "rounded",
     "generated": "2026-06-16",
-    "count": 6220,
+    "count": 5963,
     "scoring": "0-100 visual-similarity judgement (vision pass).",
     "fill": "fill=true => set Material FILL axis to 1 (same Material name); .fill rows were scored against the FILLED Material glyph. Omitted when false.",
     "weight": "Material wght axis (100-700); thinner strokes match SF's lighter glyphs. Omitted when default (400)."
@@ -1879,14 +1879,14 @@
       "note": "airplay.audio \u2192 airplay"
     },
     "airplay.audio.badge.exclamationmark": {
-      "material": "warning",
-      "score": 40,
+      "material": "cast_warning",
+      "score": 72,
       "alternatives": [
+        "warning",
         "priority",
-        "error",
-        "airplay"
+        "error"
       ],
-      "note": "airplay+exclamation; airplay glyph not among candidates"
+      "note": "airplay-audio broadcast arcs + alert; cast_warning has arcs+warning"
     },
     "airplay.audio.circle": {
       "material": "airplay",
@@ -1920,14 +1920,14 @@
       "note": "airplay exact"
     },
     "airplay.video.badge.exclamationmark": {
-      "material": "warning",
-      "score": 40,
+      "material": "cast_warning",
+      "score": 65,
       "alternatives": [
+        "warning",
         "priority",
-        "error",
-        "videocam"
+        "error"
       ],
-      "note": ""
+      "note": "airplay-video is a screen-cast (not a camera); beats videocam_alert"
     },
     "airplay.video.circle": {
       "material": "airplay",
@@ -3264,24 +3264,24 @@
       "note": "watch_arrow shows watch with forward arrow"
     },
     "applewatch.badge.checkmark": {
-      "material": "check",
-      "score": 42,
+      "material": "watch_check",
+      "score": 75,
       "alternatives": [
+        "check",
         "task",
-        "done",
-        "watch"
+        "done"
       ],
-      "note": "watch + checkmark"
+      "note": "watch + check"
     },
     "applewatch.badge.exclamationmark": {
-      "material": "priority",
-      "score": 42,
+      "material": "watch_alert",
+      "score": 70,
       "alternatives": [
+        "priority",
         "warning",
-        "error",
-        "watch"
+        "error"
       ],
-      "note": "watch + exclamation"
+      "note": "watch + alert"
     },
     "applewatch.case.sizes": {
       "material": "watch",
@@ -3394,14 +3394,14 @@
       "note": "iphone -> smartphone"
     },
     "apps.iphone.badge.checkmark": {
-      "material": "check",
-      "score": 42,
+      "material": "mobile_check",
+      "score": 68,
       "alternatives": [
+        "check",
         "task",
-        "done",
-        "smartphone"
+        "done"
       ],
-      "note": "iphone + checkmark"
+      "note": "phone + check (apps grid lost, dominant phone+check kept)"
     },
     "apps.iphone.badge.plus": {
       "material": "smartphone",
@@ -4255,15 +4255,15 @@
       "note": "user: arrows inward = collapse (corrects open_in_full)"
     },
     "arrow.down.forward.and.arrow.up.backward.square.fill": {
-      "material": "open_in_full",
+      "material": "close_fullscreen",
       "fill": true,
       "score": 65,
       "alternatives": [
+        "open_in_full",
         "fast_forward",
-        "arrows_up_down_circle",
-        "arrow_drop_down_circle"
+        "arrows_up_down_circle"
       ],
-      "note": "directional bump (enclosure/dotted lost; direction correct)"
+      "note": ".fill mirror of base (arrows inward = collapse)"
     },
     "arrow.down.forward.circle": {
       "material": "south_east",
@@ -9758,25 +9758,25 @@
       "note": ""
     },
     "batteryblock.stack.trianglebadge.exclamationmark": {
-      "material": "warning",
-      "score": 42,
+      "material": "battery_alert",
+      "score": 62,
       "alternatives": [
+        "warning",
         "priority",
-        "error",
-        "stack"
+        "error"
       ],
-      "note": "battery stack + warning"
+      "note": "battery + ! (matches the ! better than battery_error X)"
     },
     "batteryblock.stack.trianglebadge.exclamationmark.fill": {
-      "material": "warning",
+      "material": "battery_alert",
       "fill": true,
-      "score": 42,
+      "score": 62,
       "alternatives": [
+        "warning",
         "priority",
-        "error",
-        "stack"
+        "error"
       ],
-      "note": ""
+      "note": "battery + !"
     },
     "beach.umbrella": {
       "material": "beach_access",
@@ -12698,35 +12698,35 @@
       "note": ""
     },
     "calendar.day.timeline.right": {
-      "material": "event",
-      "score": 48,
+      "material": "calendar_view_day",
+      "score": 65,
       "alternatives": [
+        "event",
         "east",
-        "forward",
-        "calendar_view_day"
+        "forward"
       ],
-      "note": "calendar timeline right"
+      "note": "calendar day timeline"
     },
     "calendar.day.timeline.right.circle": {
-      "material": "event",
-      "score": 48,
+      "material": "calendar_view_day",
+      "score": 60,
       "alternatives": [
+        "event",
         "east",
-        "forward",
-        "calendar_view_day"
+        "forward"
       ],
-      "note": ""
+      "note": "calendar day (circle enclosure lost)"
     },
     "calendar.day.timeline.right.circle.fill": {
-      "material": "event",
+      "material": "calendar_view_day",
       "fill": true,
-      "score": 48,
+      "score": 60,
       "alternatives": [
+        "event",
         "east",
-        "forward",
-        "calendar_view_day"
+        "forward"
       ],
-      "note": ""
+      "note": "calendar day (circle enclosure lost)"
     },
     "calendar.day.timeline.trailing": {
       "material": "calendar_view_day",
@@ -13368,27 +13368,6 @@
       ],
       "note": "car.fill"
     },
-    "car.front.waves.down": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "waves",
-        "directions_car_filled"
-      ],
-      "note": "car+waves down"
-    },
-    "car.front.waves.down.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "waves",
-        "directions_car_filled"
-      ],
-      "note": ""
-    },
     "car.front.waves.left.and.right.and.up": {
       "material": "directions_car",
       "score": 55,
@@ -13410,27 +13389,6 @@
       ],
       "note": ""
     },
-    "car.front.waves.up": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "waves",
-        "directions_car_filled"
-      ],
-      "note": "car+waves up"
-    },
-    "car.front.waves.up.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "waves",
-        "directions_car_filled"
-      ],
-      "note": ""
-    },
     "car.rear": {
       "material": "directions_car",
       "score": 80,
@@ -13440,56 +13398,6 @@
         "directions_bus"
       ],
       "note": "car.rear: rear view \u2248 front view"
-    },
-    "car.rear.and.collision.road.lane": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "road",
-        "directions",
-        "directions_car_filled"
-      ],
-      "note": "car rear+road"
-    },
-    "car.rear.and.collision.road.lane.slash": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions_off",
-        "road",
-        "directions_alt_off"
-      ],
-      "note": "car collision warning -> directions_car"
-    },
-    "car.rear.and.tire.marks": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "directions_bus"
-      ],
-      "note": "car+tire marks"
-    },
-    "car.rear.and.tire.marks.off": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "directions_off"
-      ],
-      "note": ""
-    },
-    "car.rear.and.tire.marks.slash": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "directions_off",
-        "directions",
-        "directions_alt_off"
-      ],
-      "note": "car + tire marks slash"
     },
     "car.rear.fill": {
       "material": "directions_car",
@@ -13501,27 +13409,6 @@
         "directions_bus"
       ],
       "note": "car.rear.fill"
-    },
-    "car.rear.hazardsign": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "directions_bus"
-      ],
-      "note": "car+hazard"
-    },
-    "car.rear.hazardsign.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "directions_bus"
-      ],
-      "note": ""
     },
     "car.rear.road.lane": {
       "material": "directions_car",
@@ -13543,26 +13430,6 @@
       ],
       "note": ""
     },
-    "car.rear.road.lane.dashed.arrowtriangle.2.outward": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "road",
-        "directions",
-        "directions_car_filled"
-      ],
-      "note": ""
-    },
-    "car.rear.road.lane.distance.1": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "distance",
-        "road",
-        "directions"
-      ],
-      "note": "car distance"
-    },
     "car.rear.road.lane.distance.1.and.gauge.open.with.lines.needle.67percent.and.arrowtriangle": {
       "material": "directions_car",
       "score": 38,
@@ -13573,16 +13440,6 @@
       ],
       "note": "car dashboard distance gauge"
     },
-    "car.rear.road.lane.distance.2": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "distance",
-        "road",
-        "directions"
-      ],
-      "note": ""
-    },
     "car.rear.road.lane.distance.2.and.gauge.open.with.lines.needle.67percent.and.arrowtriangle": {
       "material": "directions_car",
       "score": 38,
@@ -13590,16 +13447,6 @@
         "speed",
         "distance",
         "road"
-      ],
-      "note": ""
-    },
-    "car.rear.road.lane.distance.3": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "distance",
-        "road",
-        "directions"
       ],
       "note": ""
     },
@@ -13613,16 +13460,6 @@
       ],
       "note": ""
     },
-    "car.rear.road.lane.distance.4": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "distance",
-        "road",
-        "directions"
-      ],
-      "note": ""
-    },
     "car.rear.road.lane.distance.4.and.gauge.open.with.lines.needle.67percent.and.arrowtriangle": {
       "material": "directions_car",
       "score": 38,
@@ -13633,16 +13470,6 @@
       ],
       "note": ""
     },
-    "car.rear.road.lane.distance.5": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "distance",
-        "road",
-        "directions"
-      ],
-      "note": ""
-    },
     "car.rear.road.lane.distance.5.and.gauge.open.with.lines.needle.67percent.and.arrowtriangle": {
       "material": "directions_car",
       "score": 38,
@@ -13650,57 +13477,6 @@
         "speed",
         "distance",
         "road"
-      ],
-      "note": ""
-    },
-    "car.rear.road.lane.off": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "road",
-        "directions",
-        "directions_car_filled"
-      ],
-      "note": ""
-    },
-    "car.rear.road.lane.wave.up": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "road",
-        "directions",
-        "volume_up"
-      ],
-      "note": ""
-    },
-    "car.rear.tilt.road.lanes.curved.right": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "car curved lanes"
-    },
-    "car.rear.waves.up": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "waves",
-        "directions_car_filled"
-      ],
-      "note": "car+waves"
-    },
-    "car.rear.waves.up.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "waves",
-        "directions_car_filled"
       ],
       "note": ""
     },
@@ -13715,151 +13491,25 @@
       "note": "car.side: clean side view"
     },
     "car.side.air.circulate": {
-      "material": "directions_car",
-      "score": 45,
+      "material": "car_fan_recirculate",
+      "score": 60,
       "alternatives": [
+        "directions_car",
         "air",
-        "directions",
-        "directions_car_filled"
+        "directions"
       ],
-      "note": "car air"
+      "note": "user: faithful borderline; air recirculate arrows match (body-view differs)"
     },
     "car.side.air.circulate.fill": {
-      "material": "directions_car",
+      "material": "car_fan_recirculate",
       "fill": true,
-      "score": 45,
+      "score": 60,
       "alternatives": [
+        "directions_car",
         "air",
-        "directions",
-        "directions_car_filled"
+        "directions"
       ],
-      "note": ""
-    },
-    "car.side.air.fresh": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "air",
-        "directions",
-        "directions_car_filled"
-      ],
-      "note": ""
-    },
-    "car.side.air.fresh.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "air",
-        "directions",
-        "directions_car_filled"
-      ],
-      "note": ""
-    },
-    "car.side.and.exclamationmark": {
-      "material": "directions_car",
-      "score": 48,
-      "alternatives": [
-        "priority",
-        "warning",
-        "error"
-      ],
-      "note": "car side + exclamation"
-    },
-    "car.side.and.exclamationmark.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 48,
-      "alternatives": [
-        "priority",
-        "warning",
-        "error"
-      ],
-      "note": ""
-    },
-    "car.side.arrow.left.and.right": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "car side + left/right arrows"
-    },
-    "car.side.arrow.left.and.right.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": ""
-    },
-    "car.side.arrowtriangle.down": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "arrow_downward"
-      ],
-      "note": "car+down"
-    },
-    "car.side.arrowtriangle.down.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "arrow_downward"
-      ],
-      "note": ""
-    },
-    "car.side.arrowtriangle.up": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "arrow_upward"
-      ],
-      "note": "car+up"
-    },
-    "car.side.arrowtriangle.up.arrowtriangle.down": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "thumbs_up_down"
-      ],
-      "note": ""
-    },
-    "car.side.arrowtriangle.up.arrowtriangle.down.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "thumbs_up_down"
-      ],
-      "note": ""
-    },
-    "car.side.arrowtriangle.up.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "arrow_upward"
-      ],
-      "note": ""
+      "note": "user: faithful borderline; air recirculate arrows match (body-view differs)"
     },
     "car.side.fill": {
       "material": "directions_car",
@@ -13871,79 +13521,6 @@
         "directions_bus"
       ],
       "note": "car.side.fill"
-    },
-    "car.side.front.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "menu_open"
-      ],
-      "note": "car hood open"
-    },
-    "car.side.front.open.crop": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "crop",
-        "directions_car_filled"
-      ],
-      "note": ""
-    },
-    "car.side.front.open.crop.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "crop",
-        "directions_car_filled"
-      ],
-      "note": ""
-    },
-    "car.side.front.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "menu_open"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.hill.descent.control": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "car_mirror_heat"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.hill.descent.control.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "car_mirror_heat"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.hill.down": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "arrow_downward"
-      ],
-      "note": "car composite ~ directions_car"
     },
     "car.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle": {
       "material": "directions_car",
@@ -13966,89 +13543,26 @@
       ],
       "note": ""
     },
-    "car.side.hill.down.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "arrow_downward"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.hill.up": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "arrow_upward"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.hill.up.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "arrow_upward"
-      ],
-      "note": "car composite ~ directions_car"
-    },
     "car.side.lock": {
-      "material": "directions_car",
-      "score": 45,
+      "material": "car_lock",
+      "score": 65,
       "alternatives": [
+        "directions_car",
         "lock",
-        "directions",
-        "directions_car_filled"
+        "directions"
       ],
-      "note": "car composite ~ directions_car"
+      "note": "car side + lock; car_lock exact"
     },
     "car.side.lock.fill": {
-      "material": "directions_car",
+      "material": "car_lock",
       "fill": true,
-      "score": 45,
+      "score": 65,
       "alternatives": [
+        "directions_car",
         "lock",
-        "directions",
-        "directions_car_filled"
+        "directions"
       ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.lock.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "lock",
-        "directions",
-        "car_lock"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.lock.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "lock",
-        "directions",
-        "car_lock"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.rear.and.collision.and.car.side.front": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "car_mirror_heat"
-      ],
-      "note": "car composite ~ directions_car"
+      "note": "car side + lock (.fill mirror of car.side.lock)"
     },
     "car.side.rear.and.collision.and.car.side.front.and.arrow.forward": {
       "material": "directions_car",
@@ -14060,16 +13574,6 @@
       ],
       "note": "car collision + arrow"
     },
-    "car.side.rear.and.collision.and.car.side.front.and.steeringwheel": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "car_mirror_heat"
-      ],
-      "note": "car composite ~ directions_car"
-    },
     "car.side.rear.and.collision.and.car.side.front.slash": {
       "material": "directions_car",
       "score": 38,
@@ -14079,1164 +13583,6 @@
         "video_camera_front_off"
       ],
       "note": "car collision slash"
-    },
-    "car.side.rear.and.exclamationmark.and.car.side.front": {
-      "material": "directions_car",
-      "score": 42,
-      "alternatives": [
-        "priority",
-        "warning",
-        "error"
-      ],
-      "note": "car + exclamation"
-    },
-    "car.side.rear.and.exclamationmark.and.car.side.front.off": {
-      "material": "directions_car",
-      "score": 42,
-      "alternatives": [
-        "priority",
-        "warning",
-        "error"
-      ],
-      "note": ""
-    },
-    "car.side.rear.and.wave.3.and.car.side.front": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "car_mirror_heat"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.rear.crop.trunk.partition": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "crop",
-        "directions_car_filled"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.rear.crop.trunk.partition.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "crop",
-        "directions_car_filled"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.rear.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "car_mirror_heat"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.rear.open.crop": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "crop",
-        "directions_car_filled"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.rear.open.crop.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "crop",
-        "directions_car_filled"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.rear.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "car_mirror_heat"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.rear.tow.hitch": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "car_mirror_heat"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.rear.tow.hitch.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "car_mirror_heat"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.roof.cargo.carrier": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "directions_bus"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.roof.cargo.carrier.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "directions_bus"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.side.roof.cargo.carrier.slash": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "directions_off",
-        "directions",
-        "directions_alt_off"
-      ],
-      "note": "car roof cargo slash"
-    },
-    "car.side.roof.cargo.carrier.slash.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "directions_off",
-        "directions",
-        "directions_alt_off"
-      ],
-      "note": ""
-    },
-    "car.top.arrowtriangle.front.left": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": "car top + direction triangle"
-    },
-    "car.top.arrowtriangle.front.left.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": ""
-    },
-    "car.top.arrowtriangle.front.right": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": ""
-    },
-    "car.top.arrowtriangle.front.right.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": ""
-    },
-    "car.top.arrowtriangle.rear.left": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": ""
-    },
-    "car.top.arrowtriangle.rear.left.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": ""
-    },
-    "car.top.arrowtriangle.rear.right": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": ""
-    },
-    "car.top.arrowtriangle.rear.right.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": ""
-    },
-    "car.top.door.front.left.and.front.right.and.rear.left.and.rear.right.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "car top doors open"
-    },
-    "car.top.door.front.left.and.front.right.and.rear.left.and.rear.right.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": ""
-    },
-    "car.top.door.front.left.and.front.right.and.rear.left.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": ""
-    },
-    "car.top.door.front.left.and.front.right.and.rear.left.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": ""
-    },
-    "car.top.door.front.left.and.front.right.and.rear.right.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": ""
-    },
-    "car.top.door.front.left.and.front.right.and.rear.right.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": ""
-    },
-    "car.top.door.front.left.and.front.right.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": ""
-    },
-    "car.top.door.front.left.and.front.right.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": ""
-    },
-    "car.top.door.front.left.and.rear.left.and.rear.right.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": ""
-    },
-    "car.top.door.front.left.and.rear.left.and.rear.right.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": ""
-    },
-    "car.top.door.front.left.and.rear.left.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": ""
-    },
-    "car.top.door.front.left.and.rear.left.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": ""
-    },
-    "car.top.door.front.left.and.rear.right.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": ""
-    },
-    "car.top.door.front.left.and.rear.right.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": ""
-    },
-    "car.top.door.front.left.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": ""
-    },
-    "car.top.door.front.left.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.front.right.and.rear.left.and.rear.right.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.front.right.and.rear.left.and.rear.right.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.front.right.and.rear.left.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.front.right.and.rear.left.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.front.right.and.rear.right.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.front.right.and.rear.right.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.front.right.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.front.right.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.rear.left.and.rear.right.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.rear.left.and.rear.right.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.rear.left.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.rear.left.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.rear.right.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.rear.right.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.sliding.left.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.sliding.left.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.sliding.right.open": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.door.sliding.right.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.front.radiowaves.front.left.and.front.and.front.right": {
-      "material": "directions_car",
-      "score": 42,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.front.radiowaves.front.left.and.front.and.front.right.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 42,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.lane.dashed.arrowtriangle.inward": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "directions_bus"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.top.lane.dashed.arrowtriangle.inward.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "directions_bus"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.top.lane.dashed.badge.steeringwheel": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "directions_bus"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.top.lane.dashed.badge.steeringwheel.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "directions_bus"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.top.lane.dashed.departure.left": {
-      "material": "directions_car",
-      "score": 42,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.lane.dashed.departure.left.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 42,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.lane.dashed.departure.left.slash": {
-      "material": "directions_car",
-      "score": 42,
-      "alternatives": [
-        "directions_off",
-        "west",
-        "directions"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.lane.dashed.departure.left.slash.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 42,
-      "alternatives": [
-        "directions_off",
-        "west",
-        "directions"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.lane.dashed.departure.right": {
-      "material": "directions_car",
-      "score": 42,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.lane.dashed.departure.right.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 42,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.lane.dashed.departure.right.slash": {
-      "material": "directions_car",
-      "score": 42,
-      "alternatives": [
-        "directions_off",
-        "east",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.lane.dashed.departure.right.slash.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 42,
-      "alternatives": [
-        "directions_off",
-        "east",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.radiowaves.2.front.left.front.front.right": {
-      "material": "directions_car",
-      "score": 42,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.radiowaves.2.front.left.front.front.right.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 42,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.radiowaves.2.rear.left.rear.rear.right": {
-      "material": "directions_car",
-      "score": 42,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.radiowaves.2.rear.left.rear.rear.right.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 42,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.radiowaves.front": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "directions_bus"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.top.radiowaves.front.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "directions_bus"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.top.radiowaves.rear": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "directions_bus"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.top.radiowaves.rear.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "directions",
-        "directions_car_filled",
-        "directions_bus"
-      ],
-      "note": "car composite ~ directions_car"
-    },
-    "car.top.radiowaves.rear.left": {
-      "material": "directions_car",
-      "score": 42,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.radiowaves.rear.left.and.rear.right": {
-      "material": "directions_car",
-      "score": 42,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.radiowaves.rear.left.and.rear.right.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 42,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.radiowaves.rear.left.car.top.front": {
-      "material": "directions_car",
-      "score": 42,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.radiowaves.rear.left.car.top.front.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 42,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.radiowaves.rear.left.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 42,
-      "alternatives": [
-        "west",
-        "directions",
-        "arrow_top_left"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.radiowaves.rear.right": {
-      "material": "directions_car",
-      "score": 42,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.radiowaves.rear.right.badge.exclamationmark": {
-      "material": "directions_car",
-      "score": 42,
-      "alternatives": [
-        "east",
-        "priority",
-        "warning"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.radiowaves.rear.right.badge.exclamationmark.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 42,
-      "alternatives": [
-        "east",
-        "priority",
-        "warning"
-      ],
-      "note": "top-view car diagram"
-    },
-    "car.top.radiowaves.rear.right.badge.xmark": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "close",
-        "cancel",
-        "clear"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.top.radiowaves.rear.right.badge.xmark.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 44,
-      "alternatives": [
-        "close",
-        "cancel",
-        "clear"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.top.radiowaves.rear.right.car.top.front": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.top.radiowaves.rear.right.car.top.front.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 44,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.top.radiowaves.rear.right.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 44,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.top.rear.radiowaves.rear.left.and.rear.and.rear.right": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.top.rear.radiowaves.rear.left.and.rear.and.rear.right.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 44,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.top.video.rear.left": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "west",
-        "videocam",
-        "directions"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.top.video.rear.left.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 44,
-      "alternatives": [
-        "west",
-        "videocam",
-        "directions"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.top.video.rear.right": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "east",
-        "videocam",
-        "forward"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.top.video.rear.right.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 44,
-      "alternatives": [
-        "east",
-        "videocam",
-        "forward"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.window.left": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "west",
-        "directions",
-        "window"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.window.left.badge.exclamationmark": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "west",
-        "priority",
-        "warning"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.window.left.badge.lock": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "west",
-        "lock",
-        "directions"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.window.left.badge.xmark": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "clear",
-        "close",
-        "cancel"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.window.left.exclamationmark": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "west",
-        "priority",
-        "warning"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.window.left.xmark": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "clear",
-        "close",
-        "cancel"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.window.right": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.window.right.badge.exclamationmark": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "east",
-        "priority",
-        "warning"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.window.right.badge.lock": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "east",
-        "forward",
-        "directions"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.window.right.badge.xmark": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "close",
-        "clear",
-        "cancel"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.window.right.exclamationmark": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "east",
-        "priority",
-        "warning"
-      ],
-      "note": "car (window/top); directions_car diff view"
-    },
-    "car.window.right.xmark": {
-      "material": "directions_car",
-      "score": 44,
-      "alternatives": [
-        "close",
-        "clear",
-        "cancel"
-      ],
-      "note": "car (window/top); directions_car diff view"
     },
     "carbon.dioxide.cloud": {
       "material": "cloud",
@@ -16586,12 +14932,12 @@
       "note": ""
     },
     "checkmark.applewatch": {
-      "material": "check",
-      "score": 42,
+      "material": "watch_check",
+      "score": 70,
       "alternatives": [
+        "check",
         "task",
-        "done",
-        "watch"
+        "done"
       ],
       "note": "watch + check"
     },
@@ -18192,67 +16538,6 @@
       ],
       "note": "3x3 fill"
     },
-    "circle.grid.cross": {
-      "material": "health_cross",
-      "score": 42,
-      "alternatives": [
-        "health_and_safety",
-        "medical_services",
-        "medical_information"
-      ],
-      "note": "circles in plus arrangement"
-    },
-    "circle.grid.cross.down.filled": {
-      "material": "health_cross",
-      "score": 40,
-      "alternatives": [
-        "arrow_drop_down_circle",
-        "arrows_up_down_circle",
-        "thumb_down_filled"
-      ],
-      "note": ""
-    },
-    "circle.grid.cross.fill": {
-      "material": "health_cross",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "health_and_safety",
-        "medical_services",
-        "medical_information"
-      ],
-      "note": ""
-    },
-    "circle.grid.cross.left.filled": {
-      "material": "west",
-      "score": 40,
-      "alternatives": [
-        "health_cross",
-        "arrows_left_right_circle",
-        "health_and_safety"
-      ],
-      "note": ""
-    },
-    "circle.grid.cross.right.filled": {
-      "material": "east",
-      "score": 40,
-      "alternatives": [
-        "forward",
-        "health_cross",
-        "forward_circle"
-      ],
-      "note": ""
-    },
-    "circle.grid.cross.up.filled": {
-      "material": "health_cross",
-      "score": 40,
-      "alternatives": [
-        "arrows_up_down_circle",
-        "thumb_up_filled",
-        "health_and_safety"
-      ],
-      "note": ""
-    },
     "circle.lefthalf.filled": {
       "material": "contrast",
       "score": 70,
@@ -19583,278 +17868,26 @@
       ],
       "note": "control knob"
     },
-    "convertible.side": {
-      "material": "directions_car",
-      "score": 48,
-      "alternatives": [
-        "side_navigation",
-        "grid_layout_side",
-        "menu"
-      ],
-      "note": "convertible side; no convertible icon"
-    },
     "convertible.side.air.circulate": {
-      "material": "air",
-      "score": 40,
+      "material": "car_fan_recirculate",
+      "score": 60,
       "alternatives": [
+        "air",
         "air_freshener",
-        "air_purifier_gen",
-        "side_navigation"
+        "air_purifier_gen"
       ],
-      "note": "car air"
+      "note": "user: faithful borderline; air recirculate arrows match (body-view differs)"
     },
     "convertible.side.air.circulate.fill": {
-      "material": "air",
+      "material": "car_fan_recirculate",
       "fill": true,
-      "score": 40,
+      "score": 60,
       "alternatives": [
+        "air",
         "air_freshener",
-        "air_purifier_gen",
-        "side_navigation"
+        "air_purifier_gen"
       ],
-      "note": ""
-    },
-    "convertible.side.air.fresh": {
-      "material": "air",
-      "score": 40,
-      "alternatives": [
-        "air_purifier_gen",
-        "air_purifier",
-        "air_freshener"
-      ],
-      "note": ""
-    },
-    "convertible.side.air.fresh.fill": {
-      "material": "air",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "air_purifier_gen",
-        "air_purifier",
-        "air_freshener"
-      ],
-      "note": ""
-    },
-    "convertible.side.and.exclamationmark": {
-      "material": "warning",
-      "score": 40,
-      "alternatives": [
-        "priority",
-        "error",
-        "priority_high"
-      ],
-      "note": "car + warning"
-    },
-    "convertible.side.and.exclamationmark.fill": {
-      "material": "warning",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "priority",
-        "error",
-        "priority_high"
-      ],
-      "note": ""
-    },
-    "convertible.side.arrow.left.and.right": {
-      "material": "east",
-      "score": 40,
-      "alternatives": [
-        "west",
-        "forward",
-        "arrow_left"
-      ],
-      "note": "car + arrows"
-    },
-    "convertible.side.arrow.left.and.right.fill": {
-      "material": "east",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "west",
-        "forward",
-        "arrow_left"
-      ],
-      "note": ""
-    },
-    "convertible.side.arrow.trianglehead.backward": {
-      "material": "arrow_back_ios",
-      "score": 40,
-      "alternatives": [
-        "autorenew",
-        "sync",
-        "arrow_back_ios_new"
-      ],
-      "note": "car + back arrow"
-    },
-    "convertible.side.arrow.trianglehead.backward.fill": {
-      "material": "arrow_back_ios",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "autorenew",
-        "sync",
-        "arrow_back_ios_new"
-      ],
-      "note": ""
-    },
-    "convertible.side.arrow.trianglehead.forward": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "fast_forward",
-        "autorenew",
-        "sync"
-      ],
-      "note": "convertible+arrow"
-    },
-    "convertible.side.arrow.trianglehead.forward.and.backward": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "fast_forward",
-        "autorenew",
-        "sync"
-      ],
-      "note": ""
-    },
-    "convertible.side.arrow.trianglehead.forward.and.backward.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "fast_forward",
-        "autorenew",
-        "sync"
-      ],
-      "note": ""
-    },
-    "convertible.side.arrow.trianglehead.forward.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "fast_forward",
-        "autorenew",
-        "sync"
-      ],
-      "note": ""
-    },
-    "convertible.side.arrowtriangle.down": {
-      "material": "arrow_downward",
-      "score": 40,
-      "alternatives": [
-        "trending_down",
-        "arrow_downward_alt",
-        "arrow_cool_down"
-      ],
-      "note": "car + down triangle"
-    },
-    "convertible.side.arrowtriangle.down.fill": {
-      "material": "arrow_downward",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "trending_down",
-        "arrow_downward_alt",
-        "arrow_cool_down"
-      ],
-      "note": ""
-    },
-    "convertible.side.arrowtriangle.up": {
-      "material": "arrow_upward",
-      "score": 40,
-      "alternatives": [
-        "keyboard_double_arrow_up",
-        "move_up",
-        "swipe_up"
-      ],
-      "note": "car + up triangle"
-    },
-    "convertible.side.arrowtriangle.up.arrowtriangle.down": {
-      "material": "thumbs_up_down",
-      "score": 40,
-      "alternatives": [
-        "arrows_up_down_circle",
-        "edit_arrow_up",
-        "thermostat_arrow_up"
-      ],
-      "note": ""
-    },
-    "convertible.side.arrowtriangle.up.arrowtriangle.down.fill": {
-      "material": "thumbs_up_down",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "arrows_up_down_circle",
-        "edit_arrow_up",
-        "thermostat_arrow_up"
-      ],
-      "note": ""
-    },
-    "convertible.side.arrowtriangle.up.fill": {
-      "material": "arrow_upward",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "keyboard_double_arrow_up",
-        "move_up",
-        "swipe_up"
-      ],
-      "note": ""
-    },
-    "convertible.side.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 48,
-      "alternatives": [
-        "side_navigation",
-        "grid_layout_side",
-        "menu"
-      ],
-      "note": "convertible side fill"
-    },
-    "convertible.side.front.open": {
-      "material": "door_front",
-      "score": 40,
-      "alternatives": [
-        "menu_open",
-        "front_hand",
-        "arrow_menu_open"
-      ],
-      "note": "car front open -> door_front"
-    },
-    "convertible.side.front.open.crop": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "crop",
-        "menu_open",
-        "front_hand"
-      ],
-      "note": "car hood open"
-    },
-    "convertible.side.front.open.crop.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "crop",
-        "menu_open",
-        "front_hand"
-      ],
-      "note": ""
-    },
-    "convertible.side.front.open.fill": {
-      "material": "door_front",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "menu_open",
-        "front_hand",
-        "arrow_menu_open"
-      ],
-      "note": ""
+      "note": "user: faithful borderline; air recirculate arrows match (body-view differs)"
     },
     "convertible.side.hill.descent.control": {
       "material": "side_navigation",
@@ -19874,111 +17907,6 @@
         "control_point",
         "noise_control_off",
         "control_camera"
-      ],
-      "note": ""
-    },
-    "convertible.side.hill.down": {
-      "material": "arrow_downward",
-      "score": 40,
-      "alternatives": [
-        "trending_down",
-        "arrow_downward_alt",
-        "arrow_cool_down"
-      ],
-      "note": "car hill down"
-    },
-    "convertible.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "speed",
-        "open_in_new_down",
-        "menu_open"
-      ],
-      "note": "car composite"
-    },
-    "convertible.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "speed",
-        "open_in_new_down",
-        "menu_open"
-      ],
-      "note": ""
-    },
-    "convertible.side.hill.down.fill": {
-      "material": "arrow_downward",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "trending_down",
-        "arrow_downward_alt",
-        "arrow_cool_down"
-      ],
-      "note": ""
-    },
-    "convertible.side.hill.up": {
-      "material": "arrow_upward",
-      "score": 40,
-      "alternatives": [
-        "keyboard_double_arrow_up",
-        "move_up",
-        "swipe_up"
-      ],
-      "note": "car hill up"
-    },
-    "convertible.side.hill.up.fill": {
-      "material": "arrow_upward",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "keyboard_double_arrow_up",
-        "move_up",
-        "swipe_up"
-      ],
-      "note": "car hill up fill"
-    },
-    "convertible.side.lock": {
-      "material": "directions_car",
-      "score": 45,
-      "alternatives": [
-        "lock",
-        "lock_open",
-        "lock_reset"
-      ],
-      "note": "car+lock"
-    },
-    "convertible.side.lock.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "lock",
-        "lock_open",
-        "lock_reset"
-      ],
-      "note": ""
-    },
-    "convertible.side.lock.open": {
-      "material": "lock_open",
-      "score": 48,
-      "alternatives": [
-        "lock",
-        "lock_open_right",
-        "lock_open_circle"
-      ],
-      "note": "car + lock open -> lock_open"
-    },
-    "convertible.side.lock.open.fill": {
-      "material": "lock_open",
-      "fill": true,
-      "score": 48,
-      "alternatives": [
-        "lock",
-        "lock_open_right",
-        "lock_open_circle"
       ],
       "note": ""
     },
@@ -21136,14 +19064,14 @@
       "note": ""
     },
     "digitalcrown.arrow.clockwise": {
-      "material": "refresh",
-      "score": 45,
+      "material": "watch_button_press",
+      "score": 60,
       "alternatives": [
+        "refresh",
         "autorenew",
-        "sync",
-        "sync_arrow_down"
+        "sync"
       ],
-      "note": "digital crown + cw arrow"
+      "note": "watch crown interaction (borderline; no digital-crown glyph)"
     },
     "digitalcrown.arrow.clockwise.fill": {
       "material": "refresh",
@@ -21262,25 +19190,27 @@
       "note": ""
     },
     "digitalcrown.press": {
-      "material": "watch_button_press",
-      "score": 48,
+      "material": "watch_button",
+      "weight": 300,
+      "score": 68,
       "alternatives": [
+        "watch_button_press",
         "nest_wake_on_press",
-        "print",
-        "touch_app"
+        "print"
       ],
-      "note": "digital crown press -> watch_button_press"
+      "note": "crown press -> watch side button + press arrow (was watch_button_press, a full watch)"
     },
     "digitalcrown.press.fill": {
-      "material": "watch_button_press",
+      "material": "watch_button",
       "fill": true,
-      "score": 48,
+      "weight": 300,
+      "score": 68,
       "alternatives": [
+        "watch_button_press",
         "nest_wake_on_press",
-        "print",
-        "touch_app"
+        "print"
       ],
-      "note": ""
+      "note": ".fill mirror"
     },
     "directcurrent": {
       "material": "power_input",
@@ -22009,16 +19939,6 @@
       ],
       "note": "dollarsign.square.fill \u2192 attach_money"
     },
-    "dongsign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 42,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "dong + sync"
-    },
     "dongsign.bank.building": {
       "material": "account_balance",
       "score": 65,
@@ -22334,13 +20254,13 @@
     },
     "dot.radiowaves.forward": {
       "material": "sensors",
-      "score": 45,
+      "score": 60,
       "alternatives": [
         "fast_forward",
         "forward",
         "forward_10"
       ],
-      "note": "dot+waves"
+      "note": "dot + waves"
     },
     "dot.radiowaves.left.and.right": {
       "material": "sensors",
@@ -22404,25 +20324,25 @@
       "note": "dot.scope.laptopcomputer \u2192 laptop: crosshair overlay"
     },
     "dot.square": {
-      "material": "line_end_circle",
-      "score": 42,
+      "material": "square_dot",
+      "score": 65,
       "alternatives": [
+        "line_end_circle",
         "line_start_circle",
-        "output_circle",
-        "b_circle"
+        "output_circle"
       ],
-      "note": "dot in square"
+      "note": "square with centered dot"
     },
     "dot.square.fill": {
-      "material": "line_end_circle",
+      "material": "square_dot",
       "fill": true,
-      "score": 42,
+      "score": 62,
       "alternatives": [
+        "line_end_circle",
         "line_start_circle",
-        "output_circle",
-        "b_circle"
+        "output_circle"
       ],
-      "note": ""
+      "note": "square with centered dot"
     },
     "dot.squareshape": {
       "material": "square_dot",
@@ -22503,14 +20423,14 @@
       "note": "dpad fill"
     },
     "dpad.left.filled": {
-      "material": "west",
-      "score": 40,
+      "material": "gamepad_left",
+      "score": 85,
       "alternatives": [
+        "west",
         "arrow_top_left",
-        "arrow_back",
-        "arrow_back_ios"
+        "arrow_back"
       ],
-      "note": "dpad, weak"
+      "note": "d-pad left filled = gamepad_left exact (matches gamepad_right precedent)"
     },
     "dpad.right.filled": {
       "material": "gamepad_right",
@@ -23237,14 +21157,14 @@
       "note": ""
     },
     "ellipsis.viewfinder": {
-      "material": "pending",
-      "score": 42,
+      "material": "crop_free",
+      "score": 62,
       "alternatives": [
+        "pending",
         "more",
-        "more_vert",
-        "more_horiz"
+        "more_vert"
       ],
-      "note": "ellipsis viewfinder"
+      "note": "viewfinder corner brackets (ellipsis secondary)"
     },
     "engine.combustion": {
       "material": "train",
@@ -23517,25 +21437,25 @@
       "note": ""
     },
     "envelope.badge.shield.half.filled": {
-      "material": "email",
-      "score": 48,
+      "material": "mail_shield",
+      "score": 70,
       "alternatives": [
+        "email",
         "mail",
-        "security",
-        "shield"
+        "security"
       ],
       "note": "envelope + shield"
     },
     "envelope.badge.shield.half.filled.fill": {
-      "material": "email",
+      "material": "mail_shield",
       "fill": true,
-      "score": 48,
+      "score": 68,
       "alternatives": [
+        "email",
         "mail",
-        "security",
-        "shield"
+        "security"
       ],
-      "note": ""
+      "note": "envelope + shield"
     },
     "envelope.circle": {
       "material": "email",
@@ -24314,14 +22234,14 @@
       "note": "SF is \"!!\"; priority_high is a bold \"!\" (Material has no double-!). Current `priority` rendered as a checkbox - wrong symbol"
     },
     "exclamationmark.3": {
-      "material": "priority",
-      "score": 45,
+      "material": "priority_high",
+      "score": 60,
       "alternatives": [
+        "priority",
         "warning",
-        "error",
-        "priority_high"
+        "error"
       ],
-      "note": "three marks"
+      "note": "urgency (3 marks -> single bold !, borderline)"
     },
     "exclamationmark.applewatch": {
       "material": "priority",
@@ -24552,25 +22472,25 @@
       "note": "exclamationmark.shield.fill \u2192 gpp_maybe"
     },
     "exclamationmark.square": {
-      "material": "warning",
-      "score": 45,
+      "material": "error",
+      "score": 62,
       "alternatives": [
+        "warning",
         "priority",
-        "error",
         "priority_high"
       ],
-      "note": "! in square, no square equiv"
+      "note": "! in rounded container (square~circle via error; fill axis)"
     },
     "exclamationmark.square.fill": {
-      "material": "warning",
+      "material": "error",
       "fill": true,
-      "score": 45,
+      "score": 62,
       "alternatives": [
+        "warning",
         "priority",
-        "error",
         "priority_high"
       ],
-      "note": ""
+      "note": "! in rounded container (filled)"
     },
     "exclamationmark.tirepressure": {
       "material": "warning",
@@ -25613,24 +23533,24 @@
     },
     "figure.american.football.circle": {
       "material": "sports_football",
-      "score": 45,
+      "score": 65,
       "alternatives": [
         "supervised_user_circle",
         "run_circle",
         "person"
       ],
-      "note": ""
+      "note": "football sport figure -> sports icon"
     },
     "figure.american.football.circle.fill": {
       "material": "sports_football",
       "fill": true,
-      "score": 45,
+      "score": 63,
       "alternatives": [
         "supervised_user_circle",
         "run_circle",
         "person"
       ],
-      "note": ""
+      "note": "football sport figure"
     },
     "figure.and.child.holdinghands": {
       "material": "escalator_warning",
@@ -31644,27 +29564,6 @@
       ],
       "note": "hand.pinch.fill \u2192 pinch"
     },
-    "hand.point.down": {
-      "material": "arrow_downward",
-      "score": 40,
-      "alternatives": [
-        "watch_arrow_down",
-        "keyboard_arrow_down",
-        "thumb_down"
-      ],
-      "note": "pointing hand down"
-    },
-    "hand.point.down.fill": {
-      "material": "arrow_downward",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "watch_arrow_down",
-        "keyboard_arrow_down",
-        "thumb_down"
-      ],
-      "note": ""
-    },
     "hand.point.left": {
       "material": "mobile_hand_left",
       "score": 50,
@@ -31683,27 +29582,6 @@
         "west",
         "back_hand",
         "mobile_hand_left_off"
-      ],
-      "note": ""
-    },
-    "hand.point.right": {
-      "material": "arrow_right_alt",
-      "score": 40,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right"
-      ],
-      "note": "pointing hand right"
-    },
-    "hand.point.right.fill": {
-      "material": "arrow_right_alt",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right"
       ],
       "note": ""
     },
@@ -34496,25 +32374,25 @@
       "note": "SF info is a bare \"i\"; info_i is bare \"i\" too (material info adds a circle SF lacks)"
     },
     "info.bubble": {
-      "material": "bubble",
-      "score": 45,
+      "material": "chat_info",
+      "score": 70,
       "alternatives": [
+        "bubble",
         "chat",
-        "comment",
-        "info"
+        "comment"
       ],
-      "note": "info in bubble"
+      "note": "speech bubble + i"
     },
     "info.bubble.fill": {
-      "material": "bubble",
+      "material": "chat_info",
       "fill": true,
-      "score": 45,
+      "score": 68,
       "alternatives": [
+        "bubble",
         "chat",
-        "comment",
-        "info"
+        "comment"
       ],
-      "note": ""
+      "note": "speech bubble + i"
     },
     "info.circle": {
       "material": "info",
@@ -36006,14 +33884,14 @@
       "note": "phone+inward arrows"
     },
     "iphone.and.arrow.right.inward": {
-      "material": "smartphone",
-      "score": 45,
+      "material": "mobile_arrow_right",
+      "score": 62,
       "alternatives": [
+        "smartphone",
         "east",
-        "forward",
-        "mobile_arrow_right"
+        "forward"
       ],
-      "note": "phone+arrow"
+      "note": "phone + right arrow"
     },
     "iphone.and.arrow.right.outward": {
       "material": "smartphone",
@@ -38039,14 +35917,14 @@
       "note": ""
     },
     "lane": {
-      "material": "bike_lane",
-      "score": 40,
+      "material": "road",
+      "score": 72,
       "alternatives": [
+        "bike_lane",
         "edit_road",
-        "ramp_left",
-        "distance"
+        "ramp_left"
       ],
-      "note": "lane, weak"
+      "note": "road/lane with markings"
     },
     "lanyardcard": {
       "material": "assignment_ind",
@@ -38367,24 +36245,24 @@
     },
     "level": {
       "material": "tools_level",
-      "score": 45,
+      "score": 68,
       "alternatives": [
         "signal_cellular_alt",
         "trending_flat",
         "credit_score"
       ],
-      "note": "level meter, weak"
+      "note": "bubble level tool"
     },
     "level.fill": {
       "material": "tools_level",
       "fill": true,
-      "score": 45,
+      "score": 65,
       "alternatives": [
         "signal_cellular_alt",
         "trending_flat",
         "credit_score"
       ],
-      "note": ""
+      "note": "bubble level tool"
     },
     "light.beacon.max": {
       "material": "light",
@@ -38881,25 +36759,25 @@
       "note": "filled plate toggle down"
     },
     "lightswitch.off.square": {
-      "material": "cancel",
-      "score": 40,
+      "material": "switch_off",
+      "score": 74,
       "alternatives": [
-        "remove_circle",
-        "power_settings_circle",
-        "visibility_off"
+        "toggle_off",
+        "cancel",
+        "remove_circle"
       ],
-      "note": "light switch square"
+      "note": "physical wall switch in a square (was toggle_off, a UI pill toggle)"
     },
     "lightswitch.off.square.fill": {
-      "material": "cancel",
+      "material": "switch_off",
       "fill": true,
-      "score": 40,
+      "score": 74,
       "alternatives": [
-        "remove_circle",
-        "power_settings_circle",
-        "visibility_off"
+        "toggle_off",
+        "cancel",
+        "remove_circle"
       ],
-      "note": ""
+      "note": ".fill mirror"
     },
     "lightswitch.on": {
       "material": "switch",
@@ -38936,25 +36814,25 @@
       "note": ""
     },
     "line.3.crossed.swirl.circle": {
-      "material": "line_end_circle",
-      "score": 40,
+      "material": "wind_power",
+      "score": 62,
       "alternatives": [
+        "line_end_circle",
         "line_start_circle",
-        "remove_circle",
-        "flag_circle"
+        "remove_circle"
       ],
-      "note": "crossed swirl, weak"
+      "note": "3-blade swirl ~ turbine (borderline)"
     },
     "line.3.crossed.swirl.circle.fill": {
-      "material": "line_end_circle",
+      "material": "wind_power",
       "fill": true,
-      "score": 40,
+      "score": 62,
       "alternatives": [
+        "line_end_circle",
         "line_start_circle",
-        "remove_circle",
-        "flag_circle"
+        "remove_circle"
       ],
-      "note": ""
+      "note": "3-blade swirl ~ turbine"
     },
     "line.3.horizontal": {
       "material": "menu",
@@ -42381,24 +40259,25 @@
       "note": ""
     },
     "moonphase.full.moon": {
-      "material": "bedtime",
-      "score": 40,
+      "material": "circle",
+      "score": 72,
       "alternatives": [
-        "dark_mode",
-        "moon_stars",
-        "mode_night"
+        "nightlight_round",
+        "bedtime",
+        "dark_mode"
       ],
-      "note": "full moon, weak"
+      "note": "full moon = a circle outline (was nightlight_round, a crescent = wrong phase)"
     },
     "moonphase.full.moon.inverse": {
-      "material": "bedtime",
-      "score": 40,
+      "material": "circle",
+      "fill": true,
+      "score": 72,
       "alternatives": [
-        "dark_mode",
-        "moon_stars",
-        "mode_night"
+        "nightlight_round",
+        "bedtime",
+        "dark_mode"
       ],
-      "note": ""
+      "note": "solid disc = inverse full moon (was nightlight_round, a crescent)"
     },
     "moonphase.last.quarter": {
       "material": "last_page",
@@ -42607,25 +40486,25 @@
       "note": ""
     },
     "mouth": {
-      "material": "sentiment_satisfied_alt",
-      "score": 40,
+      "material": "lips",
+      "score": 78,
       "alternatives": [
+        "sentiment_satisfied_alt",
         "sentiment_satisfied",
-        "sentiment_neutral",
-        "masks"
+        "sentiment_neutral"
       ],
-      "note": "mouth, weak"
+      "note": "mouth = lips (near-exact)"
     },
     "mouth.fill": {
-      "material": "sentiment_satisfied_alt",
+      "material": "lips",
       "fill": true,
-      "score": 40,
+      "score": 75,
       "alternatives": [
+        "sentiment_satisfied_alt",
         "sentiment_satisfied",
-        "sentiment_neutral",
-        "masks"
+        "sentiment_neutral"
       ],
-      "note": ""
+      "note": "mouth = lips"
     },
     "move.3d": {
       "material": "3d_rotation",
@@ -42762,25 +40641,27 @@
       "note": "music+refresh"
     },
     "music.note.house": {
-      "material": "music_note",
-      "score": 45,
+      "material": "library_music",
+      "weight": 300,
+      "score": 62,
       "alternatives": [
-        "library_music",
-        "cottage",
-        "home"
+        "home_speaker",
+        "music_note",
+        "cottage"
       ],
-      "note": "music+house"
+      "note": "keeps the music note (was home_speaker: kept house, dropped note)"
     },
     "music.note.house.fill": {
-      "material": "music_note",
+      "material": "library_music",
       "fill": true,
-      "score": 45,
+      "weight": 300,
+      "score": 62,
       "alternatives": [
-        "library_music",
-        "cottage",
-        "home"
+        "home_speaker",
+        "music_note",
+        "cottage"
       ],
-      "note": ""
+      "note": ".fill mirror"
     },
     "music.note.list": {
       "material": "queue_music",
@@ -44618,25 +42499,25 @@
       "note": ""
     },
     "person.2.shield": {
-      "material": "people",
-      "score": 45,
+      "material": "shield_person",
+      "score": 62,
       "alternatives": [
+        "people",
         "person",
-        "group",
-        "security"
+        "group"
       ],
-      "note": "people+shield"
+      "note": "two people + shield -> person+shield (count 2->1 minor)"
     },
     "person.2.shield.fill": {
-      "material": "people",
+      "material": "shield_person",
       "fill": true,
-      "score": 45,
+      "score": 62,
       "alternatives": [
+        "people",
         "person",
-        "group",
-        "security"
+        "group"
       ],
-      "note": ""
+      "note": "people + shield"
     },
     "person.2.slash": {
       "material": "group_off",
@@ -46149,25 +44030,25 @@
       "note": ""
     },
     "phone.bubble": {
-      "material": "bubble",
-      "score": 45,
+      "material": "perm_phone_msg",
+      "score": 70,
       "alternatives": [
+        "bubble",
         "chat",
-        "comment",
-        "call"
+        "comment"
       ],
-      "note": "phone+bubble"
+      "note": "phone + message bubble"
     },
     "phone.bubble.fill": {
-      "material": "bubble",
+      "material": "perm_phone_msg",
       "fill": true,
-      "score": 45,
+      "score": 70,
       "alternatives": [
+        "bubble",
         "chat",
-        "comment",
-        "call"
+        "comment"
       ],
-      "note": ""
+      "note": "phone + message bubble"
     },
     "phone.circle": {
       "material": "call",
@@ -46903,14 +44784,14 @@
       "note": "platter ipad"
     },
     "platter.2.filled.iphone": {
-      "material": "smartphone",
-      "score": 40,
+      "material": "phone_iphone",
+      "score": 62,
       "alternatives": [
+        "smartphone",
         "phone",
-        "phone_iphone",
         "contact_phone_filled"
       ],
-      "note": "platter iphone, weak"
+      "note": "iphone (platter bar secondary)"
     },
     "platter.2.filled.iphone.landscape": {
       "material": "smartphone",
@@ -46953,14 +44834,14 @@
       "note": ""
     },
     "platter.filled.bottom.iphone": {
-      "material": "smartphone",
-      "score": 40,
+      "material": "phone_iphone",
+      "score": 62,
       "alternatives": [
+        "smartphone",
         "phone",
-        "phone_iphone",
         "contact_phone_filled"
       ],
-      "note": "platter iphone, weak"
+      "note": "iphone (platter bar secondary)"
     },
     "platter.filled.top.and.arrow.up.iphone": {
       "material": "smartphone",
@@ -46983,14 +44864,14 @@
       "note": ""
     },
     "platter.filled.top.iphone": {
-      "material": "smartphone",
-      "score": 40,
+      "material": "phone_iphone",
+      "score": 62,
       "alternatives": [
+        "smartphone",
         "phone",
-        "phone_iphone",
         "contact_phone_filled"
       ],
-      "note": ""
+      "note": "iphone (platter bar secondary)"
     },
     "platter.top.applewatch.case": {
       "material": "watch",
@@ -49810,35 +47691,39 @@
       "note": "expand slashed"
     },
     "rectangle.and.hand.point.up.left": {
-      "material": "back_hand",
-      "score": 45,
+      "material": "trackpad_input",
+      "weight": 300,
+      "score": 78,
       "alternatives": [
-        "west",
-        "arrows_left_right_circle",
-        "mobile_hand_left"
+        "mobile_hand_left",
+        "back_hand",
+        "west"
       ],
-      "note": "rect+hand"
+      "note": "trackpad + hand (was mobile_hand_left, a phone)"
     },
     "rectangle.and.hand.point.up.left.fill": {
-      "material": "back_hand",
+      "material": "trackpad_input",
       "fill": true,
-      "score": 45,
+      "weight": 300,
+      "score": 78,
       "alternatives": [
-        "west",
-        "arrows_left_right_circle",
-        "mobile_hand_left"
+        "mobile_hand_left",
+        "back_hand",
+        "west"
       ],
-      "note": ""
+      "note": ".fill mirror"
     },
     "rectangle.and.hand.point.up.left.filled": {
-      "material": "back_hand",
-      "score": 45,
+      "material": "trackpad_input",
+      "fill": true,
+      "weight": 300,
+      "score": 78,
       "alternatives": [
-        "west",
-        "arrows_left_right_circle",
-        "mobile_hand_left"
+        "mobile_hand_left",
+        "back_hand",
+        "west"
       ],
-      "note": ""
+      "note": ".filled SF variant -> force fill on"
     },
     "rectangle.and.paperclip": {
       "material": "attachment",
@@ -50111,14 +47996,16 @@
       "note": "stacked rects"
     },
     "rectangle.filled.and.hand.point.up.left": {
-      "material": "back_hand",
-      "score": 45,
+      "material": "trackpad_input",
+      "fill": true,
+      "weight": 300,
+      "score": 78,
       "alternatives": [
-        "west",
-        "arrows_left_right_circle",
-        "mobile_hand_left"
+        "mobile_hand_left",
+        "back_hand",
+        "west"
       ],
-      "note": "rect+hand"
+      "note": "filled SF variant -> force fill on"
     },
     "rectangle.grid.1x2": {
       "material": "view_agenda",
@@ -50312,27 +48199,6 @@
         "build_circle"
       ],
       "note": "windows+gear"
-    },
-    "rectangle.on.rectangle.button.angledtop.vertical.left": {
-      "material": "west",
-      "score": 40,
-      "alternatives": [
-        "arrows_left_right_circle",
-        "swap_vertical_circle",
-        "arrow_back"
-      ],
-      "note": "rect button, weak"
-    },
-    "rectangle.on.rectangle.button.angledtop.vertical.left.fill": {
-      "material": "west",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "arrows_left_right_circle",
-        "swap_vertical_circle",
-        "arrow_back"
-      ],
-      "note": ""
     },
     "rectangle.on.rectangle.dashed": {
       "material": "check_box_outline_blank",
@@ -50552,14 +48418,14 @@
       "note": "rectangle.portrait.righthalf.filled \u2192 portrait"
     },
     "rectangle.portrait.rotate": {
-      "material": "portrait",
-      "score": 45,
+      "material": "mobile_rotate",
+      "score": 65,
       "alternatives": [
+        "portrait",
         "change_circle",
-        "swap_horizontal_circle",
-        "rotate_auto"
+        "swap_horizontal_circle"
       ],
-      "note": "portrait rotate"
+      "note": "portrait screen + rotate -> phone rotate"
     },
     "rectangle.portrait.rotate.slash": {
       "material": "portrait",
@@ -51567,25 +49433,25 @@
       "note": ""
     },
     "rt.button.roundedtop.horizontal": {
-      "material": "swap_horizontal_circle",
-      "score": 40,
+      "material": "game_trigger_right",
+      "score": 65,
       "alternatives": [
+        "swap_horizontal_circle",
         "horizontal_distribute",
-        "radio_button_unchecked",
-        "radio_button_checked"
+        "radio_button_unchecked"
       ],
-      "note": "RT trigger, weak"
+      "note": "RT = right trigger (correct button)"
     },
     "rt.button.roundedtop.horizontal.fill": {
-      "material": "swap_horizontal_circle",
+      "material": "game_trigger_right",
       "fill": true,
-      "score": 40,
+      "score": 65,
       "alternatives": [
+        "swap_horizontal_circle",
         "horizontal_distribute",
-        "radio_button_unchecked",
-        "radio_button_checked"
+        "radio_button_unchecked"
       ],
-      "note": ""
+      "note": "RT = right trigger"
     },
     "rublesign.arrow.trianglehead.counterclockwise.rotate.90": {
       "material": "autorenew",
@@ -52084,25 +49950,27 @@
       "note": ""
     },
     "sensor.tag.radiowaves.forward": {
-      "material": "sell",
-      "score": 45,
+      "material": "nest_remote_comfort_sensor",
+      "weight": 300,
+      "score": 68,
       "alternatives": [
-        "fast_forward",
-        "label",
-        "tag"
+        "local_offer",
+        "sell",
+        "fast_forward"
       ],
-      "note": "sensor tag"
+      "note": "sensor broadcasting waves (was local_offer, a price tag)"
     },
     "sensor.tag.radiowaves.forward.fill": {
-      "material": "sell",
+      "material": "nest_remote_comfort_sensor",
       "fill": true,
-      "score": 45,
+      "weight": 300,
+      "score": 68,
       "alternatives": [
-        "fast_forward",
-        "label",
-        "tag"
+        "local_offer",
+        "sell",
+        "fast_forward"
       ],
-      "note": "sensor tag"
+      "note": ".fill mirror (corrected from Tom's .filled typo: real SF is .fill)"
     },
     "server.rack": {
       "material": "dns",
@@ -54645,24 +52513,24 @@
       "note": ""
     },
     "square.grid.3x1.folder.badge.plus": {
-      "material": "folder",
-      "score": 45,
+      "material": "create_new_folder",
+      "score": 65,
       "alternatives": [
+        "folder",
         "add",
-        "add_circle",
-        "playlist_add_circle"
+        "add_circle"
       ],
-      "note": "grid+folder+plus"
+      "note": "folder + plus (grid secondary)"
     },
     "square.grid.3x1.folder.fill.badge.plus": {
-      "material": "folder",
-      "score": 45,
+      "material": "create_new_folder",
+      "score": 65,
       "alternatives": [
+        "folder",
         "add",
-        "add_circle",
-        "playlist_add_circle"
+        "add_circle"
       ],
-      "note": ""
+      "note": "folder + plus"
     },
     "square.grid.3x2": {
       "material": "grid_view",
@@ -56408,25 +54276,25 @@
       "note": "sun max"
     },
     "sun.max.trianglebadge.exclamationmark": {
-      "material": "sunny",
-      "score": 45,
+      "material": "brightness_alert",
+      "score": 65,
       "alternatives": [
+        "sunny",
         "priority",
-        "warning",
-        "error"
+        "warning"
       ],
-      "note": "sun+!"
+      "note": "sun/brightness + alert"
     },
     "sun.max.trianglebadge.exclamationmark.fill": {
-      "material": "sunny",
+      "material": "brightness_alert",
       "fill": true,
-      "score": 45,
+      "score": 65,
       "alternatives": [
+        "sunny",
         "priority",
-        "warning",
-        "error"
+        "warning"
       ],
-      "note": ""
+      "note": "sun + alert"
     },
     "sun.min": {
       "material": "sunny",
@@ -56502,14 +54370,14 @@
       "note": "half sun"
     },
     "sun.snow": {
-      "material": "sunny",
-      "score": 45,
+      "material": "sunny_snowing",
+      "score": 68,
       "alternatives": [
+        "sunny",
         "light",
-        "light_mode",
-        "brightness_6"
+        "light_mode"
       ],
-      "note": "sun snow"
+      "note": "sun + snow"
     },
     "sun.snow.circle": {
       "material": "sunny",
@@ -56533,15 +54401,15 @@
       "note": ""
     },
     "sun.snow.fill": {
-      "material": "sunny",
+      "material": "sunny_snowing",
       "fill": true,
-      "score": 45,
+      "score": 68,
       "alternatives": [
+        "sunny",
         "light",
-        "light_mode",
-        "brightness_6"
+        "light_mode"
       ],
-      "note": ""
+      "note": "sun + snow"
     },
     "sunglasses": {
       "material": "eyeglasses",
@@ -56706,111 +54574,6 @@
       ],
       "note": ".fill -> air"
     },
-    "suv.side.and.exclamationmark": {
-      "material": "warning",
-      "score": 40,
-      "alternatives": [
-        "priority",
-        "error",
-        "priority_high"
-      ],
-      "note": "car+!"
-    },
-    "suv.side.and.exclamationmark.fill": {
-      "material": "warning",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "priority",
-        "error",
-        "priority_high"
-      ],
-      "note": ""
-    },
-    "suv.side.arrow.left.and.right": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": "car+arrows"
-    },
-    "suv.side.arrow.left.and.right.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "east",
-        "west",
-        "forward"
-      ],
-      "note": ""
-    },
-    "suv.side.arrowtriangle.down": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "arrow_downward",
-        "trending_down",
-        "arrow_downward_alt"
-      ],
-      "note": "car+down"
-    },
-    "suv.side.arrowtriangle.down.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "arrow_downward",
-        "trending_down",
-        "arrow_downward_alt"
-      ],
-      "note": ""
-    },
-    "suv.side.arrowtriangle.up": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "arrow_upward",
-        "keyboard_double_arrow_up",
-        "move_up"
-      ],
-      "note": "car+up"
-    },
-    "suv.side.arrowtriangle.up.arrowtriangle.down": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "thumbs_up_down",
-        "arrows_up_down_circle",
-        "edit_arrow_up"
-      ],
-      "note": "car+up/down"
-    },
-    "suv.side.arrowtriangle.up.arrowtriangle.down.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "thumbs_up_down",
-        "arrows_up_down_circle",
-        "edit_arrow_up"
-      ],
-      "note": ""
-    },
-    "suv.side.arrowtriangle.up.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "arrow_upward",
-        "keyboard_double_arrow_up",
-        "move_up"
-      ],
-      "note": ""
-    },
     "suv.side.fill": {
       "material": "directions_car",
       "fill": true,
@@ -56821,16 +54584,6 @@
         "menu"
       ],
       "note": "SUV"
-    },
-    "suv.side.front.open": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "menu_open",
-        "front_hand",
-        "door_front"
-      ],
-      "note": "car door open"
     },
     "suv.side.front.open.crop": {
       "material": "crop",
@@ -56853,48 +54606,6 @@
       ],
       "note": ".fill no-equiv"
     },
-    "suv.side.front.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "menu_open",
-        "front_hand",
-        "door_front"
-      ],
-      "note": ""
-    },
-    "suv.side.hill.descent.control": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "side_navigation",
-        "control_point",
-        "noise_control_off"
-      ],
-      "note": "car hill descent"
-    },
-    "suv.side.hill.descent.control.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "side_navigation",
-        "control_point",
-        "noise_control_off"
-      ],
-      "note": ""
-    },
-    "suv.side.hill.down": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "arrow_downward",
-        "trending_down",
-        "arrow_downward_alt"
-      ],
-      "note": "car hill down"
-    },
     "suv.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle": {
       "material": "speed",
       "score": 35,
@@ -56915,38 +54626,6 @@
         "speed_0_25"
       ],
       "note": ".fill no-equiv"
-    },
-    "suv.side.hill.down.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "arrow_downward",
-        "trending_down",
-        "arrow_downward_alt"
-      ],
-      "note": ""
-    },
-    "suv.side.hill.up": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "arrow_upward",
-        "keyboard_double_arrow_up",
-        "move_up"
-      ],
-      "note": "car hill up"
-    },
-    "suv.side.hill.up.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "arrow_upward",
-        "keyboard_double_arrow_up",
-        "move_up"
-      ],
-      "note": ""
     },
     "suv.side.lock": {
       "material": "lock",
@@ -56969,37 +54648,6 @@
       ],
       "note": ".fill no-equiv"
     },
-    "suv.side.lock.open": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "lock",
-        "lock_open",
-        "lock_open_right"
-      ],
-      "note": "car+lock"
-    },
-    "suv.side.lock.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "lock",
-        "lock_open",
-        "lock_open_right"
-      ],
-      "note": ""
-    },
-    "suv.side.rear.open": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "menu_open",
-        "arrow_menu_open",
-        "open_in_new"
-      ],
-      "note": "car rear open"
-    },
     "suv.side.rear.open.crop": {
       "material": "crop",
       "score": 35,
@@ -57020,59 +54668,6 @@
         "arrow_menu_open"
       ],
       "note": ".fill no-equiv"
-    },
-    "suv.side.rear.open.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "menu_open",
-        "arrow_menu_open",
-        "open_in_new"
-      ],
-      "note": ""
-    },
-    "suv.side.roof.cargo.carrier": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "side_navigation",
-        "grid_layout_side",
-        "menu"
-      ],
-      "note": "car roof cargo"
-    },
-    "suv.side.roof.cargo.carrier.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "side_navigation",
-        "grid_layout_side",
-        "menu"
-      ],
-      "note": ""
-    },
-    "suv.side.roof.cargo.carrier.slash": {
-      "material": "directions_car",
-      "score": 40,
-      "alternatives": [
-        "side_navigation",
-        "grid_layout_side",
-        "menu"
-      ],
-      "note": "car roof cargo slash"
-    },
-    "suv.side.roof.cargo.carrier.slash.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "side_navigation",
-        "grid_layout_side",
-        "menu"
-      ],
-      "note": ""
     },
     "swedishkronasign.arrow.trianglehead.counterclockwise.rotate.90": {
       "material": "autorenew",
@@ -58378,14 +55973,14 @@
       "note": "thermometer + alert badge; captures the warning the plain thermometer lost"
     },
     "thermometer.brakesignal": {
-      "material": "thermometer",
-      "score": 45,
+      "material": "thermometer_alert",
+      "score": 62,
       "alternatives": [
+        "thermometer",
         "thermostat",
-        "device_thermostat",
-        "thermostat_auto"
+        "device_thermostat"
       ],
-      "note": "thermometer brake"
+      "note": "thermometer + alert (brakesignal->generic alert)"
     },
     "thermometer.gauge.open": {
       "material": "thermostat",
@@ -59568,67 +57163,25 @@
       "note": "truck.pickup.side \u2192 local_shipping"
     },
     "truck.pickup.side.air.circulate": {
-      "material": "local_shipping",
-      "score": 40,
+      "material": "car_fan_recirculate",
+      "score": 60,
       "alternatives": [
+        "local_shipping",
         "air",
-        "local_shipping_spark",
-        "delivery_truck_speed"
+        "local_shipping_spark"
       ],
-      "note": "truck.pickup.side.air.circulate -> local_shipping (no pickup; box-truck fallback)"
+      "note": "user: faithful borderline; air recirculate (body-view differs)"
     },
     "truck.pickup.side.air.circulate.fill": {
-      "material": "local_shipping",
+      "material": "car_fan_recirculate",
       "fill": true,
-      "score": 40,
+      "score": 60,
       "alternatives": [
+        "local_shipping",
         "air",
-        "local_shipping_spark",
-        "delivery_truck_speed"
+        "local_shipping_spark"
       ],
-      "note": ".fill fallback"
-    },
-    "truck.pickup.side.air.fresh": {
-      "material": "local_shipping",
-      "score": 40,
-      "alternatives": [
-        "air",
-        "local_shipping_spark",
-        "delivery_truck_speed"
-      ],
-      "note": "truck.pickup.side.air.fresh fallback"
-    },
-    "truck.pickup.side.air.fresh.fill": {
-      "material": "local_shipping",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "air",
-        "local_shipping_spark",
-        "delivery_truck_speed"
-      ],
-      "note": ".fill fallback"
-    },
-    "truck.pickup.side.and.exclamationmark": {
-      "material": "local_shipping",
-      "score": 45,
-      "alternatives": [
-        "priority",
-        "warning",
-        "error"
-      ],
-      "note": "truck.pickup.side.and.exclamationmark fallback"
-    },
-    "truck.pickup.side.and.exclamationmark.fill": {
-      "material": "local_shipping",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "priority",
-        "warning",
-        "error"
-      ],
-      "note": ".fill fallback"
+      "note": "user: faithful borderline; air recirculate (body-view differs)"
     },
     "truck.pickup.side.arrow.left.and.right": {
       "material": "local_shipping",
@@ -59651,69 +57204,6 @@
       ],
       "note": ""
     },
-    "truck.pickup.side.arrowtriangle.down": {
-      "material": "local_shipping",
-      "score": 45,
-      "alternatives": [
-        "local_shipping_spark",
-        "delivery_truck_speed",
-        "delivery_truck_bolt"
-      ],
-      "note": "truck.pickup.side.arrowtriangle.down fallback"
-    },
-    "truck.pickup.side.arrowtriangle.down.fill": {
-      "material": "local_shipping",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "local_shipping_spark",
-        "delivery_truck_speed",
-        "delivery_truck_bolt"
-      ],
-      "note": ".fill fallback"
-    },
-    "truck.pickup.side.arrowtriangle.up": {
-      "material": "local_shipping",
-      "score": 45,
-      "alternatives": [
-        "local_shipping_spark",
-        "delivery_truck_speed",
-        "delivery_truck_bolt"
-      ],
-      "note": "truck.pickup.side.arrowtriangle.up fallback"
-    },
-    "truck.pickup.side.arrowtriangle.up.arrowtriangle.down": {
-      "material": "local_shipping",
-      "score": 45,
-      "alternatives": [
-        "local_shipping_spark",
-        "thumbs_up_down",
-        "arrows_up_down_circle"
-      ],
-      "note": "truck.pickup.side.arrowtriangle.up.down fallback"
-    },
-    "truck.pickup.side.arrowtriangle.up.arrowtriangle.down.fill": {
-      "material": "local_shipping",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "local_shipping_spark",
-        "thumbs_up_down",
-        "arrows_up_down_circle"
-      ],
-      "note": ".fill fallback"
-    },
-    "truck.pickup.side.arrowtriangle.up.fill": {
-      "material": "local_shipping",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "local_shipping_spark",
-        "delivery_truck_speed",
-        "delivery_truck_bolt"
-      ],
-      "note": ".up.fill fallback"
-    },
     "truck.pickup.side.fill": {
       "material": "local_shipping",
       "fill": true,
@@ -59724,153 +57214,6 @@
         "delivery_truck_bolt"
       ],
       "note": "truck.pickup.side.fill \u2192 local_shipping"
-    },
-    "truck.pickup.side.front.open": {
-      "material": "local_shipping",
-      "score": 45,
-      "alternatives": [
-        "local_shipping_spark",
-        "delivery_truck_speed",
-        "delivery_truck_bolt"
-      ],
-      "note": "truck.pickup.side.front.open fallback"
-    },
-    "truck.pickup.side.front.open.crop": {
-      "material": "local_shipping",
-      "score": 45,
-      "alternatives": [
-        "crop",
-        "local_shipping_spark",
-        "delivery_truck_speed"
-      ],
-      "note": ".crop fallback"
-    },
-    "truck.pickup.side.front.open.crop.fill": {
-      "material": "local_shipping",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "crop",
-        "local_shipping_spark",
-        "delivery_truck_speed"
-      ],
-      "note": ".crop.fill fallback"
-    },
-    "truck.pickup.side.front.open.fill": {
-      "material": "local_shipping",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "local_shipping_spark",
-        "delivery_truck_speed",
-        "delivery_truck_bolt"
-      ],
-      "note": ".front.open.fill fallback"
-    },
-    "truck.pickup.side.hill.down": {
-      "material": "local_shipping",
-      "score": 45,
-      "alternatives": [
-        "local_shipping_spark",
-        "delivery_truck_speed",
-        "delivery_truck_bolt"
-      ],
-      "note": "truck.pickup.side.hill.down fallback"
-    },
-    "truck.pickup.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle": {
-      "material": "local_shipping",
-      "score": 40,
-      "alternatives": [
-        "speed",
-        "delivery_truck_speed",
-        "local_shipping_spark"
-      ],
-      "note": "truck composite, weak"
-    },
-    "truck.pickup.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle.fill": {
-      "material": "local_shipping",
-      "fill": true,
-      "score": 40,
-      "alternatives": [
-        "speed",
-        "delivery_truck_speed",
-        "local_shipping_spark"
-      ],
-      "note": ""
-    },
-    "truck.pickup.side.hill.down.fill": {
-      "material": "local_shipping",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "local_shipping_spark",
-        "delivery_truck_speed",
-        "delivery_truck_bolt"
-      ],
-      "note": ".fill fallback"
-    },
-    "truck.pickup.side.hill.up": {
-      "material": "local_shipping",
-      "score": 45,
-      "alternatives": [
-        "local_shipping_spark",
-        "delivery_truck_speed",
-        "delivery_truck_bolt"
-      ],
-      "note": "truck.pickup.side.hill.up fallback"
-    },
-    "truck.pickup.side.hill.up.fill": {
-      "material": "local_shipping",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "local_shipping_spark",
-        "delivery_truck_speed",
-        "delivery_truck_bolt"
-      ],
-      "note": ".fill fallback"
-    },
-    "truck.pickup.side.lock": {
-      "material": "local_shipping",
-      "score": 45,
-      "alternatives": [
-        "lock",
-        "local_shipping_spark",
-        "delivery_truck_speed"
-      ],
-      "note": "truck.pickup.side.lock fallback"
-    },
-    "truck.pickup.side.lock.fill": {
-      "material": "local_shipping",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "lock",
-        "local_shipping_spark",
-        "delivery_truck_speed"
-      ],
-      "note": ".fill fallback"
-    },
-    "truck.pickup.side.lock.open": {
-      "material": "local_shipping",
-      "score": 45,
-      "alternatives": [
-        "lock",
-        "local_shipping_spark",
-        "lock_open"
-      ],
-      "note": "truck.pickup.side.lock.open fallback"
-    },
-    "truck.pickup.side.lock.open.fill": {
-      "material": "local_shipping",
-      "fill": true,
-      "score": 45,
-      "alternatives": [
-        "lock",
-        "local_shipping_spark",
-        "lock_open"
-      ],
-      "note": ".fill fallback"
     },
     "truck.side.hill.descent.control": {
       "material": "local_shipping",
@@ -60342,16 +57685,6 @@
       ],
       "note": "vent heat"
     },
-    "vial.viewfinder": {
-      "material": "vaccines",
-      "score": 45,
-      "alternatives": [
-        "camera",
-        "filter_center_focus",
-        "center_focus_weak"
-      ],
-      "note": "vial scan"
-    },
     "video": {
       "material": "videocam",
       "score": 90,
@@ -60626,14 +57959,14 @@
       "note": ""
     },
     "viewfinder.rectangular": {
-      "material": "analytics",
-      "score": 45,
+      "material": "crop_free",
+      "score": 65,
       "alternatives": [
+        "analytics",
         "phone_iphone",
-        "storefront",
-        "qr_code_scanner"
+        "storefront"
       ],
-      "note": "rect viewfinder"
+      "note": "empty rectangular viewfinder brackets (was qr_code_scanner; no QR added)"
     },
     "viewfinder.trianglebadge.exclamationmark": {
       "material": "warning",
@@ -61185,25 +58518,25 @@
       "note": "waves down"
     },
     "wave.3.down.car.side": {
-      "material": "directions_car",
-      "score": 45,
+      "material": "car_defrost_left",
+      "score": 65,
       "alternatives": [
+        "directions_car",
         "directions",
-        "volume_down_alt",
-        "directions_car_filled"
+        "volume_down_alt"
       ],
-      "note": "wave.3.down.car.side -> directions_car (parking-sensor composite)"
+      "note": "car side + downward climate waves -> car defrost"
     },
     "wave.3.down.car.side.fill": {
-      "material": "directions_car",
+      "material": "car_defrost_left",
       "fill": true,
-      "score": 45,
+      "score": 65,
       "alternatives": [
+        "directions_car",
         "directions",
-        "volume_down_alt",
-        "directions_car_filled"
+        "volume_down_alt"
       ],
-      "note": ".fill -> directions_car"
+      "note": "car + defrost"
     },
     "wave.3.down.circle": {
       "material": "arrow_drop_down_circle",
@@ -61826,35 +59159,35 @@
       "note": "wifi.circle.fill \u2192 wifi"
     },
     "wifi.exclamationmark": {
-      "material": "warning",
-      "score": 45,
+      "material": "wifi_tethering_error",
+      "score": 62,
       "alternatives": [
+        "warning",
         "priority",
-        "error",
-        "wifi"
+        "error"
       ],
-      "note": "wifi+!"
+      "note": "wireless signal + error (fan vs tethering shape, borderline)"
     },
     "wifi.exclamationmark.circle": {
-      "material": "warning",
-      "score": 40,
+      "material": "wifi_tethering_error",
+      "score": 60,
       "alternatives": [
+        "warning",
         "priority",
-        "error",
-        "wifi"
+        "error"
       ],
-      "note": ""
+      "note": "wireless + error (borderline)"
     },
     "wifi.exclamationmark.circle.fill": {
-      "material": "warning",
+      "material": "wifi_tethering_error",
       "fill": true,
-      "score": 40,
+      "score": 60,
       "alternatives": [
+        "warning",
         "priority",
-        "error",
-        "wifi"
+        "error"
       ],
-      "note": ""
+      "note": "wireless + error (borderline)"
     },
     "wifi.router": {
       "material": "router",
@@ -62147,14 +59480,14 @@
       "note": "wiper+spray"
     },
     "windshield.front.and.wiper.exclamationmark": {
-      "material": "warning",
-      "score": 40,
+      "material": "windshield_defrost_front",
+      "score": 62,
       "alternatives": [
+        "warning",
         "priority",
-        "error",
-        "windshield_defrost_front"
+        "error"
       ],
-      "note": "wiper+!"
+      "note": "windshield+wiper -> defrost (! dropped); matches c2 precedent"
     },
     "windshield.front.and.wiper.intermittent": {
       "material": "windshield_defrost_front",
@@ -62227,14 +59560,14 @@
       "note": "rear wiper+spray"
     },
     "windshield.rear.and.wiper.exclamationmark": {
-      "material": "priority",
-      "score": 40,
+      "material": "windshield_defrost_rear",
+      "score": 62,
       "alternatives": [
+        "priority",
         "warning",
-        "error",
-        "windshield_defrost_rear"
+        "error"
       ],
-      "note": "rear wiper+!"
+      "note": "windshield+wiper rear -> defrost"
     },
     "windshield.rear.and.wiper.intermittent": {
       "material": "windshield_defrost_rear",
