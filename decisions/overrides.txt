@@ -424,3 +424,278 @@ squares.below.rectangle                                  none                   
 memories.badge.checkmark                                 none                       0   | user: no match; photo_album dropped the checkmark badge
 figure.rolling                                           none                       0   | user: no match; accessible (wheelchair) is a different concept
 heart.gauge.open                                         none                       0   | user: no match; monitor_heart is not a faithful equivalent
+
+# 2026-06-15 batch b6 (100 icons, seed=6) - Sonnet/LOW two-pass, Opus-audited. 11 raw -> 10 applied
+# (dropped 1: wave.3.right->volume_up adds a speaker the SF lacks; kept east).
+arrowshape.forward.circle.fill                           arrow_circle_right         72  | filled circle + right arrow; arrow_circle_right beats forward_circle (skip-style)
+bolt.horizontal.circle.fill                              offline_bolt               72  | bolt in circle; offline_bolt has the circle, plain bolt didn't
+car.2                                                    traffic_jam                65  | SF is two cars; traffic_jam shows multiple cars (visual), beats single directions_car
+door.left.hand.open                                      door_open                  75  | open door; door_open clearly beats door_back
+ev.charger.arrowtriangle.right.fill                      ev_charger                 80  | EV charging station; ev_charger exact vs generic charger
+figure.table.tennis.circle                               sports_tennis              68  | racket-sport figure; current `table` was a spreadsheet grid (wrong object)
+graph.2d                                                 scatter_plot               62  | plotted dots; current `2d` was a literal text label
+lines.measurement.vertical                               height                     65  | vertical measurement; height has vertical arrows vs horizontal straighten
+lock.open.applewatch                                     watch_lock                 65  | watch + lock composite; watch silhouette beats a bare padlock (lock state open/closed differs)
+thermometer.snowflake                                    device_thermostat          68  | thermometer shape; current thermostat was a round dial
+
+# 2026-06-15 batch b7 (100 icons, seed=7) - Sonnet/LOW two-pass, Opus-audited. 21 raw -> 17 applied
+# (dropped 4: checkmark.circle.badge.plus.fill->playlist_add_check_circle adds list lines; figure.fencing.circle.fill->
+#  sports_martial_arts is a kick not fencing; figure.rolling.circle->accessible_forward = the wheelchair concept the
+#  user rejected for figure.rolling; key.suv.side->key is a lateral key swap. Fixed 1: mind.and.body -> self_improvement.)
+arrowtriangle.right.square.fill                          play_arrow                 62  | solid right triangle; play_arrow matches the triangle better than the line arrow_right (square lost)
+chevron.right.circle.fill                                expand_circle_right        75  | chevron in circle; consistent with chevron.right.circle
+envelope.stack.fill                                      stacked_email              78  | stacked envelopes; consistent with envelope.stack
+figure.boxing.circle                                     sports_martial_arts        62  | combat-sport figure beats the runner (run_circle); no boxing-specific glyph
+figure.core.training.circle                              sports_gymnastics          62  | training/body figure beats the runner; consistent w/ figure.mixed.cardio->sports_gymnastics
+figure.ice.hockey.circle.fill                            sports_hockey              65  | hockey sticks; clear sport match vs runner
+figure.lacrosse.circle                                   sports_hockey              62  | stick sport; consistent with figure.lacrosse->sports_hockey
+figure.mind.and.body.circle.fill                         self_improvement           75  | AUDIT FIX: lotus meditation pose (mindfulness is a head profile); consistent w/ figure.mind.and.body.circle
+figure.racquetball.circle                                sports_tennis              65  | racket sport; consistent with figure.racquetball->sports_tennis
+figure.skiing.crosscountry.circle.fill                   downhill_skiing            62  | skier beats runner; consistent with figure.skiing.crosscountry.circle
+figure.squash.circle                                     sports_tennis              65  | racket sport; consistent with figure.squash->sports_tennis
+figure.table.tennis.circle.fill                          sports_tennis              65  | racket sport; consistent with figure.table.tennis.circle
+figure.waterpolo.circle                                  pool                       62  | swimming/pool figure beats runner; consistent with figure.waterpolo->pool
+ladybug.slash.circle                                     pest_control               62  | ladybug.slash == pest control; pest_control (beetle) beats emoji_nature (flower)
+person.crop.circle.badge.ellipsis                        account_circle             72  | person in circle; account_circle adds the circle the bare `person` lacked
+rectangle.and.text.magnifyingglass                       content_paste_search       65  | document + search; beats a bare magnifier (search)
+rectangle.ratio.9.to.16.fill                             crop_9_16                  78  | 9:16 portrait crop; consistent with rectangle.ratio.9.to.16
+
+# 2026-06-15 batch b8 (100 icons, seed=8) - Sonnet/LOW two-pass, Opus-audited. 18 raw -> 14 applied
+# (dropped 4: 60.arrow.trianglehead.clockwise->autorenew is a lateral vs refresh (2 arrows vs 1); ev.plug...->
+#  plug_connect not better than ev_station (loses EV context); truck.side.hill...->delivery_truck_speed (speed
+#  lines != hill descent, consistent w/ b2 drop); widget.extralarge.badge.plus->dashboard_2_add (multi-panel worse
+#  than single add_box). Fixed 2 for figure-form + consistency: boxing->sports_martial_arts (not the mma glove),
+#  wave->person_raised_hand (not a bare hand).)
+airplane.up.forward.app.fill                             flight_takeoff             68  | plane angled up; flight_takeoff beats level flight; consistent with airplane.up.forward.app
+arcade.stick.console                                     sports_esports             70  | ball-top arcade joystick;
+book.badge.plus                                          library_add                65  | book + add; library_add has the plus, menu_book didn't
+figure.boxing.circle.fill                                sports_martial_arts        62  | AUDIT FIX: figure form (sports_mma is a glove); consistent with figure.boxing.circle
+figure.fall                                              falling                    85  | falling person; falling is an exact pose match (was a plain person bust)
+figure.flexibility.circle                                sports_gymnastics          68  | flexibility/stretch figure; gymnast beats the runner
+figure.kickboxing.circle                                 sports_martial_arts        65  | kicking figure; consistent with figure.kickboxing->sports_martial_arts
+figure.martial.arts.circle.fill                          sports_martial_arts        72  | martial-arts figure; exact, consistent with figure.martial.arts.circle
+figure.rugby.circle.fill                                 sports_rugby               75  | rugby figure; exact sport vs runner
+figure.waterpolo.circle.fill                             pool                       65  | swimming figure; consistent with figure.waterpolo.circle->pool
+figure.wave.circle.fill                                  person_raised_hand         62  | AUDIT FIX: waving figure (waving_hand is a bare hand); consistent with figure.wave.circle
+forward.end.circle.fill                                  skip_next                  78  | skip-to-end; consistent with forward.end.circle->skip_next
+person.crop.circle.badge.ellipsis.fill                   account_circle             72  | person in circle; consistent with person.crop.circle.badge.ellipsis
+thermometer.and.liquid.waves.trianglebadge.exclamationmark  thermometer_alert       72  | thermometer + alert badge; captures the warning the plain thermometer lost
+
+# 2026-06-15 fill-mirror consistency sweep - mechanical, no vision. Each .fill below is the SAME glyph
+# as its non-fill base (just filled), and the base was already an Opus-audited rescue >=60; mirror it so
+# the .fill isn't dropped at 50-59 while its base is kept. arcade.stick.console.fill follows Tom's base
+# pick (sports_esports). fill auto-detects from the .fill suffix.
+arcade.stick.console.fill                                sports_esports             70  | mirror of arcade.stick.console (Tom's pick)
+book.badge.plus.fill                                     library_add                65  | mirror of book.badge.plus
+captions.bubble.fill                                     comment                    75  | mirror of captions.bubble
+car.badge.gearshape.fill                                 car_gear                   82  | mirror of car.badge.gearshape
+distribute.horizontal.right.fill                         align_horizontal_right     68  | mirror of distribute.horizontal.right
+figure.flexibility.circle.fill                           sports_gymnastics          68  | mirror of figure.flexibility.circle
+figure.hand.cycling.circle.fill                          directions_bike            70  | mirror of figure.hand.cycling.circle
+figure.handball.circle.fill                              sports_handball            72  | mirror of figure.handball.circle
+figure.kickboxing.circle.fill                            sports_martial_arts        65  | mirror of figure.kickboxing.circle
+info.circle.text.page.fill                               page_info                  78  | mirror of info.circle.text.page
+ladybug.slash.circle.fill                                pest_control               62  | mirror of ladybug.slash.circle
+lamp.ceiling.fill                                        light                      85  | mirror of lamp.ceiling
+sun.rain.fill                                            partly_cloudy_day          62  | mirror of sun.rain
+toilet.circle.fill                                       bathroom                   68  | mirror of toilet.circle
+
+# 2026-06-15 batch b9 (31 fresh/never-touched families of the 50-59 band) - Sonnet/LOW two-pass, Opus-audited.
+# 14 raw -> 12 applied. Dropped 2: mappin.square->location_pin (location_pin==place, both bare pins, the SQUARE
+# is lost -> lateral swap w/ inflated 78; keep place, stays dropped); figure.step.training->fitness_center
+# (fitness_center is a dumbbell OBJECT not a figure; directions_walk too generic -> no good figure, leave dropped).
+# Fixed 3: multiply.square tab_close->disabled_by_default (clean X-in-square); figure.gymnastics.circle 80->70
+# (circle enclosure lost, consistent w/ other figure.*.circle scores); figure.taichi 78->68 (posture imperfect,
+# consistent w/ figure.mind.and.body->self_improvement).
+90.arrow.trianglehead.clockwise                          rotate_90_degrees_cw       72  | exact 90-degree clockwise rotation arrow (beat refresh)
+bag.fill.badge.questionmark                              personal_bag_question      75  | filled bag + question badge, exact
+ellipsis.calendar                                        calendar_month             65  | generic calendar; ellipsis-dots nuance lost but calendar_month is the clean generic
+figure.gymnastics.circle                                 sports_gymnastics          70  | gymnast pose exact; circle enclosure lost (consistent w/ figure.*.circle band)
+iphone.gen2.badge.exclamationmark                        security_update_warning    65  | phone + warning badge, exact
+iphone.gen3.badge.exclamationmark                        security_update_warning    65  | phone + warning badge, exact; consistent with gen2
+multiply.square                                          disabled_by_default        72  | AUDIT FIX: X-in-square (disabled_by_default beats tab_close); was close
+sink                                                     countertops                70  | sink basin; consistent with sink.fill->countertops
+dpad.right.filled                                        gamepad_right              85  | d-pad right filled; consistent with arrowkeys.right.filled->gamepad_right
+figure.barre                                             sports_gymnastics          65  | ballet-barre figure; gymnast pose is the closest figure
+figure.softball                                          sports_baseball            75  | batting figure; softball==baseball figure
+figure.taichi                                            self_improvement           68  | AUDIT TRIM: mind-body figure; consistent with figure.mind.and.body->self_improvement
+# b9 fill-mirror follow-on: .fill siblings of the two new b9 bases
+figure.gymnastics.circle.fill                            sports_gymnastics          70  | mirror of figure.gymnastics.circle
+multiply.square.fill                                     disabled_by_default        72  | mirror of multiply.square
+
+# 2026-06-15 directional-arrow enclosure bulk-bump (efficient-finish step 1). 30 of 39 direction-concepts
+# verified directionally correct via build/sheets/arrows_*.png; enclosure/dotted/fill lost but direction
+# right. Excluded 4 intra-concept material mismatches (open_in_new/fullscreen_exit) -> left for vision.
+arrow.down.backward.and.arrow.up.forward.rectangle         open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.backward.and.arrow.up.forward.rectangle.fill    open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.backward.and.arrow.up.forward.square            open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.backward.and.arrow.up.forward.square.fill       open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.backward.circle.dotted                          south_west             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.backward.square                                 south_west             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.backward.square.fill                            south_west             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.document                                        file_download          65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.document.fill                                   file_download          65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.forward.and.arrow.up.backward.circle            open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.forward.and.arrow.up.backward.circle.fill       open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.forward.and.arrow.up.backward.rectangle         open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.forward.and.arrow.up.backward.rectangle.fill    open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.forward.and.arrow.up.backward.square            open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.forward.and.arrow.up.backward.square.fill       open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.forward.circle.dotted                           south_east             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.forward.square                                  south_east             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.forward.square.fill                             south_east             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.left.and.arrow.up.right.circle                  open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.left.and.arrow.up.right.circle.fill             open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.left.and.arrow.up.right.square                  open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.left.and.arrow.up.right.square.fill             open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.left.arrow.up.right.circle                      open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.left.arrow.up.right.circle.fill                 open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.left.arrow.up.right.square                      open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.left.arrow.up.right.square.fill                 open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.left.circle.dotted                              south_west             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.left.square                                     south_west             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.left.square.fill                                south_west             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.right.circle.dotted                             south_east             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.right.square                                    south_east             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.right.square.fill                               south_east             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.to.line.circle                                  vertical_align_bottom  65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.to.line.circle.fill                             vertical_align_bottom  65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.to.line.square                                  vertical_align_bottom  65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.down.to.line.square.fill                             vertical_align_bottom  65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.forward.folder.fill                                  drive_file_move        65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.left.arrow.right.square                              swap_horiz             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.left.arrow.right.square.fill                         swap_horiz             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.left.to.line.circle                                  line_start_arrow       65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.left.to.line.circle.fill                             line_start_arrow       65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.left.to.line.square                                  line_start_arrow       65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.left.to.line.square.fill                             line_start_arrow       65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.right.to.line.square                                 line_end_arrow         65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.right.to.line.square.fill                            line_end_arrow         65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.and.down.square                                   arrows_up_down_circle  62  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.and.down.square.fill                              arrows_up_down_circle  62  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.arrow.down.square                                 swap_vert              65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.arrow.down.square.fill                            swap_vert              65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.backward.and.arrow.down.forward.circle            open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.backward.and.arrow.down.forward.circle.fill       open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.backward.and.arrow.down.forward.rectangle         open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.backward.and.arrow.down.forward.rectangle.fill    open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.backward.and.arrow.down.forward.square            open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.backward.and.arrow.down.forward.square.fill       open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.backward.circle.dotted                            north_west             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.backward.square                                   north_west             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.backward.square.fill                              north_west             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.circle.dotted                                     arrow_circle_up        65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.forward.and.arrow.down.backward.circle            open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.forward.and.arrow.down.backward.circle.fill       open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.forward.and.arrow.down.backward.rectangle         open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.forward.and.arrow.down.backward.rectangle.fill    open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.forward.and.arrow.down.backward.square            open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.forward.and.arrow.down.backward.square.fill       open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.forward.bottomleading.rectangle                   open_in_new            65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.forward.bottomleading.rectangle.fill              open_in_new            65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.forward.circle                                    north_east             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.forward.circle.fill                               north_east             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.left.arrow.down.right.circle                      open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.left.arrow.down.right.circle.fill                 open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.left.arrow.down.right.square                      open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.left.arrow.down.right.square.fill                 open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.left.circle.dotted                                north_west             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.left.square                                       north_west             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.left.square.fill                                  north_west             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.right.and.arrow.down.left.circle                  open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.right.and.arrow.down.left.circle.fill             open_in_full           65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.right.circle.dotted                               north_east             65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.to.line.circle                                    vertical_align_top     65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.to.line.circle.fill                               vertical_align_top     65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.to.line.square                                    vertical_align_top     65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.up.to.line.square.fill                               vertical_align_top     65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.uturn.forward.square                                 redo                   65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.uturn.forward.square.fill                            redo                   65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.uturn.left.square                                    undo                   65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.uturn.left.square.fill                               undo                   65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.uturn.right.square                                   redo                   65  | directional bump (enclosure/dotted lost; direction correct)
+arrow.uturn.right.square.fill                              redo                   65  | directional bump (enclosure/dotted lost; direction correct)
+
+
+# 2026-06-15 pool c1 (first 252 of 504 remaining raw 50-59) - Sonnet/LOW two-pass, Opus-audited. 26 raw -> 20 applied.
+# Dropped 6: bolt.badge.clock.fill->energy_program_time_used (that glyph is a chart+leaf, not bolt+clock);
+#  car.front.waves...fill->directions_car_filled (plain car, loses sensor-waves; consistent w/ non-fill KEEP@40);
+#  character.bubble.fill->chat_bubble (empty bubble loses the character; current chat has text lines);
+#  cloud.moon.bolt.fill->partly_cloudy_night (loses bolt/storm); flag.2.crossed(.circle).fill->flag_2 (lateral w/
+#  flag, doesn't capture 2-crossed). Swaps: air.conditioner.slash ac_unit->mode_cool_off (keeps off-slash);
+#  capsule.on.rectangle medication->pill (visual capsule). Trims for circle-loss noted inline.
+air.conditioner.slash                  mode_cool_off               62  | AUDIT: AC-off; mode_cool_off keeps the slash (ac_unit didn't)
+airplane.up.right.app                  flight_takeoff              62  | plane angled up; consistent with airplane.up.forward.app
+airplane.up.right.app.fill             flight_takeoff              62  | filled; consistent with sibling
+arrow.forward.to.line.square           line_end_arrow              65  | ->| to line; square lost (consistent w/ arrow.right.to.line.square)
+arrow.forward.to.line.square.fill      line_end_arrow              65  | filled ->| to line
+arrowtriangle.backward.circle.fill     arrow_circle_left           70  | left indicator in filled circle
+arrowtriangle.down.2.fill              keyboard_double_arrow_down  72  | double-down chevrons
+arrowtriangle.down.square              arrow_drop_down             65  | down triangle (square lost)
+arrowtriangle.down.square.fill         arrow_drop_down             65  | filled down triangle
+arrowtriangle.up.circle.fill           arrow_circle_up             72  | up indicator in filled circle
+bag.badge.questionmark                 personal_bag_question       78  | bag + question; consistent with bag.fill.badge.questionmark
+bubble.right.circle.fill               chat_bubble                 65  | AUDIT TRIM: empty bubble (circle lost); chat_bubble cleaner than chat
+capsule.on.rectangle                   pill                        62  | AUDIT: capsule shape (pill) over medication
+capsule.on.rectangle.fill              pill                        62  | filled capsule
+chevron.backward.circle.fill           chevron_backward            62  | AUDIT TRIM: back chevron (circle lost)
+chevron.backward.to.line               first_page                  72  | |< go-to-first
+chevron.left.chevron.right             code                        65  | <> code symbol
+clock.badge.xmark                      cancel_schedule_send        62  | AUDIT TRIM: clock + x (cancel scheduled)
+clock.badge.xmark.fill                 cancel_schedule_send        62  | filled clock + x
+earbuds.in.ear.right                   earbud_right                65  | single right earbud (specific beats generic earbuds)
+
+
+# 2026-06-15 pool c2 (other 252 of the 504 remaining raw 50-59) - Sonnet/LOW two-pass, Opus-audited. 23 raw -> 18 applied.
+# Dropped 5: mappin.square.fill->location_on (bare pin, square lost -> lateral, consistent w/ mappin.square drop);
+#  truck.side.roof.cargo.carrier{,.fill,.slash,.slash.fill}->delivery_truck_speed (adds speed lines, loses roof carrier;
+#  consistent w/ truck.side.hill drop -> keep local_shipping). person.badge.shield.checkmark->person_shield is a
+#  JUSTIFIED swap (SF is person-primary; person_shield beats shield-primary shield_person). person.fill.xmark needs
+#  explicit .fill (.fill is mid-name). Judgment picks (folder_info/lock_person/broken_image/thermostat) kept <=62.
+folder.fill.badge.questionmark              folder_info               62  | folder + badge (? -> info; no folder_question exists)
+lamp.ceiling.inverse                        light                     72  | ceiling lamp; consistent with lamp.ceiling->light
+person.badge.key                            lock_person               62  | person + security credential (key->lock)
+person.badge.key.fill                       lock_person               62  | filled person + security credential
+person.badge.shield.checkmark              person_shield             65  | person + shield (person-primary; beats shield_person); check nuance lost
+person.badge.shield.checkmark.fill         person_shield             65  | filled person + shield
+person.badge.shield.exclamationmark        person_shield             62  | person + shield; ! nuance lost
+person.badge.shield.exclamationmark.fill   person_shield             62  | filled person + shield
+person.crop.circle.badge.exclamationmark   person_alert              62  | person + exclamation (circle lost)
+person.crop.circle.badge.exclamationmark.fill person_alert           62  | filled person + exclamation
+person.fill.xmark                           person_cancel.fill        65  | filled person + x (explicit .fill; .fill is mid-name)
+photo.badge.exclamationmark                 broken_image              62  | image problem; ! badge -> broken_image
+photo.badge.exclamationmark.fill            broken_image              62  | filled image problem
+plus.rectangle.on.folder                    create_new_folder         68  | folder + plus
+plus.rectangle.on.folder.fill               create_new_folder         68  | filled folder + plus
+thermometer.variable.badge.play             thermostat                62  | temperature control; consistent w/ thermometer.gauge->thermostat
+windshield.front.and.wiper.and.drop         windshield_defrost_front  65  | windshield family (front); consistent w/ windshield.front.and.spray
+windshield.rear.and.wiper.and.drop          windshield_defrost_rear   65  | windshield family (rear)
+
+# 2026-06-16 Tom's manual review: c1/c2 re-picks + directional-arrow direction fixes (from override_proposals.txt)
+clock.badge.xmark  none  0  | user: no match; cancel_schedule_send is not a faithful equivalent
+capsule.on.rectangle  none  0  | user: no match; capsule shape != medicine pill
+arrow.forward.to.line.square  last_page  65  | user: preserving semantic meaning (skip to end)
+arrow.forward.to.line.square.fill  last_page  65  | user: preserving semantic meaning (skip to end)
+graph.2d  show_chart  65  | user: 2d graph = line chart
+arrow.down.to.line.circle  download_for_offline  65  | user: down-arrow-to-line in circle
+arrow.down.to.line.circle.fill  download_for_offline.fill  65  | user: down-arrow-to-line in circle
+arrow.down.forward.and.arrow.up.backward.square  close_fullscreen  65  | user: arrows inward = collapse (corrects open_in_full)
+arrow.up.right.and.arrow.down.left.circle  close_fullscreen  65  | user: arrows inward = collapse (corrects open_in_full)
+arrow.up.right.and.arrow.down.left.circle.fill  close_fullscreen  65  | user: arrows inward = collapse (corrects open_in_full)
+arrow.up.forward.and.arrow.down.backward.circle  close_fullscreen  65  | user: arrows inward = collapse (corrects open_in_full)
+arrow.up.forward.and.arrow.down.backward.circle.fill  close_fullscreen  65  | user: arrows inward = collapse (corrects open_in_full)
+arrow.up.forward.and.arrow.down.backward.rectangle  close_fullscreen  65  | user: arrows inward = collapse (corrects open_in_full)
+arrow.up.forward.and.arrow.down.backward.rectangle.fill  close_fullscreen  65  | user: arrows inward = collapse (corrects open_in_full)
+arrow.up.forward.and.arrow.down.backward.square  close_fullscreen  65  | user: arrows inward = collapse (corrects open_in_full)
+arrow.up.forward.and.arrow.down.backward.square.fill  close_fullscreen  65  | user: arrows inward = collapse (corrects open_in_full)
+arrow.up.left.arrow.down.right.circle  swap_horizontal_circle  65  | user: closer semantically (swap, over visual expand)
+arrow.up.left.arrow.down.right.circle.fill  swap_horizontal_circle.fill  65  | user: closer semantically (swap, over visual expand)
+arrow.up.left.arrow.down.right.square  swap_horiz  65  | user: closer semantically (swap, over visual expand)
+arrow.up.left.arrow.down.right.square.fill  swap_horiz  65  | user: closer semantically (swap, over visual expand)
+
+# 2026-06-16 .fill mirrors of the two no-match decisions above (keep .fill == non-fill sibling)
+clock.badge.xmark.fill  none  0  | user: no match (mirror of clock.badge.xmark)
+capsule.on.rectangle.fill  none  0  | user: no match (mirror of capsule.on.rectangle)
+
+# 2026-06-16 Tom's manual review: person.fill.xmark weight/score bump
+person.fill.xmark  person_cancel.fill@light  80  | user: strong match at light weight - filled person + X upper-right in both, @light X stroke matches SF; differences minor

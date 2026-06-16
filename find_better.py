@@ -234,7 +234,12 @@ def _emit(items, header, prefix, n=8, rows_per_sheet=ROWS_PER_SHEET):
 
     with open(PROPOSALS, "w") as f:
         f.write("# %s\n" % header)
-        f.write("# <sf>  <cand0..candN>   # now=<current> score=<old>\n\n")
+        f.write("# <sf>  <cand0..candN>   # now=<current> score=<old>\n")
+        f.write("# manual format:\n")
+        f.write("# sf-name        proposed material        # trailing # comments are ignored\n")
+        f.write("# use `none` (or `null`) as the material to mark \"no match\"\n")
+        f.write("# annotate material names with fill and weight, for example:\n")
+        f.write("# lightbulb.fill  lightbulb.fill@light\n\n")
         f.write("\n".join(prop_lines) + "\n")
     print("wrote %s  (%d icons)" % (os.path.relpath(PROPOSALS, render.ROOT), len(items)))
 

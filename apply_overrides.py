@@ -29,6 +29,10 @@ Input: decisions/overrides.txt, one icon per line:
              the note (e.g. "visual 55 but only semantic equivalent").
   note       optional, after '|'.
 
+Comments: a line starting with '#' or '//' is skipped, and a '#' may also trail
+a data line to comment it inline (everything from '#' to end-of-line in the part
+before '|' is ignored; notes after '|' keep any '#'). Blank lines are skipped.
+
 The previous mapping is preserved as the first alternative, so nothing is lost
 and the change is auditable. tier is set to "manual". Idempotent: re-running the
 same file reproduces the same store.
@@ -92,11 +96,19 @@ def parse(path):
     out = []
     for raw in open(path):
         line = raw.strip()
-        if not line or line.startswith("#") or line.startswith("//"):
+        if not line or line.startswith("//"):
             continue
         body, _, note = line.partition("|")
+        # Strip a '#' comment from the BODY only. sf/material/score never contain
+        # '#', so anything from '#' onward in the pre-'|' part is a comment (this
+        # also makes a whole-line '# ...' comment collapse to empty -> skipped).
+        # Notes after '|' may legitimately contain '#' (e.g. "(#2)"), so the note
+        # is left untouched.
+        body = body.split("#", 1)[0]
         note = note.strip()
         toks = body.split()
+        if not toks:                       # line was just a '#' comment
+            continue
         if len(toks) < 3:
             print("  ! skipping unparseable line:", repr(raw.rstrip()))
             continue

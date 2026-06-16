@@ -2,8 +2,8 @@
   "_meta": {
     "sf_symbols_version": "7.2",
     "material_style": "rounded",
-    "generated": "2026-06-15",
-    "count": 6224,
+    "generated": "2026-06-16",
+    "count": 6220,
     "scoring": "0-100 visual-similarity judgement (vision pass).",
     "fill": "fill=true => set Material FILL axis to 1 (same Material name); .fill rows were scored against the FILLED Material glyph. Omitted when false.",
     "weight": "Material wght axis (100-700); thinner strokes match SF's lighter glyphs. Omitted when default (400)."
@@ -1481,14 +1481,14 @@
       "note": "road/lane metaphor only"
     },
     "90.arrow.trianglehead.clockwise": {
-      "material": "refresh",
-      "score": 50,
+      "material": "rotate_90_degrees_cw",
+      "score": 72,
       "alternatives": [
+        "refresh",
         "autorenew",
-        "sync",
-        "rotate_90_degrees_cw"
+        "sync"
       ],
-      "note": "circular rotation arrow; SF has overlaid number"
+      "note": "exact 90-degree clockwise rotation arrow (beat refresh)"
     },
     "90.arrow.trianglehead.counterclockwise": {
       "material": "autorenew",
@@ -1584,14 +1584,14 @@
       "note": ""
     },
     "air.conditioner.slash": {
-      "material": "air",
-      "score": 50,
+      "material": "mode_cool_off",
+      "score": 62,
       "alternatives": [
+        "air",
         "air_freshener",
-        "air_purifier_gen",
-        "air_purifier"
+        "air_purifier_gen"
       ],
-      "note": "AC slash"
+      "note": "AUDIT: AC-off; mode_cool_off keeps the slash (ac_unit didn't)"
     },
     "air.conditioner.vertical": {
       "material": "air",
@@ -1821,15 +1821,15 @@
       "note": "SF shows plane angled up-forward; flight_takeoff (#2) matches better than flight"
     },
     "airplane.up.forward.app.fill": {
-      "material": "flight",
+      "material": "flight_takeoff",
       "fill": true,
-      "score": 55,
+      "score": 68,
       "alternatives": [
+        "flight",
         "fast_forward",
-        "forward",
-        "keyboard_double_arrow_up"
+        "forward"
       ],
-      "note": ""
+      "note": "plane angled up; flight_takeoff beats level flight; consistent with airplane.up.forward.app"
     },
     "airplane.up.right": {
       "material": "flight",
@@ -1842,25 +1842,25 @@
       "note": "plane -> flight"
     },
     "airplane.up.right.app": {
-      "material": "flight",
-      "score": 55,
+      "material": "flight_takeoff",
+      "score": 62,
       "alternatives": [
+        "flight",
         "east",
-        "forward",
-        "mobile_arrow_up_right"
+        "forward"
       ],
-      "note": ""
+      "note": "plane angled up; consistent with airplane.up.forward.app"
     },
     "airplane.up.right.app.fill": {
-      "material": "flight",
+      "material": "flight_takeoff",
       "fill": true,
-      "score": 55,
+      "score": 62,
       "alternatives": [
+        "flight",
         "east",
-        "forward",
-        "mobile_arrow_up_right"
+        "forward"
       ],
-      "note": ""
+      "note": "filled; consistent with sibling"
     },
     "airplaneseat": {
       "material": "flight_class",
@@ -3544,25 +3544,25 @@
       "note": "joystick + up/down"
     },
     "arcade.stick.console": {
-      "material": "game_stick_left",
-      "score": 55,
+      "material": "sports_esports",
+      "score": 70,
       "alternatives": [
-        "game_stick_l3",
-        "game_stick_right",
-        "game_stick_r3"
+        "joystick",
+        "game_stick_left",
+        "game_stick_l3"
       ],
-      "note": "arcade console + stick"
+      "note": "ball-top arcade joystick;"
     },
     "arcade.stick.console.fill": {
-      "material": "game_stick_left",
+      "material": "sports_esports",
       "fill": true,
-      "score": 55,
+      "score": 70,
       "alternatives": [
+        "game_stick_left",
         "game_stick_l3",
-        "game_stick_right",
-        "game_stick_r3"
+        "game_stick_right"
       ],
-      "note": ""
+      "note": "mirror of arcade.stick.console (Tom's pick)"
     },
     "archivebox": {
       "material": "archive",
@@ -3975,45 +3975,45 @@
     },
     "arrow.down.backward.and.arrow.up.forward.rectangle": {
       "material": "open_in_full",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.backward.and.arrow.up.forward.rectangle.fill": {
       "material": "open_in_full",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.backward.and.arrow.up.forward.square": {
       "material": "open_in_full",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.backward.and.arrow.up.forward.square.fill": {
       "material": "open_in_full",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.backward.circle": {
       "material": "south_west",
@@ -4027,13 +4027,13 @@
     },
     "arrow.down.backward.circle.dotted": {
       "material": "south_west",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "arrow_drop_down_circle",
         "arrow_back_ios",
         "arrow_back_ios_new"
       ],
-      "note": "dotted circle"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.backward.circle.fill": {
       "material": "south_west",
@@ -4048,24 +4048,24 @@
     },
     "arrow.down.backward.square": {
       "material": "south_west",
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "arrow_drop_down_circle",
         "arrow_back_ios",
         "arrow_back_ios_new"
       ],
-      "note": "square"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.backward.square.fill": {
       "material": "south_west",
       "fill": true,
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "arrow_drop_down_circle",
         "arrow_back_ios",
         "arrow_back_ios_new"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.backward.toptrailing.rectangle": {
       "material": "south_west",
@@ -4163,24 +4163,24 @@
     },
     "arrow.down.document": {
       "material": "file_download",
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "description",
         "draft",
         "insert_drive_file"
       ],
-      "note": "document + down arrow"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.document.fill": {
       "material": "file_download",
       "fill": true,
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "description",
         "draft",
         "insert_drive_file"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.forward": {
       "material": "south_east",
@@ -4204,66 +4204,66 @@
     },
     "arrow.down.forward.and.arrow.up.backward.circle": {
       "material": "open_in_full",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": "diagonal resize"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.forward.and.arrow.up.backward.circle.fill": {
       "material": "open_in_full",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.forward.and.arrow.up.backward.rectangle": {
       "material": "open_in_full",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": "diagonal resize-out"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.forward.and.arrow.up.backward.rectangle.fill": {
       "material": "open_in_full",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.forward.and.arrow.up.backward.square": {
-      "material": "open_in_full",
-      "score": 50,
+      "material": "close_fullscreen",
+      "score": 65,
       "alternatives": [
+        "open_in_full",
         "fast_forward",
-        "arrows_up_down_circle",
-        "arrow_drop_down_circle"
+        "arrows_up_down_circle"
       ],
-      "note": ""
+      "note": "user: arrows inward = collapse (corrects open_in_full)"
     },
     "arrow.down.forward.and.arrow.up.backward.square.fill": {
       "material": "open_in_full",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.forward.circle": {
       "material": "south_east",
@@ -4277,13 +4277,13 @@
     },
     "arrow.down.forward.circle.dotted": {
       "material": "south_east",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrow_drop_down_circle",
         "forward"
       ],
-      "note": "dotted circle"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.forward.circle.fill": {
       "material": "south_east",
@@ -4298,24 +4298,24 @@
     },
     "arrow.down.forward.square": {
       "material": "south_east",
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrow_drop_down_circle",
         "forward"
       ],
-      "note": "square"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.forward.square.fill": {
       "material": "south_east",
       "fill": true,
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrow_drop_down_circle",
         "forward"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.forward.topleading.rectangle": {
       "material": "south_east",
@@ -4381,24 +4381,24 @@
     },
     "arrow.down.left.and.arrow.up.right.circle": {
       "material": "open_in_full",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "arrows_left_right_circle",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": "circle"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.left.and.arrow.up.right.circle.fill": {
       "material": "open_in_full",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "arrows_left_right_circle",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.left.and.arrow.up.right.rectangle": {
       "material": "open_in_full",
@@ -4423,24 +4423,24 @@
     },
     "arrow.down.left.and.arrow.up.right.square": {
       "material": "open_in_full",
-      "score": 52,
+      "score": 65,
       "alternatives": [
         "open_in_new",
         "open_in_new_down",
         "arrows_left_right_circle"
       ],
-      "note": "square"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.left.and.arrow.up.right.square.fill": {
       "material": "open_in_full",
       "fill": true,
-      "score": 52,
+      "score": 65,
       "alternatives": [
         "open_in_new",
         "open_in_new_down",
         "arrows_left_right_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.left.arrow.up.right": {
       "material": "open_in_full",
@@ -4454,45 +4454,45 @@
     },
     "arrow.down.left.arrow.up.right.circle": {
       "material": "open_in_full",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "arrows_left_right_circle",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.left.arrow.up.right.circle.fill": {
       "material": "open_in_full",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "arrows_left_right_circle",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.left.arrow.up.right.square": {
       "material": "open_in_full",
-      "score": 52,
+      "score": 65,
       "alternatives": [
         "open_in_new",
         "open_in_new_down",
         "arrows_left_right_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.left.arrow.up.right.square.fill": {
       "material": "open_in_full",
       "fill": true,
-      "score": 52,
+      "score": 65,
       "alternatives": [
         "open_in_new",
         "open_in_new_down",
         "arrows_left_right_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.left.circle": {
       "material": "south_west",
@@ -4506,13 +4506,13 @@
     },
     "arrow.down.left.circle.dotted": {
       "material": "south_west",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "arrow_drop_down_circle",
         "west",
         "subdirectory_arrow_left"
       ],
-      "note": "dotted circle"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.left.circle.fill": {
       "material": "south_west",
@@ -4527,24 +4527,24 @@
     },
     "arrow.down.left.square": {
       "material": "south_west",
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "arrow_drop_down_circle",
         "west",
         "subdirectory_arrow_left"
       ],
-      "note": "square"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.left.square.fill": {
       "material": "south_west",
       "fill": true,
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "arrow_drop_down_circle",
         "west",
         "subdirectory_arrow_left"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.left.topright.rectangle": {
       "material": "south_west",
@@ -4704,13 +4704,13 @@
     },
     "arrow.down.right.circle.dotted": {
       "material": "south_east",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "arrow_drop_down_circle",
         "east",
         "forward"
       ],
-      "note": "dotted"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.right.circle.fill": {
       "material": "south_east",
@@ -4725,24 +4725,24 @@
     },
     "arrow.down.right.square": {
       "material": "south_east",
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "arrow_drop_down_circle",
         "east",
         "forward"
       ],
-      "note": "square"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.right.square.fill": {
       "material": "south_east",
       "fill": true,
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "arrow_drop_down_circle",
         "east",
         "forward"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.right.topleft.rectangle": {
       "material": "south_east",
@@ -4797,25 +4797,25 @@
       "note": "arrow.down.to.line"
     },
     "arrow.down.to.line.circle": {
-      "material": "vertical_align_bottom",
-      "score": 58,
+      "material": "download_for_offline",
+      "score": 65,
       "alternatives": [
+        "vertical_align_bottom",
         "arrow_drop_down_circle",
-        "arrow_downward_alt",
-        "arrow_cool_down"
+        "arrow_downward_alt"
       ],
-      "note": "circle"
+      "note": "user: down-arrow-to-line in circle"
     },
     "arrow.down.to.line.circle.fill": {
-      "material": "vertical_align_bottom",
+      "material": "download_for_offline",
       "fill": true,
-      "score": 58,
+      "score": 65,
       "alternatives": [
+        "vertical_align_bottom",
         "arrow_drop_down_circle",
-        "arrow_downward_alt",
-        "arrow_cool_down"
+        "arrow_downward_alt"
       ],
-      "note": ""
+      "note": "user: down-arrow-to-line in circle"
     },
     "arrow.down.to.line.compact": {
       "material": "vertical_align_bottom",
@@ -4829,24 +4829,24 @@
     },
     "arrow.down.to.line.square": {
       "material": "vertical_align_bottom",
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "arrow_drop_down_circle",
         "arrow_downward_alt",
         "arrow_cool_down"
       ],
-      "note": "square"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.down.to.line.square.fill": {
       "material": "vertical_align_bottom",
       "fill": true,
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "arrow_drop_down_circle",
         "arrow_downward_alt",
         "arrow_cool_down"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.forward": {
       "material": "arrow_forward",
@@ -4902,13 +4902,13 @@
     "arrow.forward.folder.fill": {
       "material": "drive_file_move",
       "fill": true,
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "forward",
         "folder"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.forward.square": {
       "material": "arrow_forward_ios",
@@ -4973,25 +4973,25 @@
       "note": ""
     },
     "arrow.forward.to.line.square": {
-      "material": "line_end_arrow",
-      "score": 55,
+      "material": "last_page",
+      "score": 65,
       "alternatives": [
+        "line_end_arrow",
         "fast_forward",
-        "forward",
-        "forward_circle"
+        "forward"
       ],
-      "note": "arrow to line"
+      "note": "user: preserving semantic meaning (skip to end)"
     },
     "arrow.forward.to.line.square.fill": {
-      "material": "line_end_arrow",
+      "material": "last_page",
       "fill": true,
-      "score": 55,
+      "score": 65,
       "alternatives": [
+        "line_end_arrow",
         "fast_forward",
-        "forward",
-        "forward_circle"
+        "forward"
       ],
-      "note": ""
+      "note": "user: preserving semantic meaning (skip to end)"
     },
     "arrow.left": {
       "material": "arrow_back",
@@ -5106,24 +5106,24 @@
     },
     "arrow.left.arrow.right.square": {
       "material": "swap_horiz",
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "arrows_left_right_circle",
         "east",
         "west"
       ],
-      "note": "swap_horiz, square"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.left.arrow.right.square.fill": {
       "material": "swap_horiz",
       "fill": true,
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "arrows_left_right_circle",
         "east",
         "west"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.left.circle": {
       "material": "arrow_circle_left",
@@ -5189,24 +5189,24 @@
     },
     "arrow.left.to.line.circle": {
       "material": "line_start_arrow",
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "west",
         "arrow_top_left",
         "arrow_left"
       ],
-      "note": "circle"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.left.to.line.circle.fill": {
       "material": "line_start_arrow",
       "fill": true,
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "west",
         "arrow_top_left",
         "arrow_left"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.left.to.line.compact": {
       "material": "line_start_arrow",
@@ -5220,24 +5220,24 @@
     },
     "arrow.left.to.line.square": {
       "material": "line_start_arrow",
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "west",
         "arrow_top_left",
         "arrow_left"
       ],
-      "note": "square"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.left.to.line.square.fill": {
       "material": "line_start_arrow",
       "fill": true,
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "west",
         "arrow_top_left",
         "arrow_left"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.right": {
       "material": "arrow_forward",
@@ -5372,24 +5372,24 @@
     },
     "arrow.right.to.line.square": {
       "material": "line_end_arrow",
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "east",
         "forward",
         "arrow_right_alt"
       ],
-      "note": "square"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.right.to.line.square.fill": {
       "material": "line_end_arrow",
       "fill": true,
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "east",
         "forward",
         "arrow_right_alt"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.trianglehead.2.clockwise": {
       "material": "autorenew",
@@ -5932,24 +5932,24 @@
     },
     "arrow.up.and.down.square": {
       "material": "arrows_up_down_circle",
-      "score": 50,
+      "score": 62,
       "alternatives": [
         "arrow_drop_down_circle",
         "edit_arrow_up",
         "thermostat_arrow_up"
       ],
-      "note": "square enclosure"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.and.down.square.fill": {
       "material": "arrows_up_down_circle",
       "fill": true,
-      "score": 50,
+      "score": 62,
       "alternatives": [
         "arrow_drop_down_circle",
         "edit_arrow_up",
         "thermostat_arrow_up"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.and.down.text.horizontal": {
       "material": "format_line_spacing",
@@ -6034,24 +6034,24 @@
     },
     "arrow.up.arrow.down.square": {
       "material": "swap_vert",
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "import_export",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": "swap_vert, square"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.arrow.down.square.fill": {
       "material": "swap_vert",
       "fill": true,
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "import_export",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.backward": {
       "material": "north_west",
@@ -6075,66 +6075,66 @@
     },
     "arrow.up.backward.and.arrow.down.forward.circle": {
       "material": "open_in_full",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": "diagonal resize"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.backward.and.arrow.down.forward.circle.fill": {
       "material": "open_in_full",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.backward.and.arrow.down.forward.rectangle": {
       "material": "open_in_full",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.backward.and.arrow.down.forward.rectangle.fill": {
       "material": "open_in_full",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.backward.and.arrow.down.forward.square": {
       "material": "open_in_full",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.backward.and.arrow.down.forward.square.fill": {
       "material": "open_in_full",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "arrows_up_down_circle",
         "arrow_drop_down_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.backward.bottomtrailing.rectangle": {
       "material": "north_west",
@@ -6169,13 +6169,13 @@
     },
     "arrow.up.backward.circle.dotted": {
       "material": "north_west",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "arrow_back_ios",
         "arrow_back_ios_new",
         "arrow_back"
       ],
-      "note": "dotted"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.backward.circle.fill": {
       "material": "north_west",
@@ -6190,24 +6190,24 @@
     },
     "arrow.up.backward.square": {
       "material": "north_west",
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "arrow_back_ios",
         "arrow_back_ios_new",
         "arrow_back"
       ],
-      "note": "square"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.backward.square.fill": {
       "material": "north_west",
       "fill": true,
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "arrow_back_ios",
         "arrow_back_ios_new",
         "arrow_back"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.bin": {
       "material": "restore_from_trash",
@@ -6252,13 +6252,13 @@
     },
     "arrow.up.circle.dotted": {
       "material": "arrow_circle_up",
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "arrow_upward",
         "keyboard_double_arrow_up",
         "arrow_upward_alt"
       ],
-      "note": "dotted"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.circle.fill": {
       "material": "arrow_circle_up",
@@ -6334,67 +6334,67 @@
       "note": "diagonal arrows"
     },
     "arrow.up.forward.and.arrow.down.backward.circle": {
-      "material": "open_in_full",
-      "score": 50,
+      "material": "close_fullscreen",
+      "score": 65,
       "alternatives": [
+        "open_in_full",
         "fast_forward",
-        "arrows_up_down_circle",
-        "arrow_drop_down_circle"
+        "arrows_up_down_circle"
       ],
-      "note": "diagonal resize"
+      "note": "user: arrows inward = collapse (corrects open_in_full)"
     },
     "arrow.up.forward.and.arrow.down.backward.circle.fill": {
-      "material": "open_in_full",
+      "material": "close_fullscreen",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
+        "open_in_full",
         "fast_forward",
-        "arrows_up_down_circle",
-        "arrow_drop_down_circle"
+        "arrows_up_down_circle"
       ],
-      "note": ""
+      "note": "user: arrows inward = collapse (corrects open_in_full)"
     },
     "arrow.up.forward.and.arrow.down.backward.rectangle": {
-      "material": "open_in_full",
-      "score": 50,
+      "material": "close_fullscreen",
+      "score": 65,
       "alternatives": [
+        "open_in_full",
         "fast_forward",
-        "arrows_up_down_circle",
-        "arrow_drop_down_circle"
+        "arrows_up_down_circle"
       ],
-      "note": ""
+      "note": "user: arrows inward = collapse (corrects open_in_full)"
     },
     "arrow.up.forward.and.arrow.down.backward.rectangle.fill": {
-      "material": "open_in_full",
+      "material": "close_fullscreen",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
+        "open_in_full",
         "fast_forward",
-        "arrows_up_down_circle",
-        "arrow_drop_down_circle"
+        "arrows_up_down_circle"
       ],
-      "note": ""
+      "note": "user: arrows inward = collapse (corrects open_in_full)"
     },
     "arrow.up.forward.and.arrow.down.backward.square": {
-      "material": "open_in_full",
-      "score": 50,
+      "material": "close_fullscreen",
+      "score": 65,
       "alternatives": [
+        "open_in_full",
         "fast_forward",
-        "arrows_up_down_circle",
-        "arrow_drop_down_circle"
+        "arrows_up_down_circle"
       ],
-      "note": ""
+      "note": "user: arrows inward = collapse (corrects open_in_full)"
     },
     "arrow.up.forward.and.arrow.down.backward.square.fill": {
-      "material": "open_in_full",
+      "material": "close_fullscreen",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
+        "open_in_full",
         "fast_forward",
-        "arrows_up_down_circle",
-        "arrow_drop_down_circle"
+        "arrows_up_down_circle"
       ],
-      "note": ""
+      "note": "user: arrows inward = collapse (corrects open_in_full)"
     },
     "arrow.up.forward.app": {
       "material": "open_in_new",
@@ -6419,34 +6419,34 @@
     },
     "arrow.up.forward.bottomleading.rectangle": {
       "material": "open_in_new",
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "keyboard_double_arrow_up",
         "forward"
       ],
-      "note": "arrow from rect"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.forward.bottomleading.rectangle.fill": {
       "material": "open_in_new",
       "fill": true,
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "keyboard_double_arrow_up",
         "forward"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.forward.circle": {
       "material": "north_east",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "keyboard_double_arrow_up",
         "forward"
       ],
-      "note": "up-forward circle"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.forward.circle.dotted": {
       "material": "north_east",
@@ -6461,13 +6461,13 @@
     "arrow.up.forward.circle.fill": {
       "material": "north_east",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "keyboard_double_arrow_up",
         "forward"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.forward.square": {
       "material": "open_in_new",
@@ -6625,46 +6625,46 @@
       "note": "diagonal expand"
     },
     "arrow.up.left.arrow.down.right.circle": {
-      "material": "open_in_full",
-      "score": 50,
+      "material": "swap_horizontal_circle",
+      "score": 65,
       "alternatives": [
+        "open_in_full",
         "arrows_left_right_circle",
-        "arrows_up_down_circle",
-        "arrow_drop_down_circle"
+        "arrows_up_down_circle"
       ],
-      "note": "circle"
+      "note": "user: closer semantically (swap, over visual expand)"
     },
     "arrow.up.left.arrow.down.right.circle.fill": {
-      "material": "open_in_full",
+      "material": "swap_horizontal_circle",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
+        "open_in_full",
         "arrows_left_right_circle",
-        "arrows_up_down_circle",
-        "arrow_drop_down_circle"
+        "arrows_up_down_circle"
       ],
-      "note": ""
+      "note": "user: closer semantically (swap, over visual expand)"
     },
     "arrow.up.left.arrow.down.right.square": {
-      "material": "open_in_full",
-      "score": 52,
+      "material": "swap_horiz",
+      "score": 65,
       "alternatives": [
+        "open_in_full",
         "arrows_left_right_circle",
-        "arrows_up_down_circle",
-        "arrow_drop_down_circle"
+        "arrows_up_down_circle"
       ],
-      "note": "square"
+      "note": "user: closer semantically (swap, over visual expand)"
     },
     "arrow.up.left.arrow.down.right.square.fill": {
-      "material": "open_in_full",
+      "material": "swap_horiz",
       "fill": true,
-      "score": 52,
+      "score": 65,
       "alternatives": [
+        "open_in_full",
         "arrows_left_right_circle",
-        "arrows_up_down_circle",
-        "arrow_drop_down_circle"
+        "arrows_up_down_circle"
       ],
-      "note": ""
+      "note": "user: closer semantically (swap, over visual expand)"
     },
     "arrow.up.left.bottomright.rectangle": {
       "material": "north_west",
@@ -6699,13 +6699,13 @@
     },
     "arrow.up.left.circle.dotted": {
       "material": "north_west",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "west",
         "arrow_top_left",
         "subdirectory_arrow_left"
       ],
-      "note": "dotted"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.left.circle.fill": {
       "material": "north_west",
@@ -6720,24 +6720,24 @@
     },
     "arrow.up.left.square": {
       "material": "north_west",
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "west",
         "arrow_top_left",
         "subdirectory_arrow_left"
       ],
-      "note": "square"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.left.square.fill": {
       "material": "north_west",
       "fill": true,
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "west",
         "arrow_top_left",
         "subdirectory_arrow_left"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.message": {
       "material": "chat",
@@ -6791,25 +6791,25 @@
       "note": "diagonal expand"
     },
     "arrow.up.right.and.arrow.down.left.circle": {
-      "material": "open_in_full",
-      "score": 50,
+      "material": "close_fullscreen",
+      "score": 65,
       "alternatives": [
+        "open_in_full",
         "arrows_left_right_circle",
-        "arrows_up_down_circle",
-        "arrow_drop_down_circle"
+        "arrows_up_down_circle"
       ],
-      "note": "circle"
+      "note": "user: arrows inward = collapse (corrects open_in_full)"
     },
     "arrow.up.right.and.arrow.down.left.circle.fill": {
-      "material": "open_in_full",
+      "material": "close_fullscreen",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
+        "open_in_full",
         "arrows_left_right_circle",
-        "arrows_up_down_circle",
-        "arrow_drop_down_circle"
+        "arrows_up_down_circle"
       ],
-      "note": ""
+      "note": "user: arrows inward = collapse (corrects open_in_full)"
     },
     "arrow.up.right.and.arrow.down.left.rectangle": {
       "material": "open_in_full",
@@ -6886,13 +6886,13 @@
     },
     "arrow.up.right.circle.dotted": {
       "material": "north_east",
-      "score": 50,
+      "score": 65,
       "alternatives": [
         "mobile_arrow_up_right",
         "east",
         "forward"
       ],
-      "note": "dotted"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.right.circle.fill": {
       "material": "north_east",
@@ -6980,24 +6980,24 @@
     },
     "arrow.up.to.line.circle": {
       "material": "vertical_align_top",
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "arrow_upward_alt",
         "arrow_upward",
         "keyboard_double_arrow_up"
       ],
-      "note": "circle"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.to.line.circle.fill": {
       "material": "vertical_align_top",
       "fill": true,
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "arrow_upward_alt",
         "arrow_upward",
         "keyboard_double_arrow_up"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.to.line.compact": {
       "material": "vertical_align_top",
@@ -7011,24 +7011,24 @@
     },
     "arrow.up.to.line.square": {
       "material": "vertical_align_top",
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "arrow_upward_alt",
         "arrow_upward",
         "keyboard_double_arrow_up"
       ],
-      "note": "square"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.to.line.square.fill": {
       "material": "vertical_align_top",
       "fill": true,
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "arrow_upward_alt",
         "arrow_upward",
         "keyboard_double_arrow_up"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.up.trash": {
       "material": "restore_from_trash",
@@ -7198,24 +7198,24 @@
     },
     "arrow.uturn.forward.square": {
       "material": "redo",
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "forward",
         "forward_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.uturn.forward.square.fill": {
       "material": "redo",
       "fill": true,
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "fast_forward",
         "forward",
         "forward_circle"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.uturn.left": {
       "material": "undo",
@@ -7260,24 +7260,24 @@
     },
     "arrow.uturn.left.square": {
       "material": "undo",
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "west",
         "arrow_top_left",
         "arrow_back"
       ],
-      "note": "square"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.uturn.left.square.fill": {
       "material": "undo",
       "fill": true,
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "west",
         "arrow_top_left",
         "arrow_back"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.uturn.right": {
       "material": "redo",
@@ -7312,24 +7312,24 @@
     },
     "arrow.uturn.right.square": {
       "material": "redo",
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "east",
         "forward",
         "arrow_right_alt"
       ],
-      "note": "square"
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.uturn.right.square.fill": {
       "material": "redo",
       "fill": true,
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "east",
         "forward",
         "arrow_right_alt"
       ],
-      "note": ""
+      "note": "directional bump (enclosure/dotted lost; direction correct)"
     },
     "arrow.uturn.up": {
       "material": "arrow_upward",
@@ -7570,15 +7570,15 @@
       "note": "forward in circle"
     },
     "arrowshape.forward.circle.fill": {
-      "material": "forward_circle",
+      "material": "arrow_circle_right",
       "fill": true,
-      "score": 55,
+      "score": 72,
       "alternatives": [
+        "forward_circle",
         "fast_forward",
-        "forward",
-        "arrow_forward_ios"
+        "forward"
       ],
-      "note": ""
+      "note": "filled circle + right arrow; arrow_circle_right beats forward_circle (skip-style)"
     },
     "arrowshape.forward.fill": {
       "material": "arrow_forward",
@@ -8076,13 +8076,13 @@
     "arrowtriangle.backward.circle.fill": {
       "material": "arrow_circle_left",
       "fill": true,
-      "score": 55,
+      "score": 70,
       "alternatives": [
         "arrow_back_ios",
         "arrow_back_ios_new",
         "fast_rewind"
       ],
-      "note": ""
+      "note": "left indicator in filled circle"
     },
     "arrowtriangle.backward.fill": {
       "material": "arrow_left",
@@ -8149,13 +8149,13 @@
     "arrowtriangle.down.2.fill": {
       "material": "keyboard_double_arrow_down",
       "fill": true,
-      "score": 58,
+      "score": 72,
       "alternatives": [
         "arrow_downward",
         "trending_down",
         "arrow_downward_alt"
       ],
-      "note": ""
+      "note": "double-down chevrons"
     },
     "arrowtriangle.down.circle": {
       "material": "arrow_drop_down_circle",
@@ -8191,24 +8191,24 @@
     },
     "arrowtriangle.down.square": {
       "material": "arrow_drop_down",
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "arrow_drop_down_circle",
         "arrows_up_down_circle",
         "arrow_downward"
       ],
-      "note": "square"
+      "note": "down triangle (square lost)"
     },
     "arrowtriangle.down.square.fill": {
       "material": "arrow_drop_down",
       "fill": true,
-      "score": 55,
+      "score": 65,
       "alternatives": [
         "arrow_drop_down_circle",
         "arrows_up_down_circle",
         "arrow_downward"
       ],
-      "note": ""
+      "note": "filled down triangle"
     },
     "arrowtriangle.forward": {
       "material": "play_arrow",
@@ -8441,15 +8441,15 @@
       "note": "square"
     },
     "arrowtriangle.right.square.fill": {
-      "material": "arrow_right",
+      "material": "play_arrow",
       "fill": true,
-      "score": 55,
+      "score": 62,
       "alternatives": [
+        "arrow_right",
         "east",
-        "forward",
-        "forward_circle"
+        "forward"
       ],
-      "note": ""
+      "note": "solid right triangle; play_arrow matches the triangle better than the line arrow_right (square lost)"
     },
     "arrowtriangle.up": {
       "material": "arrow_drop_up",
@@ -8515,13 +8515,13 @@
     "arrowtriangle.up.circle.fill": {
       "material": "arrow_circle_up",
       "fill": true,
-      "score": 58,
+      "score": 72,
       "alternatives": [
         "arrows_up_down_circle",
         "arrow_upward",
         "keyboard_double_arrow_up"
       ],
-      "note": ""
+      "note": "up indicator in filled circle"
     },
     "arrowtriangle.up.fill": {
       "material": "arrow_drop_up",
@@ -9256,14 +9256,14 @@
       "note": "bag + plus -> shopping_bag"
     },
     "bag.badge.questionmark": {
-      "material": "shopping_bag",
-      "score": 58,
+      "material": "personal_bag_question",
+      "score": 78,
       "alternatives": [
+        "shopping_bag",
         "help",
-        "shopping_bag_speed",
-        "personal_bag_question"
+        "shopping_bag_speed"
       ],
-      "note": "bag + question -> shopping_bag"
+      "note": "bag + question; consistent with bag.fill.badge.questionmark"
     },
     "bag.circle": {
       "material": "shopping_bag",
@@ -9318,14 +9318,14 @@
       "note": "bag.fill.badge.plus \u2192 shopping_bag"
     },
     "bag.fill.badge.questionmark": {
-      "material": "shopping_bag",
-      "score": 55,
+      "material": "personal_bag_question",
+      "score": 75,
       "alternatives": [
+        "shopping_bag",
         "help",
-        "shopping_bag_speed",
-        "shopping_cart"
+        "shopping_bag_speed"
       ],
-      "note": "bag+?"
+      "note": "filled bag + question badge, exact"
     },
     "bahtsign.arrow.trianglehead.counterclockwise.rotate.90": {
       "material": "autorenew",
@@ -11058,15 +11058,15 @@
       "note": "SF shows horizontal bolt in circle; offline_bolt (#1) is bolt in circle, better than bolt (now)"
     },
     "bolt.horizontal.circle.fill": {
-      "material": "bolt",
+      "material": "offline_bolt",
       "fill": true,
-      "score": 55,
+      "score": 72,
       "alternatives": [
+        "bolt",
         "energy",
-        "swap_horizontal_circle",
-        "flash_on"
+        "swap_horizontal_circle"
       ],
-      "note": ""
+      "note": "bolt in circle; offline_bolt has the circle, plain bolt didn't"
     },
     "bolt.horizontal.fill": {
       "material": "bolt",
@@ -11268,25 +11268,25 @@
       "note": ""
     },
     "book.badge.plus": {
-      "material": "menu_book",
-      "score": 55,
+      "material": "library_add",
+      "score": 65,
       "alternatives": [
+        "menu_book",
         "add",
-        "menu",
-        "book"
+        "menu"
       ],
-      "note": "book + plus -> menu_book"
+      "note": "book + add; library_add has the plus, menu_book didn't"
     },
     "book.badge.plus.fill": {
-      "material": "menu_book",
+      "material": "library_add",
       "fill": true,
-      "score": 55,
+      "score": 65,
       "alternatives": [
+        "menu_book",
         "add",
-        "menu",
-        "book"
+        "menu"
       ],
-      "note": ""
+      "note": "mirror of book.badge.plus"
     },
     "book.circle": {
       "material": "menu_book",
@@ -11919,15 +11919,15 @@
       "note": "circle"
     },
     "bubble.right.circle.fill": {
-      "material": "chat",
+      "material": "chat_bubble",
       "fill": true,
-      "score": 55,
+      "score": 65,
       "alternatives": [
+        "chat",
         "bubble",
-        "east",
-        "comment"
+        "east"
       ],
-      "note": ""
+      "note": "AUDIT TRIM: empty bubble (circle lost); chat_bubble cleaner than chat"
     },
     "bubble.right.fill": {
       "material": "chat_bubble",
@@ -13161,25 +13161,6 @@
       ],
       "note": ""
     },
-    "capsule.on.rectangle": {
-      "material": "pill",
-      "score": 50,
-      "alternatives": [
-        "medication",
-        "pill_off"
-      ],
-      "note": "capsule on rectangle -> pill"
-    },
-    "capsule.on.rectangle.fill": {
-      "material": "pill",
-      "fill": true,
-      "score": 50,
-      "alternatives": [
-        "medication",
-        "pill_off"
-      ],
-      "note": ""
-    },
     "capsule.portrait": {
       "material": "crop_portrait",
       "score": 45,
@@ -13272,15 +13253,15 @@
       "note": "comment shows speech bubble with horizontal lines, matches captions-in-bubble"
     },
     "captions.bubble.fill": {
-      "material": "chat",
+      "material": "comment",
       "fill": true,
-      "score": 55,
+      "score": 75,
       "alternatives": [
-        "comment",
+        "chat",
         "bubble",
         "chat_bubble_outline"
       ],
-      "note": ""
+      "note": "mirror of captions.bubble"
     },
     "car": {
       "material": "directions_car",
@@ -13293,14 +13274,14 @@
       "note": ""
     },
     "car.2": {
-      "material": "directions_car",
-      "score": 55,
+      "material": "traffic_jam",
+      "score": 65,
       "alternatives": [
+        "directions_car",
         "directions",
-        "directions_car_filled",
-        "directions_bus"
+        "directions_car_filled"
       ],
-      "note": "two cars ~ directions_car"
+      "note": "SF is two cars; traffic_jam shows multiple cars (visual), beats single directions_car"
     },
     "car.2.fill": {
       "material": "directions_car",
@@ -13324,15 +13305,15 @@
       "note": "car_gear = car with gear icon, direct visual match"
     },
     "car.badge.gearshape.fill": {
-      "material": "directions_car",
+      "material": "car_gear",
       "fill": true,
-      "score": 58,
+      "score": 82,
       "alternatives": [
+        "directions_car",
         "settings",
-        "directions",
-        "car_gear"
+        "directions"
       ],
-      "note": ""
+      "note": "mirror of car.badge.gearshape"
     },
     "car.circle": {
       "material": "directions_car",
@@ -17038,13 +17019,13 @@
     "chevron.backward.circle.fill": {
       "material": "chevron_backward",
       "fill": true,
-      "score": 55,
+      "score": 62,
       "alternatives": [
         "expand",
         "arrow_back_ios",
         "chevron_left"
       ],
-      "note": "chevron back in circle"
+      "note": "AUDIT TRIM: back chevron (circle lost)"
     },
     "chevron.backward.square": {
       "material": "chevron_backward",
@@ -17069,13 +17050,13 @@
     },
     "chevron.backward.to.line": {
       "material": "first_page",
-      "score": 55,
+      "score": 72,
       "alternatives": [
         "expand",
         "chevron_backward",
         "chevron_line_up"
       ],
-      "note": "chevron-to-line left"
+      "note": "|< go-to-first"
     },
     "chevron.compact.backward": {
       "material": "chevron_backward",
@@ -17389,13 +17370,13 @@
     },
     "chevron.left.chevron.right": {
       "material": "code",
-      "score": 58,
+      "score": 65,
       "alternatives": [
         "west",
         "east",
         "forward"
       ],
-      "note": "< > apart"
+      "note": "<> code symbol"
     },
     "chevron.left.circle": {
       "material": "chevron_left",
@@ -17488,15 +17469,15 @@
       "note": "right chevron in circle; expand_circle_right shows chevron in circle"
     },
     "chevron.right.circle.fill": {
-      "material": "chevron_right",
+      "material": "expand_circle_right",
       "fill": true,
-      "score": 55,
+      "score": 75,
       "alternatives": [
+        "chevron_right",
         "east",
-        "forward",
-        "expand"
+        "forward"
       ],
-      "note": ""
+      "note": "chevron in circle; consistent with chevron.right.circle"
     },
     "chevron.right.dotted.chevron.right": {
       "material": "keyboard_double_arrow_right",
@@ -18615,27 +18596,6 @@
         "help",
         "access_time",
         "schedule_send"
-      ],
-      "note": ""
-    },
-    "clock.badge.xmark": {
-      "material": "schedule",
-      "score": 50,
-      "alternatives": [
-        "close",
-        "cancel",
-        "clear"
-      ],
-      "note": "clock + xmark"
-    },
-    "clock.badge.xmark.fill": {
-      "material": "schedule",
-      "fill": true,
-      "score": 50,
-      "alternatives": [
-        "close",
-        "cancel",
-        "clear"
       ],
       "note": ""
     },
@@ -21486,15 +21446,15 @@
       "note": "visual: bars pushed right (distribute vs align concept)"
     },
     "distribute.horizontal.right.fill": {
-      "material": "horizontal_distribute",
+      "material": "align_horizontal_right",
       "fill": true,
-      "score": 55,
+      "score": 68,
       "alternatives": [
+        "horizontal_distribute",
         "east",
-        "forward",
-        "align_horizontal_right"
+        "forward"
       ],
-      "note": ""
+      "note": "mirror of distribute.horizontal.right"
     },
     "distribute.vertical": {
       "material": "vertical_distribute",
@@ -22231,14 +22191,14 @@
       "note": "door + hand -> door_back"
     },
     "door.left.hand.open": {
-      "material": "door_back",
-      "score": 52,
+      "material": "door_open",
+      "score": 75,
       "alternatives": [
+        "door_back",
         "west",
-        "back_hand",
-        "door_open"
+        "back_hand"
       ],
-      "note": "door open + hand -> door_back"
+      "note": "open door; door_open clearly beats door_back"
     },
     "door.right.hand.closed": {
       "material": "door_front",
@@ -22553,14 +22513,14 @@
       "note": "dpad, weak"
     },
     "dpad.right.filled": {
-      "material": "gamepad",
-      "score": 50,
+      "material": "gamepad_right",
+      "score": 85,
       "alternatives": [
+        "gamepad",
         "east",
-        "forward",
-        "arrow_right_alt"
+        "forward"
       ],
-      "note": "dpad right"
+      "note": "d-pad right filled; consistent with arrowkeys.right.filled->gamepad_right"
     },
     "dpad.up.filled": {
       "material": "gamepad",
@@ -22968,14 +22928,14 @@
       "note": "SF shows single left earbud in ear; earbud_left (now candidate #2) is exact match; earbuds (now) less specific"
     },
     "earbuds.in.ear.right": {
-      "material": "earbuds",
-      "score": 55,
+      "material": "earbud_right",
+      "score": 65,
       "alternatives": [
+        "earbuds",
         "east",
-        "hearing",
-        "forward"
+        "hearing"
       ],
-      "note": "earbuds right"
+      "note": "single right earbud (specific beats generic earbuds)"
     },
     "earbuds.stemless": {
       "material": "earbuds",
@@ -23154,14 +23114,14 @@
       "note": ""
     },
     "ellipsis.calendar": {
-      "material": "event",
-      "score": 50,
+      "material": "calendar_month",
+      "score": 65,
       "alternatives": [
+        "event",
         "pending",
-        "more",
-        "more_time"
+        "more"
       ],
-      "note": "ellipsis calendar -> event"
+      "note": "generic calendar; ellipsis-dots nuance lost but calendar_month is the clean generic"
     },
     "ellipsis.circle": {
       "material": "pending",
@@ -23681,15 +23641,15 @@
       "note": "SF shows stacked envelopes; stacked_email (#0) is exact concept match, better than email (now)"
     },
     "envelope.stack.fill": {
-      "material": "email",
+      "material": "stacked_email",
       "fill": true,
-      "score": 50,
+      "score": 78,
       "alternatives": [
+        "email",
         "mail",
-        "stack",
-        "mail_outline"
+        "stack"
       ],
-      "note": ""
+      "note": "stacked envelopes; consistent with envelope.stack"
     },
     "environments": {
       "material": "terrain",
@@ -24102,15 +24062,15 @@
       "note": "SF shows EV charger with arrow; ev_charger (#0) shows the charging station, better than charger (now)"
     },
     "ev.charger.arrowtriangle.right.fill": {
-      "material": "charger",
+      "material": "ev_charger",
       "fill": true,
-      "score": 55,
+      "score": 80,
       "alternatives": [
+        "charger",
         "east",
-        "forward",
-        "ev_charger"
+        "forward"
       ],
-      "note": ""
+      "note": "EV charging station; ev_charger exact vs generic charger"
     },
     "ev.charger.exclamationmark": {
       "material": "warning",
@@ -25786,14 +25746,14 @@
       "note": ""
     },
     "figure.barre": {
-      "material": "person",
-      "score": 50,
+      "material": "sports_gymnastics",
+      "score": 65,
       "alternatives": [
+        "person",
         "manage_accounts",
-        "person_outline",
-        "perm_identity"
+        "person_outline"
       ],
-      "note": "barre -> person"
+      "note": "ballet-barre figure; gymnast pose is the closest figure"
     },
     "figure.barre.circle": {
       "material": "run_circle",
@@ -25920,25 +25880,25 @@
       "note": "boxing -> person"
     },
     "figure.boxing.circle": {
-      "material": "run_circle",
-      "score": 50,
+      "material": "sports_martial_arts",
+      "score": 62,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "person",
-        "manage_accounts"
+        "person"
       ],
-      "note": ""
+      "note": "combat-sport figure beats the runner (run_circle); no boxing-specific glyph"
     },
     "figure.boxing.circle.fill": {
-      "material": "run_circle",
+      "material": "sports_martial_arts",
       "fill": true,
-      "score": 50,
+      "score": 62,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "person",
-        "manage_accounts"
+        "person"
       ],
-      "note": ""
+      "note": "AUDIT FIX: figure form (sports_mma is a glove); consistent with figure.boxing.circle"
     },
     "figure.child": {
       "material": "account_child",
@@ -26086,14 +26046,14 @@
       "note": "conceptual: gym/training (loses the plank figure)"
     },
     "figure.core.training.circle": {
-      "material": "run_circle",
-      "score": 50,
+      "material": "sports_gymnastics",
+      "score": 62,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "model_training",
-        "on_device_training"
+        "model_training"
       ],
-      "note": ""
+      "note": "training/body figure beats the runner; consistent w/ figure.mixed.cardio->sports_gymnastics"
     },
     "figure.core.training.circle.fill": {
       "material": "run_circle",
@@ -26324,14 +26284,14 @@
       "note": ""
     },
     "figure.fall": {
-      "material": "person",
-      "score": 50,
+      "material": "falling",
+      "score": 85,
       "alternatives": [
+        "person",
         "manage_accounts",
-        "person_outline",
-        "perm_identity"
+        "person_outline"
       ],
-      "note": "fall -> person"
+      "note": "falling person; falling is an exact pose match (was a plain person bust)"
     },
     "figure.fall.circle": {
       "material": "run_circle",
@@ -26458,25 +26418,25 @@
       "note": "flexibility ~ sports_gymnastics"
     },
     "figure.flexibility.circle": {
-      "material": "run_circle",
-      "score": 50,
+      "material": "sports_gymnastics",
+      "score": 68,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "sports_gymnastics",
         "person"
       ],
-      "note": ""
+      "note": "flexibility/stretch figure; gymnast beats the runner"
     },
     "figure.flexibility.circle.fill": {
-      "material": "run_circle",
+      "material": "sports_gymnastics",
       "fill": true,
-      "score": 50,
+      "score": 68,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "sports_gymnastics",
         "person"
       ],
-      "note": ""
+      "note": "mirror of figure.flexibility.circle"
     },
     "figure.golf": {
       "material": "sports_golf",
@@ -26520,25 +26480,25 @@
       "note": "gymnastics figure = sports_gymnastics"
     },
     "figure.gymnastics.circle": {
-      "material": "run_circle",
-      "score": 50,
+      "material": "sports_gymnastics",
+      "score": 70,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "sports_gymnastics",
         "person"
       ],
-      "note": ""
+      "note": "gymnast pose exact; circle enclosure lost (consistent w/ figure.*.circle band)"
     },
     "figure.gymnastics.circle.fill": {
-      "material": "run_circle",
+      "material": "sports_gymnastics",
       "fill": true,
-      "score": 50,
+      "score": 70,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "sports_gymnastics",
         "person"
       ],
-      "note": ""
+      "note": "mirror of figure.gymnastics.circle"
     },
     "figure.hand.cycling": {
       "material": "person_raised_hand",
@@ -26561,15 +26521,15 @@
       "note": "cycling figure; current run_circle was a RUNNER (wrong activity)"
     },
     "figure.hand.cycling.circle.fill": {
-      "material": "run_circle",
+      "material": "directions_bike",
       "fill": true,
-      "score": 50,
+      "score": 70,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "person_raised_hand",
-        "back_hand"
+        "person_raised_hand"
       ],
-      "note": ""
+      "note": "mirror of figure.hand.cycling.circle"
     },
     "figure.handball": {
       "material": "sports_handball",
@@ -26592,15 +26552,15 @@
       "note": "SF shows handball figure in circle; sports_handball (#1) is exact sport match; run_circle (now) is wrong sport"
     },
     "figure.handball.circle.fill": {
-      "material": "run_circle",
+      "material": "sports_handball",
       "fill": true,
-      "score": 50,
+      "score": 72,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "sports_handball",
         "person"
       ],
-      "note": ""
+      "note": "mirror of figure.handball.circle"
     },
     "figure.highintensity.intervaltraining": {
       "material": "person",
@@ -26747,15 +26707,15 @@
       "note": ""
     },
     "figure.ice.hockey.circle.fill": {
-      "material": "run_circle",
+      "material": "sports_hockey",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
+        "run_circle",
         "ice_skating",
-        "supervised_user_circle",
-        "sports_hockey"
+        "supervised_user_circle"
       ],
-      "note": ""
+      "note": "hockey sticks; clear sport match vs runner"
     },
     "figure.ice.skating": {
       "material": "ice_skating",
@@ -26923,25 +26883,25 @@
       "note": "sports_martial_arts shows martial arts kicking figure"
     },
     "figure.kickboxing.circle": {
-      "material": "run_circle",
-      "score": 50,
+      "material": "sports_martial_arts",
+      "score": 65,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "person",
-        "manage_accounts"
+        "person"
       ],
-      "note": ""
+      "note": "kicking figure; consistent with figure.kickboxing->sports_martial_arts"
     },
     "figure.kickboxing.circle.fill": {
-      "material": "run_circle",
+      "material": "sports_martial_arts",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "person",
-        "manage_accounts"
+        "person"
       ],
-      "note": ""
+      "note": "mirror of figure.kickboxing.circle"
     },
     "figure.lacrosse": {
       "material": "sports_hockey",
@@ -26954,14 +26914,14 @@
       "note": "lacrosse player; sports_hockey shows stick sport closest to lacrosse"
     },
     "figure.lacrosse.circle": {
-      "material": "run_circle",
-      "score": 50,
+      "material": "sports_hockey",
+      "score": 62,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "person",
-        "manage_accounts"
+        "person"
       ],
-      "note": ""
+      "note": "stick sport; consistent with figure.lacrosse->sports_hockey"
     },
     "figure.lacrosse.circle.fill": {
       "material": "run_circle",
@@ -26995,15 +26955,15 @@
       "note": "sports_martial_arts matches the martial arts figure concept"
     },
     "figure.martial.arts.circle.fill": {
-      "material": "run_circle",
+      "material": "sports_martial_arts",
       "fill": true,
-      "score": 50,
+      "score": 72,
       "alternatives": [
-        "sports_martial_arts",
+        "run_circle",
         "supervised_user_circle",
         "sports_mma"
       ],
-      "note": ""
+      "note": "martial-arts figure; exact, consistent with figure.martial.arts.circle"
     },
     "figure.mind.and.body": {
       "material": "self_improvement",
@@ -27026,15 +26986,15 @@
       "note": "AUDIT FIX: lotus meditation pose (agent's mindfulness was a head profile)"
     },
     "figure.mind.and.body.circle.fill": {
-      "material": "run_circle",
+      "material": "self_improvement",
       "fill": true,
-      "score": 50,
+      "score": 75,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "body_system",
-        "body_fat"
+        "body_system"
       ],
-      "note": ""
+      "note": "AUDIT FIX: lotus meditation pose (mindfulness is a head profile); consistent w/ figure.mind.and.body.circle"
     },
     "figure.mixed.cardio": {
       "material": "sports_gymnastics",
@@ -27326,14 +27286,14 @@
       "note": "racket-sport icon; current `person` was a generic bust dropping the activity"
     },
     "figure.racquetball.circle": {
-      "material": "run_circle",
-      "score": 50,
+      "material": "sports_tennis",
+      "score": 65,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "person",
-        "manage_accounts"
+        "person"
       ],
-      "note": ""
+      "note": "racket sport; consistent with figure.racquetball->sports_tennis"
     },
     "figure.racquetball.circle.fill": {
       "material": "run_circle",
@@ -27450,15 +27410,15 @@
       "note": ""
     },
     "figure.rugby.circle.fill": {
-      "material": "run_circle",
+      "material": "sports_rugby",
       "fill": true,
-      "score": 50,
+      "score": 75,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "sports_rugby",
         "person"
       ],
-      "note": ""
+      "note": "rugby figure; exact sport vs runner"
     },
     "figure.run": {
       "material": "directions_run",
@@ -28499,15 +28459,15 @@
       "note": "cross-country skier in circle; downhill_skiing is closest skiing figure"
     },
     "figure.skiing.crosscountry.circle.fill": {
-      "material": "run_circle",
+      "material": "downhill_skiing",
       "fill": true,
-      "score": 50,
+      "score": 62,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "downhill_skiing",
         "person"
       ],
-      "note": ""
+      "note": "skier beats runner; consistent with figure.skiing.crosscountry.circle"
     },
     "figure.skiing.downhill": {
       "material": "downhill_skiing",
@@ -28603,14 +28563,14 @@
       "note": ""
     },
     "figure.softball": {
-      "material": "person",
-      "score": 50,
+      "material": "sports_baseball",
+      "score": 75,
       "alternatives": [
+        "person",
         "manage_accounts",
-        "person_outline",
-        "perm_identity"
+        "person_outline"
       ],
-      "note": "softball -> person"
+      "note": "batting figure; softball==baseball figure"
     },
     "figure.softball.circle": {
       "material": "run_circle",
@@ -28644,14 +28604,14 @@
       "note": "racket-sport figure; current `person` was a generic bust (same call as figure.racquetball)"
     },
     "figure.squash.circle": {
-      "material": "run_circle",
-      "score": 50,
+      "material": "sports_tennis",
+      "score": 65,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "person",
-        "manage_accounts"
+        "person"
       ],
-      "note": ""
+      "note": "racket sport; consistent with figure.squash->sports_tennis"
     },
     "figure.squash.circle.fill": {
       "material": "run_circle",
@@ -28901,35 +28861,35 @@
       "note": "table tennis ~ sports_tennis"
     },
     "figure.table.tennis.circle": {
-      "material": "table",
-      "score": 50,
+      "material": "sports_tennis",
+      "score": 68,
       "alternatives": [
+        "table",
         "supervised_user_circle",
-        "run_circle",
-        "table_chart"
+        "run_circle"
       ],
-      "note": ""
+      "note": "racket-sport figure; current `table` was a spreadsheet grid (wrong object)"
     },
     "figure.table.tennis.circle.fill": {
-      "material": "table",
+      "material": "sports_tennis",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
+        "table",
         "supervised_user_circle",
-        "run_circle",
-        "table_chart"
+        "run_circle"
       ],
-      "note": ""
+      "note": "racket sport; consistent with figure.table.tennis.circle"
     },
     "figure.taichi": {
-      "material": "person",
-      "score": 50,
+      "material": "self_improvement",
+      "score": 68,
       "alternatives": [
+        "person",
         "manage_accounts",
-        "person_outline",
-        "perm_identity"
+        "person_outline"
       ],
-      "note": "taichi -> person"
+      "note": "AUDIT TRIM: mind-body figure; consistent with figure.mind.and.body->self_improvement"
     },
     "figure.taichi.circle": {
       "material": "run_circle",
@@ -29262,25 +29222,25 @@
       "note": "pool shows swimming pool with person, closest to waterpolo"
     },
     "figure.waterpolo.circle": {
-      "material": "run_circle",
-      "score": 50,
+      "material": "pool",
+      "score": 62,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "person",
-        "manage_accounts"
+        "person"
       ],
-      "note": ""
+      "note": "swimming/pool figure beats runner; consistent with figure.waterpolo->pool"
     },
     "figure.waterpolo.circle.fill": {
-      "material": "run_circle",
+      "material": "pool",
       "fill": true,
-      "score": 50,
+      "score": 65,
       "alternatives": [
+        "run_circle",
         "supervised_user_circle",
-        "person",
-        "manage_accounts"
+        "person"
       ],
-      "note": ""
+      "note": "swimming figure; consistent with figure.waterpolo.circle->pool"
     },
     "figure.wave": {
       "material": "person",
@@ -29303,15 +29263,15 @@
       "note": "waving person in circle; person_raised_hand shows person with hand raised"
     },
     "figure.wave.circle.fill": {
-      "material": "run_circle",
+      "material": "person_raised_hand",
       "fill": true,
-      "score": 50,
+      "score": 62,
       "alternatives": [
+        "run_circle",
         "volume_up",
-        "supervised_user_circle",
-        "volume_down_alt"
+        "supervised_user_circle"
       ],
-      "note": ""
+      "note": "AUDIT FIX: waving figure (waving_hand is a bare hand); consistent with figure.wave.circle"
     },
     "figure.wrestling": {
       "material": "sports_kabaddi",
@@ -30220,14 +30180,14 @@
       "note": "folder+plus"
     },
     "folder.fill.badge.questionmark": {
-      "material": "folder",
-      "score": 55,
+      "material": "folder_info",
+      "score": 62,
       "alternatives": [
+        "folder",
         "help",
-        "folder_info",
         "help_outline"
       ],
-      "note": "folder+?"
+      "note": "folder + badge (? -> info; no folder_question exists)"
     },
     "fork.knife": {
       "material": "restaurant",
@@ -30354,15 +30314,15 @@
       "note": "skip_next is forward-to-end track button matching SF circle skip-end icon"
     },
     "forward.end.circle.fill": {
-      "material": "forward_circle",
+      "material": "skip_next",
       "fill": true,
-      "score": 55,
+      "score": 78,
       "alternatives": [
-        "skip_next",
+        "forward_circle",
         "fast_forward",
         "forward"
       ],
-      "note": ""
+      "note": "skip-to-end; consistent with forward.end.circle->skip_next"
     },
     "forward.end.fill": {
       "material": "skip_next",
@@ -31383,14 +31343,14 @@
       "note": ""
     },
     "graph.2d": {
-      "material": "2d",
-      "score": 50,
+      "material": "show_chart",
+      "score": 65,
       "alternatives": [
-        "auto_graph",
-        "graph_3",
-        "graph_2"
+        "scatter_plot",
+        "2d",
+        "auto_graph"
       ],
-      "note": "graph 2d"
+      "note": "user: 2d graph = line chart"
     },
     "graph.3d": {
       "material": "3d",
@@ -34580,15 +34540,15 @@
       "note": "page_info = page with info circle overlay, direct match"
     },
     "info.circle.text.page.fill": {
-      "material": "info",
+      "material": "page_info",
       "fill": true,
-      "score": 55,
+      "score": 78,
       "alternatives": [
+        "info",
         "format_text_overflow",
-        "text_format",
-        "format_color_text"
+        "text_format"
       ],
-      "note": ""
+      "note": "mirror of info.circle.text.page"
     },
     "info.square": {
       "material": "info",
@@ -36400,14 +36360,14 @@
       "note": "phone+inward arrows"
     },
     "iphone.gen2.badge.exclamationmark": {
-      "material": "smartphone",
-      "score": 55,
+      "material": "security_update_warning",
+      "score": 65,
       "alternatives": [
+        "smartphone",
         "priority",
-        "warning",
-        "error"
+        "warning"
       ],
-      "note": "iphone+!"
+      "note": "phone + warning badge, exact"
     },
     "iphone.gen2.badge.location": {
       "material": "smartphone",
@@ -36583,14 +36543,14 @@
       "note": "phone+inward arrows"
     },
     "iphone.gen3.badge.exclamationmark": {
-      "material": "smartphone",
-      "score": 55,
+      "material": "security_update_warning",
+      "score": 65,
       "alternatives": [
+        "smartphone",
         "priority",
-        "warning",
-        "error"
+        "warning"
       ],
-      "note": "iphone+!"
+      "note": "phone + warning badge, exact; consistent with gen2"
     },
     "iphone.gen3.badge.location": {
       "material": "smartphone",
@@ -37961,17 +37921,21 @@
       "note": "ladybug slashed"
     },
     "ladybug.slash.circle": {
-      "material": "emoji_nature",
-      "score": 50,
-      "alternatives": [],
-      "note": ""
+      "material": "pest_control",
+      "score": 62,
+      "alternatives": [
+        "emoji_nature"
+      ],
+      "note": "ladybug.slash == pest control; pest_control (beetle) beats emoji_nature (flower)"
     },
     "ladybug.slash.circle.fill": {
-      "material": "emoji_nature",
+      "material": "pest_control",
       "fill": true,
-      "score": 50,
-      "alternatives": [],
-      "note": ""
+      "score": 62,
+      "alternatives": [
+        "emoji_nature"
+      ],
+      "note": "mirror of ladybug.slash.circle"
     },
     "ladybug.slash.fill": {
       "material": "emoji_nature",
@@ -37991,25 +37955,25 @@
       "note": "SF is a ceiling/pendant lamp; light is a hanging pendant. Current floor_lamp is a standing floor lamp (wrong fixture)"
     },
     "lamp.ceiling.fill": {
-      "material": "floor_lamp",
+      "material": "light",
       "fill": true,
-      "score": 50,
+      "score": 85,
       "alternatives": [
+        "floor_lamp",
         "table_lamp",
-        "wall_lamp",
-        "dine_lamp"
+        "wall_lamp"
       ],
-      "note": ""
+      "note": "mirror of lamp.ceiling"
     },
     "lamp.ceiling.inverse": {
-      "material": "floor_lamp",
-      "score": 50,
+      "material": "light",
+      "score": 72,
       "alternatives": [
+        "floor_lamp",
         "table_lamp",
-        "wall_lamp",
-        "dine_lamp"
+        "wall_lamp"
       ],
-      "note": ""
+      "note": "ceiling lamp; consistent with lamp.ceiling->light"
     },
     "lamp.desk": {
       "material": "table_lamp",
@@ -39134,14 +39098,14 @@
       "note": "measurement aligned bottom"
     },
     "lines.measurement.vertical": {
-      "material": "straighten",
-      "score": 55,
+      "material": "height",
+      "score": 65,
       "alternatives": [
+        "straighten",
         "vertical_align_bottom",
-        "vertical_align_center",
-        "text_rotate_vertical"
+        "vertical_align_center"
       ],
-      "note": "measurement vertical"
+      "note": "vertical measurement; height has vertical arrows vs horizontal straighten"
     },
     "lineweight": {
       "material": "line_weight",
@@ -40024,14 +39988,14 @@
       "note": ""
     },
     "lock.open.applewatch": {
-      "material": "lock_open",
-      "score": 55,
+      "material": "watch_lock",
+      "score": 65,
       "alternatives": [
+        "lock_open",
         "lock",
-        "watch",
-        "lock_open_right"
+        "watch"
       ],
-      "note": "open lock+watch"
+      "note": "watch + lock composite; watch silhouette beats a bare padlock (lock state open/closed differs)"
     },
     "lock.open.desktopcomputer": {
       "material": "lock_open",
@@ -42726,25 +42690,25 @@
       "note": ""
     },
     "multiply.square": {
-      "material": "close",
-      "score": 55,
+      "material": "disabled_by_default",
+      "score": 72,
       "alternatives": [
+        "close",
         "clear",
-        "copy_all",
-        "call_split"
+        "copy_all"
       ],
-      "note": "x in square"
+      "note": "AUDIT FIX: X-in-square (disabled_by_default beats tab_close); was close"
     },
     "multiply.square.fill": {
-      "material": "close",
+      "material": "disabled_by_default",
       "fill": true,
-      "score": 55,
+      "score": 72,
       "alternatives": [
+        "close",
         "clear",
-        "copy_all",
-        "call_split"
+        "copy_all"
       ],
-      "note": ""
+      "note": "mirror of multiply.square"
     },
     "music.microphone": {
       "material": "mic",
@@ -44810,25 +44774,25 @@
       "note": ""
     },
     "person.badge.key": {
-      "material": "person",
-      "score": 50,
+      "material": "lock_person",
+      "score": 62,
       "alternatives": [
+        "person",
         "vpn_key",
-        "key",
-        "vpn_key_off"
+        "key"
       ],
-      "note": "person+key"
+      "note": "person + security credential (key->lock)"
     },
     "person.badge.key.fill": {
-      "material": "person",
+      "material": "lock_person",
       "fill": true,
-      "score": 50,
+      "score": 62,
       "alternatives": [
+        "person",
         "vpn_key",
-        "key",
-        "vpn_key_off"
+        "key"
       ],
-      "note": ""
+      "note": "filled person + security credential"
     },
     "person.badge.minus": {
       "material": "person_remove",
@@ -44851,46 +44815,46 @@
       "note": ""
     },
     "person.badge.shield.checkmark": {
-      "material": "shield_person",
-      "score": 55,
+      "material": "person_shield",
+      "score": 65,
       "alternatives": [
+        "shield_person",
         "check",
-        "task",
-        "done"
+        "task"
       ],
-      "note": "person+shield+check"
+      "note": "person + shield (person-primary; beats shield_person); check nuance lost"
     },
     "person.badge.shield.checkmark.fill": {
-      "material": "shield_person",
+      "material": "person_shield",
       "fill": true,
-      "score": 55,
+      "score": 65,
       "alternatives": [
+        "shield_person",
         "check",
-        "task",
-        "done"
+        "task"
       ],
-      "note": ""
+      "note": "filled person + shield"
     },
     "person.badge.shield.exclamationmark": {
-      "material": "shield_person",
-      "score": 50,
+      "material": "person_shield",
+      "score": 62,
       "alternatives": [
+        "shield_person",
         "warning",
-        "priority",
-        "error"
+        "priority"
       ],
-      "note": "person+shield+!"
+      "note": "person + shield; ! nuance lost"
     },
     "person.badge.shield.exclamationmark.fill": {
-      "material": "shield_person",
+      "material": "person_shield",
       "fill": true,
-      "score": 50,
+      "score": 62,
       "alternatives": [
+        "shield_person",
         "warning",
-        "priority",
-        "error"
+        "priority"
       ],
-      "note": ""
+      "note": "filled person + shield"
     },
     "person.bubble": {
       "material": "bubble",
@@ -45061,46 +45025,46 @@
       "note": ""
     },
     "person.crop.circle.badge.ellipsis": {
-      "material": "person",
-      "score": 50,
+      "material": "account_circle",
+      "score": 72,
       "alternatives": [
+        "person",
         "pending",
-        "more",
-        "crop"
+        "more"
       ],
-      "note": "person+ellipsis"
+      "note": "person in circle; account_circle adds the circle the bare `person` lacked"
     },
     "person.crop.circle.badge.ellipsis.fill": {
-      "material": "person",
+      "material": "account_circle",
       "fill": true,
-      "score": 50,
+      "score": 72,
       "alternatives": [
+        "person",
         "pending",
-        "more",
-        "crop"
+        "more"
       ],
-      "note": ""
+      "note": "person in circle; consistent with person.crop.circle.badge.ellipsis"
     },
     "person.crop.circle.badge.exclamationmark": {
-      "material": "person",
-      "score": 50,
+      "material": "person_alert",
+      "score": 62,
       "alternatives": [
+        "person",
         "priority",
-        "warning",
-        "error"
+        "warning"
       ],
-      "note": "person circle+!"
+      "note": "person + exclamation (circle lost)"
     },
     "person.crop.circle.badge.exclamationmark.fill": {
-      "material": "person",
+      "material": "person_alert",
       "fill": true,
-      "score": 50,
+      "score": 62,
       "alternatives": [
+        "person",
         "priority",
-        "warning",
-        "error"
+        "warning"
       ],
-      "note": ""
+      "note": "filled person + exclamation"
     },
     "person.crop.circle.badge.fill": {
       "material": "crop",
@@ -45543,14 +45507,16 @@
       "note": "person+viewfinder"
     },
     "person.fill.xmark": {
-      "material": "close",
-      "score": 50,
+      "material": "person_cancel",
+      "fill": true,
+      "weight": 300,
+      "score": 80,
       "alternatives": [
+        "close",
         "cancel",
-        "clear",
-        "person"
+        "clear"
       ],
-      "note": "person+x"
+      "note": "user: strong match at light weight - filled person + X upper-right in both, @light X stroke matches SF; differences minor"
     },
     "person.icloud": {
       "material": "person",
@@ -46450,25 +46416,25 @@
       "note": ""
     },
     "photo.badge.exclamationmark": {
-      "material": "image",
-      "score": 50,
+      "material": "broken_image",
+      "score": 62,
       "alternatives": [
+        "image",
         "priority",
-        "warning",
-        "error"
+        "warning"
       ],
-      "note": "photo+!"
+      "note": "image problem; ! badge -> broken_image"
     },
     "photo.badge.exclamationmark.fill": {
-      "material": "image",
+      "material": "broken_image",
       "fill": true,
-      "score": 50,
+      "score": 62,
       "alternatives": [
+        "image",
         "priority",
-        "warning",
-        "error"
+        "warning"
       ],
-      "note": ""
+      "note": "filled image problem"
     },
     "photo.badge.magnifyingglass": {
       "material": "image_search",
@@ -47539,25 +47505,25 @@
       "note": "plus on rect"
     },
     "plus.rectangle.on.folder": {
-      "material": "folder",
-      "score": 50,
+      "material": "create_new_folder",
+      "score": 68,
       "alternatives": [
+        "folder",
         "add",
-        "add_circle",
-        "playlist_add_circle"
+        "add_circle"
       ],
-      "note": "plus rect on folder"
+      "note": "folder + plus"
     },
     "plus.rectangle.on.folder.fill": {
-      "material": "folder",
+      "material": "create_new_folder",
       "fill": true,
-      "score": 50,
+      "score": 68,
       "alternatives": [
+        "folder",
         "add",
-        "add_circle",
-        "playlist_add_circle"
+        "add_circle"
       ],
-      "note": ""
+      "note": "filled folder + plus"
     },
     "plus.rectangle.on.rectangle": {
       "material": "library_add",
@@ -49895,14 +49861,14 @@
       "note": "rect+pencil"
     },
     "rectangle.and.text.magnifyingglass": {
-      "material": "search",
-      "score": 50,
+      "material": "content_paste_search",
+      "score": 65,
       "alternatives": [
+        "search",
         "text_format",
-        "format_color_text",
-        "format_text_overflow"
+        "format_color_text"
       ],
-      "note": "rect+text+search"
+      "note": "document + search; beats a bare magnifier (search)"
     },
     "rectangle.arrowtriangle.2.inward": {
       "material": "close_fullscreen",
@@ -50752,15 +50718,15 @@
       "note": "crop_9_16 is exactly a 9:16 portrait crop frame"
     },
     "rectangle.ratio.9.to.16.fill": {
-      "material": "aspect_ratio",
+      "material": "crop_9_16",
       "fill": true,
-      "score": 55,
+      "score": 78,
       "alternatives": [
+        "aspect_ratio",
         "crop_16_9",
-        "image_aspect_ratio",
-        "crop_9_16"
+        "image_aspect_ratio"
       ],
-      "note": ""
+      "note": "9:16 portrait crop; consistent with rectangle.ratio.9.to.16"
     },
     "rectangle.righthalf.filled": {
       "material": "account_circle",
@@ -53056,12 +53022,12 @@
       "note": ""
     },
     "sink": {
-      "material": "faucet",
-      "score": 50,
+      "material": "countertops",
+      "score": 70,
       "alternatives": [
-        "countertops"
+        "faucet"
       ],
-      "note": "sink ~ faucet"
+      "note": "sink basin; consistent with sink.fill->countertops"
     },
     "sink.fill": {
       "material": "faucet",
@@ -56515,15 +56481,15 @@
       "note": ""
     },
     "sun.rain.fill": {
-      "material": "sunny",
+      "material": "partly_cloudy_day",
       "fill": true,
-      "score": 50,
+      "score": 62,
       "alternatives": [
+        "sunny",
         "light",
-        "light_mode",
-        "brightness_6"
+        "light_mode"
       ],
-      "note": ""
+      "note": "mirror of sun.rain"
     },
     "sun.righthalf.filled": {
       "material": "sunny",
@@ -58402,14 +58368,14 @@
       "note": "thermometer+snow"
     },
     "thermometer.and.liquid.waves.trianglebadge.exclamationmark": {
-      "material": "thermometer",
-      "score": 50,
+      "material": "thermometer_alert",
+      "score": 72,
       "alternatives": [
+        "thermometer",
         "thermostat",
-        "priority",
-        "warning"
+        "priority"
       ],
-      "note": "thermometer+!"
+      "note": "thermometer + alert badge; captures the warning the plain thermometer lost"
     },
     "thermometer.brakesignal": {
       "material": "thermometer",
@@ -58472,14 +58438,14 @@
       "note": "thermometer slash"
     },
     "thermometer.snowflake": {
-      "material": "thermostat",
-      "score": 50,
+      "material": "device_thermostat",
+      "score": 68,
       "alternatives": [
+        "thermostat",
         "ac_unit",
-        "weather_snowy",
-        "thermometer"
+        "weather_snowy"
       ],
-      "note": "thermometer+snow"
+      "note": "thermometer shape; current thermostat was a round dial"
     },
     "thermometer.snowflake.circle": {
       "material": "thermostat",
@@ -58616,14 +58582,14 @@
       "note": "thermometer+clock"
     },
     "thermometer.variable.badge.play": {
-      "material": "device_thermostat",
-      "score": 50,
+      "material": "thermostat",
+      "score": 62,
       "alternatives": [
-        "thermostat",
+        "device_thermostat",
         "thermometer",
         "thermostat_auto"
       ],
-      "note": "thermometer+play"
+      "note": "temperature control; consistent w/ thermometer.gauge->thermostat"
     },
     "ticket": {
       "material": "confirmation_number",
@@ -58771,15 +58737,15 @@
       "note": "toilet/WC; current wc was the people sign"
     },
     "toilet.circle.fill": {
-      "material": "wc",
+      "material": "bathroom",
       "fill": true,
-      "score": 50,
+      "score": 68,
       "alternatives": [
+        "wc",
         "family_restroom",
-        "accessible",
-        "bathroom"
+        "accessible"
       ],
-      "note": ""
+      "note": "mirror of toilet.circle"
     },
     "toilet.fill": {
       "material": "wc",
@@ -62161,14 +62127,14 @@
       "note": "windshield wiper"
     },
     "windshield.front.and.wiper.and.drop": {
-      "material": "water",
-      "score": 50,
+      "material": "windshield_defrost_front",
+      "score": 65,
       "alternatives": [
+        "water",
         "water_drop",
-        "windshield_defrost_front",
         "windshield_heat_front"
       ],
-      "note": "wiper+drop"
+      "note": "windshield family (front); consistent w/ windshield.front.and.spray"
     },
     "windshield.front.and.wiper.and.spray": {
       "material": "windshield_defrost_front",
@@ -62241,14 +62207,14 @@
       "note": "rear windshield wiper"
     },
     "windshield.rear.and.wiper.and.drop": {
-      "material": "water",
-      "score": 50,
+      "material": "windshield_defrost_rear",
+      "score": 65,
       "alternatives": [
+        "water",
         "water_drop",
-        "windshield_defrost_rear",
         "humidity_high"
       ],
-      "note": "rear wiper+drop"
+      "note": "windshield family (rear)"
     },
     "windshield.rear.and.wiper.and.spray": {
       "material": "windshield_defrost_rear",

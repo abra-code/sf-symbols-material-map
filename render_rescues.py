@@ -75,6 +75,16 @@ def _clean_label(comment):
         ("batch b3", "Overnight b3 (100 icons)"),
         ("batch b4", "Overnight b4 (100 icons)"),
         ("batch b5", "Overnight b5 (100 icons)"),
+        ("batch b6", "Batch b6 (seed=6, 100 icons)"),
+        ("batch b7", "Batch b7 (seed=7, 100 icons)"),
+        ("batch b8", "Batch b8 (seed=8, 100 icons)"),
+        ("fill-mirror consistency sweep", "Fill-mirror sweep (mechanical .fill mirrors)"),
+        ("batch b9", "Batch b9 (31 fresh families)"),
+        ("b9 fill-mirror follow-on", "Batch b9 (31 fresh families)"),
+        ("directional-arrow enclosure bulk-bump", "Directional-arrow bulk-bump (enclosure variants)"),
+        ("pool c1", "Pool c1 (252 of remaining 504)"),
+        ("pool c2", "Pool c2 (final 252 of remaining 504)"),
+        ("Tom's manual review", "Tom's review (06-16): re-picks + arrow direction fixes"),
     ):
         if key in comment:
             return lab
@@ -155,7 +165,16 @@ def main():
              "Batch b2 (seed=2, 100 icons)",
              "Overnight b3 (100 icons)",
              "Overnight b4 (100 icons)",
-             "Overnight b5 (100 icons)"]
+             "Overnight b5 (100 icons)",
+             "Batch b6 (seed=6, 100 icons)",
+             "Batch b7 (seed=7, 100 icons)",
+             "Batch b8 (seed=8, 100 icons)",
+             "Fill-mirror sweep (mechanical .fill mirrors)",
+             "Batch b9 (31 fresh families)",
+             "Directional-arrow bulk-bump (enclosure variants)",
+             "Pool c1 (252 of remaining 504)",
+             "Pool c2 (final 252 of remaining 504)",
+             "Tom's review (06-16): re-picks + arrow direction fixes"]
     groups = {}
     for c in changed:
         groups.setdefault(group_by_sf.get(c[0], "other"), []).append(c)

@@ -1,7 +1,35 @@
-# find_better.py --pass2=b5_results.txt
+# find_better.py --pass2=c2_results.txt
 # <sf>  <cand0..candN>   # now=<current> score=<old>
 # manual format:
-# sf-name        proposed material
+# sf-name        proposed material        # trailing # comments are ignored
+# use `none` (or `null`) as the material to mark "no match"
 # annotate material names with fill and weight, for example:
 # lightbulb.fill  lightbulb.fill@light
 
+# move to no match bucket
+clock.badge.xmark  none
+capsule.on.rectangle  none   # capsule shape != medicine pill
+
+
+arrow.forward.to.line.square   last_page   # preserving semantic meaning
+arrow.forward.to.line.square.fill   last_page   # preserving semantic meaning
+
+graph.2d   show_chart
+arrow.down.to.line.circle   download_for_offline
+arrow.down.to.line.circle.fill   download_for_offline.fill
+
+arrow.down.forward.and.arrow.up.backward.square   close_fullscreen   # arrows inward
+arrow.up.right.and.arrow.down.left.circle   close_fullscreen   # arrows inward
+arrow.up.right.and.arrow.down.left.circle.fill   close_fullscreen   # arrows inward
+arrow.up.forward.and.arrow.down.backward.circle   close_fullscreen   # arrows inward
+arrow.up.forward.and.arrow.down.backward.circle.fill   close_fullscreen   # arrows inward
+
+arrow.up.forward.and.arrow.down.backward.rectangle   close_fullscreen   # arrows inward
+arrow.up.forward.and.arrow.down.backward.rectangle.fill   close_fullscreen   # arrows inward
+arrow.up.forward.and.arrow.down.backward.square   close_fullscreen   # arrows inward
+arrow.up.forward.and.arrow.down.backward.square.fill   close_fullscreen   # arrows inward
+
+arrow.up.left.arrow.down.right.circle   swap_horizontal_circle   # closer semantically
+arrow.up.left.arrow.down.right.circle.fill   swap_horizontal_circle.fill   # closer semantically
+arrow.up.left.arrow.down.right.square   swap_horiz   # closer semantically
+arrow.up.left.arrow.down.right.square.fill   swap_horiz   # closer semantically
