@@ -1729,3 +1729,69 @@ window.ceiling.closed  window_closed  63  | flat window; SF is slanted skylight
 cooktop  skillet_cooktop  60  | side skillet; SF is 4-burner top view
 cooktop.fill  skillet_cooktop  60  | side skillet; SF is 4-burner top view
 fireworks  celebration  61  | party popper; SF is radial firework burst
+
+# 2026-06-16 80s audit (Sonnet flag + Opus verify): verified remaps + weather cluster + half-fill
+# (117 enclosure-convention flags overturned/kept; over-flags discarded)
+# --- verified remaps (better Material glyph) ---
+airplane.arrival  flight_land  85  | descending plane (was generic flight)
+airplane.departure  flight_takeoff  85  | climbing plane (was generic flight)
+airplane.landed  flight_land  80  | landed (was generic flight)
+barcode.viewfinder  barcode_scanner  85  | has viewfinder brackets (was bare barcode)
+blinds.vertical.open  vertical_shades  84  | vertical slats (was horizontal blinds)
+camera.metering.center.weighted  center_focus_strong  80  | viewfinder metering (was generic camera)
+camera.metering.center.weighted.average  filter_center_focus  78  | viewfinder metering (was generic camera)
+exclamationmark  priority_high  88  | "!" (was priority, a checkmark!)
+figure.2.and.child.holdinghands  family_group  74  | includes child (group dropped it)
+gift.fill  featured_seasonal_and_gifts  82  | gift box (was redeem voucher card)
+lightbulb.2  lightbulb_2  86  | two bulbs (was single bulb+sparkle)
+lightbulb.2.fill  lightbulb_2  86  | two bulbs
+lock.shield  shield_lock  88  | lock in shield (was privacy/slashed camera!)
+menubar.dock.rectangle  dock_to_bottom  80  | window+bottom dock (was a phone)
+pills.fill  pill  78  | pill (was medication bottle)
+rotate.3d  3d_rotation  80  | rotation arrows (was static "3D" box)
+rotate.3d.fill  3d_rotation  80  | rotation arrows
+scooter  scooter  85  | kick scooter (was electric_scooter w/ bolt)
+server.rack  storage  80  | stacked units (was dns); consistent w/ xserve.raid
+snowflake  snowflake  88  | exact snowflake (was ac_unit)
+table.furniture  table_restaurant  85  | furniture table (was data-grid table)
+table.furniture.fill  table_restaurant  85  | furniture table
+thermometer.medium  thermometer  84  | thermometer tube (was thermostat dial)
+tray.2  stacked_inbox  85  | two trays (was single inbox)
+tray.2.fill  stacked_inbox  85  | two trays
+tree  nature  85  | deciduous tree (was park/pine)
+bell.circle  circle_notifications  88  | bell IN a circle (was bare bell)
+bell.circle.fill  circle_notifications  88  | bell in a circle
+repeat.1.circle  repeat_one  85  | has the "1" (was plain repeat)
+repeat.1.circle.fill  repeat_one  85  | has the "1"
+xmark.square  cancel_presentation  85  | X in a square (was X in a circle)
+xmark.square.fill  cancel_presentation  85  | X in a square
+# --- weather cluster (Material cloud-based glyphs; current was plain cloud) ---
+cloud.heavyrain  rainy  82  | cloud+rain (was plain cloud)
+cloud.heavyrain.fill  rainy  82  | cloud+rain
+cloud.drizzle  rainy  80  | cloud+rain (was plain cloud)
+cloud.drizzle.fill  rainy  80  | cloud+rain
+cloud.sleet  weather_mix  82  | cloud+mixed precip (was plain cloud)
+cloud.sleet.fill  weather_mix  82  | cloud+mixed precip
+cloud.fog  foggy  84  | cloud+fog lines (was plain cloud)
+cloud.fog.fill  foggy  84  | cloud+fog lines
+# --- half-fill shapes ---
+hourglass.bottomhalf.filled  hourglass_bottom  85  | bottom filled (was symmetric hourglass)
+hourglass.tophalf.filled  hourglass_top  85  | top filled (was symmetric hourglass)
+diamond.bottomhalf.filled  none  0  | half-filled rhombus; "diamond" is a gem (wrong); no equiv
+diamond.lefthalf.filled  none  0  | half-filled rhombus; no equiv
+diamond.righthalf.filled  none  0  | half-filled rhombus; no equiv
+diamond.tophalf.filled  none  0  | half-filled rhombus; no equiv
+rectangle.portrait.bottomhalf.filled  none  0  | half-filled rect; "portrait" is a person (wrong); no equiv
+rectangle.portrait.lefthalf.filled  none  0  | half-filled rect; no equiv
+rectangle.portrait.righthalf.filled  none  0  | half-filled rect; no equiv
+rectangle.portrait.tophalf.filled  none  0  | half-filled rect; no equiv
+hexagon.bottomhalf.filled  hexagon  66  | right shape, half-fill lost (downscore out of 80s)
+hexagon.lefthalf.filled  hexagon  66  | right shape, half-fill lost
+hexagon.righthalf.filled  hexagon  66  | right shape, half-fill lost
+hexagon.tophalf.filled  hexagon  66  | right shape, half-fill lost
+# --- none-bucket: the few genuine fixes (rest were over-flags/misreads, left as-is) ---
+numbers.rectangle  123  80  | "123" digits (was "numbers" = a # hash)
+numbers.rectangle.fill  123  80  | "123" digits (was a # hash)
+face.smiling  sentiment_satisfied  86  | smiley w/ smile (was "face", no smile)
+face.smiling.inverse  sentiment_satisfied  86  | smiley w/ smile
+atom  none  0  | atomic orbitals; "science" is a flask (wrong); no Material atom

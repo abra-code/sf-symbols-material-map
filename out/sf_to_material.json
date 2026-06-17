@@ -3,7 +3,7 @@
     "sf_symbols_version": "7.2",
     "material_style": "rounded",
     "generated": "2026-06-16",
-    "count": 5431,
+    "count": 5422,
     "scoring": "0-100 visual-similarity judgement (vision pass).",
     "fill": "fill=true => set Material FILL axis to 1 (same Material name); .fill rows were scored against the FILLED Material glyph. Omitted when false.",
     "weight": "Material wght axis (100-700); thinner strokes match SF's lighter glyphs. Omitted when default (400)."
@@ -1053,14 +1053,14 @@
       "note": ""
     },
     "airplane.arrival": {
-      "material": "flight",
-      "score": 88,
+      "material": "flight_land",
+      "score": 85,
       "alternatives": [
+        "flight",
         "flight_takeoff",
-        "flight_land",
         "airplane_ticket"
       ],
-      "note": "airplane.arrival \u2192 flight (with landing arrow)"
+      "note": "descending plane (was generic flight)"
     },
     "airplane.circle": {
       "material": "flight",
@@ -1094,24 +1094,24 @@
       "note": "plane shape -> flight; cloud dropped"
     },
     "airplane.departure": {
-      "material": "flight",
-      "score": 88,
-      "alternatives": [
-        "flight_takeoff",
-        "flight_land",
-        "airplane_ticket"
-      ],
-      "note": "airplane.departure \u2192 flight (with takeoff arrow)"
-    },
-    "airplane.landed": {
-      "material": "flight",
+      "material": "flight_takeoff",
       "score": 85,
       "alternatives": [
-        "flight_takeoff",
+        "flight",
         "flight_land",
         "airplane_ticket"
       ],
-      "note": "airplane.landed \u2192 flight (on-ground variant)"
+      "note": "climbing plane (was generic flight)"
+    },
+    "airplane.landed": {
+      "material": "flight_land",
+      "score": 80,
+      "alternatives": [
+        "flight",
+        "flight_takeoff",
+        "airplane_ticket"
+      ],
+      "note": "landed (was generic flight)"
     },
     "airplane.path.dotted": {
       "material": "flight",
@@ -7950,16 +7950,6 @@
       ],
       "note": "at.circle.fill \u2192 alternate_email"
     },
-    "atom": {
-      "material": "science",
-      "score": 82,
-      "alternatives": [
-        "feed",
-        "rss_feed",
-        "co2"
-      ],
-      "note": "atom = science"
-    },
     "audio.jack.mono": {
       "material": "audio_file",
       "score": 45,
@@ -8581,14 +8571,14 @@
       "note": ""
     },
     "barcode.viewfinder": {
-      "material": "barcode",
-      "score": 80,
+      "material": "barcode_scanner",
+      "score": 85,
       "alternatives": [
+        "barcode",
         "barcode_reader",
-        "barcode_scanner",
         "qr_code_scanner"
       ],
-      "note": "barcode.viewfinder \u2192 barcode: scanner frame extra"
+      "note": "has viewfinder brackets (was bare barcode)"
     },
     "base.unit": {
       "material": "home",
@@ -9471,25 +9461,25 @@
       "note": ""
     },
     "bell.circle": {
-      "material": "notifications",
-      "score": 80,
+      "material": "circle_notifications",
+      "score": 88,
       "alternatives": [
+        "notifications",
         "notifications_active",
-        "notifications_none",
-        "circle_notifications"
+        "notifications_none"
       ],
-      "note": "bell.circle \u2192 notifications: circle wrapper"
+      "note": "bell IN a circle (was bare bell)"
     },
     "bell.circle.fill": {
-      "material": "notifications",
+      "material": "circle_notifications",
       "fill": true,
-      "score": 80,
+      "score": 88,
       "alternatives": [
+        "notifications",
         "notifications_active",
-        "notifications_none",
-        "circle_notifications"
+        "notifications_none"
       ],
-      "note": "bell = notifications"
+      "note": "bell in a circle"
     },
     "bell.fill": {
       "material": "notifications",
@@ -9784,14 +9774,14 @@
       "note": "vertical blinds closed -> vertical_shades_closed"
     },
     "blinds.vertical.open": {
-      "material": "blinds",
-      "score": 85,
+      "material": "vertical_shades",
+      "score": 84,
       "alternatives": [
-        "vertical_shades",
+        "blinds",
         "blinds_2",
         "vertical_shades_closed"
       ],
-      "note": "blinds.vertical.open \u2192 blinds: vertical orientation matches"
+      "note": "vertical slats (was horizontal blinds)"
     },
     "blood.pressure.cuff": {
       "material": "blood_pressure",
@@ -11918,24 +11908,24 @@
       "note": ""
     },
     "camera.metering.center.weighted": {
-      "material": "photo_camera",
-      "score": 82,
+      "material": "center_focus_strong",
+      "score": 80,
       "alternatives": [
+        "photo_camera",
         "camera",
-        "photo",
-        "photo_camera_front"
+        "photo"
       ],
-      "note": "camera.metering.center.weighted"
+      "note": "viewfinder metering (was generic camera)"
     },
     "camera.metering.center.weighted.average": {
-      "material": "photo_camera",
-      "score": 82,
+      "material": "filter_center_focus",
+      "score": 78,
       "alternatives": [
+        "photo_camera",
         "camera",
-        "photo",
-        "photo_camera_front"
+        "photo"
       ],
-      "note": "camera.metering.center.weighted.average"
+      "note": "viewfinder metering (was generic camera)"
     },
     "camera.metering.matrix": {
       "material": "photo_camera",
@@ -15441,14 +15431,14 @@
       "note": "cloud in circle -> cloud_circle"
     },
     "cloud.drizzle": {
-      "material": "cloud",
-      "score": 82,
+      "material": "rainy",
+      "score": 80,
       "alternatives": [
+        "cloud",
         "cloud_upload",
-        "cloud_download",
-        "cloud_done"
+        "cloud_download"
       ],
-      "note": "cloud.drizzle \u2192 cloud: drizzle detail on cloud"
+      "note": "cloud+rain (was plain cloud)"
     },
     "cloud.drizzle.circle": {
       "material": "cloud_circle",
@@ -15472,15 +15462,15 @@
       "note": ""
     },
     "cloud.drizzle.fill": {
-      "material": "cloud",
+      "material": "rainy",
       "fill": true,
-      "score": 82,
+      "score": 80,
       "alternatives": [
+        "cloud",
         "cloud_upload",
-        "cloud_download",
-        "cloud_done"
+        "cloud_download"
       ],
-      "note": "cloud.drizzle.fill \u2192 cloud"
+      "note": "cloud+rain"
     },
     "cloud.fill": {
       "material": "cloud",
@@ -15494,14 +15484,14 @@
       "note": "cloud.fill \u2192 cloud"
     },
     "cloud.fog": {
-      "material": "cloud",
-      "score": 80,
+      "material": "foggy",
+      "score": 84,
       "alternatives": [
+        "cloud",
         "cloud_upload",
-        "cloud_download",
-        "cloud_done"
+        "cloud_download"
       ],
-      "note": "cloud.fog \u2192 cloud: fog lines added"
+      "note": "cloud+fog lines (was plain cloud)"
     },
     "cloud.fog.circle": {
       "material": "cloud_circle",
@@ -15525,15 +15515,15 @@
       "note": ""
     },
     "cloud.fog.fill": {
-      "material": "cloud",
+      "material": "foggy",
       "fill": true,
-      "score": 80,
+      "score": 84,
       "alternatives": [
+        "cloud",
         "cloud_upload",
-        "cloud_download",
-        "cloud_done"
+        "cloud_download"
       ],
-      "note": "cloud.fog.fill \u2192 cloud"
+      "note": "cloud+fog lines"
     },
     "cloud.hail": {
       "material": "weather_hail",
@@ -15578,14 +15568,14 @@
       "note": "weather_hail"
     },
     "cloud.heavyrain": {
-      "material": "cloud",
-      "score": 80,
+      "material": "rainy",
+      "score": 82,
       "alternatives": [
+        "cloud",
         "cloud_upload",
-        "cloud_download",
-        "cloud_done"
+        "cloud_download"
       ],
-      "note": "cloud.heavyrain \u2192 cloud"
+      "note": "cloud+rain (was plain cloud)"
     },
     "cloud.heavyrain.circle": {
       "material": "rainy_heavy",
@@ -15609,15 +15599,15 @@
       "note": ""
     },
     "cloud.heavyrain.fill": {
-      "material": "cloud",
+      "material": "rainy",
       "fill": true,
-      "score": 80,
+      "score": 82,
       "alternatives": [
+        "cloud",
         "cloud_upload",
-        "cloud_download",
-        "cloud_done"
+        "cloud_download"
       ],
-      "note": "cloud.heavyrain.fill \u2192 cloud"
+      "note": "cloud+rain"
     },
     "cloud.moon": {
       "material": "partly_cloudy_night",
@@ -15809,14 +15799,14 @@
       "note": ""
     },
     "cloud.sleet": {
-      "material": "cloud",
-      "score": 80,
+      "material": "weather_mix",
+      "score": 82,
       "alternatives": [
+        "cloud",
         "cloud_upload",
-        "cloud_download",
-        "cloud_done"
+        "cloud_download"
       ],
-      "note": "cloud.sleet \u2192 cloud"
+      "note": "cloud+mixed precip (was plain cloud)"
     },
     "cloud.sleet.circle": {
       "material": "cloud_circle",
@@ -15840,15 +15830,15 @@
       "note": ""
     },
     "cloud.sleet.fill": {
-      "material": "cloud",
+      "material": "weather_mix",
       "fill": true,
       "score": 82,
       "alternatives": [
+        "cloud",
         "cloud_upload",
-        "cloud_download",
-        "cloud_done"
+        "cloud_download"
       ],
-      "note": "cloud.sleet.fill \u2192 cloud"
+      "note": "cloud+mixed precip"
     },
     "cloud.snow": {
       "material": "weather_snowy",
@@ -17135,16 +17125,6 @@
       ],
       "note": ""
     },
-    "diamond.bottomhalf.filled": {
-      "material": "diamond",
-      "score": 85,
-      "alternatives": [
-        "pause_circle_filled",
-        "home_filled",
-        "directions_bus_filled"
-      ],
-      "note": "diamond.bottomhalf.filled \u2192 diamond"
-    },
     "diamond.circle": {
       "material": "diamond",
       "score": 80,
@@ -17177,36 +17157,6 @@
         "add_diamond"
       ],
       "note": ""
-    },
-    "diamond.lefthalf.filled": {
-      "material": "diamond",
-      "score": 85,
-      "alternatives": [
-        "pause_circle_filled",
-        "home_filled",
-        "directions_bus_filled"
-      ],
-      "note": "diamond.lefthalf.filled \u2192 diamond"
-    },
-    "diamond.righthalf.filled": {
-      "material": "diamond",
-      "score": 85,
-      "alternatives": [
-        "pause_circle_filled",
-        "home_filled",
-        "directions_bus_filled"
-      ],
-      "note": "diamond.righthalf.filled \u2192 diamond"
-    },
-    "diamond.tophalf.filled": {
-      "material": "diamond",
-      "score": 85,
-      "alternatives": [
-        "pause_circle_filled",
-        "home_filled",
-        "directions_bus_filled"
-      ],
-      "note": "diamond.tophalf.filled \u2192 diamond"
     },
     "dice": {
       "material": "casino",
@@ -20302,14 +20252,14 @@
       "note": ""
     },
     "exclamationmark": {
-      "material": "priority",
-      "score": 85,
+      "material": "priority_high",
+      "score": 88,
       "alternatives": [
+        "priority",
         "warning",
-        "error",
-        "priority_high"
+        "error"
       ],
-      "note": "bare exclamation"
+      "note": "\"!\" (was priority, a checkmark!)"
     },
     "exclamationmark.2": {
       "material": "priority_high",
@@ -21182,24 +21132,24 @@
       "note": "face.dashed.fill \u2192 face"
     },
     "face.smiling": {
-      "material": "face",
-      "score": 88,
+      "material": "sentiment_satisfied",
+      "score": 86,
       "alternatives": [
+        "face",
         "face_6",
-        "face_2",
-        "face_5"
+        "face_2"
       ],
-      "note": "face.smiling \u2192 face"
+      "note": "smiley w/ smile (was \"face\", no smile)"
     },
     "face.smiling.inverse": {
-      "material": "face",
-      "score": 85,
+      "material": "sentiment_satisfied",
+      "score": 86,
       "alternatives": [
+        "face",
         "face_6",
-        "face_2",
-        "face_5"
+        "face_2"
       ],
-      "note": "face.smiling.inverse \u2192 face"
+      "note": "smiley w/ smile"
     },
     "faceid": {
       "material": "face",
@@ -21549,14 +21499,14 @@
       "note": ""
     },
     "figure.2.and.child.holdinghands": {
-      "material": "group",
-      "score": 80,
+      "material": "family_group",
+      "score": 74,
       "alternatives": [
+        "group",
         "child_friendly",
-        "parent_child_dining",
-        "group_add"
+        "parent_child_dining"
       ],
-      "note": "figure.2.and.child.holdinghands \u2192 group"
+      "note": "includes child (group dropped it)"
     },
     "figure.2.arms.open": {
       "material": "group",
@@ -26622,15 +26572,15 @@
       "note": ""
     },
     "gift.fill": {
-      "material": "redeem",
+      "material": "featured_seasonal_and_gifts",
       "fill": true,
-      "score": 80,
+      "score": 82,
       "alternatives": [
+        "redeem",
         "card_giftcard",
-        "loyalty",
-        "featured_seasonal_and_gifts"
+        "loyalty"
       ],
-      "note": "gift = redeem"
+      "note": "gift box (was redeem voucher card)"
     },
     "giftcard": {
       "material": "card_giftcard",
@@ -28350,13 +28300,13 @@
     },
     "hexagon.bottomhalf.filled": {
       "material": "hexagon",
-      "score": 88,
+      "score": 66,
       "alternatives": [
         "pause_circle_filled",
         "home_filled",
         "directions_bus_filled"
       ],
-      "note": "hexagon.bottomhalf.filled \u2192 hexagon"
+      "note": "right shape, half-fill lost (downscore out of 80s)"
     },
     "hexagon.fill": {
       "material": "hexagon",
@@ -28371,33 +28321,33 @@
     },
     "hexagon.lefthalf.filled": {
       "material": "hexagon",
-      "score": 88,
+      "score": 66,
       "alternatives": [
         "pause_circle_filled",
         "home_filled",
         "directions_bus_filled"
       ],
-      "note": "hexagon.lefthalf.filled \u2192 hexagon"
+      "note": "right shape, half-fill lost"
     },
     "hexagon.righthalf.filled": {
       "material": "hexagon",
-      "score": 88,
+      "score": 66,
       "alternatives": [
         "pause_circle_filled",
         "home_filled",
         "directions_bus_filled"
       ],
-      "note": "hexagon.righthalf.filled \u2192 hexagon"
+      "note": "right shape, half-fill lost"
     },
     "hexagon.tophalf.filled": {
       "material": "hexagon",
-      "score": 88,
+      "score": 66,
       "alternatives": [
         "pause_circle_filled",
         "home_filled",
         "directions_bus_filled"
       ],
-      "note": "hexagon.tophalf.filled \u2192 hexagon"
+      "note": "right shape, half-fill lost"
     },
     "hifireceiver": {
       "material": "audio_video_receiver",
@@ -29254,14 +29204,14 @@
       "note": "hourglass+plus"
     },
     "hourglass.bottomhalf.filled": {
-      "material": "hourglass",
-      "score": 88,
+      "material": "hourglass_bottom",
+      "score": 85,
       "alternatives": [
+        "hourglass",
         "hourglass_empty",
-        "hourglass_bottom",
         "hourglass_top"
       ],
-      "note": "hourglass.bottomhalf.filled \u2192 hourglass"
+      "note": "bottom filled (was symmetric hourglass)"
     },
     "hourglass.circle": {
       "material": "hourglass",
@@ -29285,14 +29235,14 @@
       "note": "hourglass.circle.fill \u2192 hourglass"
     },
     "hourglass.tophalf.filled": {
-      "material": "hourglass",
-      "score": 88,
+      "material": "hourglass_top",
+      "score": 85,
       "alternatives": [
+        "hourglass",
         "hourglass_empty",
-        "hourglass_bottom",
-        "hourglass_top"
+        "hourglass_bottom"
       ],
-      "note": "hourglass.tophalf.filled \u2192 hourglass"
+      "note": "top filled (was symmetric hourglass)"
     },
     "house": {
       "material": "house",
@@ -33016,25 +32966,25 @@
       "note": "SF is a plain bulb; tips_and_updates adds a sparkle/star. Consistent with lightbulb.fill->lightbulb"
     },
     "lightbulb.2": {
-      "material": "tips_and_updates",
-      "score": 82,
+      "material": "lightbulb_2",
+      "score": 86,
       "alternatives": [
+        "tips_and_updates",
         "lightbulb",
-        "lightbulb_2",
         "health_and_safety"
       ],
-      "note": "lightbulb.2 \u2192 tips_and_updates"
+      "note": "two bulbs (was single bulb+sparkle)"
     },
     "lightbulb.2.fill": {
-      "material": "tips_and_updates",
+      "material": "lightbulb_2",
       "fill": true,
-      "score": 80,
+      "score": 86,
       "alternatives": [
+        "tips_and_updates",
         "lightbulb",
-        "lightbulb_2",
         "health_and_safety"
       ],
-      "note": "lightbulb.2.fill \u2192 tips_and_updates"
+      "note": "two bulbs"
     },
     "lightbulb.circle": {
       "material": "tips_and_updates",
@@ -34491,14 +34441,14 @@
       "note": ""
     },
     "lock.shield": {
-      "material": "privacy",
-      "score": 82,
+      "material": "shield_lock",
+      "score": 88,
       "alternatives": [
+        "privacy",
         "shield",
-        "lock",
-        "security"
+        "lock"
       ],
-      "note": ""
+      "note": "lock in shield (was privacy/slashed camera!)"
     },
     "lock.shield.fill": {
       "material": "encrypted",
@@ -35493,14 +35443,14 @@
       "note": "menubar+up arrow"
     },
     "menubar.dock.rectangle": {
-      "material": "dock",
+      "material": "dock_to_bottom",
       "score": 80,
       "alternatives": [
+        "dock",
         "dock_to_left",
-        "dock_to_right",
-        "dock_to_bottom"
+        "dock_to_right"
       ],
-      "note": "menubar.dock.rectangle \u2192 dock"
+      "note": "window+bottom dock (was a phone)"
     },
     "menubar.dock.rectangle.badge.record": {
       "material": "dock",
@@ -37035,25 +36985,25 @@
       "note": ""
     },
     "numbers.rectangle": {
-      "material": "numbers",
-      "score": 85,
+      "material": "123",
+      "score": 80,
       "alternatives": [
+        "numbers",
         "forward_circle",
-        "calculate",
-        "confirmation_number"
+        "calculate"
       ],
-      "note": "numbers.rectangle \u2192 numbers: rectangle wrapper"
+      "note": "\"123\" digits (was \"numbers\" = a # hash)"
     },
     "numbers.rectangle.fill": {
-      "material": "numbers",
+      "material": "123",
       "fill": true,
-      "score": 82,
+      "score": 80,
       "alternatives": [
+        "numbers",
         "forward_circle",
-        "calculate",
-        "confirmation_number"
+        "calculate"
       ],
-      "note": "numbers.rectangle.fill \u2192 numbers"
+      "note": "\"123\" digits (was a # hash)"
     },
     "oar.2.crossed": {
       "material": "rowing",
@@ -40387,15 +40337,15 @@
       "note": "pills.circle.fill \u2192 medication"
     },
     "pills.fill": {
-      "material": "medication",
+      "material": "pill",
       "fill": true,
-      "score": 88,
+      "score": 78,
       "alternatives": [
+        "medication",
         "medication_liquid",
-        "local_pharmacy",
-        "pill"
+        "local_pharmacy"
       ],
-      "note": "pills.fill \u2192 medication"
+      "note": "pill (was medication bottle)"
     },
     "pin": {
       "material": "push_pin",
@@ -44063,16 +44013,6 @@
       ],
       "note": ""
     },
-    "rectangle.portrait.bottomhalf.filled": {
-      "material": "portrait",
-      "score": 80,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "rectangle.portrait.bottomhalf.filled \u2192 portrait"
-    },
     "rectangle.portrait.fill": {
       "material": "portrait",
       "fill": true,
@@ -44083,16 +44023,6 @@
         "crop_portrait"
       ],
       "note": "rectangle.portrait.fill \u2192 portrait"
-    },
-    "rectangle.portrait.lefthalf.filled": {
-      "material": "portrait",
-      "score": 80,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "rectangle.portrait.lefthalf.filled \u2192 portrait"
     },
     "rectangle.portrait.on.rectangle.portrait": {
       "material": "portrait",
@@ -44156,16 +44086,6 @@
         "crop_portrait"
       ],
       "note": ""
-    },
-    "rectangle.portrait.righthalf.filled": {
-      "material": "portrait",
-      "score": 80,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "rectangle.portrait.righthalf.filled \u2192 portrait"
     },
     "rectangle.portrait.rotate": {
       "material": "mobile_rotate",
@@ -44249,16 +44169,6 @@
         "desktop_portrait"
       ],
       "note": ""
-    },
-    "rectangle.portrait.tophalf.filled": {
-      "material": "portrait",
-      "score": 80,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "rectangle.portrait.tophalf.filled \u2192 portrait"
     },
     "rectangle.ratio.16.to.9": {
       "material": "crop_16_9",
@@ -44663,25 +44573,25 @@
       "note": ""
     },
     "repeat.1.circle": {
-      "material": "repeat",
-      "score": 88,
+      "material": "repeat_one",
+      "score": 85,
       "alternatives": [
+        "repeat",
         "change_circle",
-        "event_repeat",
-        "repeat_one"
+        "event_repeat"
       ],
-      "note": "repeat.1.circle \u2192 repeat: circle wrapper"
+      "note": "has the \"1\" (was plain repeat)"
     },
     "repeat.1.circle.fill": {
-      "material": "repeat",
+      "material": "repeat_one",
       "fill": true,
       "score": 85,
       "alternatives": [
+        "repeat",
         "change_circle",
-        "event_repeat",
-        "repeat_one"
+        "event_repeat"
       ],
-      "note": "repeat.1.circle.fill \u2192 repeat"
+      "note": "has the \"1\""
     },
     "repeat.badge.xmark": {
       "material": "close",
@@ -45085,14 +44995,14 @@
       "note": "rosette = workspace_premium"
     },
     "rotate.3d": {
-      "material": "3d",
+      "material": "3d_rotation",
       "score": 80,
       "alternatives": [
-        "3d_rotation",
+        "3d",
         "rotate_right",
         "rotate_left"
       ],
-      "note": "rotate.3d \u2192 3d"
+      "note": "rotation arrows (was static \"3D\" box)"
     },
     "rotate.3d.circle": {
       "material": "3d",
@@ -45116,15 +45026,15 @@
       "note": "rotate.3d.circle -> change_circle (rotation arrows in circle)"
     },
     "rotate.3d.fill": {
-      "material": "3d",
+      "material": "3d_rotation",
       "fill": true,
       "score": 80,
       "alternatives": [
-        "3d_rotation",
+        "3d",
         "rotate_right",
         "rotate_left"
       ],
-      "note": "rotate.3d.fill \u2192 3d"
+      "note": "rotation arrows"
     },
     "rotate.left": {
       "material": "rotate_left",
@@ -45431,14 +45341,14 @@
       "note": "scissors.circle.fill \u2192 content_cut"
     },
     "scooter": {
-      "material": "electric_scooter",
-      "score": 88,
+      "material": "scooter",
+      "score": 85,
       "alternatives": [
-        "scooter",
+        "electric_scooter",
         "moped",
         "electric_moped"
       ],
-      "note": ""
+      "note": "kick scooter (was electric_scooter w/ bolt)"
     },
     "scope": {
       "material": "center_focus_strong",
@@ -45630,14 +45540,14 @@
       "note": ".fill mirror (corrected from Tom's .filled typo: real SF is .fill)"
     },
     "server.rack": {
-      "material": "dns",
-      "score": 82,
+      "material": "storage",
+      "score": 80,
       "alternatives": [
-        "storage",
+        "dns",
         "home_storage",
         "server_person"
       ],
-      "note": ""
+      "note": "stacked units (was dns); consistent w/ xserve.raid"
     },
     "service.dog": {
       "material": "pets",
@@ -46764,14 +46674,14 @@
       "note": "smoke"
     },
     "snowflake": {
-      "material": "ac_unit",
+      "material": "snowflake",
       "score": 88,
       "alternatives": [
+        "ac_unit",
         "weather_snowy",
-        "snowflake",
         "nest_farsight_weather"
       ],
-      "note": ""
+      "note": "exact snowflake (was ac_unit)"
     },
     "snowflake.circle": {
       "material": "ac_unit",
@@ -50081,25 +49991,25 @@
       "note": "syringe = vaccines"
     },
     "table.furniture": {
-      "material": "table",
-      "score": 82,
+      "material": "table_restaurant",
+      "score": 85,
       "alternatives": [
-        "table_restaurant",
+        "table",
         "table_lamp",
         "table_large"
       ],
-      "note": "table.furniture \u2192 table"
+      "note": "furniture table (was data-grid table)"
     },
     "table.furniture.fill": {
-      "material": "table",
+      "material": "table_restaurant",
       "fill": true,
-      "score": 80,
+      "score": 85,
       "alternatives": [
-        "table_restaurant",
+        "table",
         "table_lamp",
         "table_large"
       ],
-      "note": "table.furniture.fill \u2192 table"
+      "note": "furniture table"
     },
     "tablecells": {
       "material": "table",
@@ -51202,14 +51112,14 @@
       "note": "thermometer low"
     },
     "thermometer.medium": {
-      "material": "thermostat",
-      "score": 85,
+      "material": "thermometer",
+      "score": 84,
       "alternatives": [
-        "thermometer",
+        "thermostat",
         "device_thermostat",
         "thermostat_auto"
       ],
-      "note": ""
+      "note": "thermometer tube (was thermostat dial)"
     },
     "thermometer.medium.slash": {
       "material": "thermometer",
@@ -51975,25 +51885,25 @@
       "note": ""
     },
     "tray.2": {
-      "material": "inbox",
-      "score": 82,
+      "material": "stacked_inbox",
+      "score": 85,
       "alternatives": [
+        "inbox",
         "inbox_customize",
-        "stacked_inbox",
         "forward_to_inbox"
       ],
-      "note": "tray.2 \u2192 inbox"
+      "note": "two trays (was single inbox)"
     },
     "tray.2.fill": {
-      "material": "inbox",
+      "material": "stacked_inbox",
       "fill": true,
-      "score": 80,
+      "score": 85,
       "alternatives": [
+        "inbox",
         "inbox_customize",
-        "stacked_inbox",
         "forward_to_inbox"
       ],
-      "note": "tray.2.fill \u2192 inbox"
+      "note": "two trays"
     },
     "tray.and.arrow.down": {
       "material": "move_to_inbox",
@@ -52112,14 +52022,14 @@
       "note": "tray.full.fill \u2192 inbox"
     },
     "tree": {
-      "material": "park",
+      "material": "nature",
       "score": 85,
       "alternatives": [
-        "nature",
+        "park",
         "forest",
         "nature_people"
       ],
-      "note": ""
+      "note": "deciduous tree (was park/pine)"
     },
     "tree.circle": {
       "material": "park",
@@ -54848,25 +54758,25 @@
       "note": ""
     },
     "xmark.square": {
-      "material": "cancel",
-      "score": 82,
+      "material": "cancel_presentation",
+      "score": 85,
       "alternatives": [
+        "cancel",
         "close",
-        "clear",
-        "x_circle"
+        "clear"
       ],
-      "note": "xmark.square \u2192 cancel: square wrapper"
+      "note": "X in a square (was X in a circle)"
     },
     "xmark.square.fill": {
-      "material": "cancel",
+      "material": "cancel_presentation",
       "fill": true,
-      "score": 80,
+      "score": 85,
       "alternatives": [
+        "cancel",
         "close",
-        "clear",
-        "x_circle"
+        "clear"
       ],
-      "note": "xmark.square.fill \u2192 cancel"
+      "note": "X in a square"
     },
     "xmark.triangle.circle.square": {
       "material": "cancel",
