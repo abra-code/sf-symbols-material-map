@@ -3,7 +3,7 @@
     "sf_symbols_version": "7.2",
     "material_style": "rounded",
     "generated": "2026-06-16",
-    "count": 5963,
+    "count": 5607,
     "scoring": "0-100 visual-similarity judgement (vision pass).",
     "fill": "fill=true => set Material FILL axis to 1 (same Material name); .fill rows were scored against the FILLED Material glyph. Omitted when false.",
     "weight": "Material wght axis (100-700); thinner strokes match SF's lighter glyphs. Omitted when default (400)."
@@ -2880,16 +2880,6 @@
       ],
       "note": ""
     },
-    "apple.intelligence": {
-      "material": "network_intelligence",
-      "score": 30,
-      "alternatives": [
-        "threat_intelligence",
-        "network_intelligence_history",
-        "network_intelligence_update"
-      ],
-      "note": "Apple Intelligence swirl; no equiv"
-    },
     "apple.intelligence.badge.xmark": {
       "material": "close",
       "score": 40,
@@ -3114,20 +3104,16 @@
       "note": "solid pencil -> filled thin stylus"
     },
     "applepencil.hover": {
-      "material": "tooltip",
-      "score": 30,
+      "material": "stylus",
+      "fill": true,
+      "weight": 100,
+      "score": 66,
       "alternatives": [
+        "stylus_pencil",
+        "tooltip",
         "hov"
       ],
-      "note": "applepencil.hover; no equiv"
-    },
-    "applepencil.squeeze": {
-      "material": "pinch",
-      "score": 32,
-      "alternatives": [
-        "game_trigger_left"
-      ],
-      "note": "applepencil.squeeze; no equiv"
+      "note": "user: solid angled pencil silhouette (stylus.fill ultralight); better than stylus_pencil"
     },
     "applepencil.tip": {
       "material": "stylus_pencil",
@@ -8749,46 +8735,6 @@
       ],
       "note": ""
     },
-    "australiandollarsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "australiandollarsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "australiandollarsign.ring": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "A$ ring; no equiv"
-    },
-    "australiandollarsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
-      ],
-      "note": ""
-    },
     "australsign.arrow.trianglehead.counterclockwise.rotate.90": {
       "material": "autorenew",
       "score": 42,
@@ -8820,46 +8766,6 @@
       ],
       "note": ""
     },
-    "australsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "australsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "australsign.ring": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "austral ring"
-    },
-    "australsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
-      ],
-      "note": ""
-    },
     "automatic.brakesignal": {
       "material": "auto_awesome",
       "score": 35,
@@ -8869,48 +8775,6 @@
         "settings_suggest"
       ],
       "note": "automatic brake signal; no car equiv"
-    },
-    "automatic.headlight.high.beam": {
-      "material": "brightness_high",
-      "score": 38,
-      "alternatives": [
-        "auto_fix_high",
-        "priority_high",
-        "high_quality"
-      ],
-      "note": "headlight high beam; no equiv"
-    },
-    "automatic.headlight.high.beam.fill": {
-      "material": "brightness_high",
-      "fill": true,
-      "score": 38,
-      "alternatives": [
-        "auto_fix_high",
-        "priority_high",
-        "high_quality"
-      ],
-      "note": ""
-    },
-    "automatic.headlight.low.beam": {
-      "material": "brightness_low",
-      "score": 38,
-      "alternatives": [
-        "low_priority",
-        "edgesensor_low",
-        "humidity_low"
-      ],
-      "note": "headlight low beam; no equiv"
-    },
-    "automatic.headlight.low.beam.fill": {
-      "material": "brightness_low",
-      "fill": true,
-      "score": 38,
-      "alternatives": [
-        "low_priority",
-        "edgesensor_low",
-        "humidity_low"
-      ],
-      "note": ""
     },
     "autostartstop.trianglebadge.exclamationmark": {
       "material": "warning",
@@ -8940,56 +8804,6 @@
         "av_timer",
         "nest_remote_comfort_sensor",
         "remote_gen"
-      ],
-      "note": ""
-    },
-    "axle.2.front.and.rear.engaged": {
-      "material": "camera_rear",
-      "score": 30,
-      "alternatives": [
-        "mobile_camera_rear",
-        "front_hand",
-        "video_camera_front"
-      ],
-      "note": "car axle diagram; no equiv"
-    },
-    "axle.2.front.disengaged": {
-      "material": "front_hand",
-      "score": 30,
-      "alternatives": [
-        "video_camera_front",
-        "door_front",
-        "flip_to_front"
-      ],
-      "note": ""
-    },
-    "axle.2.front.engaged": {
-      "material": "front_hand",
-      "score": 30,
-      "alternatives": [
-        "video_camera_front",
-        "door_front",
-        "flip_to_front"
-      ],
-      "note": ""
-    },
-    "axle.2.rear.disengaged": {
-      "material": "camera_rear",
-      "score": 30,
-      "alternatives": [
-        "rear_camera",
-        "windshield_defrost_rear",
-        "mobile_camera_rear"
-      ],
-      "note": ""
-    },
-    "axle.2.rear.engaged": {
-      "material": "camera_rear",
-      "score": 30,
-      "alternatives": [
-        "rear_camera",
-        "windshield_defrost_rear",
-        "mobile_camera_rear"
       ],
       "note": ""
     },
@@ -9355,46 +9169,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "bahtsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "bahtsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "bahtsign.ring": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "baht ring"
-    },
-    "bahtsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -10665,46 +10439,6 @@
       ],
       "note": ""
     },
-    "bitcoinsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "bitcoinsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "bitcoinsign.ring": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "bitcoin ring"
-    },
-    "bitcoinsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
-      ],
-      "note": ""
-    },
     "blinds.horizontal.closed": {
       "material": "blinds_closed",
       "score": 78,
@@ -11555,16 +11289,6 @@
       ],
       "note": ""
     },
-    "brakesignal.dashed": {
-      "material": "check_box_outline_blank",
-      "score": 30,
-      "alternatives": [
-        "chat_dashed",
-        "aspect_ratio",
-        "history_toggle_off"
-      ],
-      "note": "brake signal dashed; no equiv"
-    },
     "brazilianrealsign.arrow.trianglehead.counterclockwise.rotate.90": {
       "material": "autorenew",
       "score": 42,
@@ -11593,46 +11317,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "brazilianrealsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "brazilianrealsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "brazilianrealsign.ring": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "real ring"
-    },
-    "brazilianrealsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -13430,56 +13114,6 @@
       ],
       "note": ""
     },
-    "car.rear.road.lane.distance.1.and.gauge.open.with.lines.needle.67percent.and.arrowtriangle": {
-      "material": "directions_car",
-      "score": 38,
-      "alternatives": [
-        "speed",
-        "distance",
-        "road"
-      ],
-      "note": "car dashboard distance gauge"
-    },
-    "car.rear.road.lane.distance.2.and.gauge.open.with.lines.needle.67percent.and.arrowtriangle": {
-      "material": "directions_car",
-      "score": 38,
-      "alternatives": [
-        "speed",
-        "distance",
-        "road"
-      ],
-      "note": ""
-    },
-    "car.rear.road.lane.distance.3.and.gauge.open.with.lines.needle.67percent.and.arrowtriangle": {
-      "material": "directions_car",
-      "score": 38,
-      "alternatives": [
-        "speed",
-        "distance",
-        "road"
-      ],
-      "note": ""
-    },
-    "car.rear.road.lane.distance.4.and.gauge.open.with.lines.needle.67percent.and.arrowtriangle": {
-      "material": "directions_car",
-      "score": 38,
-      "alternatives": [
-        "speed",
-        "distance",
-        "road"
-      ],
-      "note": ""
-    },
-    "car.rear.road.lane.distance.5.and.gauge.open.with.lines.needle.67percent.and.arrowtriangle": {
-      "material": "directions_car",
-      "score": 38,
-      "alternatives": [
-        "speed",
-        "distance",
-        "road"
-      ],
-      "note": ""
-    },
     "car.side": {
       "material": "directions_car",
       "score": 88,
@@ -13522,27 +13156,6 @@
       ],
       "note": "car.side.fill"
     },
-    "car.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle": {
-      "material": "directions_car",
-      "score": 38,
-      "alternatives": [
-        "speed",
-        "directions",
-        "directions_car_filled"
-      ],
-      "note": "car hill + gauge"
-    },
-    "car.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle.fill": {
-      "material": "directions_car",
-      "fill": true,
-      "score": 38,
-      "alternatives": [
-        "speed",
-        "directions",
-        "directions_car_filled"
-      ],
-      "note": ""
-    },
     "car.side.lock": {
       "material": "car_lock",
       "score": 65,
@@ -13563,26 +13176,6 @@
         "directions"
       ],
       "note": "car side + lock (.fill mirror of car.side.lock)"
-    },
-    "car.side.rear.and.collision.and.car.side.front.and.arrow.forward": {
-      "material": "directions_car",
-      "score": 38,
-      "alternatives": [
-        "fast_forward",
-        "forward",
-        "directions"
-      ],
-      "note": "car collision + arrow"
-    },
-    "car.side.rear.and.collision.and.car.side.front.slash": {
-      "material": "directions_car",
-      "score": 38,
-      "alternatives": [
-        "directions_off",
-        "directions",
-        "video_camera_front_off"
-      ],
-      "note": "car collision slash"
     },
     "carbon.dioxide.cloud": {
       "material": "cloud",
@@ -13647,425 +13240,47 @@
       ],
       "note": ""
     },
-    "carseat.left": {
-      "material": "west",
-      "score": 35,
-      "alternatives": [
-        "arrow_top_left",
-        "arrow_back",
-        "arrow_back_ios"
-      ],
-      "note": "car seat, no equiv"
-    },
-    "carseat.left.1": {
-      "material": "west",
-      "score": 35,
-      "alternatives": [
-        "arrow_top_left",
-        "arrow_back",
-        "arrow_back_ios"
-      ],
-      "note": ""
-    },
-    "carseat.left.1.fill": {
-      "material": "west",
-      "fill": true,
-      "score": 35,
-      "alternatives": [
-        "arrow_top_left",
-        "arrow_back",
-        "arrow_back_ios"
-      ],
-      "note": ""
-    },
-    "carseat.left.2": {
-      "material": "west",
-      "score": 35,
-      "alternatives": [
-        "arrow_top_left",
-        "arrow_back",
-        "arrow_back_ios"
-      ],
-      "note": ""
-    },
-    "carseat.left.2.fill": {
-      "material": "west",
-      "fill": true,
-      "score": 35,
-      "alternatives": [
-        "arrow_top_left",
-        "arrow_back",
-        "arrow_back_ios"
-      ],
-      "note": "car seat, no equiv"
-    },
-    "carseat.left.3": {
-      "material": "west",
-      "score": 35,
-      "alternatives": [
-        "arrow_top_left",
-        "arrow_back",
-        "arrow_back_ios"
-      ],
-      "note": ""
-    },
-    "carseat.left.3.fill": {
-      "material": "west",
-      "fill": true,
-      "score": 35,
-      "alternatives": [
-        "arrow_top_left",
-        "arrow_back",
-        "arrow_back_ios"
-      ],
-      "note": ""
-    },
-    "carseat.left.and.heat.waves": {
-      "material": "west",
-      "score": 32,
-      "alternatives": [
-        "waves",
-        "heat",
-        "seat_heat_left"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.left.and.heat.waves.fill": {
-      "material": "west",
-      "fill": true,
-      "score": 32,
-      "alternatives": [
-        "waves",
-        "heat",
-        "seat_heat_left"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.left.backrest.up.and.down": {
-      "material": "west",
-      "score": 32,
-      "alternatives": [
-        "thumbs_up_down",
-        "arrows_up_down_circle",
-        "subdirectory_arrow_left"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.left.backrest.up.and.down.fill": {
-      "material": "west",
-      "fill": true,
-      "score": 32,
-      "alternatives": [
-        "thumbs_up_down",
-        "arrows_up_down_circle",
-        "subdirectory_arrow_left"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
     "carseat.left.fan": {
-      "material": "west",
-      "score": 32,
+      "material": "car_fan_low_left",
+      "score": 68,
       "alternatives": [
-        "car_fan_low_left",
+        "west",
         "car_fan_low_mid_left",
         "car_fan_mid_left"
       ],
-      "note": "carseat control; no Material equiv"
+      "note": "car climate: seat/car + airflow (faithful)"
     },
     "carseat.left.fan.fill": {
-      "material": "west",
+      "material": "car_fan_low_left",
       "fill": true,
-      "score": 32,
+      "score": 68,
       "alternatives": [
-        "car_fan_low_left",
+        "west",
         "car_fan_low_mid_left",
         "car_fan_mid_left"
       ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.left.fill": {
-      "material": "west",
-      "fill": true,
-      "score": 35,
-      "alternatives": [
-        "arrow_top_left",
-        "arrow_back",
-        "arrow_back_ios"
-      ],
-      "note": ""
-    },
-    "carseat.left.forward.and.backward": {
-      "material": "fast_forward",
-      "score": 32,
-      "alternatives": [
-        "west",
-        "fast_rewind",
-        "forward"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.left.forward.and.backward.fill": {
-      "material": "fast_forward",
-      "fill": true,
-      "score": 32,
-      "alternatives": [
-        "west",
-        "fast_rewind",
-        "forward"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.left.massage": {
-      "material": "west",
-      "score": 32,
-      "alternatives": [
-        "massage",
-        "arrow_top_left",
-        "arrow_back"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.left.massage.fill": {
-      "material": "west",
-      "fill": true,
-      "score": 32,
-      "alternatives": [
-        "massage",
-        "arrow_top_left",
-        "arrow_back"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.left.up.and.down": {
-      "material": "west",
-      "score": 32,
-      "alternatives": [
-        "thumbs_up_down",
-        "arrows_up_down_circle",
-        "subdirectory_arrow_left"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.left.up.and.down.fill": {
-      "material": "west",
-      "fill": true,
-      "score": 32,
-      "alternatives": [
-        "thumbs_up_down",
-        "arrows_up_down_circle",
-        "subdirectory_arrow_left"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.right": {
-      "material": "east",
-      "score": 32,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "chevron_right"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.right.1": {
-      "material": "east",
-      "score": 32,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "chevron_right"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.right.1.fill": {
-      "material": "east",
-      "fill": true,
-      "score": 32,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "chevron_right"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.right.2": {
-      "material": "east",
-      "score": 32,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "chevron_right"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.right.2.fill": {
-      "material": "east",
-      "fill": true,
-      "score": 32,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "chevron_right"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.right.3": {
-      "material": "east",
-      "score": 32,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "chevron_right"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.right.3.fill": {
-      "material": "east",
-      "fill": true,
-      "score": 32,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "chevron_right"
-      ],
-      "note": "carseat control; no Material equiv"
-    },
-    "carseat.right.and.heat.waves": {
-      "material": "east",
-      "score": 32,
-      "alternatives": [
-        "forward",
-        "waves",
-        "heat"
-      ],
-      "note": "carseat control; no equiv"
-    },
-    "carseat.right.and.heat.waves.fill": {
-      "material": "east",
-      "fill": true,
-      "score": 32,
-      "alternatives": [
-        "forward",
-        "waves",
-        "heat"
-      ],
-      "note": ""
-    },
-    "carseat.right.backrest.up.and.down": {
-      "material": "east",
-      "score": 32,
-      "alternatives": [
-        "forward",
-        "thumbs_up_down",
-        "mobile_arrow_up_right"
-      ],
-      "note": ""
-    },
-    "carseat.right.backrest.up.and.down.fill": {
-      "material": "east",
-      "fill": true,
-      "score": 32,
-      "alternatives": [
-        "forward",
-        "thumbs_up_down",
-        "mobile_arrow_up_right"
-      ],
-      "note": ""
+      "note": "car climate: seat/car + airflow (faithful)"
     },
     "carseat.right.fan": {
       "material": "car_fan_low_right",
-      "score": 35,
+      "score": 68,
       "alternatives": [
         "east",
         "forward",
         "car_fan_mid_low_right"
       ],
-      "note": "carseat fan"
+      "note": "car climate: seat/car + airflow (faithful)"
     },
     "carseat.right.fan.fill": {
       "material": "car_fan_low_right",
       "fill": true,
-      "score": 35,
+      "score": 68,
       "alternatives": [
         "east",
         "forward",
         "car_fan_mid_low_right"
       ],
-      "note": ""
-    },
-    "carseat.right.fill": {
-      "material": "east",
-      "fill": true,
-      "score": 32,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "chevron_right"
-      ],
-      "note": ""
-    },
-    "carseat.right.forward.and.backward": {
-      "material": "fast_forward",
-      "score": 35,
-      "alternatives": [
-        "east",
-        "forward",
-        "fast_rewind"
-      ],
-      "note": ""
-    },
-    "carseat.right.forward.and.backward.fill": {
-      "material": "fast_forward",
-      "fill": true,
-      "score": 35,
-      "alternatives": [
-        "east",
-        "forward",
-        "fast_rewind"
-      ],
-      "note": ""
-    },
-    "carseat.right.massage": {
-      "material": "massage",
-      "score": 35,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right_alt"
-      ],
-      "note": "carseat massage"
-    },
-    "carseat.right.massage.fill": {
-      "material": "massage",
-      "fill": true,
-      "score": 35,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right_alt"
-      ],
-      "note": ""
-    },
-    "carseat.right.up.and.down": {
-      "material": "east",
-      "score": 32,
-      "alternatives": [
-        "forward",
-        "thumbs_up_down",
-        "mobile_arrow_up_right"
-      ],
-      "note": ""
-    },
-    "carseat.right.up.and.down.fill": {
-      "material": "east",
-      "fill": true,
-      "score": 32,
-      "alternatives": [
-        "forward",
-        "thumbs_up_down",
-        "mobile_arrow_up_right"
-      ],
-      "note": ""
+      "note": "car climate: seat/car + airflow (faithful)"
     },
     "cart": {
       "material": "shopping_cart",
@@ -14270,46 +13485,6 @@
       ],
       "note": ""
     },
-    "cedisign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "cedisign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "cedisign.ring": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "cedi ring"
-    },
-    "cedisign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
-      ],
-      "note": ""
-    },
     "cellularbars": {
       "material": "android_cell_4_bar",
       "score": 85,
@@ -14344,46 +13519,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "centsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "centsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "centsign.ring": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "cent ring"
-    },
-    "centsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -16054,46 +15189,6 @@
       ],
       "note": ""
     },
-    "chineseyuanrenminbisign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "chineseyuanrenminbisign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "chineseyuanrenminbisign.ring": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "yuan ring"
-    },
-    "chineseyuanrenminbisign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
-      ],
-      "note": ""
-    },
     "circle": {
       "material": "circle",
       "score": 95,
@@ -17674,46 +16769,6 @@
       ],
       "note": ""
     },
-    "coloncurrencysign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "coloncurrencysign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "coloncurrencysign.ring": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "ring"
-    },
-    "coloncurrencysign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
-      ],
-      "note": ""
-    },
     "comb": {
       "material": "health_and_beauty",
       "score": 40,
@@ -18281,46 +17336,6 @@
       ],
       "note": ""
     },
-    "cruzeirosign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "cruzeirosign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "cruzeirosign.ring": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "ring"
-    },
-    "cruzeirosign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
-      ],
-      "note": ""
-    },
     "cube": {
       "material": "deployed_code",
       "score": 72,
@@ -18522,46 +17537,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "danishkronesign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "danishkronesign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "danishkronesign.ring": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "ring"
-    },
-    "danishkronesign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -19878,46 +18853,6 @@
       ],
       "note": "dollar in circle -> monetization_on"
     },
-    "dollarsign.gauge.chart.lefthalf.righthalf": {
-      "material": "attach_money",
-      "score": 35,
-      "alternatives": [
-        "speed",
-        "money",
-        "money_bag"
-      ],
-      "note": "$ gauge composite"
-    },
-    "dollarsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "attach_money",
-      "score": 35,
-      "alternatives": [
-        "speed",
-        "money",
-        "money_bag"
-      ],
-      "note": ""
-    },
-    "dollarsign.ring": {
-      "material": "attach_money",
-      "score": 35,
-      "alternatives": [
-        "money",
-        "money_bag",
-        "garage_money"
-      ],
-      "note": "$ ring, no equiv"
-    },
-    "dollarsign.ring.dashed": {
-      "material": "attach_money",
-      "score": 35,
-      "alternatives": [
-        "money",
-        "money_bag",
-        "garage_money"
-      ],
-      "note": ""
-    },
     "dollarsign.square": {
       "material": "attach_money",
       "score": 80,
@@ -19957,46 +18892,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "dongsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "dongsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "dongsign.ring": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "dong ring"
-    },
-    "dongsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 35,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -21166,16 +20061,6 @@
       ],
       "note": "viewfinder corner brackets (ellipsis secondary)"
     },
-    "engine.combustion": {
-      "material": "train",
-      "score": 35,
-      "alternatives": [
-        "two_wheeler",
-        "rocket",
-        "emoji_transportation"
-      ],
-      "note": "engine; no Material equiv"
-    },
     "engine.combustion.badge.exclamationmark": {
       "material": "warning",
       "score": 42,
@@ -21196,17 +20081,6 @@
         "priority_high"
       ],
       "note": ""
-    },
-    "engine.combustion.fill": {
-      "material": "train",
-      "fill": true,
-      "score": 35,
-      "alternatives": [
-        "two_wheeler",
-        "rocket",
-        "emoji_transportation"
-      ],
-      "note": "engine; no equiv"
     },
     "engine.emission.and.drop.2.water.wave.below": {
       "material": "water_drop",
@@ -21756,16 +20630,6 @@
       ],
       "note": ""
     },
-    "eurosign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "euro",
-      "score": 35,
-      "alternatives": [
-        "autorenew",
-        "sync",
-        "rotate_90_degrees_ccw"
-      ],
-      "note": "euro+refresh composite"
-    },
     "eurosign.bank.building": {
       "material": "account_balance",
       "score": 65,
@@ -21808,26 +20672,6 @@
       ],
       "note": "eurosign.circle.fill \u2192 euro"
     },
-    "eurosign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "euro",
-        "speed_0_2x",
-        "speed_0_7x"
-      ],
-      "note": "euro+gauge composite"
-    },
-    "eurosign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "euro",
-        "speed_0_2x",
-        "speed_0_7x"
-      ],
-      "note": ""
-    },
     "eurosign.ring": {
       "material": "euro",
       "score": 82,
@@ -21837,16 +20681,6 @@
         "ring_volume"
       ],
       "note": "eurosign.ring \u2192 euro: ring wrapper"
-    },
-    "eurosign.ring.dashed": {
-      "material": "euro",
-      "score": 35,
-      "alternatives": [
-        "euro_symbol",
-        "phonelink_ring",
-        "ring_volume"
-      ],
-      "note": "euro ring, no equiv"
     },
     "eurosign.square": {
       "material": "euro",
@@ -21869,16 +20703,6 @@
       ],
       "note": "eurosign.square.fill \u2192 euro"
     },
-    "eurozonesign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "eurozone+refresh, no equiv"
-    },
     "eurozonesign.bank.building": {
       "material": "account_balance",
       "score": 65,
@@ -21897,46 +20721,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "eurozonesign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "eurozonesign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "eurozonesign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "eurozone+ring, no equiv"
-    },
-    "eurozonesign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -21993,25 +20777,25 @@
       "note": "EV charging station; ev_charger exact vs generic charger"
     },
     "ev.charger.exclamationmark": {
-      "material": "warning",
-      "score": 35,
+      "material": "ev_charger",
+      "score": 62,
       "alternatives": [
+        "warning",
         "priority",
-        "error",
-        "charger"
+        "error"
       ],
-      "note": "ev charger+warning"
+      "note": "EV charger faithful; no charger-alert in Material so ! badge dropped"
     },
     "ev.charger.exclamationmark.fill": {
-      "material": "warning",
+      "material": "ev_charger",
       "fill": true,
-      "score": 35,
+      "score": 62,
       "alternatives": [
+        "warning",
         "priority",
-        "error",
-        "charger"
+        "error"
       ],
-      "note": ""
+      "note": ".fill mirror"
     },
     "ev.charger.fill": {
       "material": "ev_charger",
@@ -22244,34 +21028,34 @@
       "note": "urgency (3 marks -> single bold !, borderline)"
     },
     "exclamationmark.applewatch": {
-      "material": "priority",
-      "score": 30,
+      "material": "watch_alert",
+      "score": 65,
       "alternatives": [
+        "priority",
         "warning",
-        "error",
-        "watch"
+        "error"
       ],
-      "note": "watch+!, no equiv"
+      "note": "watch + alert = watch_alert (! preserved)"
     },
     "exclamationmark.arrow.trianglehead.2.clockwise.rotate.90": {
-      "material": "refresh",
-      "score": 30,
+      "material": "sync_problem",
+      "score": 65,
+      "alternatives": [
+        "refresh",
+        "autorenew",
+        "sync"
+      ],
+      "note": "rotate arrows + ! = sync_problem"
+    },
+    "exclamationmark.arrow.trianglehead.counterclockwise.rotate.90": {
+      "material": "sync_problem",
+      "score": 65,
       "alternatives": [
         "autorenew",
         "sync",
         "priority"
       ],
-      "note": "!+refresh composite"
-    },
-    "exclamationmark.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "priority",
-        "warning"
-      ],
-      "note": ""
+      "note": "rotate arrows + ! = sync_problem"
     },
     "exclamationmark.brakesignal": {
       "material": "warning",
@@ -25767,146 +24551,6 @@
       ],
       "note": "seated person"
     },
-    "figure.seated.side.left.air.distribution.indirect": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "arrow_left_alt",
-        "arrow_top_left"
-      ],
-      "note": "car air distribution"
-    },
-    "figure.seated.side.left.air.distribution.lower": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "arrow_left_alt",
-        "arrow_top_left"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.left.air.distribution.lower.angled.and.upper.angled": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "south_west",
-        "arrow_left_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.left.air.distribution.middle": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "arrow_left_alt",
-        "arrow_top_left"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.left.air.distribution.middle.and.lower": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "arrow_left_alt",
-        "arrow_top_left"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.left.air.distribution.middle.and.lower.angled": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "south_west",
-        "arrow_left_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.left.air.distribution.upper": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "arrow_left_alt",
-        "arrow_top_left"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.left.air.distribution.upper.and.middle.and.lower": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "arrow_left_alt",
-        "arrow_top_left"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.left.air.distribution.upper.angled.and.dottedline.and.lower.angled": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "south_west",
-        "arrow_left_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.left.air.distribution.upper.angled.and.lower.angled": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "south_west",
-        "arrow_left_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.left.air.distribution.upper.angled.and.middle": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "south_west",
-        "arrow_left_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.left.air.distribution.upper.angled.and.middle.and.lower.angled": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "south_west",
-        "arrow_left_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.left.airbag.off": {
-      "material": "west",
-      "score": 30,
-      "alternatives": [
-        "mobile_hand_left_off",
-        "arrow_left_alt",
-        "arrow_top_left"
-      ],
-      "note": "seated+airbag off"
-    },
-    "figure.seated.side.left.airbag.off.2": {
-      "material": "west",
-      "score": 30,
-      "alternatives": [
-        "mobile_hand_left_off",
-        "arrow_left_alt",
-        "arrow_top_left"
-      ],
-      "note": ""
-    },
     "figure.seated.side.left.airbag.on": {
       "material": "airline_seat_recline_normal",
       "score": 45,
@@ -26047,186 +24691,6 @@
       ],
       "note": "seated person"
     },
-    "figure.seated.side.right.air.distribution.indirect": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right_alt"
-      ],
-      "note": "car air distribution"
-    },
-    "figure.seated.side.right.air.distribution.lower": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.right.air.distribution.lower.angled.and.upper.angled": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.right.air.distribution.middle": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.right.air.distribution.middle.and.lower": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.right.air.distribution.middle.and.lower.angled": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.right.air.distribution.upper": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.right.air.distribution.upper.and.middle.and.lower": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.right.air.distribution.upper.angled.and.dottedline.and.lower.angled": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.right.air.distribution.upper.angled.and.lower.angled": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.right.air.distribution.upper.angled.and.middle": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.right.air.distribution.upper.angled.and.middle.and.lower.angled": {
-      "material": "air",
-      "score": 30,
-      "alternatives": [
-        "east",
-        "forward",
-        "arrow_right_alt"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.right.airbag.off": {
-      "material": "east",
-      "score": 30,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "accessible_forward"
-      ],
-      "note": "seated airbag off"
-    },
-    "figure.seated.side.right.airbag.off.2": {
-      "material": "east",
-      "score": 30,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "accessible_forward"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.right.airbag.on": {
-      "material": "east",
-      "score": 30,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "accessible_forward"
-      ],
-      "note": "seated airbag on"
-    },
-    "figure.seated.side.right.airbag.on.2": {
-      "material": "east",
-      "score": 30,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "accessible_forward"
-      ],
-      "note": ""
-    },
-    "figure.seated.side.right.automatic": {
-      "material": "east",
-      "score": 30,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "accessible_forward"
-      ],
-      "note": "seated automatic"
-    },
-    "figure.seated.side.right.child.lap": {
-      "material": "east",
-      "score": 30,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "accessible_forward"
-      ],
-      "note": "seated child lap"
-    },
     "figure.seated.side.right.fan": {
       "material": "car_fan_low_right",
       "score": 70,
@@ -26236,16 +24700,6 @@
         "car_fan_mid_low_right"
       ],
       "note": "car fan = car_fan_low_right"
-    },
-    "figure.seated.side.right.steeringwheel": {
-      "material": "east",
-      "score": 30,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "accessible_forward"
-      ],
-      "note": "seated steering wheel"
     },
     "figure.seated.side.right.windshield.front.and.heat.waves": {
       "material": "windshield_heat_front",
@@ -27840,16 +26294,6 @@
       ],
       "note": ""
     },
-    "florinsign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "florin+refresh composite"
-    },
     "florinsign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -27868,46 +26312,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "florinsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "florinsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "florinsign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "florin+ring, no equiv"
-    },
-    "florinsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -28314,16 +26718,6 @@
       "alternatives": [],
       "note": "franc sign"
     },
-    "francsign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "franc+refresh composite"
-    },
     "francsign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -28342,46 +26736,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "francsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "francsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "francsign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "franc+ring, no equiv"
-    },
-    "francsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -28549,27 +26903,6 @@
         "gas_meter",
         "ev_station",
         "oil_barrel"
-      ],
-      "note": ""
-    },
-    "fuelpump.thermometer": {
-      "material": "thermometer",
-      "score": 35,
-      "alternatives": [
-        "thermostat",
-        "device_thermostat",
-        "thermostat_auto"
-      ],
-      "note": "fuel+thermometer"
-    },
-    "fuelpump.thermometer.fill": {
-      "material": "thermometer",
-      "fill": true,
-      "score": 35,
-      "alternatives": [
-        "thermostat",
-        "device_thermostat",
-        "thermostat_auto"
       ],
       "note": ""
     },
@@ -29319,16 +27652,6 @@
       ],
       "note": ""
     },
-    "guaranisign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "guarani+refresh composite"
-    },
     "guaranisign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -29347,46 +27670,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "guaranisign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "guaranisign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "guaranisign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "guarani+ring, no equiv"
-    },
-    "guaranisign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -31943,16 +30226,6 @@
       ],
       "note": ""
     },
-    "hryvniasign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "hryvnia+refresh composite"
-    },
     "hryvniasign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -31971,46 +30244,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "hryvniasign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "hryvniasign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "hryvniasign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "hryvnia+ring, no equiv"
-    },
-    "hryvniasign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -32251,16 +30484,6 @@
       "alternatives": [],
       "note": "rupee sign"
     },
-    "indianrupeesign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "rupee+refresh composite"
-    },
     "indianrupeesign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -32294,46 +30517,6 @@
       "score": 92,
       "alternatives": [],
       "note": "filled rupee in circle"
-    },
-    "indianrupeesign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "indianrupeesign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "indianrupeesign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "rupee+ring, no equiv"
-    },
-    "indianrupeesign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
-      ],
-      "note": ""
     },
     "infinity": {
       "material": "all_inclusive",
@@ -33974,14 +32157,14 @@
       "note": "iphone+play"
     },
     "iphone.case": {
-      "material": "smartphone",
-      "score": 35,
+      "material": "phone_iphone",
+      "score": 60,
       "alternatives": [
+        "smartphone",
         "phone",
-        "phone_iphone",
         "phone_android"
       ],
-      "note": "iphone case, no equiv"
+      "note": "phone-shaped silhouette match"
     },
     "iphone.circle": {
       "material": "smartphone",
@@ -35409,16 +33592,6 @@
       ],
       "note": ""
     },
-    "kipsign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "kip+refresh composite"
-    },
     "kipsign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -35439,46 +33612,6 @@
         "local_atm"
       ],
       "note": "bank building"
-    },
-    "kipsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "kipsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "kipsign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "kip+ring, no equiv"
-    },
-    "kipsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
-      ],
-      "note": ""
     },
     "l.button.roundedbottom.horizontal": {
       "material": "game_bumper_left",
@@ -35989,16 +34122,6 @@
       ],
       "note": "laptop+!"
     },
-    "larisign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "lari+refresh composite"
-    },
     "larisign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -36017,46 +34140,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "larisign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "larisign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "larisign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "lari+ring, no equiv"
-    },
-    "larisign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -37051,16 +35134,6 @@
       ],
       "note": ""
     },
-    "lirasign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "lira+refresh composite"
-    },
     "lirasign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -37079,46 +35152,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "lirasign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "lirasign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "lirasign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "lira+ring, no equiv"
-    },
-    "lirasign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -38677,16 +36710,6 @@
       ],
       "note": ""
     },
-    "malaysianringgitsign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "ringgit+refresh composite"
-    },
     "malaysianringgitsign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -38708,56 +36731,6 @@
       ],
       "note": ""
     },
-    "malaysianringgitsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "malaysianringgitsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "malaysianringgitsign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "ringgit+ring, no equiv"
-    },
-    "malaysianringgitsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
-      ],
-      "note": ""
-    },
-    "manatsign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "manat+refresh composite"
-    },
     "manatsign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -38776,46 +36749,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "manatsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "manatsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "manatsign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "manat+ring, no equiv"
-    },
-    "manatsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -39572,16 +37505,6 @@
       ],
       "note": "microwave.fill \u2192 microwave"
     },
-    "millsign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "mill+refresh composite"
-    },
     "millsign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -39600,46 +37523,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "millsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "millsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "millsign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "mill+ring, no equiv"
-    },
-    "millsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -39741,174 +37624,6 @@
       ],
       "note": "battery fluid, no equiv"
     },
-    "minus.plus.batteryblock": {
-      "material": "add",
-      "score": 30,
-      "alternatives": [
-        "remove",
-        "person_add_disabled",
-        "add_circle_outline"
-      ],
-      "note": "car battery, no equiv"
-    },
-    "minus.plus.batteryblock.exclamationmark": {
-      "material": "add",
-      "score": 30,
-      "alternatives": [
-        "priority",
-        "warning",
-        "error"
-      ],
-      "note": "battery+!"
-    },
-    "minus.plus.batteryblock.exclamationmark.fill": {
-      "material": "add",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "priority",
-        "warning",
-        "error"
-      ],
-      "note": ""
-    },
-    "minus.plus.batteryblock.fill": {
-      "material": "add",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "remove",
-        "person_add_disabled",
-        "add_circle_outline"
-      ],
-      "note": ""
-    },
-    "minus.plus.batteryblock.slash": {
-      "material": "add",
-      "score": 30,
-      "alternatives": [
-        "remove",
-        "hdr_plus_off",
-        "person_add_disabled"
-      ],
-      "note": "battery slashed"
-    },
-    "minus.plus.batteryblock.slash.fill": {
-      "material": "add",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "remove",
-        "hdr_plus_off",
-        "person_add_disabled"
-      ],
-      "note": ""
-    },
-    "minus.plus.batteryblock.stack": {
-      "material": "add",
-      "score": 30,
-      "alternatives": [
-        "remove",
-        "stack",
-        "note_stack_add"
-      ],
-      "note": "battery stack"
-    },
-    "minus.plus.batteryblock.stack.arrowtriangle.left": {
-      "material": "west",
-      "score": 30,
-      "alternatives": [
-        "add",
-        "remove",
-        "stack"
-      ],
-      "note": ""
-    },
-    "minus.plus.batteryblock.stack.arrowtriangle.left.fill": {
-      "material": "west",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "add",
-        "remove",
-        "stack"
-      ],
-      "note": ""
-    },
-    "minus.plus.batteryblock.stack.arrowtriangle.right": {
-      "material": "east",
-      "score": 30,
-      "alternatives": [
-        "forward",
-        "add",
-        "remove"
-      ],
-      "note": ""
-    },
-    "minus.plus.batteryblock.stack.arrowtriangle.right.and.arrowtriangle.left": {
-      "material": "east",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "forward",
-        "add"
-      ],
-      "note": ""
-    },
-    "minus.plus.batteryblock.stack.arrowtriangle.right.and.arrowtriangle.left.fill": {
-      "material": "east",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "west",
-        "forward",
-        "add"
-      ],
-      "note": ""
-    },
-    "minus.plus.batteryblock.stack.arrowtriangle.right.fill": {
-      "material": "east",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "forward",
-        "add",
-        "remove"
-      ],
-      "note": ""
-    },
-    "minus.plus.batteryblock.stack.exclamationmark": {
-      "material": "add",
-      "score": 30,
-      "alternatives": [
-        "priority",
-        "warning",
-        "error"
-      ],
-      "note": ""
-    },
-    "minus.plus.batteryblock.stack.exclamationmark.fill": {
-      "material": "add",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "priority",
-        "warning",
-        "error"
-      ],
-      "note": ""
-    },
-    "minus.plus.batteryblock.stack.fill": {
-      "material": "add",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "remove",
-        "stack",
-        "note_stack_add"
-      ],
-      "note": ""
-    },
     "minus.plus.lines.measurement.horizontal.aligned.bottom": {
       "material": "add",
       "score": 30,
@@ -39979,66 +37694,6 @@
         "remove",
         "remove_circle",
         "encrypted_minus_circle"
-      ],
-      "note": ""
-    },
-    "mirror.side.left": {
-      "material": "west",
-      "score": 30,
-      "alternatives": [
-        "arrow_left_alt",
-        "arrow_top_left",
-        "arrow_back"
-      ],
-      "note": "car mirror, no equiv"
-    },
-    "mirror.side.left.and.arrow.turn.down.right": {
-      "material": "east",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "forward",
-        "arrow_left"
-      ],
-      "note": "car mirror, no equiv"
-    },
-    "mirror.side.left.and.heat.waves": {
-      "material": "waves",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "heat",
-        "seat_heat_left"
-      ],
-      "note": "mirror+heat"
-    },
-    "mirror.side.right": {
-      "material": "east",
-      "score": 30,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "chevron_right"
-      ],
-      "note": ""
-    },
-    "mirror.side.right.and.arrow.turn.down.left": {
-      "material": "east",
-      "score": 30,
-      "alternatives": [
-        "west",
-        "forward",
-        "arrow_left"
-      ],
-      "note": ""
-    },
-    "mirror.side.right.and.heat.waves": {
-      "material": "waves",
-      "score": 30,
-      "alternatives": [
-        "east",
-        "forward",
-        "heat"
       ],
       "note": ""
     },
@@ -40239,24 +37894,24 @@
       "note": "moon.zzz.fill \u2192 bedtime"
     },
     "moonphase.first.quarter": {
-      "material": "first_page",
-      "score": 35,
+      "material": "contrast",
+      "score": 70,
       "alternatives": [
+        "first_page",
         "emoji_events",
-        "medical_services",
-        "local_hospital"
+        "medical_services"
       ],
-      "note": "moon phase first quarter, weak"
+      "note": "half-moon = half-filled circle (contrast), not a crescent"
     },
     "moonphase.first.quarter.inverse": {
-      "material": "first_page",
-      "score": 35,
+      "material": "contrast",
+      "score": 66,
       "alternatives": [
+        "first_page",
         "emoji_events",
-        "medical_services",
-        "local_hospital"
+        "medical_services"
       ],
-      "note": ""
+      "note": "half-moon disc (inverse half)"
     },
     "moonphase.full.moon": {
       "material": "circle",
@@ -40280,24 +37935,24 @@
       "note": "solid disc = inverse full moon (was nightlight_round, a crescent)"
     },
     "moonphase.last.quarter": {
-      "material": "last_page",
-      "score": 35,
+      "material": "contrast",
+      "score": 68,
       "alternatives": [
+        "last_page",
         "arrow_back",
-        "multiple_stop",
-        "electric_scooter"
+        "multiple_stop"
       ],
-      "note": "moon phase last quarter, weak"
+      "note": "half-moon = contrast"
     },
     "moonphase.last.quarter.inverse": {
-      "material": "last_page",
-      "score": 35,
+      "material": "contrast",
+      "score": 66,
       "alternatives": [
+        "last_page",
         "arrow_back",
-        "multiple_stop",
-        "electric_scooter"
+        "multiple_stop"
       ],
-      "note": ""
+      "note": "half-moon disc"
     },
     "moonphase.new.moon": {
       "material": "bedtime",
@@ -40756,16 +38411,6 @@
       ],
       "note": "multiple notes"
     },
-    "nairasign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "naira+refresh composite"
-    },
     "nairasign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -40784,46 +38429,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "nairasign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "nairasign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "nairasign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "naira+ring, no equiv"
-    },
-    "nairasign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -40899,16 +38504,6 @@
       ],
       "note": "newspaper"
     },
-    "norwegiankronesign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "nok+refresh composite"
-    },
     "norwegiankronesign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -40927,46 +38522,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "norwegiankronesign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "norwegiankronesign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "norwegiankronesign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "nok+ring, no equiv"
-    },
-    "norwegiankronesign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -43620,16 +41175,6 @@
       ],
       "note": "perspective"
     },
-    "peruviansolessign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "sol+refresh composite"
-    },
     "peruviansolessign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -43650,56 +41195,6 @@
         "local_atm"
       ],
       "note": ""
-    },
-    "peruviansolessign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "peruviansolessign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "peruviansolessign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "sol+ring, no equiv"
-    },
-    "peruviansolessign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
-      ],
-      "note": ""
-    },
-    "pesetasign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "peseta+refresh composite"
     },
     "pesetasign.bank.building": {
       "material": "account_balance",
@@ -43722,56 +41217,6 @@
       ],
       "note": ""
     },
-    "pesetasign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "pesetasign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "pesetasign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "peseta+ring, no equiv"
-    },
-    "pesetasign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
-      ],
-      "note": ""
-    },
-    "pesosign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "peso+refresh composite"
-    },
     "pesosign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -43790,46 +41235,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "pesosign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "pesosign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "pesosign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "peso+ring, no equiv"
-    },
-    "pesosign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -45919,16 +43324,6 @@
       ],
       "note": ""
     },
-    "polishzlotysign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "zloty+refresh composite"
-    },
     "polishzlotysign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -45947,46 +43342,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "polishzlotysign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "currency gauge composite"
-    },
-    "polishzlotysign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": ""
-    },
-    "polishzlotysign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "zloty+ring, no equiv"
-    },
-    "polishzlotysign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -49453,16 +46808,6 @@
       ],
       "note": "RT = right trigger"
     },
-    "rublesign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "ruble+refresh composite"
-    },
     "rublesign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -49481,46 +46826,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "rublesign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "rublesign.gauge currency-gauge composite, no-equiv"
-    },
-    "rublesign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "rublesign.gauge composite, no-equiv"
-    },
-    "rublesign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "ruble+ring, no equiv"
-    },
-    "rublesign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -49560,16 +46865,6 @@
       ],
       "note": "ruler.fill -> straighten (no fill)"
     },
-    "rupeesign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "rupee+refresh composite"
-    },
     "rupeesign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -49588,46 +46883,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "rupeesign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "rupeesign.gauge composite, no-equiv"
-    },
-    "rupeesign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "rupeesign.gauge composite, no-equiv"
-    },
-    "rupeesign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "rupee+ring, no equiv"
-    },
-    "rupeesign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -50034,16 +47289,6 @@
       ],
       "note": ""
     },
-    "shekelsign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "shekel+refresh composite"
-    },
     "shekelsign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -50062,46 +47307,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "shekelsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "shekelsign.gauge composite, no-equiv"
-    },
-    "shekelsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "shekelsign.gauge composite, no-equiv"
-    },
-    "shekelsign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "shekel+ring, no equiv"
-    },
-    "shekelsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -50818,16 +48023,6 @@
       ],
       "note": "simcard.fill \u2192 sim_card"
     },
-    "singaporedollarsign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "sgd+refresh composite"
-    },
     "singaporedollarsign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -50846,46 +48041,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "singaporedollarsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "singaporedollarsign.gauge composite, no-equiv"
-    },
-    "singaporedollarsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "singaporedollarsign.gauge composite, no-equiv"
-    },
-    "singaporedollarsign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "sgd+ring, no equiv"
-    },
-    "singaporedollarsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -53436,136 +50591,6 @@
       ],
       "note": ""
     },
-    "steeringwheel.and.hands": {
-      "material": "clean_hands",
-      "score": 30,
-      "alternatives": [
-        "search_hands_free",
-        "folded_hands",
-        "thumb_up"
-      ],
-      "note": "steering wheel+hands, no equiv"
-    },
-    "steeringwheel.and.heat.waves": {
-      "material": "heat",
-      "score": 30,
-      "alternatives": [
-        "waves",
-        "heat_pump",
-        "mode_heat"
-      ],
-      "note": "steering wheel+heat"
-    },
-    "steeringwheel.and.key": {
-      "material": "vpn_key",
-      "score": 30,
-      "alternatives": [
-        "key",
-        "vpn_key_off",
-        "vpn_key_alert"
-      ],
-      "note": "steeringwheel.and.key no Material steering wheel, no-equiv"
-    },
-    "steeringwheel.and.liquid.wave": {
-      "material": "volume_up",
-      "score": 30,
-      "alternatives": [
-        "volume_down_alt",
-        "volume_off",
-        "volume_mute"
-      ],
-      "note": ""
-    },
-    "steeringwheel.arrow.trianglehead.counterclockwise.and.clockwise": {
-      "material": "refresh",
-      "score": 30,
-      "alternatives": [
-        "autorenew",
-        "sync",
-        "sync_arrow_down"
-      ],
-      "note": "steering wheel+refresh"
-    },
-    "steeringwheel.arrowtriangle.left": {
-      "material": "west",
-      "score": 30,
-      "alternatives": [
-        "arrow_top_left",
-        "arrow_back",
-        "arrow_back_ios"
-      ],
-      "note": "steeringwheel.arrowtriangle.left no-equiv"
-    },
-    "steeringwheel.arrowtriangle.right": {
-      "material": "east",
-      "score": 30,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "chevron_right"
-      ],
-      "note": ""
-    },
-    "steeringwheel.badge.exclamationmark": {
-      "material": "warning",
-      "score": 30,
-      "alternatives": [
-        "priority",
-        "error",
-        "priority_high"
-      ],
-      "note": "steering wheel+!"
-    },
-    "steeringwheel.badge.lock": {
-      "material": "lock",
-      "score": 30,
-      "alternatives": [
-        "lock_open",
-        "lock_reset",
-        "lock_clock"
-      ],
-      "note": "steeringwheel.badge.lock no-equiv"
-    },
-    "steeringwheel.exclamationmark": {
-      "material": "warning",
-      "score": 30,
-      "alternatives": [
-        "priority",
-        "error",
-        "priority_high"
-      ],
-      "note": ""
-    },
-    "steeringwheel.road.lane": {
-      "material": "road",
-      "score": 30,
-      "alternatives": [
-        "edit_road",
-        "bike_lane",
-        "pin_road"
-      ],
-      "note": "steeringwheel.road.lane no-equiv"
-    },
-    "steeringwheel.road.lane.dashed": {
-      "material": "road",
-      "score": 30,
-      "alternatives": [
-        "edit_road",
-        "bike_lane",
-        "pin_road"
-      ],
-      "note": "steeringwheel.road.lane.dashed no-equiv"
-    },
-    "sterlingsign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "gbp+refresh composite"
-    },
     "sterlingsign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -53584,46 +50609,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "sterlingsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "sterlingsign.gauge composite, no-equiv"
-    },
-    "sterlingsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "sterlingsign.gauge composite, no-equiv"
-    },
-    "sterlingsign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "gbp+ring, no equiv"
-    },
-    "sterlingsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -54516,12 +51501,6 @@
       ],
       "note": "sunset.fill \u2192 wb_twilight"
     },
-    "suspension.shock": {
-      "material": "energy",
-      "score": 30,
-      "alternatives": [],
-      "note": "suspension shock, no equiv"
-    },
     "suv.side": {
       "material": "directions_car",
       "score": 55,
@@ -54533,46 +51512,46 @@
       "note": "SUV ~ directions_car"
     },
     "suv.side.air.circulate": {
-      "material": "air",
-      "score": 35,
+      "material": "car_fan_recirculate",
+      "score": 75,
       "alternatives": [
+        "air",
         "air_freshener",
-        "air_purifier_gen",
-        "side_navigation"
+        "air_purifier_gen"
       ],
-      "note": "suv.side.air.circulate -> air (automotive HVAC, weak)"
+      "note": "car climate: seat/car + airflow (faithful)"
     },
     "suv.side.air.circulate.fill": {
-      "material": "air",
+      "material": "car_fan_recirculate",
       "fill": true,
-      "score": 35,
+      "score": 75,
       "alternatives": [
+        "air",
         "air_freshener",
-        "air_purifier_gen",
-        "side_navigation"
+        "air_purifier_gen"
       ],
-      "note": ".fill -> air"
+      "note": "car climate: seat/car + airflow (faithful)"
     },
     "suv.side.air.fresh": {
-      "material": "air",
-      "score": 35,
+      "material": "car_fan_recirculate_2",
+      "score": 70,
       "alternatives": [
+        "air",
         "air_purifier_gen",
-        "air_purifier",
-        "air_freshener"
+        "air_purifier"
       ],
-      "note": "suv.side.air.fresh -> air"
+      "note": "car climate: seat/car + airflow (faithful)"
     },
     "suv.side.air.fresh.fill": {
-      "material": "air",
+      "material": "car_fan_recirculate_2",
       "fill": true,
-      "score": 35,
+      "score": 70,
       "alternatives": [
+        "air",
         "air_purifier_gen",
-        "air_purifier",
-        "air_freshener"
+        "air_purifier"
       ],
-      "note": ".fill -> air"
+      "note": "car climate: seat/car + airflow (faithful)"
     },
     "suv.side.fill": {
       "material": "directions_car",
@@ -54584,100 +51563,6 @@
         "menu"
       ],
       "note": "SUV"
-    },
-    "suv.side.front.open.crop": {
-      "material": "crop",
-      "score": 35,
-      "alternatives": [
-        "menu_open",
-        "front_hand",
-        "crop_square"
-      ],
-      "note": "suv.side.front.open.crop no Material SUV, no-equiv"
-    },
-    "suv.side.front.open.crop.fill": {
-      "material": "crop",
-      "fill": true,
-      "score": 35,
-      "alternatives": [
-        "menu_open",
-        "front_hand",
-        "crop_square"
-      ],
-      "note": ".fill no-equiv"
-    },
-    "suv.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "open_in_new_down",
-        "menu_open",
-        "speed_0_25"
-      ],
-      "note": "suv.side.hill.down.gauge composite, no-equiv"
-    },
-    "suv.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle.fill": {
-      "material": "speed",
-      "fill": true,
-      "score": 35,
-      "alternatives": [
-        "open_in_new_down",
-        "menu_open",
-        "speed_0_25"
-      ],
-      "note": ".fill no-equiv"
-    },
-    "suv.side.lock": {
-      "material": "lock",
-      "score": 35,
-      "alternatives": [
-        "lock_open",
-        "lock_reset",
-        "lock_clock"
-      ],
-      "note": "suv.side.lock no-equiv (suv dominant)"
-    },
-    "suv.side.lock.fill": {
-      "material": "lock",
-      "fill": true,
-      "score": 35,
-      "alternatives": [
-        "lock_open",
-        "lock_reset",
-        "lock_clock"
-      ],
-      "note": ".fill no-equiv"
-    },
-    "suv.side.rear.open.crop": {
-      "material": "crop",
-      "score": 35,
-      "alternatives": [
-        "menu_open",
-        "crop_square",
-        "arrow_menu_open"
-      ],
-      "note": "suv.side.rear.open.crop no-equiv"
-    },
-    "suv.side.rear.open.crop.fill": {
-      "material": "crop",
-      "fill": true,
-      "score": 35,
-      "alternatives": [
-        "menu_open",
-        "crop_square",
-        "arrow_menu_open"
-      ],
-      "note": ".fill no-equiv"
-    },
-    "swedishkronasign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "sek+refresh composite"
     },
     "swedishkronasign.bank.building": {
       "material": "account_balance",
@@ -54697,46 +51582,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "swedishkronasign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "swedishkronasign.gauge composite, no-equiv"
-    },
-    "swedishkronasign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "swedishkronasign.gauge composite, no-equiv"
-    },
-    "swedishkronasign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "sek+ring, no equiv"
-    },
-    "swedishkronasign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -55079,16 +51924,6 @@
       "alternatives": [],
       "note": ""
     },
-    "tengesign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "tenge+refresh composite"
-    },
     "tengesign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -55107,46 +51942,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "tengesign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "tengesign.gauge composite, no-equiv"
-    },
-    "tengesign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "tengesign.gauge composite, no-equiv"
-    },
-    "tengesign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "tenge+ring, no equiv"
-    },
-    "tengesign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -57293,16 +54088,6 @@
       "alternatives": [],
       "note": ""
     },
-    "tugriksign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "tugrik+refresh composite"
-    },
     "tugriksign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -57324,56 +54109,6 @@
       ],
       "note": ""
     },
-    "tugriksign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "tugriksign.gauge composite, no-equiv"
-    },
-    "tugriksign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "tugriksign.gauge composite, no-equiv"
-    },
-    "tugriksign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "tugrik+ring, no equiv"
-    },
-    "tugriksign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
-      ],
-      "note": ""
-    },
-    "turkishlirasign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "try+refresh composite"
-    },
     "turkishlirasign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -57392,46 +54127,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "turkishlirasign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "turkishlirasign.gauge composite, no-equiv"
-    },
-    "turkishlirasign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "turkishlirasign.gauge composite, no-equiv"
-    },
-    "turkishlirasign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "try+ring, no equiv"
-    },
-    "turkishlirasign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -57977,195 +54672,6 @@
         "priority_high"
       ],
       "note": "viewfinder+!"
-    },
-    "vision.pro": {
-      "material": "nest_wifi_pro",
-      "score": 30,
-      "alternatives": [
-        "nest_wifi_pro_2",
-        "preview",
-        "remove_red_eye"
-      ],
-      "note": "vision pro, no equiv"
-    },
-    "vision.pro.and.arrow.forward": {
-      "material": "fast_forward",
-      "score": 30,
-      "alternatives": [
-        "forward",
-        "arrow_forward_ios",
-        "arrow_forward"
-      ],
-      "note": "vision.pro.and.arrow.forward no Material headset, no-equiv"
-    },
-    "vision.pro.and.arrow.forward.fill": {
-      "material": "fast_forward",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "forward",
-        "arrow_forward_ios",
-        "arrow_forward"
-      ],
-      "note": ".fill no-equiv"
-    },
-    "vision.pro.badge.checkmark": {
-      "material": "check",
-      "score": 30,
-      "alternatives": [
-        "task",
-        "done",
-        "check_circle"
-      ],
-      "note": ""
-    },
-    "vision.pro.badge.checkmark.fill": {
-      "material": "check",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "task",
-        "done",
-        "check_circle"
-      ],
-      "note": ""
-    },
-    "vision.pro.badge.exclamationmark": {
-      "material": "warning",
-      "score": 30,
-      "alternatives": [
-        "priority",
-        "error",
-        "priority_high"
-      ],
-      "note": ""
-    },
-    "vision.pro.badge.exclamationmark.fill": {
-      "material": "warning",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "priority",
-        "error",
-        "priority_high"
-      ],
-      "note": ""
-    },
-    "vision.pro.badge.play": {
-      "material": "play_arrow",
-      "score": 30,
-      "alternatives": [
-        "play_circle",
-        "playlist_play",
-        "play_for_work"
-      ],
-      "note": ""
-    },
-    "vision.pro.badge.play.fill": {
-      "material": "play_arrow",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "play_circle",
-        "playlist_play",
-        "play_for_work"
-      ],
-      "note": ""
-    },
-    "vision.pro.circle": {
-      "material": "contrast_circle",
-      "score": 30,
-      "alternatives": [
-        "nest_wifi_pro",
-        "nest_wifi_pro_2",
-        "preview"
-      ],
-      "note": ""
-    },
-    "vision.pro.circle.fill": {
-      "material": "contrast_circle",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "nest_wifi_pro",
-        "nest_wifi_pro_2",
-        "preview"
-      ],
-      "note": ""
-    },
-    "vision.pro.fill": {
-      "material": "nest_wifi_pro",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "nest_wifi_pro_2",
-        "preview",
-        "remove_red_eye"
-      ],
-      "note": ""
-    },
-    "vision.pro.slash": {
-      "material": "nest_wifi_pro",
-      "score": 30,
-      "alternatives": [
-        "nest_wifi_pro_2",
-        "preview",
-        "remove_red_eye"
-      ],
-      "note": "vision pro slash"
-    },
-    "vision.pro.slash.circle": {
-      "material": "contrast_circle",
-      "score": 30,
-      "alternatives": [
-        "nest_wifi_pro",
-        "nest_wifi_pro_2",
-        "preview"
-      ],
-      "note": ""
-    },
-    "vision.pro.slash.circle.fill": {
-      "material": "contrast_circle",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "nest_wifi_pro",
-        "nest_wifi_pro_2",
-        "preview"
-      ],
-      "note": ""
-    },
-    "vision.pro.slash.fill": {
-      "material": "nest_wifi_pro",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "nest_wifi_pro_2",
-        "preview",
-        "remove_red_eye"
-      ],
-      "note": ""
-    },
-    "vision.pro.trianglebadge.exclamationmark": {
-      "material": "warning",
-      "score": 30,
-      "alternatives": [
-        "priority",
-        "error",
-        "priority_high"
-      ],
-      "note": ""
-    },
-    "vision.pro.trianglebadge.exclamationmark.fill": {
-      "material": "warning",
-      "fill": true,
-      "score": 30,
-      "alternatives": [
-        "priority",
-        "error",
-        "priority_high"
-      ],
-      "note": ""
     },
     "voiceover": {
       "material": "audio_description",
@@ -59601,16 +56107,6 @@
       ],
       "note": "wineglass = wine_bar"
     },
-    "wonsign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "won+refresh composite"
-    },
     "wonsign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -59629,46 +56125,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "wonsign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "wonsign.gauge composite, no-equiv"
-    },
-    "wonsign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "wonsign.gauge composite, no-equiv"
-    },
-    "wonsign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "won+ring, no equiv"
-    },
-    "wonsign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
@@ -60036,10 +56492,12 @@
       "note": ""
     },
     "xserve.raid": {
-      "material": "sports_kabaddi",
-      "score": 30,
-      "alternatives": [],
-      "note": "xserve, no equiv"
+      "material": "storage",
+      "score": 62,
+      "alternatives": [
+        "sports_kabaddi"
+      ],
+      "note": "rack-mount drive array -> storage bars"
     },
     "y.circle": {
       "material": "y_circle",
@@ -60060,16 +56518,6 @@
       "alternatives": [],
       "note": ""
     },
-    "yensign.arrow.trianglehead.counterclockwise.rotate.90": {
-      "material": "autorenew",
-      "score": 30,
-      "alternatives": [
-        "sync",
-        "rotate_90_degrees_ccw",
-        "rotate_90_degrees_cw"
-      ],
-      "note": "yen+refresh composite"
-    },
     "yensign.bank.building": {
       "material": "account_balance",
       "score": 60,
@@ -60088,46 +56536,6 @@
         "food_bank",
         "comment_bank",
         "local_atm"
-      ],
-      "note": ""
-    },
-    "yensign.gauge.chart.lefthalf.righthalf": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "yensign.gauge composite, no-equiv"
-    },
-    "yensign.gauge.chart.leftthird.topthird.rightthird": {
-      "material": "speed",
-      "score": 35,
-      "alternatives": [
-        "speed_0_2x",
-        "speed_0_7x",
-        "speed_4"
-      ],
-      "note": "yensign.gauge composite, no-equiv"
-    },
-    "yensign.ring": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "phonelink_ring_off",
-        "ring_volume_filled"
-      ],
-      "note": "yen+ring, no equiv"
-    },
-    "yensign.ring.dashed": {
-      "material": "phonelink_ring",
-      "score": 30,
-      "alternatives": [
-        "ring_volume",
-        "chat_dashed",
-        "phonelink_ring_off"
       ],
       "note": ""
     },
