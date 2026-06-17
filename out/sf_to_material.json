@@ -3,7 +3,7 @@
     "sf_symbols_version": "7.2",
     "material_style": "rounded",
     "generated": "2026-06-16",
-    "count": 5607,
+    "count": 5436,
     "scoring": "0-100 visual-similarity judgement (vision pass).",
     "fill": "fill=true => set Material FILL axis to 1 (same Material name); .fill rows were scored against the FILLED Material glyph. Omitted when false.",
     "weight": "Material wght axis (100-700); thinner strokes match SF's lighter glyphs. Omitted when default (400)."
@@ -157,19 +157,6 @@
       ],
       "note": "digit calendar -> calendar_today"
     },
-    "11.circle": {
-      "material": "11mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "11.circle.fill": {
-      "material": "11mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
     "11.lane": {
       "material": "bike_lane",
       "score": 30,
@@ -179,19 +166,6 @@
         "ramp_left"
       ],
       "note": "road/lane metaphor only"
-    },
-    "11.square": {
-      "material": "11mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "11.square.fill": {
-      "material": "11mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
     },
     "12.calendar": {
       "material": "calendar_today",
@@ -203,19 +177,6 @@
       ],
       "note": "digit calendar -> calendar_today"
     },
-    "12.circle": {
-      "material": "12mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "12.circle.fill": {
-      "material": "12mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
     "12.lane": {
       "material": "bike_lane",
       "score": 30,
@@ -225,19 +186,6 @@
         "ramp_left"
       ],
       "note": "road/lane metaphor only"
-    },
-    "12.square": {
-      "material": "12mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "12.square.fill": {
-      "material": "12mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
     },
     "13.calendar": {
       "material": "calendar_today",
@@ -249,32 +197,6 @@
       ],
       "note": "digit calendar -> calendar_today"
     },
-    "13.circle": {
-      "material": "13mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "13.circle.fill": {
-      "material": "13mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "13.square": {
-      "material": "13mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "13.square.fill": {
-      "material": "13mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
     "14.calendar": {
       "material": "calendar_today",
       "score": 62,
@@ -284,32 +206,6 @@
         "calendar_month"
       ],
       "note": "digit calendar -> calendar_today"
-    },
-    "14.circle": {
-      "material": "14mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "14.circle.fill": {
-      "material": "14mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "14.square": {
-      "material": "14mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "14.square.fill": {
-      "material": "14mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
     },
     "15.arrow.trianglehead.clockwise": {
       "material": "refresh",
@@ -341,32 +237,6 @@
       ],
       "note": "digit calendar -> calendar_today"
     },
-    "15.circle": {
-      "material": "15mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "15.circle.fill": {
-      "material": "15mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "15.square": {
-      "material": "15mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "15.square.fill": {
-      "material": "15mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
     "16.calendar": {
       "material": "calendar_today",
       "score": 62,
@@ -376,44 +246,6 @@
         "calendar_month"
       ],
       "note": "digit calendar -> calendar_today"
-    },
-    "16.circle": {
-      "material": "crop_16_9",
-      "score": 25,
-      "alternatives": [
-        "crop_9_16",
-        "16mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "16.circle.fill": {
-      "material": "crop_16_9",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "crop_9_16",
-        "16mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "16.square": {
-      "material": "crop_16_9",
-      "score": 25,
-      "alternatives": [
-        "crop_9_16",
-        "16mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "16.square.fill": {
-      "material": "crop_16_9",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "crop_9_16",
-        "16mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
     },
     "17.calendar": {
       "material": "calendar_today",
@@ -425,32 +257,6 @@
       ],
       "note": "digit calendar -> calendar_today"
     },
-    "17.circle": {
-      "material": "17mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "17.circle.fill": {
-      "material": "17mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "17.square": {
-      "material": "17mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "17.square.fill": {
-      "material": "17mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
     "18.calendar": {
       "material": "calendar_today",
       "score": 62,
@@ -461,40 +267,6 @@
       ],
       "note": "digit calendar -> calendar_today"
     },
-    "18.circle": {
-      "material": "18_up_rating",
-      "score": 25,
-      "alternatives": [
-        "18mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "18.circle.fill": {
-      "material": "18_up_rating",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "18mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "18.square": {
-      "material": "18_up_rating",
-      "score": 25,
-      "alternatives": [
-        "18mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "18.square.fill": {
-      "material": "18_up_rating",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "18mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
     "19.calendar": {
       "material": "calendar_today",
       "score": 62,
@@ -504,40 +276,6 @@
         "calendar_month"
       ],
       "note": "digit calendar -> calendar_today"
-    },
-    "19.circle": {
-      "material": "coronavirus",
-      "score": 25,
-      "alternatives": [
-        "19mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "19.circle.fill": {
-      "material": "coronavirus",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "19mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "19.square": {
-      "material": "coronavirus",
-      "score": 25,
-      "alternatives": [
-        "19mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "19.square.fill": {
-      "material": "coronavirus",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "19mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
     },
     "2.calendar": {
       "material": "calendar_today",
@@ -582,48 +320,6 @@
       ],
       "note": "digit calendar -> calendar_today"
     },
-    "20.circle": {
-      "material": "battery_20",
-      "score": 25,
-      "alternatives": [
-        "battery_charging_20_2",
-        "clock_loader_20",
-        "battery_charging_20"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "20.circle.fill": {
-      "material": "battery_20",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "battery_charging_20_2",
-        "clock_loader_20",
-        "battery_charging_20"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "20.square": {
-      "material": "battery_20",
-      "score": 25,
-      "alternatives": [
-        "battery_charging_20_2",
-        "clock_loader_20",
-        "battery_charging_20"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "20.square.fill": {
-      "material": "battery_20",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "battery_charging_20_2",
-        "clock_loader_20",
-        "battery_charging_20"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
     "21.calendar": {
       "material": "calendar_today",
       "score": 62,
@@ -633,40 +329,6 @@
         "calendar_month"
       ],
       "note": "digit calendar -> calendar_today"
-    },
-    "21.circle": {
-      "material": "crop_21_9",
-      "score": 25,
-      "alternatives": [
-        "21mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "21.circle.fill": {
-      "material": "crop_21_9",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "21mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "21.square": {
-      "material": "crop_21_9",
-      "score": 25,
-      "alternatives": [
-        "21mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "21.square.fill": {
-      "material": "crop_21_9",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "21mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
     },
     "22.calendar": {
       "material": "calendar_today",
@@ -678,32 +340,6 @@
       ],
       "note": "digit calendar -> calendar_today"
     },
-    "22.circle": {
-      "material": "22mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "22.circle.fill": {
-      "material": "22mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "22.square": {
-      "material": "22mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "22.square.fill": {
-      "material": "22mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
     "23.calendar": {
       "material": "calendar_today",
       "score": 62,
@@ -713,32 +349,6 @@
         "calendar_month"
       ],
       "note": "digit calendar -> calendar_today"
-    },
-    "23.circle": {
-      "material": "23mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "23.circle.fill": {
-      "material": "23mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "23.square": {
-      "material": "23mp",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "23.square.fill": {
-      "material": "23mp",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
     },
     "24.calendar": {
       "material": "calendar_today",
@@ -750,40 +360,6 @@
       ],
       "note": "digit calendar -> calendar_today"
     },
-    "24.circle": {
-      "material": "local_convenience_store",
-      "score": 25,
-      "alternatives": [
-        "24mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "24.circle.fill": {
-      "material": "local_convenience_store",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "24mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "24.square": {
-      "material": "local_convenience_store",
-      "score": 25,
-      "alternatives": [
-        "24mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "24.square.fill": {
-      "material": "local_convenience_store",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "24mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
     "25.calendar": {
       "material": "calendar_today",
       "score": 62,
@@ -793,44 +369,6 @@
         "calendar_month"
       ],
       "note": "digit calendar -> calendar_today"
-    },
-    "25.circle": {
-      "material": "speed_0_25",
-      "score": 25,
-      "alternatives": [
-        "speed_1_25",
-        "battery_android_4"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "25.circle.fill": {
-      "material": "speed_0_25",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "speed_1_25",
-        "battery_android_4"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "25.square": {
-      "material": "speed_0_25",
-      "score": 25,
-      "alternatives": [
-        "speed_1_25",
-        "battery_android_4"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "25.square.fill": {
-      "material": "speed_0_25",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "speed_1_25",
-        "battery_android_4"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
     },
     "26.calendar": {
       "material": "calendar_today",
@@ -987,48 +525,6 @@
       ],
       "note": "digit calendar -> calendar_today"
     },
-    "4.alt.circle": {
-      "material": "arrow_right_alt",
-      "score": 25,
-      "alternatives": [
-        "restart_alt",
-        "list_alt",
-        "thumb_up_off_alt"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "4.alt.circle.fill": {
-      "material": "arrow_right_alt",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "restart_alt",
-        "list_alt",
-        "thumb_up_off_alt"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "4.alt.square": {
-      "material": "arrow_right_alt",
-      "score": 25,
-      "alternatives": [
-        "restart_alt",
-        "list_alt",
-        "thumb_up_off_alt"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "4.alt.square.fill": {
-      "material": "arrow_right_alt",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "restart_alt",
-        "list_alt",
-        "thumb_up_off_alt"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
     "4.calendar": {
       "material": "calendar_today",
       "score": 62,
@@ -1061,32 +557,6 @@
         "distance"
       ],
       "note": "road/lane metaphor only"
-    },
-    "40.circle": {
-      "material": "clock_loader_40",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "40.circle.fill": {
-      "material": "clock_loader_40",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "40.square": {
-      "material": "clock_loader_40",
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "40.square.fill": {
-      "material": "clock_loader_40",
-      "fill": true,
-      "score": 25,
-      "alternatives": [],
-      "note": "digit-in-shape; no Material number-in-circle/square"
     },
     "45.arrow.trianglehead.clockwise": {
       "material": "refresh",
@@ -1181,90 +651,6 @@
         "distance"
       ],
       "note": "road/lane metaphor only"
-    },
-    "50.circle": {
-      "material": "battery_charging_50",
-      "score": 25,
-      "alternatives": [
-        "battery_charging_50_2",
-        "battery_50",
-        "50mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "50.circle.fill": {
-      "material": "battery_charging_50",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "battery_charging_50_2",
-        "battery_50",
-        "50mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "50.square": {
-      "material": "battery_charging_50",
-      "score": 25,
-      "alternatives": [
-        "battery_charging_50_2",
-        "battery_50",
-        "50mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "50.square.fill": {
-      "material": "battery_charging_50",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "battery_charging_50_2",
-        "battery_50",
-        "50mp"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "6.alt.circle": {
-      "material": "arrow_right_alt",
-      "score": 25,
-      "alternatives": [
-        "restart_alt",
-        "list_alt",
-        "thumb_up_off_alt"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "6.alt.circle.fill": {
-      "material": "arrow_right_alt",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "restart_alt",
-        "list_alt",
-        "thumb_up_off_alt"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "6.alt.square": {
-      "material": "arrow_right_alt",
-      "score": 25,
-      "alternatives": [
-        "restart_alt",
-        "list_alt",
-        "thumb_up_off_alt"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "6.alt.square.fill": {
-      "material": "arrow_right_alt",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "restart_alt",
-        "list_alt",
-        "thumb_up_off_alt"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
     },
     "6.calendar": {
       "material": "calendar_today",
@@ -1404,48 +790,6 @@
         "distance"
       ],
       "note": "road/lane metaphor only"
-    },
-    "9.alt.circle": {
-      "material": "arrow_right_alt",
-      "score": 25,
-      "alternatives": [
-        "restart_alt",
-        "list_alt",
-        "thumb_up_off_alt"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "9.alt.circle.fill": {
-      "material": "arrow_right_alt",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "restart_alt",
-        "list_alt",
-        "thumb_up_off_alt"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "9.alt.square": {
-      "material": "arrow_right_alt",
-      "score": 25,
-      "alternatives": [
-        "restart_alt",
-        "list_alt",
-        "thumb_up_off_alt"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
-    },
-    "9.alt.square.fill": {
-      "material": "arrow_right_alt",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "restart_alt",
-        "list_alt",
-        "thumb_up_off_alt"
-      ],
-      "note": "digit-in-shape; no Material number-in-circle/square"
     },
     "9.calendar": {
       "material": "calendar_today",
@@ -2010,25 +1354,25 @@
       "note": "filled earbud charging case"
     },
     "airpods.chargingcase.wireless": {
-      "material": "wifi",
-      "score": 28,
+      "material": "earbud_case",
+      "score": 70,
       "alternatives": [
+        "wifi",
         "signal_cellular_alt",
-        "phone_android",
-        "sensors"
+        "phone_android"
       ],
-      "note": "airpods charging case; no Material equivalent"
+      "note": "airpods charging case -> earbud_case (same case silhouette)"
     },
     "airpods.chargingcase.wireless.fill": {
-      "material": "wifi",
+      "material": "earbud_case",
       "fill": true,
-      "score": 28,
+      "score": 70,
       "alternatives": [
+        "wifi",
         "signal_cellular_alt",
-        "phone_android",
-        "sensors"
+        "phone_android"
       ],
-      "note": ""
+      "note": "airpods charging case -> earbud_case (same case silhouette)"
     },
     "airpods.gen3": {
       "material": "earbuds_2",
@@ -2037,25 +1381,25 @@
       "note": "pair of earbuds"
     },
     "airpods.gen3.chargingcase.wireless": {
-      "material": "wifi",
-      "score": 28,
+      "material": "earbud_case",
+      "score": 70,
       "alternatives": [
+        "wifi",
         "signal_cellular_alt",
-        "phone_android",
-        "sensors"
+        "phone_android"
       ],
-      "note": ""
+      "note": "airpods charging case -> earbud_case (same case silhouette)"
     },
     "airpods.gen3.chargingcase.wireless.fill": {
-      "material": "wifi",
+      "material": "earbud_case",
       "fill": true,
-      "score": 25,
+      "score": 70,
       "alternatives": [
+        "wifi",
         "signal_cellular_alt",
-        "phone_android",
-        "sensors"
+        "phone_android"
       ],
-      "note": "airpods case; no Material equiv"
+      "note": "airpods charging case -> earbud_case (same case silhouette)"
     },
     "airpods.gen4": {
       "material": "earbuds_2",
@@ -2064,25 +1408,25 @@
       "note": "pair of earbuds"
     },
     "airpods.gen4.chargingcase.wireless": {
-      "material": "wifi",
-      "score": 25,
+      "material": "earbud_case",
+      "score": 70,
       "alternatives": [
+        "wifi",
         "signal_cellular_alt",
-        "phone_android",
-        "sensors"
+        "phone_android"
       ],
-      "note": ""
+      "note": "airpods charging case -> earbud_case (same case silhouette)"
     },
     "airpods.gen4.chargingcase.wireless.fill": {
-      "material": "wifi",
+      "material": "earbud_case",
       "fill": true,
-      "score": 25,
+      "score": 70,
       "alternatives": [
+        "wifi",
         "signal_cellular_alt",
-        "phone_android",
-        "sensors"
+        "phone_android"
       ],
-      "note": ""
+      "note": "airpods charging case -> earbud_case (same case silhouette)"
     },
     "airpods.gen4.left": {
       "material": "earbud_left",
@@ -2124,46 +1468,25 @@
       "note": "airpods pro = earbuds"
     },
     "airpods.pro.chargingcase.wireless": {
-      "material": "nest_wifi_pro",
-      "score": 25,
+      "material": "earbud_case",
+      "score": 70,
       "alternatives": [
+        "nest_wifi_pro",
         "nest_wifi_pro_2",
-        "wifi",
-        "signal_cellular_alt"
+        "wifi"
       ],
-      "note": ""
+      "note": "airpods charging case -> earbud_case (same case silhouette)"
     },
     "airpods.pro.chargingcase.wireless.fill": {
-      "material": "nest_wifi_pro",
+      "material": "earbud_case",
       "fill": true,
-      "score": 25,
+      "score": 70,
       "alternatives": [
+        "nest_wifi_pro",
         "nest_wifi_pro_2",
-        "wifi",
-        "signal_cellular_alt"
+        "wifi"
       ],
-      "note": ""
-    },
-    "airpods.pro.chargingcase.wireless.radiowaves.left.and.right": {
-      "material": "east",
-      "score": 25,
-      "alternatives": [
-        "west",
-        "forward",
-        "arrows_left_right_circle"
-      ],
-      "note": ""
-    },
-    "airpods.pro.chargingcase.wireless.radiowaves.left.and.right.fill": {
-      "material": "east",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "west",
-        "forward",
-        "arrows_left_right_circle"
-      ],
-      "note": ""
+      "note": "airpods charging case -> earbud_case (same case silhouette)"
     },
     "airpods.pro.left": {
       "material": "earbuds",
@@ -2889,16 +2212,6 @@
         "cancel_presentation"
       ],
       "note": "xmark badge -> close"
-    },
-    "apple.logo": {
-      "material": "home_app_logo",
-      "score": 25,
-      "alternatives": [
-        "logo_dev",
-        "ios",
-        "ios_share"
-      ],
-      "note": "Apple logo; no Material equiv"
     },
     "apple.meditate": {
       "material": "self_improvement",
@@ -25792,14 +25105,6 @@
       ],
       "note": ""
     },
-    "finder": {
-      "material": "restaurant_menu",
-      "score": 25,
-      "alternatives": [
-        "local_dining"
-      ],
-      "note": "macOS Finder face, no equiv"
-    },
     "fire.extinguisher": {
       "material": "fire_extinguisher",
       "score": 95,
@@ -26690,27 +25995,6 @@
         "forward_30"
       ],
       "note": "forward.frame.fill \u2192 fast_forward"
-    },
-    "fossil.shell": {
-      "material": "adb",
-      "score": 25,
-      "alternatives": [
-        "egg",
-        "egg_alt",
-        "battery_android_frame_1"
-      ],
-      "note": "fossil shell, no equiv"
-    },
-    "fossil.shell.fill": {
-      "material": "adb",
-      "fill": true,
-      "score": 25,
-      "alternatives": [
-        "egg",
-        "egg_alt",
-        "battery_android_frame_1"
-      ],
-      "note": ""
     },
     "francsign": {
       "material": "currency_franc",
@@ -30673,246 +29957,6 @@
       ],
       "note": "inset.filled.applewatch.case \u2192 watch"
     },
-    "inset.filled.bottomhalf.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.bottomhalf.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.bottomhalf.tophalf.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.bottomleading.bottomtrailing.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.bottomleading.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.bottomleading.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.bottomleft.bottomright.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.bottomleft.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.bottomleft.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.bottomright.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.bottomright.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.bottomthird.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.bottomthird.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.bottomthird.square": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.bottomtrailing.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.bottomtrailing.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.capsule": {
-      "material": "pause_circle_filled",
-      "score": 28,
-      "alternatives": [
-        "home_filled",
-        "directions_bus_filled",
-        "replay_circle_filled"
-      ],
-      "note": ""
-    },
-    "inset.filled.capsule.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "pause_circle_filled",
-        "home_filled",
-        "directions_bus_filled"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.center.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.center.rectangle.badge.plus": {
-      "material": "add",
-      "score": 28,
-      "alternatives": [
-        "add_circle",
-        "playlist_add_circle",
-        "encrypted_add_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.center.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.circle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.circle.dashed": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.circle.slash": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
     "inset.filled.diamond": {
       "material": "diamond",
       "score": 88,
@@ -30922,216 +29966,6 @@
         "directions_bus_filled"
       ],
       "note": "inset.filled.diamond \u2192 diamond"
-    },
-    "inset.filled.leadinghalf.arrow.leading.rectangle": {
-      "material": "arrow_drop_down_circle",
-      "score": 28,
-      "alternatives": [
-        "output_circle",
-        "account_circle",
-        "check_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.leadinghalf.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.leadinghalf.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.leadinghalf.toptrailing.bottomtrailing.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.leadinghalf.trailinghalf.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.leadingthird.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.leadingthird.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.leadingthird.square": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.lefthalf.arrow.left.rectangle": {
-      "material": "west",
-      "score": 28,
-      "alternatives": [
-        "arrow_top_left",
-        "arrows_left_right_circle",
-        "arrow_back"
-      ],
-      "note": ""
-    },
-    "inset.filled.lefthalf.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.lefthalf.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.lefthalf.righthalf.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.lefthalf.topright.bottomright.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.leftthird.middlethird.rightthird.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.leftthird.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.leftthird.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.leftthird.square": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.oval": {
-      "material": "pause_circle_filled",
-      "score": 28,
-      "alternatives": [
-        "home_filled",
-        "directions_bus_filled",
-        "replay_circle_filled"
-      ],
-      "note": ""
-    },
-    "inset.filled.oval.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "pause_circle_filled",
-        "home_filled",
-        "directions_bus_filled"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.pano": {
-      "material": "pause_circle_filled",
-      "score": 28,
-      "alternatives": [
-        "home_filled",
-        "directions_bus_filled",
-        "replay_circle_filled"
-      ],
-      "note": ""
-    },
-    "inset.filled.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
     },
     "inset.filled.rectangle.and.person.filled": {
       "material": "account_box",
@@ -31173,406 +30007,6 @@
         "account_circle"
       ],
       "note": "person in frame, off"
-    },
-    "inset.filled.rectangle.and.pointer.arrow": {
-      "material": "arrow_drop_down_circle",
-      "score": 28,
-      "alternatives": [
-        "pending",
-        "flag_circle",
-        "output_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.rectangle.badge.record": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "add_circle",
-        "play_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.rectangle.on.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.righthalf.arrow.right.rectangle": {
-      "material": "east",
-      "score": 28,
-      "alternatives": [
-        "forward",
-        "arrow_right_alt",
-        "forward_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.righthalf.lefthalf.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.righthalf.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.righthalf.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.rightthird.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.rightthird.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.rightthird.square": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.square": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.square.dashed": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.tophalf.bottomhalf.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.tophalf.bottomleft.bottomright.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.tophalf.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.tophalf.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.topleading.bottomleading.trailinghalf.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.topleading.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.topleading.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.topleft.bottomleft.righthalf.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.topleft.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.topleft.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.topleft.topright.bottomhalf.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.topleft.topright.bottomleft.bottomright.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.topright.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.topright.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.topthird.middlethird.bottomthird.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.topthird.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.topthird.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.topthird.square": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.toptrailing.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.toptrailing.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.trailinghalf.arrow.trailing.rectangle": {
-      "material": "arrow_drop_down_circle",
-      "score": 28,
-      "alternatives": [
-        "output_circle",
-        "account_circle",
-        "check_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.trailinghalf.leadinghalf.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.trailinghalf.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.trailinghalf.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.trailingthird.rectangle": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
-    },
-    "inset.filled.trailingthird.rectangle.portrait": {
-      "material": "portrait",
-      "score": 28,
-      "alternatives": [
-        "account_circle",
-        "check_circle",
-        "pause_circle"
-      ],
-      "note": "inset/region-fill glyph, no equiv"
-    },
-    "inset.filled.trailingthird.square": {
-      "material": "account_circle",
-      "score": 28,
-      "alternatives": [
-        "check_circle",
-        "pause_circle",
-        "flag_circle"
-      ],
-      "note": ""
     },
     "inset.filled.triangle": {
       "material": "warning",

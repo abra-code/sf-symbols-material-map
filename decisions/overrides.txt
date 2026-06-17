@@ -1481,3 +1481,186 @@ xserve.raid  storage  62  | rack-mount drive array -> storage bars
 apple.intelligence  none  0  | user: AI atom has no faithful Material glyph (star_shine too loose)
 applepencil.squeeze  none  0  | user: squeeze gesture lost; plain stylus not faithful enough
 applepencil.hover  stylus.fill@ultralight  66  | user: solid angled pencil silhouette (stylus.fill ultralight); better than stylus_pencil
+
+# 2026-06-16 20s band (user-confirmed): structural no-match + airpods->earbud_case rescue
+# inset.filled (85) + numbers (80) = 165 structural no-match; airpods cases -> earbud_case;
+# radiowaves pairing variants + apple.logo/finder/fossil.shell -> no-match.
+11.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+11.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+11.square  none  0  | number-in-circle/square; no two-digit Material glyph
+11.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+12.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+12.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+12.square  none  0  | number-in-circle/square; no two-digit Material glyph
+12.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+13.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+13.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+13.square  none  0  | number-in-circle/square; no two-digit Material glyph
+13.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+14.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+14.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+14.square  none  0  | number-in-circle/square; no two-digit Material glyph
+14.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+15.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+15.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+15.square  none  0  | number-in-circle/square; no two-digit Material glyph
+15.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+16.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+16.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+16.square  none  0  | number-in-circle/square; no two-digit Material glyph
+16.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+17.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+17.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+17.square  none  0  | number-in-circle/square; no two-digit Material glyph
+17.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+18.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+18.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+18.square  none  0  | number-in-circle/square; no two-digit Material glyph
+18.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+19.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+19.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+19.square  none  0  | number-in-circle/square; no two-digit Material glyph
+19.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+20.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+20.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+20.square  none  0  | number-in-circle/square; no two-digit Material glyph
+20.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+21.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+21.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+21.square  none  0  | number-in-circle/square; no two-digit Material glyph
+21.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+22.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+22.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+22.square  none  0  | number-in-circle/square; no two-digit Material glyph
+22.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+23.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+23.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+23.square  none  0  | number-in-circle/square; no two-digit Material glyph
+23.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+24.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+24.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+24.square  none  0  | number-in-circle/square; no two-digit Material glyph
+24.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+25.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+25.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+25.square  none  0  | number-in-circle/square; no two-digit Material glyph
+25.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+4.alt.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+4.alt.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+4.alt.square  none  0  | number-in-circle/square; no two-digit Material glyph
+4.alt.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+40.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+40.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+40.square  none  0  | number-in-circle/square; no two-digit Material glyph
+40.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+50.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+50.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+50.square  none  0  | number-in-circle/square; no two-digit Material glyph
+50.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+6.alt.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+6.alt.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+6.alt.square  none  0  | number-in-circle/square; no two-digit Material glyph
+6.alt.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+9.alt.circle  none  0  | number-in-circle/square; no two-digit Material glyph
+9.alt.circle.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+9.alt.square  none  0  | number-in-circle/square; no two-digit Material glyph
+9.alt.square.fill  none  0  | number-in-circle/square; no two-digit Material glyph
+airpods.chargingcase.wireless  earbud_case  70  | airpods charging case -> earbud_case (same case silhouette)
+airpods.chargingcase.wireless.fill  earbud_case.fill  70  | airpods charging case -> earbud_case (same case silhouette)
+airpods.gen3.chargingcase.wireless  earbud_case  70  | airpods charging case -> earbud_case (same case silhouette)
+airpods.gen3.chargingcase.wireless.fill  earbud_case.fill  70  | airpods charging case -> earbud_case (same case silhouette)
+airpods.gen4.chargingcase.wireless  earbud_case  70  | airpods charging case -> earbud_case (same case silhouette)
+airpods.gen4.chargingcase.wireless.fill  earbud_case.fill  70  | airpods charging case -> earbud_case (same case silhouette)
+airpods.pro.chargingcase.wireless  earbud_case  70  | airpods charging case -> earbud_case (same case silhouette)
+airpods.pro.chargingcase.wireless.fill  earbud_case.fill  70  | airpods charging case -> earbud_case (same case silhouette)
+airpods.pro.chargingcase.wireless.radiowaves.left.and.right  none  0  | no faithful Material equivalent
+airpods.pro.chargingcase.wireless.radiowaves.left.and.right.fill  none  0  | no faithful Material equivalent
+apple.logo  none  0  | no faithful Material equivalent
+finder  none  0  | no faithful Material equivalent
+fossil.shell  none  0  | no faithful Material equivalent
+fossil.shell.fill  none  0  | no faithful Material equivalent
+inset.filled.bottomhalf.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.bottomhalf.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.bottomhalf.tophalf.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.bottomleading.bottomtrailing.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.bottomleading.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.bottomleading.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.bottomleft.bottomright.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.bottomleft.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.bottomleft.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.bottomright.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.bottomright.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.bottomthird.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.bottomthird.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.bottomthird.square  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.bottomtrailing.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.bottomtrailing.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.capsule  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.capsule.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.center.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.center.rectangle.badge.plus  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.center.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.circle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.circle.dashed  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.circle.slash  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.leadinghalf.arrow.leading.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.leadinghalf.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.leadinghalf.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.leadinghalf.toptrailing.bottomtrailing.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.leadinghalf.trailinghalf.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.leadingthird.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.leadingthird.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.leadingthird.square  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.lefthalf.arrow.left.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.lefthalf.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.lefthalf.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.lefthalf.righthalf.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.lefthalf.topright.bottomright.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.leftthird.middlethird.rightthird.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.leftthird.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.leftthird.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.leftthird.square  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.oval  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.oval.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.pano  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.rectangle.and.pointer.arrow  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.rectangle.badge.record  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.rectangle.on.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.righthalf.arrow.right.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.righthalf.lefthalf.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.righthalf.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.righthalf.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.rightthird.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.rightthird.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.rightthird.square  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.square  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.square.dashed  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.tophalf.bottomhalf.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.tophalf.bottomleft.bottomright.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.tophalf.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.tophalf.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.topleading.bottomleading.trailinghalf.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.topleading.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.topleading.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.topleft.bottomleft.righthalf.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.topleft.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.topleft.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.topleft.topright.bottomhalf.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.topleft.topright.bottomleft.bottomright.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.topright.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.topright.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.topthird.middlethird.bottomthird.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.topthird.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.topthird.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.topthird.square  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.toptrailing.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.toptrailing.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.trailinghalf.arrow.trailing.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.trailinghalf.leadinghalf.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.trailinghalf.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.trailinghalf.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.trailingthird.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.trailingthird.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
+inset.filled.trailingthird.square  none  0  | region-inset rectangle; no Material region vocabulary
