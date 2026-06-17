@@ -1795,3 +1795,11 @@ numbers.rectangle.fill  123  80  | "123" digits (was a # hash)
 face.smiling  sentiment_satisfied  86  | smiley w/ smile (was "face", no smile)
 face.smiling.inverse  sentiment_satisfied  86  | smiley w/ smile
 atom  none  0  | atomic orbitals; "science" is a flask (wrong); no Material atom
+
+# 2026-06-16 90s audit (re-reviewed all 429 served 90s matches; near-canonical band, only 5 refinements)
+# 1 real error (dock.rectangle) + 4 honest downscores out of the 90s; everything else verified high-quality.
+dock.rectangle  call_to_action  80  | rect w/ bottom bar (was "dock" = phone-in-stand, wrong)
+personalhotspot  wifi_tethering  74  | semantic hotspot only; SF=two interlocking loops, not radiating waves
+cable.connector  cable  80  | single connector vs Material two-ended cable; downscore from 95
+hand.pinch  pinch  78  | pinch gesture; SF=hand only, Material adds zoom arrows; downscore from 90
+gauge.open  speed  84  | both dials; SF=open ring (no needle/marks); downscore from 90

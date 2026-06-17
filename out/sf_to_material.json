@@ -11460,13 +11460,13 @@
     },
     "cable.connector": {
       "material": "cable",
-      "score": 95,
+      "score": 80,
       "alternatives": [
         "cable_car",
         "trolley_cable_car",
         "settings_ethernet"
       ],
-      "note": ""
+      "note": "single connector vs Material two-ended cable; downscore from 95"
     },
     "cable.connector.horizontal": {
       "material": "cable",
@@ -17783,14 +17783,14 @@
       "note": "dock + up arrow -> dock"
     },
     "dock.rectangle": {
-      "material": "dock",
-      "score": 95,
+      "material": "call_to_action",
+      "score": 80,
       "alternatives": [
+        "dock",
         "dock_to_left",
-        "dock_to_right",
-        "dock_to_bottom"
+        "dock_to_right"
       ],
-      "note": ""
+      "note": "rect w/ bottom bar (was \"dock\" = phone-in-stand, wrong)"
     },
     "document": {
       "material": "insert_drive_file",
@@ -26191,13 +26191,13 @@
     },
     "gauge.open": {
       "material": "speed",
-      "score": 90,
+      "score": 84,
       "alternatives": [
         "speed_0_2x",
         "speed_0_7x",
         "speed_4"
       ],
-      "note": "gauge.open \u2192 speed"
+      "note": "both dials; SF=open ring (no needle/marks); downscore from 90"
     },
     "gauge.open.righthalf.dotted.with.needle.and.arrow.trianglehead.backward": {
       "material": "speed",
@@ -27032,13 +27032,13 @@
     },
     "hand.pinch": {
       "material": "pinch",
-      "score": 90,
+      "score": 78,
       "alternatives": [
         "pinch_zoom_out",
         "pinch_zoom_in",
         "back_hand"
       ],
-      "note": "hand.pinch \u2192 pinch"
+      "note": "pinch gesture; SF=hand only, Material adds zoom arrows; downscore from 90"
     },
     "hand.pinch.fill": {
       "material": "pinch",
@@ -39471,13 +39471,13 @@
     },
     "personalhotspot": {
       "material": "wifi_tethering",
-      "score": 95,
+      "score": 74,
       "alternatives": [
         "wifi",
         "wifi_tethering_off",
         "wifi_tethering_error"
       ],
-      "note": ""
+      "note": "semantic hotspot only; SF=two interlocking loops, not radiating waves"
     },
     "personalhotspot.circle": {
       "material": "wifi_tethering",

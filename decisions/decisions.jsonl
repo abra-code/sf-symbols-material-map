@@ -1473,7 +1473,7 @@
 {"sf": "cabinet", "material": "dresser", "score": 75, "fill": false, "alts": ["cases", "open_jam"], "note": "cabinet -> dresser", "tier": "ambiguous"}
 {"sf": "cabinet.fill", "material": "dresser", "score": 75, "fill": true, "alts": ["cases", "open_jam"], "note": "", "tier": "ambiguous"}
 {"sf": "cable.coaxial", "material": "cable", "score": 70, "fill": false, "alts": ["cable_car", "trolley_cable_car", "settings_ethernet"], "note": "coaxial cable ~ cable", "tier": "strong"}
-{"sf": "cable.connector", "material": "cable", "score": 95, "fill": false, "alts": ["cable_car", "trolley_cable_car", "settings_ethernet"], "note": "", "tier": "strong"}
+{"sf": "cable.connector", "material": "cable", "score": 80, "fill": false, "alts": ["cable_car", "trolley_cable_car", "settings_ethernet"], "note": "single connector vs Material two-ended cable; downscore from 95", "tier": "manual"}
 {"sf": "cable.connector.horizontal", "material": "cable", "score": 82, "fill": false, "alts": ["horizontal_rule", "swap_horizontal_circle", "horizontal_split"], "note": "cable.connector.horizontal → cable: horizontal connector", "tier": "strong"}
 {"sf": "cable.connector.slash", "material": "cable", "score": 60, "fill": false, "alts": ["cable_car", "trolley_cable_car", "settings_ethernet"], "note": "cable slashed", "tier": "strong"}
 {"sf": "cable.connector.video", "material": "cable", "score": 62, "fill": false, "alts": ["videocam", "video_library", "ondemand_video"], "note": "video cable connector -> cable", "tier": "ambiguous"}
@@ -2430,7 +2430,7 @@
 {"sf": "divide.square.fill", "material": "content_cut", "score": 30, "fill": true, "alts": ["view_column", "horizontal_rule", "vertical_split"], "note": "", "tier": "ambiguous"}
 {"sf": "dock.arrow.down.rectangle", "material": "dock", "score": 52, "fill": false, "alts": ["arrow_drop_down_circle", "arrow_downward", "arrow_downward_alt"], "note": "dock + down arrow -> dock", "tier": "ambiguous"}
 {"sf": "dock.arrow.up.rectangle", "material": "dock", "score": 52, "fill": false, "alts": ["arrow_upward", "keyboard_double_arrow_up", "arrow_upward_alt"], "note": "dock + up arrow -> dock", "tier": "ambiguous"}
-{"sf": "dock.rectangle", "material": "dock", "score": 95, "fill": false, "alts": ["dock_to_left", "dock_to_right", "dock_to_bottom"], "note": "", "tier": "strong"}
+{"sf": "dock.rectangle", "material": "call_to_action", "score": 80, "fill": false, "alts": ["dock", "dock_to_left", "dock_to_right"], "note": "rect w/ bottom bar (was \"dock\" = phone-in-stand, wrong)", "tier": "manual"}
 {"sf": "document", "material": "insert_drive_file", "score": 88, "fill": false, "alts": ["description", "article"], "note": "Switched from description: SF `document` is a plain page; `description` has text lines.", "tier": "pilot"}
 {"sf": "document.badge.arrow.up", "material": "upload_file", "score": 70, "fill": false, "alts": ["description", "draft", "insert_drive_file"], "note": "document + up arrow", "tier": "ambiguous"}
 {"sf": "document.badge.arrow.up.fill", "material": "upload_file", "score": 70, "fill": true, "alts": ["description", "draft", "insert_drive_file"], "note": "", "tier": "ambiguous"}
@@ -3372,7 +3372,7 @@
 {"sf": "gamecontroller.fill", "material": "sports_esports", "score": 90, "fill": true, "alts": ["games", "sports", "toys_and_games"], "note": "gamecontroller.fill → sports_esports", "tier": "strong"}
 {"sf": "gauge.chart.lefthalf.righthalf", "material": "speed", "score": 88, "fill": false, "alts": ["speed_0_2x", "speed_0_7x", "speed_4"], "note": "gauge.chart.lefthalf.righthalf → speed", "tier": "strong"}
 {"sf": "gauge.chart.leftthird.topthird.rightthird", "material": "speed", "score": 85, "fill": false, "alts": ["speed_0_2x", "speed_0_7x", "speed_4"], "note": "gauge.chart.leftthird.topthird.rightthird → speed", "tier": "strong"}
-{"sf": "gauge.open", "material": "speed", "score": 90, "fill": false, "alts": ["speed_0_2x", "speed_0_7x", "speed_4"], "note": "gauge.open → speed", "tier": "strong"}
+{"sf": "gauge.open", "material": "speed", "score": 84, "fill": false, "alts": ["speed_0_2x", "speed_0_7x", "speed_4"], "note": "both dials; SF=open ring (no needle/marks); downscore from 90", "tier": "manual"}
 {"sf": "gauge.open.righthalf.dotted.with.needle.and.arrow.trianglehead.backward", "material": "speed", "score": 70, "fill": false, "alts": ["autorenew", "sync", "arrow_back_ios"], "note": "gauge = speed", "tier": "ambiguous"}
 {"sf": "gauge.open.with.lines.needle.33percent", "material": "speed", "score": 88, "fill": false, "alts": ["speed_1_2", "menu_open", "speed_0_2x"], "note": "gauge.open.with.lines.needle.33percent → speed", "tier": "strong"}
 {"sf": "gauge.open.with.lines.needle.33percent.and.arrow.trianglehead.from.0percent.to.50percent", "material": "speed", "score": 70, "fill": false, "alts": ["autorenew", "sync", "arrow_menu_open"], "note": "", "tier": "ambiguous"}
@@ -3485,7 +3485,7 @@
 {"sf": "hand.draw.fill", "material": "draw", "score": 82, "fill": true, "alts": ["back_hand", "waving_hand", "front_hand"], "note": "hand.draw.fill → draw", "tier": "strong"}
 {"sf": "hand.palm.facing", "material": "front_hand", "score": 80, "fill": false, "alts": ["back_hand", "waving_hand", "hand_gesture"], "note": "open palm = front_hand", "tier": "ambiguous"}
 {"sf": "hand.palm.facing.fill", "material": "front_hand", "score": 80, "fill": true, "alts": ["back_hand", "waving_hand", "hand_gesture"], "note": "", "tier": "ambiguous"}
-{"sf": "hand.pinch", "material": "pinch", "score": 90, "fill": false, "alts": ["pinch_zoom_out", "pinch_zoom_in", "back_hand"], "note": "hand.pinch → pinch", "tier": "strong"}
+{"sf": "hand.pinch", "material": "pinch", "score": 78, "fill": false, "alts": ["pinch_zoom_out", "pinch_zoom_in", "back_hand"], "note": "pinch gesture; SF=hand only, Material adds zoom arrows; downscore from 90", "tier": "manual"}
 {"sf": "hand.pinch.fill", "material": "pinch", "score": 88, "fill": true, "alts": ["pinch_zoom_out", "pinch_zoom_in", "back_hand"], "note": "hand.pinch.fill → pinch", "tier": "strong"}
 {"sf": "hand.point.down", "material": null, "score": 0, "fill": false, "alts": ["swipe_down", "arrow_downward", "watch_arrow_down"], "note": "user: no match (was swipe_down, which adds motion gesture)", "tier": "manual"}
 {"sf": "hand.point.down.fill", "material": null, "score": 0, "fill": true, "alts": ["swipe_down", "arrow_downward", "watch_arrow_down"], "note": "user: no match", "tier": "manual"}
@@ -5071,7 +5071,7 @@
 {"sf": "person.text.rectangle.trianglebadge.exclamationmark.fill", "material": "badge", "score": 50, "fill": true, "alts": ["priority", "person", "warning"], "note": "", "tier": "ambiguous"}
 {"sf": "person.wave.2", "material": "record_voice_over", "score": 65, "fill": false, "alts": ["person", "account_circle", "person_outline"], "note": "person+waves", "tier": "strong"}
 {"sf": "person.wave.2.fill", "material": "record_voice_over", "score": 65, "fill": true, "alts": ["person", "account_circle", "person_outline"], "note": "", "tier": "strong"}
-{"sf": "personalhotspot", "material": "wifi_tethering", "score": 95, "fill": false, "alts": ["wifi", "wifi_tethering_off", "wifi_tethering_error"], "note": "", "tier": "strong"}
+{"sf": "personalhotspot", "material": "wifi_tethering", "score": 74, "fill": false, "alts": ["wifi", "wifi_tethering_off", "wifi_tethering_error"], "note": "semantic hotspot only; SF=two interlocking loops, not radiating waves", "tier": "manual"}
 {"sf": "personalhotspot.circle", "material": "wifi_tethering", "score": 85, "fill": false, "alts": ["wifi", "wifi_tethering_off", "wifi_tethering_error"], "note": "personalhotspot.circle → wifi_tethering: circle wrapper", "tier": "strong"}
 {"sf": "personalhotspot.circle.fill", "material": "wifi_tethering", "score": 82, "fill": true, "alts": ["wifi", "wifi_tethering_off", "wifi_tethering_error"], "note": "personalhotspot.circle.fill → wifi_tethering", "tier": "strong"}
 {"sf": "personalhotspot.slash", "material": "wifi_tethering_off", "score": 80, "fill": false, "alts": ["wifi_off", "wifi_tethering", "portable_wifi_off"], "note": "hotspot off = wifi_tethering_off", "tier": "ambiguous"}
