@@ -1664,3 +1664,68 @@ inset.filled.trailinghalf.rectangle.portrait  none  0  | region-inset rectangle;
 inset.filled.trailingthird.rectangle  none  0  | region-inset rectangle; no Material region vocabulary
 inset.filled.trailingthird.rectangle.portrait  none  0  | region-inset rectangle; no Material region vocabulary
 inset.filled.trailingthird.square  none  0  | region-inset rectangle; no Material region vocabulary
+
+# 2026-06-16 Tom's manual 70s re-picks (bad-match fixes; stat0 typo -> stat_0 corrected, rendered+scored)
+rectangle.split.1x2  splitscreen@light  74  | top/bottom split -> splitscreen (old vertical_split was a list)
+rectangle.split.1x2.fill  splitscreen.fill@light  74  | .fill mirror
+square.split.1x2  splitscreen@light  74  | top/bottom split -> splitscreen
+square.split.1x2.fill  splitscreen.fill@light  74  | .fill mirror
+stroke.line.diagonal.slash  none  0  | user: slash/negation lost in diagonal_line; no faithful equiv
+textformat.numbers  123@light  76  | "numbers" -> 123 digits (old "numbers" rendered as #)
+uiwindow.split.2x1  table@light  66  | paneled window -> table grid (conceptual; old splitscreen too plain)
+wand.and.outline  auto_fix_normal.fill@ultralight  68  | magic wand (outline loop lost)
+wand.and.outline.inverse  auto_fix_normal@ultralight  68  | magic wand outline
+arrow.backward.to.line.compact  first_page@light  76  | backward-to-line = first_page (|<)
+diamond.circle.fill  stat_0.fill@thin  62  | user: diamond shape via stat_0; circle enclosure lost (weakest of batch)
+rhombus  stat_0@thin  78  | hollow rhombus -> stat_0 (old diamond was a gem)
+rhombus.fill  stat_0.fill@thin  78  | solid rhombus -> stat_0.fill
+right  r_mobiledata@thin  70  | glyph is letter "R" -> r_mobiledata (old arrow_right_alt was an arrow)
+
+# 2026-06-16 70s audit (Sonnet flag + Opus verify): remaps + swap-fix + drops + honest re-scores out of 70s
+# --- confident remaps (clearly better material) ---
+arcade.stick.console  joystick  72  | arcade joystick vs gamepad (sports_esports)
+arcade.stick.console.fill  joystick  72  | .fill mirror
+av.remote  tv_remote  74  | multi-button TV remote vs settings_remote (radiowaves)
+av.remote.fill  tv_remote  74  | .fill mirror
+dot.scope  gps_fixed  74  | crosshair scope; adjust lacked crosshair lines
+sink  faucet  74  | sink basin+faucet; countertops was blocks
+video.doorbell  nest_hello_doorbell  76  | oval doorbell device; doorbell was house-bell
+video.doorbell.fill  nest_hello_doorbell  76  | .fill mirror
+location.north  navigation  76  | up-pointing arrow (north); near_me pointed NE
+hammer  hardware  70  | single hammer; handyman/construction are two crossed tools
+pencil.and.list.clipboard  contract_edit  70  | clipboard+pencil; edit_note had no board
+heart.slash.circle  heart_minus  66  | slash=negate -> minus; heart_broken meant heartbreak
+heart.slash.circle.fill  heart_minus  66  | .fill mirror
+heart.slash.fill  heart_minus  66  | .fill mirror
+figure.and.child.holdinghands  family_restroom  66  | adult+child family; escalator_warning was misleading
+ladybug  bug_report  64  | beetle body; emoji_nature was a flower
+ladybug.fill  bug_report  64  | .fill mirror
+# --- swap fix (30s automotive had fresh/circulate backwards) ---
+suv.side.air.fresh  car_fan_recirculate  72  | fresh = single arrow IN (was recirculate_2 loop)
+suv.side.air.fresh.fill  car_fan_recirculate  72  | .fill mirror
+suv.side.air.circulate  car_fan_recirculate_2  75  | circulate = loop (was recirculate single-in)
+suv.side.air.circulate.fill  car_fan_recirculate_2  75  | .fill mirror
+# --- confident drops (no faithful equivalent) ---
+electronic.toll.collection  none  0  | literal "ETC" text glyph; no icon equiv
+left  none  0  | glyph is letter "L"; no Material L (west is an arrow)
+figure.hand.cycling.circle  none  0  | adaptive handcycle+person -> regular bike, misleading
+figure.hand.cycling.circle.fill  none  0  | same
+# --- honest re-scores: right object/activity but not 70s-faithful (moved to 60s) ---
+figure.ice.skating  ice_skating  64  | activity ok; person dropped (skate boot)
+figure.sailing.circle.fill  sailing  64  | activity ok; person dropped (sailboat)
+figure.indoor.cycle  directions_bike  62  | cycling ok; loses person + indoor/stationary
+figure.stair.stepper  stairs  60  | loses person + stepper machine; generic stairs
+exclamationmark.2  priority_high  62  | single ! ; double mark lost
+tent.2  camping  62  | one tent; "2" count lost
+tent.2.fill  camping  62  | one tent; "2" count lost
+testtube.2  labs  62  | one tube/beaker; "2" count lost
+cricket.ball  sports_cricket  61  | adds a bat; SF is ball only
+cricket.ball.fill  sports_cricket  61  | adds a bat; SF is ball only
+dpad  gamepad  62  | full controller; SF is just the d-pad cross
+earbuds.bone.conduction  earbuds  62  | standard earbud; bone-conduction form lost
+menucard  menu_book  63  | open book; SF is folded menu card
+menucard.fill  menu_book  63  | open book; SF is folded menu card
+window.ceiling.closed  window_closed  63  | flat window; SF is slanted skylight
+cooktop  skillet_cooktop  60  | side skillet; SF is 4-burner top view
+cooktop.fill  skillet_cooktop  60  | side skillet; SF is 4-burner top view
+fireworks  celebration  61  | party popper; SF is radial firework burst

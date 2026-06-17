@@ -3,7 +3,7 @@
     "sf_symbols_version": "7.2",
     "material_style": "rounded",
     "generated": "2026-06-16",
-    "count": 5436,
+    "count": 5431,
     "scoring": "0-100 visual-similarity judgement (vision pass).",
     "fill": "fill=true => set Material FILL axis to 1 (same Material name); .fill rows were scored against the FILLED Material glyph. Omitted when false.",
     "weight": "Material wght axis (100-700); thinner strokes match SF's lighter glyphs. Omitted when default (400)."
@@ -2843,25 +2843,25 @@
       "note": "joystick + up/down"
     },
     "arcade.stick.console": {
-      "material": "sports_esports",
-      "score": 70,
+      "material": "joystick",
+      "score": 72,
       "alternatives": [
-        "joystick",
+        "sports_esports",
         "game_stick_left",
         "game_stick_l3"
       ],
-      "note": "ball-top arcade joystick;"
+      "note": "arcade joystick vs gamepad (sports_esports)"
     },
     "arcade.stick.console.fill": {
-      "material": "sports_esports",
+      "material": "joystick",
       "fill": true,
-      "score": 70,
+      "score": 72,
       "alternatives": [
+        "sports_esports",
         "game_stick_left",
-        "game_stick_l3",
-        "game_stick_right"
+        "game_stick_l3"
       ],
-      "note": "mirror of arcade.stick.console (Tom's pick)"
+      "note": ".fill mirror"
     },
     "archivebox": {
       "material": "archive",
@@ -3029,14 +3029,15 @@
       "note": ""
     },
     "arrow.backward.to.line.compact": {
-      "material": "line_start_arrow",
-      "score": 75,
+      "material": "first_page",
+      "weight": 300,
+      "score": 76,
       "alternatives": [
+        "line_start_arrow",
         "arrow_back_ios",
-        "arrow_back_ios_new",
-        "arrow_back"
+        "arrow_back_ios_new"
       ],
-      "note": "compact arrow-to-line"
+      "note": "backward-to-line = first_page (|<)"
     },
     "arrow.backward.to.line.square": {
       "material": "line_start_arrow",
@@ -8100,25 +8101,25 @@
       "note": "autostartstop + warning"
     },
     "av.remote": {
-      "material": "settings_remote",
-      "score": 78,
+      "material": "tv_remote",
+      "score": 74,
       "alternatives": [
+        "settings_remote",
         "av_timer",
-        "nest_remote_comfort_sensor",
-        "remote_gen"
+        "nest_remote_comfort_sensor"
       ],
-      "note": "av.remote -> settings_remote"
+      "note": "multi-button TV remote vs settings_remote (radiowaves)"
     },
     "av.remote.fill": {
-      "material": "settings_remote",
+      "material": "tv_remote",
       "fill": true,
-      "score": 78,
+      "score": 74,
       "alternatives": [
+        "settings_remote",
         "av_timer",
-        "nest_remote_comfort_sensor",
-        "remote_gen"
+        "nest_remote_comfort_sensor"
       ],
-      "note": ""
+      "note": ".fill mirror"
     },
     "axle.2.rear.lock": {
       "material": "lock",
@@ -16280,24 +16281,24 @@
     },
     "cooktop": {
       "material": "skillet_cooktop",
-      "score": 75,
+      "score": 60,
       "alternatives": [
         "cooking",
         "skillet",
         "stockpot"
       ],
-      "note": "cooktop -> skillet_cooktop"
+      "note": "side skillet; SF is 4-burner top view"
     },
     "cooktop.fill": {
       "material": "skillet_cooktop",
       "fill": true,
-      "score": 75,
+      "score": 60,
       "alternatives": [
         "cooking",
         "skillet",
         "stockpot"
       ],
-      "note": ""
+      "note": "side skillet; SF is 4-burner top view"
     },
     "cpu": {
       "material": "memory",
@@ -16432,13 +16433,13 @@
     },
     "cricket.ball": {
       "material": "sports_cricket",
-      "score": 78,
+      "score": 61,
       "alternatives": [
         "sports_soccer",
         "sports_basketball",
         "sports_tennis"
       ],
-      "note": "cricket ball -> sports_cricket"
+      "note": "adds a bat; SF is ball only"
     },
     "cricket.ball.circle": {
       "material": "sports_cricket",
@@ -16464,13 +16465,13 @@
     "cricket.ball.fill": {
       "material": "sports_cricket",
       "fill": true,
-      "score": 78,
+      "score": 61,
       "alternatives": [
         "sports_soccer",
         "sports_basketball",
         "sports_tennis"
       ],
-      "note": ""
+      "note": "adds a bat; SF is ball only"
     },
     "crop": {
       "material": "crop",
@@ -17155,15 +17156,16 @@
       "note": "diamond.circle \u2192 diamond: circle wrapper"
     },
     "diamond.circle.fill": {
-      "material": "diamond",
+      "material": "stat_0",
       "fill": true,
-      "score": 75,
+      "weight": 200,
+      "score": 62,
       "alternatives": [
+        "diamond",
         "diamond_shine",
-        "add_diamond",
-        "line_start_diamond"
+        "add_diamond"
       ],
-      "note": "diamond"
+      "note": "user: diamond shape via stat_0; circle enclosure lost (weakest of batch)"
     },
     "diamond.fill": {
       "material": "stat_0",
@@ -18501,15 +18503,14 @@
       "note": ""
     },
     "dot.scope": {
-      "material": "adjust",
-      "weight": 300,
-      "score": 78,
+      "material": "gps_fixed",
+      "score": 74,
       "alternatives": [
+        "adjust",
         "target",
-        "center_focus_strong",
-        "square_dot"
+        "center_focus_strong"
       ],
-      "note": "user pick: circle + center dot reads as a scope reticle better than the bullseye (target)"
+      "note": "crosshair scope; adjust lacked crosshair lines"
     },
     "dot.scope.display": {
       "material": "monitor",
@@ -18605,11 +18606,11 @@
     },
     "dpad": {
       "material": "gamepad",
-      "score": 70,
+      "score": 62,
       "alternatives": [
         "gamepad_circle_up"
       ],
-      "note": "dpad"
+      "note": "full controller; SF is just the d-pad cross"
     },
     "dpad.down.filled": {
       "material": "gamepad",
@@ -18986,13 +18987,13 @@
     },
     "earbuds.bone.conduction": {
       "material": "earbuds",
-      "score": 70,
+      "score": 62,
       "alternatives": [
         "earbuds_battery",
         "earbuds_2",
         "personal_injury"
       ],
-      "note": "earbuds"
+      "note": "standard earbud; bone-conduction form lost"
     },
     "earbuds.bone.conduction.left": {
       "material": "hearing_aid_left",
@@ -19139,16 +19140,6 @@
         "usb_off"
       ],
       "note": "eject.fill \u2192 eject"
-    },
-    "electronic.toll.collection": {
-      "material": "toll",
-      "score": 75,
-      "alternatives": [
-        "dataset",
-        "favorite",
-        "email"
-      ],
-      "note": "ETC = toll"
     },
     "electronic.toll.collection.rectangle": {
       "material": "toll",
@@ -20322,13 +20313,13 @@
     },
     "exclamationmark.2": {
       "material": "priority_high",
-      "score": 75,
+      "score": 62,
       "alternatives": [
         "priority",
         "warning",
         "error"
       ],
-      "note": "SF is \"!!\"; priority_high is a bold \"!\" (Material has no double-!). Current `priority` rendered as a checkbox - wrong symbol"
+      "note": "single ! ; double mark lost"
     },
     "exclamationmark.3": {
       "material": "priority_high",
@@ -21650,14 +21641,14 @@
       "note": "football sport figure"
     },
     "figure.and.child.holdinghands": {
-      "material": "escalator_warning",
-      "score": 70,
+      "material": "family_restroom",
+      "score": 66,
       "alternatives": [
+        "escalator_warning",
         "child_friendly",
-        "parent_child_dining",
-        "child_care"
+        "parent_child_dining"
       ],
-      "note": "adult+child"
+      "note": "adult+child family; escalator_warning was misleading"
     },
     "figure.archery": {
       "material": "person",
@@ -22527,27 +22518,6 @@
       ],
       "note": "hand-cycling, no equiv"
     },
-    "figure.hand.cycling.circle": {
-      "material": "directions_bike",
-      "score": 70,
-      "alternatives": [
-        "run_circle",
-        "supervised_user_circle",
-        "person_raised_hand"
-      ],
-      "note": "cycling figure; current run_circle was a RUNNER (wrong activity)"
-    },
-    "figure.hand.cycling.circle.fill": {
-      "material": "directions_bike",
-      "fill": true,
-      "score": 70,
-      "alternatives": [
-        "run_circle",
-        "supervised_user_circle",
-        "person_raised_hand"
-      ],
-      "note": "mirror of figure.hand.cycling.circle"
-    },
     "figure.handball": {
       "material": "sports_handball",
       "score": 62,
@@ -22736,13 +22706,13 @@
     },
     "figure.ice.skating": {
       "material": "ice_skating",
-      "score": 75,
+      "score": 64,
       "alternatives": [
         "roller_skating",
         "shaved_ice",
         "person"
       ],
-      "note": "ice skating"
+      "note": "activity ok; person dropped (skate boot)"
     },
     "figure.ice.skating.circle": {
       "material": "ice_skating",
@@ -22767,13 +22737,13 @@
     },
     "figure.indoor.cycle": {
       "material": "directions_bike",
-      "score": 72,
+      "score": 62,
       "alternatives": [
         "cycle",
         "camera_indoor",
         "nest_cam_indoor"
       ],
-      "note": "audit fix: directions_bike has the RIDER (pedal_bike was a bare bike)"
+      "note": "cycling ok; loses person + indoor/stationary"
     },
     "figure.indoor.cycle.circle": {
       "material": "directions_bike",
@@ -23543,13 +23513,13 @@
     "figure.sailing.circle.fill": {
       "material": "sailing",
       "fill": true,
-      "score": 70,
+      "score": 64,
       "alternatives": [
         "supervised_user_circle",
         "run_circle",
         "person"
       ],
-      "note": "sailing"
+      "note": "activity ok; person dropped (sailboat)"
     },
     "figure.seated.seatbelt": {
       "material": "airline_seat_recline_normal",
@@ -24313,13 +24283,13 @@
     },
     "figure.stair.stepper": {
       "material": "stairs",
-      "score": 70,
+      "score": 60,
       "alternatives": [
         "person",
         "manage_accounts",
         "person_outline"
       ],
-      "note": "stairs shows staircase steps, closer than person"
+      "note": "loses person + stepper machine; generic stairs"
     },
     "figure.stair.stepper.circle": {
       "material": "run_circle",
@@ -25164,9 +25134,9 @@
     },
     "fireworks": {
       "material": "celebration",
-      "score": 70,
+      "score": 61,
       "alternatives": [],
-      "note": "fireworks ~ celebration"
+      "note": "party popper; SF is radial firework burst"
     },
     "fish": {
       "material": "set_meal",
@@ -27006,14 +26976,14 @@
       "note": "gyroscope ~ 3d_rotation"
     },
     "hammer": {
-      "material": "handyman",
-      "score": 72,
+      "material": "hardware",
+      "score": 70,
       "alternatives": [
+        "handyman",
         "construction",
-        "build",
-        "build_circle"
+        "build"
       ],
-      "note": "no lone hammer"
+      "note": "single hammer; handyman/construction are two crossed tools"
     },
     "hammer.circle": {
       "material": "hardware",
@@ -28174,36 +28144,36 @@
       "note": "No Material 'slashed heart'. heart_broken is a different metaphor - needs a manual choice."
     },
     "heart.slash.circle": {
-      "material": "heart_broken",
-      "score": 70,
+      "material": "heart_minus",
+      "score": 66,
       "alternatives": [
+        "heart_broken",
         "favorite",
-        "favorite_border",
-        "heart_plus"
+        "favorite_border"
       ],
-      "note": "heart slash ~ heart_broken"
+      "note": "slash=negate -> minus; heart_broken meant heartbreak"
     },
     "heart.slash.circle.fill": {
-      "material": "heart_broken",
+      "material": "heart_minus",
       "fill": true,
-      "score": 70,
+      "score": 66,
       "alternatives": [
+        "heart_broken",
         "favorite",
-        "favorite_border",
-        "heart_plus"
+        "favorite_border"
       ],
-      "note": ""
+      "note": ".fill mirror"
     },
     "heart.slash.fill": {
-      "material": "heart_broken",
+      "material": "heart_minus",
       "fill": true,
-      "score": 70,
+      "score": 66,
       "alternatives": [
+        "heart_broken",
         "favorite",
-        "favorite_border",
-        "heart_plus"
+        "favorite_border"
       ],
-      "note": ""
+      "note": ".fill mirror"
     },
     "heart.square": {
       "material": "favorite",
@@ -32334,10 +32304,12 @@
       "note": ""
     },
     "ladybug": {
-      "material": "emoji_nature",
-      "score": 70,
-      "alternatives": [],
-      "note": "ladybug ~ emoji_nature"
+      "material": "bug_report",
+      "score": 64,
+      "alternatives": [
+        "emoji_nature"
+      ],
+      "note": "beetle body; emoji_nature was a flower"
     },
     "ladybug.circle": {
       "material": "emoji_nature",
@@ -32353,11 +32325,13 @@
       "note": ""
     },
     "ladybug.fill": {
-      "material": "emoji_nature",
+      "material": "bug_report",
       "fill": true,
-      "score": 70,
-      "alternatives": [],
-      "note": ""
+      "score": 64,
+      "alternatives": [
+        "emoji_nature"
+      ],
+      "note": ".fill mirror"
     },
     "ladybug.slash": {
       "material": "emoji_nature",
@@ -32722,16 +32696,6 @@
         "temp_preferences_eco"
       ],
       "note": "leaf = eco"
-    },
-    "left": {
-      "material": "west",
-      "score": 70,
-      "alternatives": [
-        "arrow_top_left",
-        "arrow_back",
-        "arrow_back_ios"
-      ],
-      "note": "left = west"
     },
     "left.circle": {
       "material": "arrow_circle_left",
@@ -33947,15 +33911,14 @@
       "note": "location+search"
     },
     "location.north": {
-      "material": "near_me",
-      "weight": 200,
-      "score": 78,
+      "material": "navigation",
+      "score": 76,
       "alternatives": [
+        "near_me",
         "place",
-        "north",
-        "navigation"
+        "north"
       ],
-      "note": ""
+      "note": "up-pointing arrow (north); near_me pointed NE"
     },
     "location.north.circle": {
       "material": "near_me",
@@ -35558,18 +35521,16 @@
     },
     "menucard": {
       "material": "menu_book",
-      "weight": 300,
-      "score": 72,
+      "score": 63,
       "alternatives": [],
-      "note": "low - card vs book"
+      "note": "open book; SF is folded menu card"
     },
     "menucard.fill": {
       "material": "menu_book",
       "fill": true,
-      "weight": 300,
-      "score": 72,
+      "score": 63,
       "alternatives": [],
-      "note": "low - card vs book"
+      "note": "open book; SF is folded menu card"
     },
     "message": {
       "material": "chat_bubble_outline",
@@ -38053,14 +38014,14 @@
       "note": "ultralight matches SF stroke"
     },
     "pencil.and.list.clipboard": {
-      "material": "edit_note",
-      "score": 72,
+      "material": "contract_edit",
+      "score": 70,
       "alternatives": [
+        "edit_note",
         "edit",
-        "create",
-        "list"
+        "create"
       ],
-      "note": "edit_note shows pencil on lined document, closer than plain edit"
+      "note": "clipboard+pencil; edit_note had no board"
     },
     "pencil.and.outline": {
       "material": "mode_edit_outline",
@@ -44394,25 +44355,27 @@
       "note": "rect half-filled, no equiv"
     },
     "rectangle.split.1x2": {
-      "material": "vertical_split",
-      "score": 70,
+      "material": "splitscreen",
+      "weight": 300,
+      "score": 74,
       "alternatives": [
+        "vertical_split",
         "contrast_circle",
-        "call_split",
-        "horizontal_split"
+        "call_split"
       ],
-      "note": "split = vertical_split"
+      "note": "top/bottom split -> splitscreen (old vertical_split was a list)"
     },
     "rectangle.split.1x2.fill": {
-      "material": "vertical_split",
+      "material": "splitscreen",
       "fill": true,
-      "score": 70,
+      "weight": 300,
+      "score": 74,
       "alternatives": [
+        "vertical_split",
         "contrast_circle",
-        "call_split",
-        "horizontal_split"
+        "call_split"
       ],
-      "note": "split = vertical_split"
+      "note": ".fill mirror"
     },
     "rectangle.split.2x1": {
       "material": "vertical_split",
@@ -44823,21 +44786,25 @@
       "note": "subdirectory_arrow_right = L-shaped turn-right arrow, near-perfect match"
     },
     "rhombus": {
-      "material": "diamond",
-      "score": 75,
+      "material": "stat_0",
+      "weight": 200,
+      "score": 78,
       "alternatives": [
+        "diamond",
         "add_diamond"
       ],
-      "note": "rhombus = diamond"
+      "note": "hollow rhombus -> stat_0 (old diamond was a gem)"
     },
     "rhombus.fill": {
-      "material": "diamond",
+      "material": "stat_0",
       "fill": true,
-      "score": 75,
+      "weight": 200,
+      "score": 78,
       "alternatives": [
+        "diamond",
         "add_diamond"
       ],
-      "note": ""
+      "note": "solid rhombus -> stat_0.fill"
     },
     "richtext.page": {
       "material": "article",
@@ -44861,14 +44828,15 @@
       "note": ""
     },
     "right": {
-      "material": "arrow_right_alt",
-      "score": 75,
+      "material": "r_mobiledata",
+      "weight": 200,
+      "score": 70,
       "alternatives": [
+        "arrow_right_alt",
         "east",
-        "forward",
-        "chevron_right"
+        "forward"
       ],
-      "note": "right arrow"
+      "note": "glyph is letter \"R\" -> r_mobiledata (old arrow_right_alt was an arrow)"
     },
     "right.circle": {
       "material": "arrow_circle_right",
@@ -46479,12 +46447,12 @@
       "note": ""
     },
     "sink": {
-      "material": "countertops",
-      "score": 70,
+      "material": "faucet",
+      "score": 74,
       "alternatives": [
-        "faucet"
+        "countertops"
       ],
-      "note": "sink basin; consistent with sink.fill->countertops"
+      "note": "sink basin+faucet; countertops was blocks"
     },
     "sink.fill": {
       "material": "faucet",
@@ -48377,25 +48345,27 @@
       "note": "square half-filled, no equiv"
     },
     "square.split.1x2": {
-      "material": "vertical_split",
-      "score": 70,
+      "material": "splitscreen",
+      "weight": 300,
+      "score": 74,
       "alternatives": [
+        "vertical_split",
         "contrast_circle",
-        "call_split",
-        "horizontal_split"
+        "call_split"
       ],
-      "note": "split = vertical_split"
+      "note": "top/bottom split -> splitscreen"
     },
     "square.split.1x2.fill": {
-      "material": "vertical_split",
+      "material": "splitscreen",
       "fill": true,
-      "score": 70,
+      "weight": 300,
+      "score": 74,
       "alternatives": [
+        "vertical_split",
         "contrast_circle",
-        "call_split",
-        "horizontal_split"
+        "call_split"
       ],
-      "note": ""
+      "note": ".fill mirror"
     },
     "square.split.2x1": {
       "material": "vertical_split",
@@ -49233,16 +49203,6 @@
       ],
       "note": "stroke.line.diagonal \u2192 diagonal_line"
     },
-    "stroke.line.diagonal.slash": {
-      "material": "diagonal_line",
-      "score": 70,
-      "alternatives": [
-        "stroke_partial",
-        "stroke_full",
-        "line_weight"
-      ],
-      "note": "stroke.line.diagonal.slash -> diagonal_line"
-    },
     "stroller": {
       "material": "stroller",
       "score": 93,
@@ -49946,46 +49906,46 @@
       "note": "SUV ~ directions_car"
     },
     "suv.side.air.circulate": {
-      "material": "car_fan_recirculate",
+      "material": "car_fan_recirculate_2",
       "score": 75,
       "alternatives": [
+        "car_fan_recirculate",
         "air",
-        "air_freshener",
-        "air_purifier_gen"
+        "air_freshener"
       ],
-      "note": "car climate: seat/car + airflow (faithful)"
+      "note": "circulate = loop (was recirculate single-in)"
     },
     "suv.side.air.circulate.fill": {
-      "material": "car_fan_recirculate",
+      "material": "car_fan_recirculate_2",
       "fill": true,
       "score": 75,
       "alternatives": [
+        "car_fan_recirculate",
         "air",
-        "air_freshener",
-        "air_purifier_gen"
+        "air_freshener"
       ],
-      "note": "car climate: seat/car + airflow (faithful)"
+      "note": ".fill mirror"
     },
     "suv.side.air.fresh": {
-      "material": "car_fan_recirculate_2",
-      "score": 70,
+      "material": "car_fan_recirculate",
+      "score": 72,
       "alternatives": [
+        "car_fan_recirculate_2",
         "air",
-        "air_purifier_gen",
-        "air_purifier"
+        "air_purifier_gen"
       ],
-      "note": "car climate: seat/car + airflow (faithful)"
+      "note": "fresh = single arrow IN (was recirculate_2 loop)"
     },
     "suv.side.air.fresh.fill": {
-      "material": "car_fan_recirculate_2",
+      "material": "car_fan_recirculate",
       "fill": true,
-      "score": 70,
+      "score": 72,
       "alternatives": [
+        "car_fan_recirculate_2",
         "air",
-        "air_purifier_gen",
-        "air_purifier"
+        "air_purifier_gen"
       ],
-      "note": "car climate: seat/car + airflow (faithful)"
+      "note": ".fill mirror"
     },
     "suv.side.fill": {
       "material": "directions_car",
@@ -50420,11 +50380,11 @@
     },
     "tent.2": {
       "material": "camping",
-      "score": 70,
+      "score": 62,
       "alternatives": [
         "festival"
       ],
-      "note": "two tents"
+      "note": "one tent; \"2\" count lost"
     },
     "tent.2.circle": {
       "material": "camping",
@@ -50446,11 +50406,11 @@
     "tent.2.fill": {
       "material": "camping",
       "fill": true,
-      "score": 70,
+      "score": 62,
       "alternatives": [
         "festival"
       ],
-      "note": ""
+      "note": "one tent; \"2\" count lost"
     },
     "tent.circle": {
       "material": "camping",
@@ -50480,10 +50440,9 @@
     },
     "testtube.2": {
       "material": "labs",
-      "weight": 300,
-      "score": 78,
+      "score": 62,
       "alternatives": [],
-      "note": "low - test tube vs flask"
+      "note": "one tube/beaker; \"2\" count lost"
     },
     "text.aligncenter": {
       "material": "format_align_center",
@@ -51066,14 +51025,15 @@
       "note": "char dotted underline"
     },
     "textformat.numbers": {
-      "material": "numbers",
-      "score": 70,
+      "material": "123",
+      "weight": 300,
+      "score": 76,
       "alternatives": [
+        "numbers",
         "text_format",
-        "format_color_text",
-        "format_text_overflow"
+        "format_color_text"
       ],
-      "note": "textformat numbers = numbers"
+      "note": "\"numbers\" -> 123 digits (old \"numbers\" rendered as #)"
     },
     "textformat.size": {
       "material": "format_size",
@@ -52681,14 +52641,15 @@
       "note": ""
     },
     "uiwindow.split.2x1": {
-      "material": "splitscreen",
-      "score": 70,
+      "material": "table",
+      "weight": 300,
+      "score": 66,
       "alternatives": [
+        "splitscreen",
         "vertical_split",
-        "call_split",
-        "horizontal_split"
+        "call_split"
       ],
-      "note": "window split"
+      "note": "paneled window -> table grid (conceptual; old splitscreen too plain)"
     },
     "umbrella": {
       "material": "umbrella",
@@ -52914,25 +52875,25 @@
       "note": "video.circle.fill \u2192 videocam"
     },
     "video.doorbell": {
-      "material": "doorbell",
-      "score": 70,
+      "material": "nest_hello_doorbell",
+      "score": 76,
       "alternatives": [
+        "doorbell",
         "videocam",
-        "nest_hello_doorbell",
         "video_library"
       ],
-      "note": "video doorbell = doorbell"
+      "note": "oval doorbell device; doorbell was house-bell"
     },
     "video.doorbell.fill": {
-      "material": "doorbell",
+      "material": "nest_hello_doorbell",
       "fill": true,
-      "score": 70,
+      "score": 76,
       "alternatives": [
+        "doorbell",
         "videocam",
-        "nest_hello_doorbell",
         "video_library"
       ],
-      "note": ""
+      "note": ".fill mirror"
     },
     "video.fill": {
       "material": "videocam",
@@ -53235,23 +53196,26 @@
     },
     "wand.and.outline": {
       "material": "auto_fix_normal",
-      "score": 70,
+      "fill": true,
+      "weight": 100,
+      "score": 68,
       "alternatives": [
         "help_outline",
         "add_circle_outline",
         "check_circle_outline"
       ],
-      "note": "wand"
+      "note": "magic wand (outline loop lost)"
     },
     "wand.and.outline.inverse": {
       "material": "auto_fix_normal",
-      "score": 70,
+      "weight": 100,
+      "score": 68,
       "alternatives": [
         "help_outline",
         "add_circle_outline",
         "check_circle_outline"
       ],
-      "note": ""
+      "note": "magic wand outline"
     },
     "wand.and.rays": {
       "material": "auto_fix_high",
@@ -54291,13 +54255,13 @@
     },
     "window.ceiling.closed": {
       "material": "window_closed",
-      "score": 70,
+      "score": 63,
       "alternatives": [
         "window",
         "roller_shades_closed",
         "blinds_closed"
       ],
-      "note": ""
+      "note": "flat window; SF is slanted skylight"
     },
     "window.horizontal": {
       "material": "window",

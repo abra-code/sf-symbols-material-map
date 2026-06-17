@@ -1,4 +1,4 @@
-# find_better.py --pass2=g2_results.txt
+# find_better.py --names=h4_names.txt
 # <sf>  <cand0..candN>   # now=<current> score=<old>
 # manual format:
 # sf-name        proposed material        # trailing # comments are ignored
@@ -6,6 +6,169 @@
 # annotate material names with fill and weight, for example:
 # lightbulb.fill  lightbulb.fill@light
 
-apple.intelligence    none
-applepencil.squeeze    none
-applepencil.hover    stylus.fill@ultralight
+poweroutlet.type.d.square          merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.d.square.fill     merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.e                 merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.e.fill            merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.e.square          merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.e.square.fill     merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.f                 merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.f.fill            merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.f.square          merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.f.square.fill     merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.g                 merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.g.fill            merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.g.square          merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.g.square.fill     merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.h                 merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.h.fill            merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.h.square          merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.h.square.fill     merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.i                 merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.i.fill            merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.i.square          merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.i.square.fill     merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.j                 merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.j.fill            merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.j.square          merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.j.square.fill     merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.k                 merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.k.fill            merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.k.square          merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.k.square.fill     merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.l                 merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.l.fill            merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.l.square          merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.l.square.fill     merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.m                 merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.m.fill            merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.m.square          merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.m.square.fill     merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.n                 merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.n.fill            merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.n.square          merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.n.square.fill     merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.o                 merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.o.fill            merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.o.square          merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+poweroutlet.type.o.square.fill     merge_type type_specimen bloodtype picture_as_pdf format_list_bulleted   # now=outlet score=70
+questionmark.bubble                chat_bubble_outline chat_bubble chat_bubble_off chat live_help   # now=contact_support score=75
+questionmark.bubble.fill           chat_bubble_outline chat_bubble chat_bubble_off chat live_help   # now=contact_support score=75
+questionmark.message               chat chat_bubble_outline chat_bubble message live_help   # now=contact_support score=70
+questionmark.message.fill          chat chat_bubble_outline chat_bubble message live_help   # now=contact_support score=70
+quote.bubble                       chat_bubble_outline chat_bubble chat_bubble_off request_quote format_quote_off   # now=chat score=72
+r2.button.angledtop.vertical.right arrow_right_alt arrow_forward east arrow_right arrow_circle_right   # now=game_button_r2 score=70
+r2.button.angledtop.vertical.right.fill arrow_right_alt arrow_forward east arrow_right arrow_circle_right   # now=game_button_r2 score=70
+record.circle                      fiber_manual_record record_voice_over fiber_smart_record screen_record emergency_recording   # now=radio_button_checked score=70
+record.circle.fill                 fiber_manual_record record_voice_over fiber_smart_record screen_record emergency_recording   # now=radio_button_checked score=70
+rectangle.and.arrow.up.right.and.arrow.down.left mobile_arrow_up_right arrow_top_left arrow_left subdirectory_arrow_left arrow_back_2   # now=fullscreen score=70
+rectangle.and.hand.point.up.left   back_hand mobile_hand_left mobile_hand_left_off arrow_top_left west   # now=trackpad_input score=78
+rectangle.and.hand.point.up.left.fill back_hand mobile_hand_left mobile_hand_left_off arrow_top_left west   # now=trackpad_input score=78
+rectangle.and.hand.point.up.left.filled back_hand mobile_hand_left mobile_hand_left_off thumb_up_filled arrow_top_left   # now=trackpad_input score=78
+rectangle.arrowtriangle.2.inward   unfold_less unfold_less_double contract collapse_all cell_merge   # now=close_fullscreen score=70
+rectangle.badge.checkmark          check_circle check_circle_outline task_alt check done_all   # now=select_check_box score=78
+rectangle.filled.and.hand.point.up.left back_hand mobile_hand_left mobile_hand_left_off thumb_up_filled arrow_top_left   # now=trackpad_input score=78
+rectangle.grid.1x2                 dashboard grid_view space_dashboard dashboard_customize grid_3x3   # now=view_agenda score=75
+rectangle.grid.2x2                 grid_on grid_4x4 grid_3x3 grid_off grid_goldenratio   # now=grid_view score=75
+rectangle.grid.2x2.fill            grid_on grid_4x4 grid_3x3 grid_off grid_goldenratio   # now=grid_view score=75
+rectangle.portrait.and.arrow.right.fill arrow_right_alt arrow_forward_ios arrow_forward arrow_right keyboard_arrow_right   # now=logout score=75
+rectangle.ratio.9.to.16.fill       crop_16_9 aspect_ratio image_aspect_ratio celebration app_registration   # now=crop_9_16 score=78
+robotic.vacuum                     vacuum_2 vacuum_2_on precision_manufacturing drone   # now=vacuum score=75
+robotic.vacuum.and.ellipsis        more_vert more_horiz pending more more_up   # now=vacuum score=70
+robotic.vacuum.and.ellipsis.fill   more_vert more_horiz pending more more_up   # now=vacuum score=70
+robotic.vacuum.fill                vacuum_2 vacuum_2_on precision_manufacturing drone   # now=vacuum score=75
+rosette                            verified verified_user verified_off badge military_tech   # now=workspace_premium score=75
+ruler                              design_services medical_services cleaning_services electrical_services linked_services   # now=straighten score=70
+scribble                           draw draw_abstract source_notes thread_unread ink_eraser_off   # now=gesture score=70
+sensor                             sensor_door sensor_window sensor_occupied nest_remote_comfort_sensor motion_sensor_active   # now=sensors score=70
+sensor.fill                        sensor_door sensor_window sensor_occupied nest_remote_comfort_sensor motion_sensor_active   # now=sensors score=70
+shield.lefthalf.filled.badge.checkmark check_circle_filled check_circle check_circle_outline bucket_check fire_check   # now=verified_user score=70
+shield.slash                       security shield shield_moon security_update_warning system_security_update_warning   # now=remove_moderator score=70
+shield.slash.fill                  security shield shield_moon security_update_warning system_security_update_warning   # now=remove_moderator score=70
+shippingbox                        inventory package package_2 hand_package moped_package   # now=inventory_2 score=75
+shippingbox.fill                   inventory package package_2 hand_package moped_package   # now=inventory_2 score=75
+sidebar.right                      left_panel_open right_panel_close view_sidebar left_panel_close top_panel_open   # now=right_panel_open score=78
+sidebar.squares.right              left_panel_open right_panel_close view_sidebar left_panel_close top_panel_open   # now=right_panel_open score=70
+sidebar.squares.trailing           left_panel_open view_sidebar left_panel_close top_panel_open bottom_panel_open   # now=right_panel_open score=72
+sidebar.trailing                   left_panel_open view_sidebar left_panel_close top_panel_open bottom_panel_open   # now=right_panel_open score=75
+signpost.left                      west arrow_top_left arrow_back arrow_back_ios chevron_left   # now=signpost score=75
+signpost.left.fill                 west arrow_top_left arrow_back arrow_back_ios chevron_left   # now=signpost score=75
+signpost.right.and.left            arrows_left_right_circle arrow_left arrow_back_2 arrow_top_left arrow_right_alt   # now=signpost score=70
+signpost.right.and.left.fill       arrows_left_right_circle arrow_left arrow_back_2 arrow_top_left arrow_right_alt   # now=signpost score=70
+signpost.right.fill                arrow_right_alt east chevron_right arrow_forward_ios arrow_forward   # now=signpost score=75
+sink                               faucet   # now=countertops score=70
+smallcircle.filled.circle          directions_car_filled pause_circle_filled home_filled directions_bus_filled replay_circle_filled   # now=trip_origin score=70
+smallcircle.filled.circle.fill     directions_car_filled pause_circle_filled home_filled directions_bus_filled replay_circle_filled   # now=trip_origin score=70
+snowflake.circle                   weather_snowy weather_hail nest_farsight_weather weather_mix snowflake   # now=ac_unit score=70
+snowflake.circle.fill              weather_snowy weather_hail nest_farsight_weather weather_mix snowflake   # now=ac_unit score=70
+sparkles.rectangle.stack.fill      auto_awesome auto_awesome_mosaic auto_fix_off auto_fix_high auto_fix_normal   # now=auto_awesome_motion score=70
+speaker.wave.2.bubble              chat_bubble_outline chat_bubble chat_bubble_off speaker_notes mobile_sound   # now=voice_chat score=70
+square.3.layers.3d                 layers_clear 3d_rotation 3d 3d_2 menu   # now=layers score=75
+square.3.layers.3d.slash           layers 3d_rotation 3d 3d_2 menu   # now=layers_clear score=70
+square.and.arrow.down.fill         arrow_downward arrow_downward_alt watch_arrow_down arrow_circle_down arrow_cool_down   # now=save_alt score=75
+square.grid.2x2.fill               apps view_apps dashboard space_dashboard dashboard_customize   # now=grid_view score=70
+square.grid.3x3.square             grid_3x3_off grid_view grid_on grid_4x4 grid_off   # now=grid_3x3 score=70
+square.grid.4x3.fill               grid_view grid_on grid_3x3 grid_off grid_goldenratio   # now=grid_4x4 score=70
+star.bubble                        chat_bubble_outline chat_bubble chat_bubble_off chat comment   # now=reviews score=75
+star.bubble.fill                   chat_bubble_outline chat_bubble chat_bubble_off chat comment   # now=reviews score=75
+sun.max.circle                     brightness_7 light_mode brightness_6 brightness_high light_mode_auto   # now=wb_sunny score=70
+sun.max.circle.fill                brightness_7 light_mode brightness_6 brightness_high light_mode_auto   # now=wb_sunny score=70
+sun.max.fill                       brightness_7 light_mode brightness_6 brightness_high light_mode_auto   # now=wb_sunny score=75
+suv.side.air.circulate             air air_freshener air_purifier_gen side_navigation air_purifier   # now=car_fan_recirculate score=75
+suv.side.air.circulate.fill        air air_freshener air_purifier_gen side_navigation air_purifier   # now=car_fan_recirculate score=75
+suv.side.air.fresh                 air_freshener air air_purifier_gen air_purifier side_navigation   # now=car_fan_recirculate_2 score=70
+suv.side.air.fresh.fill            air_freshener air air_purifier_gen air_purifier side_navigation   # now=car_fan_recirculate_2 score=70
+tachometer                         dashboard   # now=speed score=75
+takeoutbag.and.cup.and.straw       takeout_dining delivery_dining glass_cup lunch_dining local_dining   # now=takeout_dining_2 score=78
+teletype.circle                       # now=tty score=70
+teletype.circle.fill                  # now=tty score=70
+tennis.racket                      badminton pickleball padel chevron_right navigate_next   # now=sports_tennis score=70
+tent.2                             content_copy content_paste content_cut content_paste_search content_paste_go   # now=camping score=70
+tent.2.fill                        content_copy content_paste content_cut content_paste_search content_paste_go   # now=camping score=70
+testtube.2                            # now=labs score=78
+text.justify.trailing              text_format format_color_text format_text_overflow format_text_wrap format_text_clip   # now=format_align_justify score=75
+text.line.2.summary                text_format format_line_spacing format_text_overflow format_text_wrap format_text_clip   # now=summarize score=70
+text.line.3.summary                text_format format_line_spacing format_text_overflow format_text_wrap format_text_clip   # now=summarize score=70
+text.magnifyingglass               text_format format_color_text format_text_overflow format_text_wrap format_text_clip   # now=manage_search score=70
+text.page                          format_text_overflow text_format format_color_text format_text_wrap format_text_clip   # now=article score=70
+text.page.badge.magnifyingglass    format_text_overflow text_format format_color_text format_text_wrap format_text_clip   # now=find_in_page score=70
+text.page.fill                     format_text_overflow text_format format_color_text format_text_wrap format_text_clip   # now=article score=70
+textformat.size.larger             format_text_overflow text_format format_color_text format_text_wrap format_text_clip   # now=format_size score=75
+textformat.size.smaller            format_text_overflow text_format format_color_text format_text_wrap format_text_clip   # now=format_size score=70
+thermometer.and.liquid.waves.trianglebadge.exclamationmark thermometer_loss priority_high thermostat device_thermostat priority   # now=thermometer_alert score=72
+thermometer.gauge.open             device_thermostat thermostat_auto thermometer thermostat_carbon thermometer_add   # now=thermostat score=72
+thermometer.high                   thermometer_gain thermometer_loss thermometer_alert thermostat thermostat_auto   # now=device_thermostat score=70
+thermometer.low                    thermometer_loss thermometer_minus thermostat thermostat_auto thermometer   # now=device_thermostat score=70
+thermometer.variable               thermostat thermostat_auto thermometer thermostat_carbon thermometer_gain   # now=device_thermostat score=70
+ticket                             airplane_ticket transit_ticket mobile_ticket bug_report local_activity   # now=confirmation_number score=75
+ticket.fill                        airplane_ticket transit_ticket mobile_ticket bug_report local_activity   # now=confirmation_number score=75
+train.side.front.car               directions_car directions_car_filled directions_transit directions_subway directions_railway   # now=train score=70
+tray.and.arrow.up.fill             arrow_upward arrow_upward_alt keyboard_double_arrow_up arrow_warm_up arrow_shape_up_stack   # now=outbox score=75
+tree.circle                        forest nature_people nature emoji_nature account_tree   # now=park score=75
+tree.circle.fill                   forest nature_people nature emoji_nature account_tree   # now=park score=75
+tree.fill                          forest nature_people nature emoji_nature account_tree   # now=park score=78
+truck.box.badge.clock              schedule access_time schedule_send more_time lock_clock   # now=local_shipping score=70
+tv.and.hifispeaker.fill            live_tv speaker_notes tv speaker speaker_notes_off   # now=google_home_devices score=78
+tv.badge.wifi                      wifi live_tv tv wifi_off signal_wifi_4_bar   # now=connected_tv score=75
+tv.badge.wifi.fill                 wifi live_tv tv wifi_off signal_wifi_4_bar   # now=connected_tv score=75
+video.doorbell                     videocam videocam_off videocam_alert auto_videocam nest_hello_doorbell   # now=doorbell score=70
+video.doorbell.fill                videocam videocam_off videocam_alert auto_videocam nest_hello_doorbell   # now=doorbell score=70
+viewfinder                         camera filter_center_focus center_focus_weak control_camera video_frame_save   # now=crop_free score=70
+wallet.pass                        account_balance_wallet wallet password compass_calibration wifi_password   # now=mobile_ticket score=75
+wallet.pass.fill                   account_balance_wallet wallet password compass_calibration wifi_password   # now=mobile_ticket score=75
+wand.and.rays                      wand_stars wand_shine light_mode explore auto_awesome   # now=auto_fix_high score=75
+wand.and.rays.inverse              wand_stars wand_shine light_mode explore auto_awesome   # now=auto_fix_high score=75
+watchface.applewatch.case          watch_later watch_off match_case aod_watch watch_vibration   # now=watch score=70
+waveform                           music_note monitoring audiotrack waves audio_file   # now=graphic_eq score=70
+waveform.and.person.filled         account_circle_filled person_filled account_circle person person_outline   # now=record_voice_over score=70
+wind                               wind_power tools_power_drill air_purifier_gen power_settings_new power   # now=air score=75
+window.awning.closed               roller_shades_closed blinds_closed vertical_shades_closed curtains_closed blinds_2_closed   # now=window_closed score=70
+window.casement.closed             roller_shades_closed blinds_closed vertical_shades_closed curtains_closed blinds_2_closed   # now=window_closed score=70
+window.ceiling.closed              roller_shades_closed blinds_closed vertical_shades_closed curtains_closed blinds_2_closed   # now=window_closed score=70
+window.horizontal.closed           roller_shades_closed blinds_closed horizontal_split vertical_shades_closed curtains_closed   # now=window_closed score=70
+window.shade.closed                roller_shades_closed vertical_shades_closed shades_closed blinds_closed curtains_closed   # now=window_closed score=70
+window.shade.open                  reopen_window open_in_new open_in_full open_with open_in_browser   # now=window_open score=70
+window.vertical.closed             window_closed vertical_split roller_shades_closed blinds_closed vertical_shades   # now=vertical_shades_closed score=70
+xmark.rectangle                    close cancel clear close_small person_cancel   # now=cancel_presentation score=70
+xmark.shield                       close cancel clear cancel_presentation close_small   # now=gpp_bad score=75
+xmark.shield.fill                  close cancel clear cancel_presentation close_small   # now=gpp_bad score=75
