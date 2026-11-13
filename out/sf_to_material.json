@@ -2,7 +2,7 @@
   "_meta": {
     "sf_symbols_version": "7.2",
     "material_style": "rounded",
-    "generated": "2026-06-17",
+    "generated": "2026-11-13",
     "count": 5422,
     "scoring": "0-100 visual-similarity judgement (vision pass).",
     "fill": "fill=true => set Material FILL axis to 1 (same Material name); .fill rows were scored against the FILLED Material glyph. Omitted when false.",
@@ -2057,14 +2057,15 @@
       "note": "two-apps-connected; no equiv"
     },
     "app.dashed": {
-      "material": "square",
-      "score": 45,
+      "material": "crop_free",
+      "weight": 300,
+      "score": 65,
       "alternatives": [
+        "square",
         "touch_app",
-        "exit_to_app",
-        "get_app"
+        "exit_to_app"
       ],
-      "note": "dashed variant"
+      "note": "dashed rounded square; crop_free keeps the four rounded corners of the outline, select (dotted) reads as a selection"
     },
     "app.fill": {
       "material": "square",
@@ -13967,14 +13968,15 @@
       "note": ""
     },
     "checkmark.diamond": {
-      "material": "check",
-      "score": 48,
+      "material": "task_alt",
+      "weight": 300,
+      "score": 60,
       "alternatives": [
+        "check",
         "task",
-        "done",
-        "diamond"
+        "done"
       ],
-      "note": "check in diamond"
+      "note": "check inside a closed outline; Material has no check in a diamond (diamond is a gem), approval and verified are other shapes"
     },
     "checkmark.diamond.fill": {
       "material": "check",

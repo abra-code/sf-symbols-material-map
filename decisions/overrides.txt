@@ -3371,3 +3371,8 @@ pencil.tip  edit.fill@ultralight  55  | SF solid pencil
 pencil.tip.crop.circle  edit.fill@ultralight  50  | SF solid pencil
 pencil.tip.crop.circle.badge.arrow.forward  edit.fill@ultralight  45  | SF solid pencil
 rectangle.and.pencil.and.ellipsis  edit.fill@ultralight  50  | SF solid pencil
+
+# 2026-11-13: two icons AppletBuilder shows, missing on Linux (scored below the map's 60 floor).
+# Compared by eye: SF beside ActionUI's Material Rounded font (glyphsvg --font-file).
+app.dashed  crop_free@light  65  | dashed rounded square; crop_free keeps the four rounded corners of the outline, select (dotted) reads as a selection
+checkmark.diamond  task_alt@light  60  | check inside a closed outline; Material has no check in a diamond (diamond is a gem), approval and verified are other shapes

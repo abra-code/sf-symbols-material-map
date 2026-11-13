@@ -464,7 +464,7 @@
 {"sf": "app.badge.clock.fill", "material": "schedule", "score": 45, "fill": true, "alts": ["access_time", "schedule_send", "more_time"], "note": "", "tier": "strong"}
 {"sf": "app.badge.fill", "material": "square", "score": 45, "fill": true, "alts": ["touch_app", "exit_to_app", "get_app"], "note": "filled app + badge", "tier": "ambiguous"}
 {"sf": "app.connected.to.app.below.fill", "material": "touch_app", "score": 30, "fill": true, "alts": ["exit_to_app", "get_app", "app_registration"], "note": "two-apps-connected; no equiv", "tier": "ambiguous"}
-{"sf": "app.dashed", "material": "square", "score": 45, "fill": false, "alts": ["touch_app", "exit_to_app", "get_app"], "note": "dashed variant", "tier": "ambiguous"}
+{"sf": "app.dashed", "material": "crop_free", "score": 65, "fill": false, "alts": ["square", "touch_app", "exit_to_app"], "note": "dashed rounded square; crop_free keeps the four rounded corners of the outline, select (dotted) reads as a selection", "tier": "manual", "weight": 300}
 {"sf": "app.fill", "material": "square", "score": 70, "fill": true, "alts": ["touch_app", "exit_to_app", "get_app"], "note": "filled rounded square", "tier": "ambiguous"}
 {"sf": "app.gift", "material": "redeem", "score": 72, "fill": false, "alts": ["card_giftcard", "touch_app", "exit_to_app"], "note": "Mat@400 33.68px vs SF 27.31px; @300 25.64px closer", "tier": "manual", "weight": 300}
 {"sf": "app.gift.fill", "material": "card_giftcard", "score": 50, "fill": true, "alts": ["touch_app", "exit_to_app", "get_app"], "note": "", "tier": "ambiguous"}
@@ -1909,7 +1909,7 @@
 {"sf": "checkmark.circle.fill", "material": "check_circle", "score": 95, "fill": true, "alts": [], "note": "", "tier": "pilot"}
 {"sf": "checkmark.circle.trianglebadge.exclamationmark", "material": "check_circle", "score": 60, "fill": false, "alts": ["playlist_add_check_circle", "check", "priority"], "note": "Mat@400 28.17px vs SF 21.62px; @300 21.51px closer", "tier": "manual", "weight": 300}
 {"sf": "checkmark.circle.trianglebadge.exclamationmark.fill", "material": "check_circle", "score": 60, "fill": true, "alts": ["playlist_add_check_circle", "check", "priority"], "note": "", "tier": "strong"}
-{"sf": "checkmark.diamond", "material": "check", "score": 48, "fill": false, "alts": ["task", "done", "diamond"], "note": "check in diamond", "tier": "ambiguous"}
+{"sf": "checkmark.diamond", "material": "task_alt", "score": 60, "fill": false, "alts": ["check", "task", "done"], "note": "check inside a closed outline; Material has no check in a diamond (diamond is a gem), approval and verified are other shapes", "tier": "manual", "weight": 300}
 {"sf": "checkmark.diamond.fill", "material": "check", "score": 48, "fill": true, "alts": ["task", "done", "diamond"], "note": "", "tier": "ambiguous"}
 {"sf": "checkmark.icloud", "material": "cloud_done", "score": 90, "fill": false, "alts": ["check", "task", "done"], "note": "Mat@400 23.78px vs SF 17.89px; @300 18.12px closer", "tier": "manual", "weight": 300}
 {"sf": "checkmark.icloud.fill", "material": "cloud_done", "score": 90, "fill": true, "alts": ["check", "task", "done"], "note": "filled cloud + checkmark", "tier": "manual"}
