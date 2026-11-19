@@ -261,6 +261,12 @@ FLUENT_SEED = {
     "cloud": ["cloud", "weather"], "lock": ["lock", "closed"],
     "light": ["lightbulb", "light"], "wave": ["wave", "wifi", "communication"],
     "hexagongrid": ["hexagon", "grid"], "hexagonpath": ["hexagon"],
+    # batch 4: Apple's car shapes are Fluent cars and trucks; EV plugs and chargers; Beats products
+    "carseat": ["seat"], "convertible": ["vehicle", "car"], "suv": ["vehicle", "car"],
+    "pickup": ["truck"], "ev": ["plug", "charge", "vehicle"], "plug": ["plug"],
+    "charger": ["plug", "charge"], "beats": ["headphones", "earbuds", "speaker"],
+    "fitpro": ["earbuds"], "powerbeats": ["earbuds"], "studiobuds": ["earbuds"],
+    "beats.pill": ["speaker"],
     "cloud.bolt": ["thunderstorm"], "cloud.sun": ["partly", "cloudy", "day"],
     "cloud.moon": ["partly", "cloudy", "night"], "sun": ["sunny"], "snow": ["snow", "snowflake"],
     "exclamationmark": ["error", "warning", "alert"], "questionmark": ["question"],
