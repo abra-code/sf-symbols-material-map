@@ -23,8 +23,16 @@ for d in (SVG_DIR, PNG_DIR):
     os.makedirs(d, exist_ok=True)
 
 
+FLUENT_SET = os.path.join(REPO, "sets", "fluent")
+
+# glyphsvg finds the Material set through GLYPHSVG_MATERIAL_DIR or the current directory, and the
+# scripts run from this repo, so point it at the peer checkout unless the caller already did.
+_ENV = dict(os.environ)
+_ENV.setdefault("GLYPHSVG_MATERIAL_DIR", os.path.join(REPO, "material"))
+
+
 def _run(cmd):
-    return subprocess.run(cmd, capture_output=True, text=True)
+    return subprocess.run(cmd, capture_output=True, text=True, env=_ENV)
 
 
 def render_sf_svg(name, size=256, weight="regular"):
@@ -48,6 +56,22 @@ def render_material_svg(name, size=256, style="rounded", weight=400, fill=0.0):
     cmd.append("--output=" + out)
     r = _run(cmd)
     return out if (r.returncode == 0 and os.path.exists(out)) else None
+
+
+def render_fluent_svg(name, filled=False, size=256):
+    """Extract a Fluent System Icons glyph (Resizable family) to SVG. Fluent has no FILL axis: the
+    filled drawing is a separate face of the same base name. Returns svg path or None."""
+    face = "filled" if filled else "regular"
+    out = os.path.join(SVG_DIR, "flu__%s__%s.svg" % (face, name))
+    r = _run([GLYPHSVG, "--set=" + FLUENT_SET, "--face=" + face, name, str(size), "--output=" + out])
+    return out if (r.returncode == 0 and os.path.exists(out)) else None
+
+
+def render_target_svg(target, name, fill=False):
+    """The candidate glyph for a target set ("material" or "fluent"), drawn filled for .fill rows."""
+    if target == "fluent":
+        return render_fluent_svg(name, filled=fill)
+    return render_material_svg(name, fill=1.0 if fill else 0.0)
 
 
 def svg_to_png(svg_path, size=160):

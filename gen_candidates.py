@@ -199,8 +199,59 @@ SEED = {
     "computer": ["computer"], "macwindow": ["web asset", "browser updated"],
 }
 
+# SF word -> Fluent words (Fluent icon-name tokens or metadata "metaphor" keywords). Fluent names
+# describe the drawing more than Material's do (arrow_circle_up, chevron_double_left), so most SF
+# words match as they are; this table covers the words that differ. Same phrase rules as SEED.
+FLUENT_SEED = {
+    "magnifyingglass": ["search", "zoom"], "xmark": ["dismiss"], "trash": ["delete"],
+    "house": ["home"], "gearshape": ["settings"], "gear": ["settings"], "bolt": ["flash"],
+    "thermometer": ["temperature"], "plus": ["add"], "minus": ["subtract"], "ellipsis": ["more"],
+    "checkmark": ["checkmark"], "envelope": ["mail"], "doc": ["document"], "document": ["document"],
+    "bubble": ["chat", "comment"], "message": ["chat"], "photo": ["image"], "pencil": ["edit"],
+    "bell": ["alert"], "phone": ["call"], "mappin": ["location"], "paperplane": ["send"],
+    "paperclip": ["attach"], "slider": ["options"], "switch": ["toggle"], "sparkles": ["sparkle"],
+    "creditcard": ["payment"], "bag": ["shopping bag"], "printer": ["print"],
+    "display": ["desktop"], "desktopcomputer": ["desktop"], "laptopcomputer": ["laptop"],
+    "iphone": ["phone"], "ipad": ["tablet"], "applewatch": ["smartwatch"], "gamecontroller": ["games"],
+    "paintbrush": ["paint brush"], "scissors": ["cut"], "flame": ["fire"], "drop": ["drop"],
+    "snowflake": ["snowflake"], "film": ["filmstrip"], "shippingbox": ["box"],
+    "cross": ["medical"], "pills": ["pill"], "dollarsign": ["currency dollar"],
+    "eurosign": ["currency euro"], "hare": ["animal rabbit"], "tortoise": ["animal turtle"],
+    "pawprint": ["animal paw print"], "bird": ["animal bird"], "fish": ["animal fish"],
+    "ant": ["bug"], "ladybug": ["bug"], "graduationcap": ["hat graduation"],
+    "suitcase": ["briefcase"], "lifepreserver": ["lifebuoy"], "puzzlepiece": ["puzzle piece"],
+    "steeringwheel": ["steering wheel"], "fuelpump": ["gas pump"], "sofa": ["couch"],
+    "cursorarrow": ["cursor"], "pointer": ["cursor"], "hifispeaker": ["speaker"],
+    "homepod": ["speaker"], "airpods": ["earbuds"], "car": ["vehicle car"], "bus": ["vehicle bus"],
+    "truck": ["vehicle truck"], "bicycle": ["vehicle bicycle"], "tram": ["vehicle subway"],
+    "train": ["vehicle subway"], "ferry": ["vehicle ship"], "sailboat": ["vehicle ship"],
+    "airplane": ["airplane"], "globe": ["globe"], "speaker": ["speaker"],
+    # arrows, chevrons and their directions (SF forward/backward are right/left in left-to-right UI)
+    "arrowshape": ["arrow"], "arrowtriangle": ["caret", "triangle"], "arrowkeys": ["keyboard", "arrow"],
+    "forward": ["right", "forward", "next", "ltr"], "backward": ["left", "back", "previous", "rtl"],
+    "to.line": ["export"], "right": ["right", "ltr"], "left": ["left", "rtl"],
+    "uturn": ["hook", "undo", "redo", "reply"], "turn": ["turn"],
+    "clockwise": ["clockwise", "rotate"], "counterclockwise": ["counterclockwise", "rotate"],
+    "circlepath": ["sync", "repeat", "clockwise"], "dotted": ["dashes", "dotted"],
+    "zigzag": ["zigzag"], "bounce": ["bounce"], "branch": ["branch", "split"], "merge": ["merge"],
+    "2": ["double"],                     # chevron.down.2, chevron.up.dotted.2: Fluent's *_double_*
+    # figures: Fluent's only full-body people are accessibility, person_running, person_walking and
+    # wheelchair_access (plain `sport` is two balls); sports otherwise match sport_<ball> by name
+    "figure": ["accessibility", "person", "walking", "running"], "run": ["running"],
+    "walk": ["walking"], "roll": ["wheelchair", "accessibility"], "wave": ["wave", "hand"],
+    "stand": ["person", "standing"],
+    "fall": ["fall"], "american": ["american football"], "football": ["american football"],
+    "soccer": ["soccer"], "basketball": ["basketball"], "baseball": ["baseball"],
+    "hockey": ["hockey"], "cricket": ["cricket"], "tennis": ["tennis"],
+}
+
+# SF words that say nothing about a Fluent drawing.
+FLUENT_DROP = {"trianglehead", "compact"}
+
 # Multi-word seed phrases checked against the dotted base before single tokens.
 PHRASES = sorted([k for k in SEED if "." in k], key=lambda s: -s.count("."))
+FLUENT_PHRASES = sorted([k for k in FLUENT_SEED if "." in k], key=lambda s: -s.count("."))
+FLUENT_META = os.path.join(render.BUILD_DIR, "fluent-meta", "assets")
 
 
 def normalize(sf):
@@ -214,15 +265,18 @@ def normalize(sf):
     return toks, concept, flags
 
 
-def expand(sf, concept):
+def expand(sf, concept, target="material"):
+    seed, phrases = (FLUENT_SEED, FLUENT_PHRASES) if target == "fluent" else (SEED, PHRASES)
+    if target == "fluent":
+        concept = [t for t in concept if t not in FLUENT_DROP]
     terms = set(concept)
     # dotted-phrase seeds (longest first)
-    for ph in PHRASES:
+    for ph in phrases:
         if ("." + sf + ".").find("." + ph + ".") >= 0 or sf == ph or sf.startswith(ph + "."):
-            terms.update(SEED[ph])
+            terms.update(seed[ph])
     # per-token seeds
     for t in concept:
-        terms.update(SEED.get(t, []))
+        terms.update(seed.get(t, []))
     # split any multi-word terms into words too (tags are indexed by word)
     out = set()
     for t in terms:
@@ -231,7 +285,35 @@ def expand(sf, concept):
     return {t for t in out if len(t) > 1}
 
 
-def load_meta():
+def load_fluent_meta():
+    """Fluent keywords from Microsoft's per-icon assets/<Icon Name>/metadata.json ("metaphor" list).
+    Fluent has no popularity, so the tiebreak prefers the shorter (plainer) name."""
+    if not os.path.isdir(FLUENT_META):
+        sys.exit("Fluent metadata missing: %s\n  fetch it with a shallow sparse clone of "
+                 "github.com/microsoft/fluentui-system-icons (only assets/*/metadata.json) into "
+                 "build/fluent-meta" % FLUENT_META)
+    tag_index, names = {}, set()
+    for folder in os.listdir(FLUENT_META):
+        path = os.path.join(FLUENT_META, folder, "metadata.json")
+        if not os.path.exists(path):
+            continue
+        try:
+            meta = json.load(open(path))
+        except ValueError:
+            continue
+        name = meta.get("name", folder).lower().replace(" ", "_")
+        names.add(name)
+        for tag in meta.get("metaphor") or []:
+            tl = tag.lower()
+            for key in (tl, *tl.split()):
+                tag_index.setdefault(key, set()).add(name)
+    pop = {n: 1.0 / len(n) for n in renderable("fluent") | names}
+    return pop, 1.0, tag_index
+
+
+def load_meta(target="material"):
+    if target == "fluent":
+        return load_fluent_meta()
     p = os.path.join(render.REPO, "material", "material_symbols_metadata.json")
     icons = json.load(open(p))["icons"]
     pop = {ic["name"]: ic.get("popularity", 0) for ic in icons}
@@ -245,19 +327,28 @@ def load_meta():
     return pop, maxpop, tag_index
 
 
-def renderable():
-    cp = os.path.join(render.REPO, "material", "MaterialSymbols%s.codepoints" % STYLE)
+def renderable(target="material", filled=False):
+    """Names the target font can draw. For Fluent, filled=True gives the names that have a filled
+    face (a .fill SF row may only pick those); Material fills any name through its FILL axis."""
+    if target == "fluent":
+        cp = os.path.join(render.FLUENT_SET, "fluent-%s.codepoints" % ("filled" if filled else "regular"))
+    else:
+        cp = os.path.join(render.REPO, "material", "MaterialSymbols%s.codepoints" % STYLE)
     return set(l.split()[0] for l in open(cp) if l.split())
 
 
-def ranked_for(sf, pop, maxpop, tag_index, ok):
+def ranked_for(sf, pop, maxpop, tag_index, ok, target="material", extra=None):
     """Full ranked [(name, score), ...] candidate list (highest score first).
 
     `terms` is the expanded concept query; carried out so the tier logic can
-    reuse it without recomputing.
+    reuse it without recomputing. `extra` is a second-pass query (the scorer's
+    `kw:` words): its words join the terms, and the object-word rule below is
+    lifted, since the scorer may be pointing at a differently named drawing.
     """
-    _, concept, flags = normalize(sf)
-    terms = expand(sf, concept)
+    toks, concept, flags = normalize(sf)
+    terms = expand(sf, concept, target)
+    extra = [w.lower() for w in (extra or []) if len(w) > 1]
+    terms |= set(extra)
 
     # How many query terms each candidate matches in its tags.
     tag_hits = {}
@@ -289,7 +380,23 @@ def ranked_for(sf, pop, maxpop, tag_index, ok):
         for n in list(score):
             if n.endswith("_off") and (set(n[:-4].split("_")) & terms):
                 score[n] += 8000
-    if flags["enclosed"]:                                # ".circle"/".square"
+    if target == "fluent":
+        # Fluent spells out each variant (arrow_up, arrow_up_left, arrow_circle_up, ...), so a name
+        # word the SF name does not ask for is a different drawing: rank it down. The SF name's own
+        # enclosure (circle, square) counts as asked for, and a name that has it ranks up.
+        enclosure = {t for t in toks if t in ("circle", "square")}
+        # The SF name's first word is the object drawn (arrow, chevron, figure); a name that
+        # matches only a modifier (`line`, `next`) is not a candidate for it.
+        obj = expand(toks[0], [toks[0]], target) if toks else set()
+        obj_tagged = set().union(*(tag_index.get(t, set()) for t in obj)) if obj else set()
+        for n in list(score):
+            ntok = set(n.split("_"))
+            score[n] -= 1500 * len(ntok - terms - enclosure - {"off"})
+            score[n] += 6000 * len(ntok & enclosure)
+            score[n] += 3000 * len(ntok & set(extra))
+            if obj and not extra and not (ntok & obj) and n not in obj_tagged:
+                score[n] -= 20000
+    elif flags["enclosed"]:                              # ".circle"/".square"
         for n in list(score):
             if n.endswith("_circle") or n in ("cancel", "pending", "account_circle"):
                 score[n] += 6000
@@ -323,20 +430,26 @@ def tier_for(ranked, terms):
     return "ambiguous"
 
 
-def candidates_for(sf, pop, maxpop, tag_index, ok):
-    ranked, _ = ranked_for(sf, pop, maxpop, tag_index, ok)
+def candidates_for(sf, pop, maxpop, tag_index, ok, target="material"):
+    ranked, _ = ranked_for(sf, pop, maxpop, tag_index, ok, target)
     return [n for n, _ in ranked[:MAX_CANDS]]
 
 
-def gen_for_names(names):
-    pop, maxpop, tag_index = load_meta()
-    ok = renderable()
+def ok_for(sf, target, ok, ok_filled):
+    """The renderable set a given SF row may pick from (Fluent .fill rows: filled faces only)."""
+    return ok_filled if (target == "fluent" and sf.endswith(".fill")) else ok
+
+
+def gen_for_names(names, target="material"):
+    pop, maxpop, tag_index = load_meta(target)
+    ok, ok_filled = renderable(target), renderable(target, filled=True)
     out = []
     for sf in names:
         out.append({
             "sf": sf,
             "fill": sf.endswith(".fill"),
-            "candidates": candidates_for(sf, pop, maxpop, tag_index, ok),
+            "candidates": candidates_for(sf, pop, maxpop, tag_index, ok_for(sf, target, ok, ok_filled),
+                                         target),
         })
     return out
 
@@ -366,8 +479,11 @@ def validate_against_pilot():
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "--validate":
         validate_against_pilot()
-    elif len(sys.argv) > 1:
-        names = [l.strip() for l in open(sys.argv[1]) if l.strip()]
-        json.dump(gen_for_names(names), sys.stdout, indent=2)
+    elif len([a for a in sys.argv[1:] if not a.startswith("--")]) > 0:
+        names_file = [a for a in sys.argv[1:] if not a.startswith("--")][0]
+        names = [l.strip() for l in open(names_file) if l.strip()]
+        import targets                    # validates --target (a typo must not fall back to Material)
+        target = targets.from_argv()["name"]
+        json.dump(gen_for_names(names, target), sys.stdout, indent=2)
     else:
         print(__doc__)

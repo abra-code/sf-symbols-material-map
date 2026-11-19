@@ -21,8 +21,13 @@ Rules this script enforces so the agent stays terse:
 It owns decisions.jsonl (rewrites it, deduped by sf, sorted) so the agent never
 edits that growing file - only the small batch text.
 
+With --target=fluent the store is decisions/fluent_decisions.jsonl and the manifest
+build/fluent_manifest.json; Fluent has no provisional score, so every icon needs a
+line, and a .fill row may only pick a name that has Fluent's filled face.
+
 Usage:
-  python3 merge_decisions.py decisions/<batch>.txt [--manifest manifest.json]
+  python3 merge_decisions.py decisions/<batch>.txt [--manifest=manifest.json]
+                             [--tier=strong|ambiguous] [--no-defer] [--target=material|fluent]
 """
 import json
 import os
@@ -30,9 +35,8 @@ import sys
 
 import gen_candidates as gc
 import render
+import targets
 
-DECISIONS = os.path.join(render.ROOT, "decisions", "decisions.jsonl")
-DEFERRED = os.path.join(render.BUILD_DIR, "batches", "deferred_strong.jsonl")
 ALT_KEEP = 3
 DEFER_THRESHOLD = 80   # a `strong` match Sonnet scores below this is set aside for Opus
 
@@ -82,9 +86,9 @@ def resolve(item, override, ok, provisional):
             else:
                 material = top
         status = "override"
-    elif item["tier"] == "strong":
+    elif item["tier"] == "strong" and provisional is not None:
         material, score, note, status = top, provisional, "", "auto-strong"
-    else:  # ambiguous with no line
+    else:  # ambiguous (or any icon of a target without a provisional score) with no line
         return top, None, "", "MISSING"
     if material not in ok:
         status = "INVALID:" + material
@@ -93,7 +97,10 @@ def resolve(item, override, ok, provisional):
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    manifest_path = os.path.join(render.BUILD_DIR, "manifest.json")
+    target = targets.from_argv()
+    tname, key, fill_key = target["name"], target["key"], target["fill_key"]
+    DECISIONS, DEFERRED = target["decisions"], target["deferred"]
+    manifest_path = target["manifest"]
     tier_filter, no_defer = None, False
     for a in sys.argv[1:]:
         if a.startswith("--manifest"):
@@ -108,8 +115,11 @@ def main():
     batch = parse_batch(args[0])
     manifest = json.load(open(manifest_path))
     items = {it["id"]: it for it in manifest["items"]}
+    if manifest.get("target", "material") != tname:
+        sys.exit("manifest %s was built for --target=%s, not %s"
+                 % (manifest_path, manifest.get("target", "material"), tname))
     provisional = manifest.get("provisional", 95)
-    ok = gc.renderable()
+    ok_all, ok_filled = gc.renderable(tname), gc.renderable(tname, filled=True)
 
     # existing store, deduped by sf
     store = {}
@@ -126,10 +136,11 @@ def main():
     for cid, it in items.items():
         if tier_filter and it["tier"] != tier_filter:
             continue
+        ok = gc.ok_for(it["sf"], tname, ok_all, ok_filled)
         material, score, note, status = resolve(it, batch.get(cid), ok, provisional)
         if status == "MISSING":
-            print("  ! MISSING score for ambiguous #%d %s (candidates: %s)"
-                  % (cid, it["sf"], ", ".join(it["candidates"][:gc.MAX_CANDS])))
+            print("  ! MISSING score for %s #%d %s (candidates: %s)"
+                  % (it["tier"], cid, it["sf"], ", ".join(it["candidates"][:gc.MAX_CANDS])))
             missing += 1
             continue
         if status.startswith("INVALID") or status.startswith("bad-pick"):
@@ -138,24 +149,28 @@ def main():
             # still record (so it's visible/fixable), but flag in note
             note = (note + " [%s]" % status).strip()
         # weak `strong` match: the script was name-confident but it doesn't look
-        # alike -> hand to Opus instead of writing it into the map.
-        if (not no_defer) and it["tier"] == "strong" and score < DEFER_THRESHOLD:
+        # alike -> hand to Opus instead of writing it into the map. A target without a provisional
+        # score (Fluent) is scored carefully already, so nothing is deferred.
+        if (not no_defer) and provisional is not None and it["tier"] == "strong" \
+                and score < DEFER_THRESHOLD:
             deferred.append({"sf": it["sf"], "sonnet_score": score, "note": note})
             continue
         store[it["sf"]] = {
-            "sf": it["sf"], "material": material, "score": score,
-            "fill": it["fill"], "alts": [c for c in it["candidates"] if c != material][:ALT_KEEP],
+            "sf": it["sf"], key: material, "score": score,
+            fill_key: it["fill"], "alts": [c for c in it["candidates"] if c != material][:ALT_KEEP],
             "note": note, "tier": it["tier"],
         }
+        if tname == "fluent":                     # the review shows every candidate in sheet order
+            store[it["sf"]]["candidates"] = it["candidates"]
         counts[status if status in counts else "override"] = \
             counts.get(status if status in counts else "override", 0) + 1
         applied += 1
 
     # record script's no-candidate icons as known gaps (material=null), once
     for sf in manifest.get("none", []):
-        store.setdefault(sf, {"sf": sf, "material": None, "score": 0, "fill": sf.endswith(".fill"),
-                              "alts": [], "note": "no Material equivalent (script found no candidate)",
-                              "tier": "none"})
+        store.setdefault(sf, {"sf": sf, key: None, "score": 0, fill_key: sf.endswith(".fill"),
+                              "alts": [], "note": "no %s equivalent (script found no candidate)"
+                              % target["label"], "tier": "none"})
 
     with open(DECISIONS, "w") as f:
         for sf in sorted(store):
@@ -171,10 +186,10 @@ def main():
     print("merged %d icons  (auto-strong %d, overrides/picks %d)  store now %d"
           % (applied, counts.get("auto-strong", 0), counts.get("override", 0), len(store)))
     if deferred:
-        print("  %d weak `strong` matches deferred to Opus -> %s"
+        print("  %d weak `strong` matches deferred for a careful pass -> %s"
               % (len(deferred), os.path.relpath(DEFERRED, render.ROOT)))
     if missing:
-        print("  %d ambiguous icons still UNSCORED - add lines and re-run." % missing)
+        print("  %d icons still UNSCORED - add lines and re-run." % missing)
     if invalid:
         print("  %d invalid material/pick - fix and re-run." % invalid)
 

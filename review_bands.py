@@ -1,27 +1,29 @@
 #!/usr/bin/env python3
 """Split the review into one HTML file per visual-score band.
 
-Reads the same decisions store as finalize.py and writes a `review/` directory:
+Reads the same decisions store as finalize.py and writes a review directory:
 
-  review/index.html   - band overview + links
-  review/no-match.html - null material (tier:none / no Material equivalent)
-  review/20s.html .. review/90s.html - icons whose score is in that decade
+  index.html    - band overview + links
+  no-match.html - null pick (tier:none / no equivalent)
+  20s.html .. 90s.html - icons whose score is in that decade (below 20 joins 20s)
 
 Each band page carries a nav bar to the others, and is sorted by score then
 name (no-match is sorted by name). finalize.py invokes this automatically; run
-it standalone to rebuild the review without re-emitting sf_to_material.json (it
-reads decisions.jsonl directly).
+it standalone to rebuild the review without re-emitting the JSON (it reads the
+decisions store directly).
 
-    python3 review_bands.py
+--target=fluent reviews decisions/fluent_decisions.jsonl into out/review-fluent/.
+Its rows also show the runner-up candidates as glyphs with their sheet index (so a
+reviewer can say "use 2 instead") and the Material pick the map dropped, with its score.
+
+    python3 review_bands.py [--target=material|fluent]
 """
 import html
-import json
 import os
 
 import finalize          # reuse svg_inline, score_class, load_decisions, DECISIONS
 import render
-
-OUTDIR = os.path.join(render.OUT_DIR, "review")
+import targets
 
 WEIGHT_NAMES = {
     100: "ultralight", 200: "thin", 300: "light", 400: "regular",
@@ -62,13 +64,20 @@ CSS = """
           border-radius:4px; padding:0 4px; }
   .wght { font-size:10px; background:#fee; color:#944; border:1px solid #ecc;
           border-radius:4px; padding:0 4px; }
+  .runners { display:flex; gap:8px; flex-wrap:wrap; }
+  .runner { width:64px; text-align:center; font-size:10px; color:#888;
+            font-family: ui-monospace, Menlo, monospace; overflow-wrap:anywhere; }
+  .runner svg { width:28px; height:28px; display:block; margin:0 auto 2px; color:#555; }
+  .matref { width:76px; text-align:center; font-size:10px; color:#888;
+            font-family: ui-monospace, Menlo, monospace; overflow-wrap:anywhere; }
+  .matref svg { width:28px; height:28px; display:block; margin:0 auto 2px; color:#999; }
 """
 
 
-def band_of(material, score):
-    if not material:
+def band_of(pick, score):
+    if not pick:
         return NO_MATCH
-    return "%d0s" % (score // 10)
+    return "%d0s" % max(2, min(9, score // 10))
 
 
 def nav(counts, current):
@@ -105,6 +114,45 @@ def matched_row(i, d):
       </tr>"""
 
 
+def fluent_row(i, d, candidates, material_row):
+    """One Fluent row: SF, the pick (or no match), score, the other candidates as glyphs with their
+    sheet index, and the Material pick the map dropped."""
+    sf, pick, score = d["sf"], d.get("fluent"), d["score"]
+    fill = d.get("filled", sf.endswith(".fill"))
+    fv = 1.0 if fill else 0.0
+    note = ('<div class="note">%s</div>' % html.escape(d["note"])) if d.get("note") else ""
+    fb = '<span class="fill">filled</span>' if fill else ""
+    runners = "".join(
+        '<div class="runner">%s%d:%s</div>' % (finalize.svg_inline('flu', c, fv), j, html.escape(c))
+        for j, c in enumerate(candidates) if c != pick)
+    if material_row and material_row.get("material"):
+        mfill = 1.0 if material_row.get("fill") else 0.0
+        mat = ('<div class="matref">%s%s %d</div>'
+               % (finalize.svg_inline('mat', material_row["material"], mfill,
+                                      material_row.get("weight", 400)),
+                  html.escape(material_row["material"]), material_row.get("score", 0)))
+    else:
+        mat = '<div class="matref">no Material</div>'
+    if pick:
+        cls, glyph = finalize.score_class(score), finalize.svg_inline('flu', pick, fv)
+        name = '%s %s' % (html.escape(pick), fb)
+        badge = '<span class="badge">%d</span>' % score
+    else:
+        cls, glyph, name, badge = "", '<span class="missing">&mdash;</span>', "no match", ""
+    return f"""
+      <tr class="{cls}">
+        <td class="idx">{i}</td>
+        <td class="glyph">{finalize.svg_inline('sf', sf)}</td>
+        <td class="name">{html.escape(sf)}</td>
+        <td class="arrow">&rarr;</td>
+        <td class="glyph">{glyph}</td>
+        <td class="name mat">{name}</td>
+        <td class="score">{badge}</td>
+        <td class="alts"><div class="runners">{runners}</div>{note}</td>
+        <td>{mat}</td>
+      </tr>"""
+
+
 def nomatch_row(i, d):
     sf = d["sf"]
     fill = d.get("fill", sf.endswith(".fill"))
@@ -125,46 +173,71 @@ def nomatch_row(i, d):
       </tr>"""
 
 
-def main():
-    decisions = finalize.load_decisions()
+def main(target=None):
+    target = target or targets.from_argv()
+    fluent = target["name"] == "fluent"
+    key, label, outdir = target["key"], target["label"], target["review"]
+    decisions = finalize.load_decisions(target["decisions"])
+    material, covered = {}, set()
+    if fluent:
+        material = {d["sf"]: d for d in finalize.load_decisions(finalize.DECISIONS)}
+        covered = finalize.material_covered()
+        decisions = [d for d in decisions if d["sf"] not in covered]
     bands = {b: [] for b in BAND_ORDER}
     for d in decisions:
-        bands[band_of(d["material"], d["score"])].append(d)
+        bands[band_of(d.get(key), d["score"])].append(d)
     counts = {b: len(v) for b, v in bands.items()}
 
-    os.makedirs(OUTDIR, exist_ok=True)
-    header = ("<tr><th>#</th><th>SF</th><th>systemName</th><th></th>"
-              "<th>Material</th><th>name</th><th>score</th><th>alternatives / notes</th></tr>")
+    os.makedirs(outdir, exist_ok=True)
+    if fluent:
+        header = ("<tr><th>#</th><th>SF</th><th>systemName</th><th></th><th>Fluent</th><th>name</th>"
+                  "<th>score</th><th>other candidates (sheet index) / notes</th>"
+                  "<th>Material (dropped)</th></tr>")
+    else:
+        header = ("<tr><th>#</th><th>SF</th><th>systemName</th><th></th>"
+                  "<th>Material</th><th>name</th><th>score</th><th>alternatives / notes</th></tr>")
 
     for b in BAND_ORDER:
         items = bands[b]
         if b == NO_MATCH:
             items.sort(key=lambda d: d["sf"])
-            rows = [nomatch_row(i, d) for i, d in enumerate(items, 1)]
-            blurb = ("These produced no Material mapping (the candidate generator "
+            blurb = ("These produced no %s mapping (the candidate generator "
                      "found nothing, or the match was confirmed absent). Any "
-                     "rejected candidates are shown under alternatives.")
+                     "rejected candidates are shown under alternatives." % label)
         else:
             items.sort(key=lambda d: (d["score"], d["sf"]))
-            rows = [matched_row(i, d) for i, d in enumerate(items, 1)]
             blurb = "Visual-similarity score in the %s." % b
-        body = (f"<h1>SF &rarr; Material &mdash; band <em>{b}</em> ({len(items)} icons)</h1>"
+            if fluent:
+                blurb += (" Glyphs are each scaled to fill their box; Fluent's lighter line and"
+                          " larger em are corrected later, so judge the shape.")
+        if fluent:
+            rows = [fluent_row(i, d, d.get("candidates") or d.get("alts", []), material.get(d["sf"]))
+                    for i, d in enumerate(items, 1)]
+        elif b == NO_MATCH:
+            rows = [nomatch_row(i, d) for i, d in enumerate(items, 1)]
+        else:
+            rows = [matched_row(i, d) for i, d in enumerate(items, 1)]
+        body = (f"<h1>SF &rarr; {label} &mdash; band <em>{b}</em> ({len(items)} icons)</h1>"
                 f"{nav(counts, b)}<p>{blurb}</p>"
                 f"<table>{header}{''.join(rows)}</table>")
-        with open(os.path.join(OUTDIR, "%s.html" % b), "w") as f:
-            f.write(page("SF -> Material - %s" % b, body))
+        with open(os.path.join(outdir, "%s.html" % b), "w") as f:
+            f.write(page("SF -> %s - %s" % (label, b), body))
 
     # index
     total = sum(counts.values())
     lis = "".join(
         '<li><a href="%s.html">%s</a> &mdash; <b>%d</b> icons</li>' % (b, b, counts[b])
         for b in BAND_ORDER)
-    body = (f"<h1>SF Symbols &rarr; Material Symbols &mdash; review by band</h1>"
-            f"<p>{total} icons total. Pick a confidence band:</p><ul>{lis}</ul>")
-    with open(os.path.join(OUTDIR, "index.html"), "w") as f:
-        f.write(page("SF -> Material - review bands", body))
+    full = "Material Symbols" if not fluent else "Fluent System Icons"
+    body = (f"<h1>SF Symbols &rarr; {full} &mdash; review by band</h1>"
+            f"<p>{total} icons total. Pick a confidence band:</p><ul>{lis}</ul>"
+            + (f"<p>{len(covered & set(d['sf'] for d in finalize.load_decisions(target['decisions'])))}"
+               " scored names are left out: the Material map now covers them.</p>" if fluent else ""))
+    with open(os.path.join(outdir, "index.html"), "w") as f:
+        f.write(page("SF -> %s - review bands" % label, body))
 
-    print("wrote review/ : " + "  ".join("%s=%d" % (b, counts[b]) for b in BAND_ORDER))
+    print("wrote %s/ : " % os.path.relpath(outdir, render.ROOT)
+          + "  ".join("%s=%d" % (b, counts[b]) for b in BAND_ORDER))
 
 
 if __name__ == "__main__":

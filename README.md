@@ -91,7 +91,9 @@ gen_candidates → montage (+build/manifest.json) → [vision scoring → build/
 | `review_bands.py` | renders the review as `out/review/<band>.html` by score |
 | `compare_overrides.py` | renders SF vs current vs proposed for manual re-scoring |
 | `apply_overrides.py` | applies name-keyed manual overrides (idempotent) |
+| `targets.py` | the icon sets a run maps to (`--target=material`, the default, or `fluent`) and their file locations |
 | `agents/SONNET_GUIDE.md`, `agents/OPUS_GUIDE.md` | per-model scoring instructions |
+| `agents/FLUENT_GUIDE.md` | scoring instructions for the Fluent fill-in table |
 
 ### Data
 | path | tracked? | role |
@@ -104,6 +106,11 @@ gen_candidates → montage (+build/manifest.json) → [vision scoring → build/
 | `build/manifest.json`, `build/candidates_big.json` | no (transient) | per-batch scratch |
 | `build/batches/` | no (generated) | agent scoring text files |
 | `build/sf_names_all.txt` | no (regenerable) | sorted SF name list — `sort ../glyphsvg/sfmap/names_7.2.txt > build/sf_names_all.txt` |
+| `decisions/fluent_decisions.jsonl` | **yes** | Fluent fill-in decisions, one obj/SF name |
+| `out/sf_to_fluent.json` | **yes - deliverable** | Fluent icons for SF names Material cannot cover |
+| `out/review-fluent/` | no (generated) | Fluent review views, split by score band |
+| `build/fluent_manifest.json` | no (transient) | Fluent per-batch scratch |
+| `build/fluent-meta/` | no (downloaded) | Fluent keywords (`assets/*/metadata.json`), see below |
 
 `sf_to_material.json` shape:
 ```json
@@ -166,6 +173,33 @@ name (edit in place to change your mind; don't add a duplicate line). Score is
 re-judged *visual* similarity; a lower visual score is fine for a stronger
 *conceptual* match — say so in the note. The displaced pick is preserved as
 `alternatives[0]` for audit.
+
+**Fluent fill-ins for SF names Material cannot cover.** Microsoft's Fluent
+System Icons (MIT) cover part of the SF names whose best Material match scores
+below 60. The same scripts run with `--target=fluent`; the Material store and
+deliverable are never touched. Fluent rows look like
+`{ "fluent": "<base name>", "filled": true, "score": ..., "alternatives": [...], "note": "" }`
+(base names from the Resizable family; `filled` selects Fluent's filled face;
+there is no weight axis). A name the Material map covers (a row scored 60 or
+more) is left out of `sf_to_fluent.json`, so a runtime draws Material first and
+Fluent only where Material has nothing.
+```bash
+# once: Fluent's keywords (only the metadata files of the repository)
+git clone --depth 1 --filter=blob:none --no-checkout \
+    https://github.com/microsoft/fluentui-system-icons.git build/fluent-meta
+git -C build/fluent-meta sparse-checkout set --no-cone '/assets/*/metadata.json'
+git -C build/fluent-meta checkout
+
+python3 montage.py names.txt --target=fluent --prefix=fluNN   # 5 candidates per icon
+# ...vision pass (agents/FLUENT_GUIDE.md) writes build/batches/fluNN.txt;
+#    every icon needs a line, there is no provisional score...
+python3 merge_decisions.py build/batches/fluNN.txt --target=fluent
+python3 finalize.py --target=fluent   # out/sf_to_fluent.json + out/review-fluent/
+```
+Second pass: scorers end a note with `kw: <words>` when they think Fluent has a
+better drawing under other words. Feed those lines back as `<sf> | kw: <words>`
+in a names file: `montage.py` shows the current pick as candidate 0 and the
+best new candidates for the SF name plus those words after it.
 
 ---
 

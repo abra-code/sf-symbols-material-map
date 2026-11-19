@@ -14,23 +14,31 @@ Produces:
 Scores are a 0-100 visual-similarity judgement from a vision pass over the
 montages (see montage.py / sheets/). `.fill` variants set fill=true so the
 Android side can drive Material's FILL axis (same Material name, filled).
+
+--target=fluent reads decisions/fluent_decisions.jsonl and writes sf_to_fluent.json
+(rows {"fluent": <base name>, "filled": true, ...}; no weight axis) and
+out/review-fluent/. The Material files are untouched.
 """
 import datetime
 import json
 import os
 
 import render
+import targets
 
 STYLE = "rounded"
 SF_VERSION = "7.2"
 DECISIONS = os.path.join(render.ROOT, "decisions", "decisions.jsonl")
 
 
-def load_decisions():
-    """Read decisions.jsonl; last record for a given sf wins (append-only edits).
-    Returns a list of dicts with keys: sf, material, score, fill, alts, note."""
+def load_decisions(path=DECISIONS):
+    """Read a decisions store; last record for a given sf wins (append-only edits).
+    Returns a list of dicts with keys: sf, material (or fluent), score, fill (or filled),
+    alts, note."""
     by_sf = {}
-    with open(DECISIONS) as f:
+    if not os.path.exists(path):
+        return []
+    with open(path) as f:
         for line in f:
             line = line.strip()
             if not line:
@@ -48,6 +56,11 @@ def svg_inline(kind, name, fill=0.0, weight=400):
         path = os.path.join(render.SVG_DIR, "sf__" + name.replace("/", "_") + ".svg")
         if not os.path.exists(path):
             render.render_sf_svg(name)
+    elif kind == "flu":
+        face = "filled" if fill > 0 else "regular"
+        path = os.path.join(render.SVG_DIR, "flu__%s__%s.svg" % (face, name))
+        if not os.path.exists(path):
+            render.render_fluent_svg(name, filled=fill > 0)
     else:
         fsuf = "" if fill <= 0 else "__f%d" % int(round(fill * 100))
         wsuf = "" if weight == 400 else "__w%d" % weight
@@ -71,7 +84,51 @@ def score_class(s):
     return "s-low"
 
 
+def material_covered():
+    """SF names the Material map now serves (a row scored 60 or more): outside the Fluent table's
+    scope even when a Fluent decision exists (for example after a Material re-score)."""
+    return {d["sf"] for d in load_decisions(DECISIONS) if d.get("material") and d["score"] >= 60}
+
+
+def main_fluent(target):
+    """sf_to_fluent.json: the Fluent table, same shape as the Material one without the axes."""
+    rows = {}
+    covered = material_covered()
+    for d in load_decisions(target["decisions"]):
+        if not d.get("fluent") or d["sf"] in covered:
+            continue
+        entry = {"fluent": d["fluent"]}
+        if d.get("filled", d["sf"].endswith(".fill")):
+            entry["filled"] = True
+        entry["score"] = d["score"]
+        entry["alternatives"] = d.get("alts", [])
+        entry["note"] = d.get("note", "") or ""
+        rows[d["sf"]] = entry
+    out = {
+        "_meta": {
+            "sf_symbols_version": SF_VERSION,
+            "fluent_family": "Fluent System Icons, Resizable (base names; a renderer picks its size)",
+            "generated": datetime.date.today().isoformat(),
+            "count": len(rows),
+            "scope": "SF names without a usable Material match (no Material row scored 60 or more).",
+            "scoring": "0-100 visual-similarity judgement (vision pass), the same scale as sf_to_material.json.",
+            "filled": "filled=true => draw Fluent's filled face of the same name; .fill rows were scored against it. Omitted when false.",
+        },
+        "map": dict(sorted(rows.items())),
+    }
+    os.makedirs(render.OUT_DIR, exist_ok=True)
+    with open(target["out"], "w") as f:
+        json.dump(out, f, indent=2)
+    print("wrote %s (%d entries)" % (os.path.relpath(target["out"], render.ROOT), len(rows)))
+    import review_bands
+    review_bands.main(target)
+
+
 def main():
+    target = targets.from_argv()
+    if target["name"] == "fluent":
+        main_fluent(target)
+        return
     decisions = load_decisions()
     rows = []
     mapping = {}
