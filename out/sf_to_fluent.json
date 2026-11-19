@@ -3,7 +3,7 @@
     "sf_symbols_version": "7.2",
     "fluent_family": "Fluent System Icons, Resizable (base names; a renderer picks its size)",
     "generated": "2026-11-19",
-    "count": 3242,
+    "count": 3381,
     "scope": "SF names without a usable Material match (no Material row scored 60 or more).",
     "scoring": "0-100 visual-similarity judgement (vision pass), the same scale as sf_to_material.json.",
     "filled": "filled=true => draw Fluent's filled face of the same name; .fill rows were scored against it. Omitted when false."
@@ -22763,6 +22763,48 @@
       ],
       "note": "no lizard"
     },
+    "lm.button.horizontal": {
+      "fluent": "control_button",
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "lm.button.horizontal.fill": {
+      "fluent": "control_button",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "location.magnifyingglass": {
+      "fluent": "search",
+      "score": 55,
+      "alternatives": [
+        "location",
+        "location_off",
+        "my_location"
+      ],
+      "note": "a magnifier only: the location arrow, the object, is missing"
+    },
+    "location.square.fill": {
+      "fluent": "location_arrow",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "location",
+        "location_arrow_up",
+        "location_arrow_left"
+      ],
+      "note": "location arrow without the square (missing-enclosure default)"
+    },
     "lock.app.dashed": {
       "fluent": "lock_closed",
       "score": 60,
@@ -23092,6 +23134,27 @@
       ],
       "note": "warning triangle with open lock, SF closed lock with triangle badge"
     },
+    "lsb.button.angledbottom.horizontal.left": {
+      "fluent": "button",
+      "score": 30,
+      "alternatives": [
+        "text_direction_horizontal_rtl",
+        "text_direction_horizontal_left",
+        "rotate_left"
+      ],
+      "note": "no angled controller button glyph"
+    },
+    "lsb.button.angledbottom.horizontal.left.fill": {
+      "fluent": "button",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "text_direction_horizontal_rtl",
+        "text_direction_horizontal_left",
+        "rotate_left"
+      ],
+      "note": "no angled controller button glyph"
+    },
     "lt.button.roundedtop.horizontal": {
       "fluent": "control_button",
       "score": 55,
@@ -23112,6 +23175,90 @@
         "flip_horizontal"
       ],
       "note": "rounded key with text; Ctrl not LT"
+    },
+    "m1.button.horizontal": {
+      "fluent": "control_button",
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "m1.button.horizontal.fill": {
+      "fluent": "control_button",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "m2.button.horizontal": {
+      "fluent": "control_button",
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "m2.button.horizontal.fill": {
+      "fluent": "control_button",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "m3.button.horizontal": {
+      "fluent": "control_button",
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "m3.button.horizontal.fill": {
+      "fluent": "control_button",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "m4.button.horizontal": {
+      "fluent": "control_button",
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "m4.button.horizontal.fill": {
+      "fluent": "control_button",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
     },
     "macbook.and.applewatch": {
       "fluent": "laptop",
@@ -23463,6 +23610,48 @@
       ],
       "note": "SF stacks bars above, Fluent offsets a second window"
     },
+    "magsafe.batterypack": {
+      "fluent": "battery_0",
+      "score": 30,
+      "alternatives": [
+        "battery_charge",
+        "battery_charge_0",
+        "battery_charge_1"
+      ],
+      "note": "battery, not a pack"
+    },
+    "magsafe.batterypack.fill": {
+      "fluent": "battery_0",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "battery_charge",
+        "battery_charge_0",
+        "battery_charge_1"
+      ],
+      "note": "battery, not a pack"
+    },
+    "mail.and.text.magnifyingglass": {
+      "fluent": "text_bullet_list_square_search",
+      "score": 55,
+      "alternatives": [
+        "mail",
+        "search",
+        "mail_off"
+      ],
+      "note": "text with magnifier, no envelope"
+    },
+    "mail.stack.fill": {
+      "fluent": "mail_multiple",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "mail",
+        "mail_read_multiple",
+        "mail_off"
+      ],
+      "note": "SF is a mail tray, not envelopes"
+    },
     "malaysianringgitsign": {
       "fluent": "money",
       "score": 25,
@@ -23667,6 +23856,37 @@
       ],
       "note": "generic money; Fluent lacks this currency sign"
     },
+    "mappin.square": {
+      "fluent": "location",
+      "score": 45,
+      "alternatives": [
+        "pin",
+        "location_target_square",
+        "pin_off"
+      ],
+      "note": "location pin, no square"
+    },
+    "mappin.square.fill": {
+      "fluent": "location",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "pin",
+        "location_target_square",
+        "pin_off"
+      ],
+      "note": "location pin, no square"
+    },
+    "mecca": {
+      "fluent": "building_mosque",
+      "score": 45,
+      "alternatives": [
+        "building",
+        "building_bank",
+        "building_home"
+      ],
+      "note": "mosque, not the Kaaba cube"
+    },
     "memories": {
       "fluent": "arrow_rotate_counterclockwise",
       "score": 55,
@@ -23798,6 +24018,27 @@
         "chat_help"
       ],
       "note": "bubble without waveform"
+    },
+    "metronome": {
+      "fluent": "music_note_1",
+      "score": 40,
+      "alternatives": [
+        "music_note_2",
+        "music_note_off_1",
+        "music_note_off_2"
+      ],
+      "note": "no metronome"
+    },
+    "metronome.fill": {
+      "fluent": "music_note_1",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "music_note_2",
+        "music_note_off_1",
+        "music_note_off_2"
+      ],
+      "note": "no metronome"
     },
     "microphone.badge.plus": {
       "fluent": "mic",
@@ -24274,6 +24515,16 @@
       ],
       "note": "no side mirror with heat lines"
     },
+    "moon.road.lanes": {
+      "fluent": "road",
+      "score": 40,
+      "alternatives": [
+        "weather_moon",
+        "road_cone",
+        "weather_moon_off"
+      ],
+      "note": "lanes only, no moon"
+    },
     "moonphase.new.moon": {
       "fluent": "circle",
       "filled": true,
@@ -24418,6 +24669,37 @@
         "weather_haze"
       ],
       "note": "moon only; no arrow or horizon"
+    },
+    "move.3d": {
+      "fluent": "arrow_move",
+      "score": 60,
+      "alternatives": [
+        "table_move_left",
+        "table_move_above",
+        "table_move_below"
+      ],
+      "note": "four arrows vs three axis arrows"
+    },
+    "movieclapper": {
+      "fluent": "filmstrip",
+      "score": 50,
+      "alternatives": [
+        "video",
+        "video_off",
+        "filmstrip_play"
+      ],
+      "note": "filmstrip, not a clapper"
+    },
+    "movieclapper.fill": {
+      "fluent": "filmstrip",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "video",
+        "video_off",
+        "filmstrip_play"
+      ],
+      "note": "filmstrip, not a clapper"
     },
     "mph": {
       "fluent": "gauge",
@@ -24624,6 +24906,26 @@
       ],
       "note": "generic money; Fluent lacks this currency sign"
     },
+    "network.badge.shield.half.filled": {
+      "fluent": "globe_shield",
+      "score": 85,
+      "alternatives": [
+        "shield",
+        "shield_globe",
+        "globe"
+      ],
+      "note": "globe with shield"
+    },
+    "network.slash": {
+      "fluent": "globe_off",
+      "score": 82,
+      "alternatives": [
+        "virtual_network",
+        "globe",
+        "alert_off"
+      ],
+      "note": "globe with slash"
+    },
     "norwegiankronesign": {
       "fluent": "money",
       "score": 25,
@@ -24788,6 +25090,16 @@
       ],
       "note": "plain not-equal, the square is missing; same score for both twins"
     },
+    "numbers": {
+      "fluent": "counter",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_symbol_square",
+        "number_symbol_dismiss"
+      ],
+      "note": "digit counter"
+    },
     "numbersign": {
       "fluent": "number_symbol",
       "score": 35,
@@ -24797,6 +25109,27 @@
         "number_row"
       ],
       "note": "# is not the numero sign"
+    },
+    "oar.2.crossed.circle": {
+      "fluent": "arrow_circle_down_double",
+      "score": 30,
+      "alternatives": [
+        "tap_double",
+        "double_swipe_up",
+        "chevron_double_up"
+      ],
+      "note": "no oars"
+    },
+    "oar.2.crossed.circle.fill": {
+      "fluent": "arrow_circle_down_double",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "tap_double",
+        "double_swipe_up",
+        "chevron_double_up"
+      ],
+      "note": "no oars"
     },
     "octagon": {
       "fluent": "pentagon",
@@ -24900,6 +25233,27 @@
       ],
       "note": "drop only, no oil can"
     },
+    "opticid": {
+      "fluent": "eye",
+      "score": 50,
+      "alternatives": [
+        "scan",
+        "eye_off",
+        "scan_dash"
+      ],
+      "note": "plain eye, no iris pattern"
+    },
+    "opticid.fill": {
+      "fluent": "eye",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "scan",
+        "eye_off",
+        "scan_dash"
+      ],
+      "note": "plain eye, no iris pattern"
+    },
     "oval": {
       "fluent": "oval",
       "score": 82,
@@ -24993,6 +25347,100 @@
       ],
       "note": "outline oval without the half fill, like oval.lefthalf and oval.bottomhalf (batch 5 scored two of the four at 62)"
     },
+    "p1.button.horizontal": {
+      "fluent": "control_button",
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "p1.button.horizontal.fill": {
+      "fluent": "control_button",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "p2.button.horizontal": {
+      "fluent": "control_button",
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "p2.button.horizontal.fill": {
+      "fluent": "control_button",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "p3.button.horizontal": {
+      "fluent": "control_button",
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "p3.button.horizontal.fill": {
+      "fluent": "control_button",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "p4.button.horizontal": {
+      "fluent": "control_button",
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "p4.button.horizontal.fill": {
+      "fluent": "control_button",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "pad.header": {
+      "fluent": "window_header_horizontal",
+      "score": 85,
+      "alternatives": [
+        "notebook",
+        "window",
+        "window_header_vertical"
+      ],
+      "note": "window with header bar"
+    },
     "paddleshifter.left": {
       "fluent": "caret_left",
       "score": 20,
@@ -25034,6 +25482,54 @@
         "arrow_right"
       ],
       "note": "no paddle shifter"
+    },
+    "pano.badge.play": {
+      "fluent": "slide_play",
+      "score": 62,
+      "alternatives": [
+        "play",
+        "calendar_play",
+        "filmstrip_play"
+      ],
+      "note": "rect with play badge; SF frame is a curved panorama"
+    },
+    "pano.badge.play.fill": {
+      "fluent": "slide_play",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "play",
+        "calendar_play",
+        "filmstrip_play"
+      ],
+      "note": "rect with play badge; SF frame is a curved panorama"
+    },
+    "parentheses": {
+      "fluent": "subtract_parentheses",
+      "score": 60,
+      "alternatives": [],
+      "note": "parentheses with a minus inside, SF draws them empty"
+    },
+    "parkinglight": {
+      "fluent": "vehicle_car_parking",
+      "score": 30,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "no parking light"
+    },
+    "parkinglight.fill": {
+      "fluent": "vehicle_car_parking",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "no parking light"
     },
     "parkingsign.brakesignal.slash": {
       "fluent": "vehicle_car_parking",
@@ -25152,6 +25648,26 @@
         "vehicle_truck_cube"
       ],
       "note": "no pedal glyph"
+    },
+    "pedestrian.gate.closed.trianglebadge.exclamationmark": {
+      "fluent": "warning",
+      "score": 30,
+      "alternatives": [
+        "alert",
+        "dual_screen_closed_alert",
+        "alert_off"
+      ],
+      "note": "no gate"
+    },
+    "pedestrian.gate.open.trianglebadge.exclamationmark": {
+      "fluent": "warning",
+      "score": 30,
+      "alternatives": [
+        "open",
+        "alert",
+        "warning_lock_open"
+      ],
+      "note": "no gate"
     },
     "pencil.tip": {
       "fluent": "edit",
@@ -26323,6 +26839,38 @@
       "alternatives": [],
       "note": "plain pi, the square is missing; same score for both twins"
     },
+    "pin.slash.fill": {
+      "fluent": "pin_off",
+      "filled": true,
+      "score": 85,
+      "alternatives": [
+        "pin",
+        "map_pin",
+        "note_pin"
+      ],
+      "note": "slashed pin, angled pushpin vs upright"
+    },
+    "pipe.and.drop": {
+      "fluent": "drop",
+      "score": 45,
+      "alternatives": [
+        "water",
+        "washer",
+        "dishwasher"
+      ],
+      "note": "drop only, no pipe"
+    },
+    "pipe.and.drop.fill": {
+      "fluent": "drop",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "water",
+        "washer",
+        "dishwasher"
+      ],
+      "note": "drop only, no pipe"
+    },
     "platter.2.filled.ipad": {
       "fluent": "phone",
       "score": 55,
@@ -26526,6 +27074,16 @@
         "pause_circle"
       ],
       "note": "play without the pause bars, which are half the symbol; same score for both twins"
+    },
+    "playstation.logo": {
+      "fluent": "games",
+      "score": 10,
+      "alternatives": [
+        "board_games",
+        "hdr",
+        "hdr_off"
+      ],
+      "note": "brand logo, no equivalent"
     },
     "plus.arrow.trianglehead.clockwise": {
       "fluent": "arrow_clockwise",
@@ -27176,6 +27734,57 @@
       ],
       "note": "no popcorn"
     },
+    "poweroff": {
+      "fluent": "power",
+      "score": 40,
+      "alternatives": [
+        "flash",
+        "flash_off",
+        "battery_0"
+      ],
+      "note": "power symbol, SF is a plain ring"
+    },
+    "poweron": {
+      "fluent": "power",
+      "score": 40,
+      "alternatives": [
+        "flash",
+        "flash_off",
+        "battery_0"
+      ],
+      "note": "power symbol, SF is a vertical bar"
+    },
+    "poweroutlet.strip": {
+      "fluent": "plug_connected",
+      "score": 35,
+      "alternatives": [
+        "power",
+        "plug_disconnected",
+        "usb_plug"
+      ],
+      "note": "no power strip"
+    },
+    "poweroutlet.strip.fill": {
+      "fluent": "plug_connected",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "power",
+        "plug_disconnected",
+        "usb_plug"
+      ],
+      "note": "no power strip"
+    },
+    "powersleep": {
+      "fluent": "weather_moon",
+      "score": 78,
+      "alternatives": [
+        "sleep",
+        "weather_moon_off",
+        "power"
+      ],
+      "note": "crescent moon"
+    },
     "purchased": {
       "fluent": "arrow_curve_down_left",
       "score": 55,
@@ -27206,6 +27815,27 @@
         "shopping_bag_add"
       ],
       "note": "no looped down arrow"
+    },
+    "pyramid": {
+      "fluent": "triangle",
+      "score": 65,
+      "alternatives": [
+        "shapes",
+        "triangle_down",
+        "triangle_left"
+      ],
+      "note": "flat triangle, SF is a 3D pyramid"
+    },
+    "pyramid.fill": {
+      "fluent": "triangle",
+      "filled": true,
+      "score": 65,
+      "alternatives": [
+        "shapes",
+        "triangle_down",
+        "triangle_left"
+      ],
+      "note": "flat triangle, SF is a 3D pyramid"
     },
     "questionmark.app": {
       "fluent": "question_circle",
@@ -27321,6 +27951,79 @@
         "video_360"
       ],
       "note": "video without question mark"
+    },
+    "quote.bubble.fill": {
+      "fluent": "comment_quote",
+      "filled": true,
+      "score": 85,
+      "alternatives": [
+        "tooltip_quote",
+        "text_quote",
+        "tooltip_quote_off"
+      ],
+      "note": "quote bubble; bubble tail and quote shapes differ"
+    },
+    "quotelevel": {
+      "fluent": "text_quote",
+      "score": 30,
+      "alternatives": [
+        "text_quote_opening",
+        "comment_quote",
+        "tooltip_quote"
+      ],
+      "note": "quote marks, SF is a bar with side arrows"
+    },
+    "r3.button.angledbottom.horizontal.right": {
+      "fluent": "button",
+      "score": 30,
+      "alternatives": [
+        "text_direction_horizontal_ltr",
+        "text_direction_horizontal_right",
+        "radio_button"
+      ],
+      "note": "no angled controller button glyph"
+    },
+    "r3.button.angledbottom.horizontal.right.fill": {
+      "fluent": "button",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "text_direction_horizontal_ltr",
+        "text_direction_horizontal_right",
+        "radio_button"
+      ],
+      "note": "no angled controller button glyph"
+    },
+    "r4.button.horizontal": {
+      "fluent": "control_button",
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "r4.button.horizontal.fill": {
+      "fluent": "control_button",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "radicand.squareroot": {
+      "fluent": "math_formula",
+      "score": 45,
+      "alternatives": [
+        "square",
+        "add_square",
+        "square_eraser"
+      ],
+      "note": "formula, not a radical sign"
     },
     "recordingtape": {
       "fluent": "voicemail",
@@ -28015,6 +28718,16 @@
       ],
       "note": "divided panel, half not filled"
     },
+    "repeat.badge.xmark": {
+      "fluent": "arrow_repeat_all",
+      "score": 62,
+      "alternatives": [
+        "arrow_repeat_all_off",
+        "arrow_repeat_1",
+        "table_arrow_repeat_all"
+      ],
+      "note": "repeat arrows, the x badge is missing (missing-badge default)"
+    },
     "retarder.brakesignal": {
       "fluent": "warning",
       "score": 20,
@@ -28086,6 +28799,109 @@
         "triangle_right"
       ],
       "note": "isosceles, no split"
+    },
+    "ring": {
+      "fluent": "circle",
+      "score": 75,
+      "alternatives": [
+        "circle_off",
+        "add_circle",
+        "circle_hint"
+      ],
+      "note": "thin circle vs thick ring"
+    },
+    "ring.dashed": {
+      "fluent": "circle_hint",
+      "score": 65,
+      "alternatives": [
+        "circle",
+        "circle_off",
+        "add_circle"
+      ],
+      "note": "dashed circle; SF dashes are thick blocks"
+    },
+    "rm.button.horizontal": {
+      "fluent": "control_button",
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "rm.button.horizontal.fill": {
+      "fluent": "control_button",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl text, not the button label"
+    },
+    "road.lanes.curved.left": {
+      "fluent": "highway",
+      "score": 55,
+      "alternatives": [
+        "road",
+        "road_cone",
+        "vehicle_tractor"
+      ],
+      "note": "straight lanes, SF lanes curve"
+    },
+    "road.lanes.curved.right": {
+      "fluent": "highway",
+      "score": 55,
+      "alternatives": [
+        "road",
+        "road_cone",
+        "vehicle_tractor"
+      ],
+      "note": "straight lanes, SF lanes curve"
+    },
+    "robotic.vacuum.and.arrowtriangle.up": {
+      "fluent": "triangle",
+      "score": 20,
+      "alternatives": [
+        "caret_up",
+        "triangle_up",
+        "arrow_up"
+      ],
+      "note": "no robot vacuum"
+    },
+    "robotic.vacuum.and.arrowtriangle.up.fill": {
+      "fluent": "triangle",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "caret_up",
+        "triangle_up",
+        "arrow_up"
+      ],
+      "note": "no vacuum"
+    },
+    "rsb.button.angledbottom.horizontal.right": {
+      "fluent": "button",
+      "score": 30,
+      "alternatives": [
+        "text_direction_horizontal_ltr",
+        "text_direction_horizontal_right",
+        "radio_button"
+      ],
+      "note": "no angled controller button glyph"
+    },
+    "rsb.button.angledbottom.horizontal.right.fill": {
+      "fluent": "button",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "text_direction_horizontal_ltr",
+        "text_direction_horizontal_right",
+        "radio_button"
+      ],
+      "note": "no angled controller button glyph"
     },
     "rublesign": {
       "fluent": "money",
@@ -28189,6 +29005,27 @@
       ],
       "note": "generic banknote, different currency sign"
     },
+    "rugbyball.circle": {
+      "fluent": "sport_american_football",
+      "score": 55,
+      "alternatives": [
+        "sport",
+        "sport_hockey",
+        "sport_soccer"
+      ],
+      "note": "football without circle"
+    },
+    "rugbyball.circle.fill": {
+      "fluent": "sport_american_football",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "sport",
+        "sport_hockey",
+        "sport_soccer"
+      ],
+      "note": "football without circle"
+    },
     "rupeesign": {
       "fluent": "currency_dollar_rupee",
       "score": 35,
@@ -28291,6 +29128,83 @@
       ],
       "note": "Rs vs $ plus rupee sign, no square"
     },
+    "scale.3d": {
+      "fluent": "cube",
+      "score": 45,
+      "alternatives": [
+        "scale_fit",
+        "cube_add",
+        "space_3d"
+      ],
+      "note": "cube, not three axes"
+    },
+    "screwdriver.fill": {
+      "fluent": "wrench_screwdriver",
+      "filled": true,
+      "score": 58,
+      "alternatives": [],
+      "note": "screwdriver plus wrench"
+    },
+    "scribble.variable": {
+      "fluent": "ink_stroke",
+      "score": 62,
+      "alternatives": [
+        "ink_stroke_arrow_down",
+        "ink_stroke_arrow_up_down",
+        "braces_variable"
+      ],
+      "note": "squiggle stroke, different path"
+    },
+    "selection.pin.in.out": {
+      "fluent": "crop",
+      "score": 65,
+      "alternatives": [
+        "pair",
+        "pin",
+        "crop_interim"
+      ],
+      "note": "crop corners without the selection pins"
+    },
+    "sensor.radiowaves.left.and.right": {
+      "fluent": "radar",
+      "score": 40,
+      "alternatives": [
+        "arrow_bidirectional_left_right",
+        "border_left_right",
+        "arrow_turn_left_right"
+      ],
+      "note": "radar, not radio waves"
+    },
+    "sensor.radiowaves.left.and.right.fill": {
+      "fluent": "radar",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "arrow_bidirectional_left_right",
+        "border_left_right",
+        "arrow_turn_left_right"
+      ],
+      "note": "radar, not radio waves"
+    },
+    "service.dog": {
+      "fluent": "animal_dog",
+      "score": 72,
+      "alternatives": [
+        "service_bell",
+        "animal_paw_print"
+      ],
+      "note": "dog sitting, not standing with vest"
+    },
+    "service.dog.fill": {
+      "fluent": "animal_dog",
+      "filled": true,
+      "score": 72,
+      "alternatives": [
+        "service_bell",
+        "animal_paw_print"
+      ],
+      "note": "dog sitting, not standing with vest"
+    },
     "sharedwithyou": {
       "fluent": "people",
       "score": 35,
@@ -28331,6 +29245,26 @@
         "folder_people"
       ],
       "note": "people only, no blocks or slash"
+    },
+    "shareplay": {
+      "fluent": "person",
+      "score": 50,
+      "alternatives": [
+        "people",
+        "share",
+        "share_screen_person"
+      ],
+      "note": "person, no arcs"
+    },
+    "shareplay.slash": {
+      "fluent": "people",
+      "score": 20,
+      "alternatives": [
+        "share",
+        "channel_share",
+        "folder_people"
+      ],
+      "note": "no shareplay slash"
     },
     "shekelsign": {
       "fluent": "money",
@@ -28434,6 +29368,47 @@
       ],
       "note": "generic banknote, different currency sign"
     },
+    "shield.lefthalf.filled.slash": {
+      "fluent": "shield",
+      "score": 50,
+      "alternatives": [
+        "panel_left_text_dismiss",
+        "dismiss",
+        "shield_dismiss"
+      ],
+      "note": "plain shield, no slash or half fill"
+    },
+    "shield.pattern.checkered": {
+      "fluent": "shield",
+      "score": 50,
+      "alternatives": [
+        "apps_shield",
+        "shield_add",
+        "info_shield"
+      ],
+      "note": "plain shield, no checkered pattern"
+    },
+    "shippingbox.and.arrow.backward": {
+      "fluent": "box_arrow_left",
+      "score": 72,
+      "alternatives": [
+        "box_multiple_arrow_left",
+        "box",
+        "archive_arrow_back"
+      ],
+      "note": "box with left arrow badge; SF arrow outside box"
+    },
+    "shippingbox.and.arrow.backward.fill": {
+      "fluent": "box_arrow_left",
+      "filled": true,
+      "score": 72,
+      "alternatives": [
+        "box_multiple_arrow_left",
+        "box",
+        "archive_arrow_back"
+      ],
+      "note": "box with left arrow badge; SF arrow outside box"
+    },
     "shoe.2": {
       "fluent": "tap_double",
       "score": 20,
@@ -28517,6 +29492,27 @@
         "arrow_curve_up_right"
       ],
       "note": "no shoe; arrow only"
+    },
+    "signpost.right.and.left.circle": {
+      "fluent": "arrow_circle_left",
+      "score": 40,
+      "alternatives": [
+        "directions",
+        "arrow_circle_right",
+        "chevron_circle_left"
+      ],
+      "note": "arrow in circle, not a signpost"
+    },
+    "signpost.right.and.left.circle.fill": {
+      "fluent": "arrow_circle_left",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "directions",
+        "arrow_circle_right",
+        "chevron_circle_left"
+      ],
+      "note": "arrow in circle, not a signpost"
     },
     "singaporedollarsign": {
       "fluent": "currency_dollar_euro",
@@ -28619,6 +29615,36 @@
         "money_off"
       ],
       "note": "S$ vs $ plus euro, no square"
+    },
+    "skew": {
+      "fluent": "select_object_skew",
+      "score": 55,
+      "alternatives": [
+        "select_object_skew_edit",
+        "select_object_skew_dismiss"
+      ],
+      "note": "dotted parallelogram, SF solid skewed quad"
+    },
+    "slash.circle": {
+      "fluent": "circle_off",
+      "score": 50,
+      "alternatives": [
+        "code_circle",
+        "slash_forward",
+        "code"
+      ],
+      "note": "circle with full slash crossing out, SF slash inside circle"
+    },
+    "slash.circle.fill": {
+      "fluent": "circle_off",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "code_circle",
+        "slash_forward",
+        "code"
+      ],
+      "note": "slash extends past circle"
     },
     "slider.horizontal.2.arrow.trianglehead.counterclockwise": {
       "fluent": "options",
@@ -28860,6 +29886,48 @@
       ],
       "note": "filled soccer ball; patch layout differs"
     },
+    "sparkle.text.clipboard": {
+      "fluent": "clipboard_text_ltr",
+      "score": 62,
+      "alternatives": [
+        "sparkle",
+        "clipboard",
+        "text_effects_sparkle"
+      ],
+      "note": "clipboard with text, the sparkle is missing (missing-badge default)"
+    },
+    "sparkle.text.clipboard.fill": {
+      "fluent": "clipboard_text_ltr",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "sparkle",
+        "clipboard",
+        "text_effects_sparkle"
+      ],
+      "note": "clipboard with text, the sparkle is missing (missing-badge default)"
+    },
+    "sparkles.tv": {
+      "fluent": "tv",
+      "score": 62,
+      "alternatives": [
+        "sparkle",
+        "sparkle_off",
+        "chat_sparkle"
+      ],
+      "note": "plain TV, the sparkles are missing (missing-badge default)"
+    },
+    "sparkles.tv.fill": {
+      "fluent": "tv",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "sparkle",
+        "sparkle_off",
+        "chat_sparkle"
+      ],
+      "note": "plain TV, the sparkles are missing (missing-badge default)"
+    },
     "spatial.capture.fill": {
       "fluent": "image",
       "filled": true,
@@ -28986,6 +30054,12 @@
         "speaker_2"
       ],
       "note": "no zzz"
+    },
+    "spoon.serving": {
+      "fluent": "spatula_spoon",
+      "score": 50,
+      "alternatives": [],
+      "note": "spoon with spatula"
     },
     "sportscourt": {
       "fluent": "sport",
@@ -29547,6 +30621,16 @@
       ],
       "note": "no half fill"
     },
+    "squareroot": {
+      "fluent": "math_formula",
+      "score": 40,
+      "alternatives": [
+        "square",
+        "add_square",
+        "square_eraser"
+      ],
+      "note": "formula, not a radical sign"
+    },
     "squares.below.rectangle": {
       "fluent": "slide_grid",
       "score": 40,
@@ -30000,6 +31084,26 @@
       ],
       "note": "generic banknote, different currency sign"
     },
+    "stroke.line.diagonal.slash": {
+      "fluent": "line",
+      "score": 55,
+      "alternatives": [
+        "ink_stroke",
+        "ink_stroke_arrow_down",
+        "ink_stroke_arrow_up_down"
+      ],
+      "note": "single line, SF two crossed strokes"
+    },
+    "studentdesk": {
+      "fluent": "desk",
+      "score": 55,
+      "alternatives": [
+        "desk_sparkle",
+        "desk_multiple",
+        "desk_checkmark"
+      ],
+      "note": "office desk, not a school desk with seat"
+    },
     "suit.club": {
       "fluent": "board_games",
       "score": 50,
@@ -30326,6 +31430,16 @@
         "weather_rain_snow"
       ],
       "note": "cloud snow, not sun in circle"
+    },
+    "suspension.shock": {
+      "fluent": "vehicle_car",
+      "score": 15,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "no shock absorber"
     },
     "suv.side": {
       "fluent": "vehicle_car_profile",
@@ -30705,6 +31819,27 @@
       ],
       "note": "car, no roof cargo or slash"
     },
+    "swatchpalette": {
+      "fluent": "color",
+      "score": 62,
+      "alternatives": [
+        "color_off",
+        "color_fill",
+        "color_line"
+      ],
+      "note": "paint palette, not swatch fan"
+    },
+    "swatchpalette.fill": {
+      "fluent": "color",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "color_off",
+        "color_fill",
+        "color_line"
+      ],
+      "note": "paint palette, not swatch fan"
+    },
     "swedishkronasign": {
       "fluent": "money",
       "score": 30,
@@ -30807,6 +31942,46 @@
       ],
       "note": "generic banknote, different currency sign"
     },
+    "swift": {
+      "fluent": "code",
+      "score": 30,
+      "alternatives": [
+        "code_off",
+        "qr_code",
+        "code_text"
+      ],
+      "note": "no Swift logo"
+    },
+    "swiftdata": {
+      "fluent": "code",
+      "score": 15,
+      "alternatives": [
+        "database",
+        "code_off",
+        "qr_code"
+      ],
+      "note": "no swift logo"
+    },
+    "swirl.circle.righthalf.filled": {
+      "fluent": "arrow_circle_right",
+      "score": 25,
+      "alternatives": [
+        "gift_open",
+        "panel_right",
+        "chevron_circle_right"
+      ],
+      "note": "no yin swirl"
+    },
+    "swirl.circle.righthalf.filled.inverse": {
+      "fluent": "arrow_circle_right",
+      "score": 25,
+      "alternatives": [
+        "gift_open",
+        "panel_right",
+        "chevron_circle_right"
+      ],
+      "note": "no yin swirl"
+    },
     "tablecells.badge.ellipsis": {
       "fluent": "table",
       "score": 62,
@@ -30834,6 +32009,27 @@
         "table_cursor"
       ],
       "note": "plain table, the ellipsis badge is missing; same score for both twins"
+    },
+    "taillight.fog": {
+      "fluent": "weather_fog",
+      "score": 35,
+      "alternatives": [
+        "lightbulb",
+        "flashlight",
+        "flashlight_off"
+      ],
+      "note": "no taillight"
+    },
+    "taillight.fog.fill": {
+      "fluent": "weather_fog",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "lightbulb",
+        "flashlight",
+        "flashlight_off"
+      ],
+      "note": "no taillight"
     },
     "tengesign": {
       "fluent": "money",
@@ -31214,6 +32410,37 @@
       ],
       "note": "arch block instead of filled square"
     },
+    "textformat.characters.arrow.left.and.right": {
+      "fluent": "arrow_bidirectional_left_right",
+      "score": 50,
+      "alternatives": [
+        "text_grammar_arrow_left",
+        "text_grammar_arrow_right",
+        "text_arrow_down_right_column"
+      ],
+      "note": "arrow only, no letters"
+    },
+    "theatermask.and.paintbrush": {
+      "fluent": "paint_bucket_brush",
+      "score": 45,
+      "alternatives": [
+        "paint_brush",
+        "paint_brush_sparkle",
+        "paint_brush_subtract"
+      ],
+      "note": "bucket and brush, no mask"
+    },
+    "theatermask.and.paintbrush.fill": {
+      "fluent": "paint_bucket_brush",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "paint_brush",
+        "paint_brush_sparkle",
+        "paint_brush_subtract"
+      ],
+      "note": "bucket and brush, no mask"
+    },
     "thermometer.and.liquid.waves.snowflake": {
       "fluent": "temperature",
       "score": 52,
@@ -31357,6 +32584,26 @@
       ],
       "note": "thermometer without clock badge"
     },
+    "tire.badge.snowflake": {
+      "fluent": "weather_snowflake",
+      "score": 40,
+      "alternatives": [
+        "weather_snow",
+        "weather_rain_snow",
+        "weather_blowing_snow"
+      ],
+      "note": "snowflake, no tire"
+    },
+    "tirepressure": {
+      "fluent": "gauge",
+      "score": 35,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "gauge, not a tire"
+    },
     "tortoise": {
       "fluent": "animal_turtle",
       "score": 85,
@@ -31398,6 +32645,27 @@
         "animal_rabbit"
       ],
       "note": "turtle, simpler shell"
+    },
+    "tow.hitch.exclamationmark": {
+      "fluent": "warning",
+      "score": 20,
+      "alternatives": [
+        "alert",
+        "alert_off",
+        "mail_error"
+      ],
+      "note": "no tow hitch"
+    },
+    "tow.hitch.exclamationmark.fill": {
+      "fluent": "warning",
+      "filled": true,
+      "score": 20,
+      "alternatives": [
+        "alert",
+        "alert_off",
+        "mail_error"
+      ],
+      "note": "no tow hitch"
     },
     "traction.control.tirepressure": {
       "fluent": "vehicle_car",
@@ -31951,6 +33219,19 @@
       ],
       "note": "no TSA text glyph"
     },
+    "tshirt.circle": {
+      "fluent": "shirt",
+      "score": 65,
+      "alternatives": [],
+      "note": "shirt without the circle; same score for both twins"
+    },
+    "tshirt.circle.fill": {
+      "fluent": "shirt",
+      "filled": true,
+      "score": 65,
+      "alternatives": [],
+      "note": "shirt without the circle; same score for both twins"
+    },
     "tugriksign": {
       "fluent": "money",
       "score": 30,
@@ -32052,6 +33333,16 @@
         "money_hand"
       ],
       "note": "generic banknote, different currency sign"
+    },
+    "tuningfork": {
+      "fluent": "music_note_1",
+      "score": 20,
+      "alternatives": [
+        "music_note_2",
+        "music_note_off_1",
+        "music_note_off_2"
+      ],
+      "note": "no tuning fork"
     },
     "turkishlirasign": {
       "fluent": "money",
@@ -32185,6 +33476,78 @@
         "text_percent"
       ],
       "note": "plain umbrella, the percent badge is missing (missing-badge default)"
+    },
+    "vent.heat.waves.upward": {
+      "fluent": "fire",
+      "score": 30,
+      "alternatives": [
+        "oven",
+        "stove",
+        "fireplace"
+      ],
+      "note": "flame, not heat waves"
+    },
+    "vial.viewfinder": {
+      "fluent": "scan_dash",
+      "score": 50,
+      "alternatives": [
+        "beaker",
+        "scan",
+        "scan_text"
+      ],
+      "note": "viewfinder, no vial"
+    },
+    "video.badge.checkmark": {
+      "fluent": "video",
+      "score": 62,
+      "alternatives": [
+        "checkmark",
+        "video_off",
+        "video_360"
+      ],
+      "note": "plain camera, the checkmark badge is missing (missing-badge default)"
+    },
+    "video.fill.badge.checkmark": {
+      "fluent": "video",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "checkmark",
+        "video_off",
+        "video_360"
+      ],
+      "note": "plain camera, the checkmark badge is missing (missing-badge default)"
+    },
+    "videoprojector": {
+      "fluent": "projection_screen_text",
+      "score": 40,
+      "alternatives": [
+        "projection_screen",
+        "projection_screen_dismiss",
+        "projection_screen_text_sparkle"
+      ],
+      "note": "projection screen, not a projector"
+    },
+    "videoprojector.fill": {
+      "fluent": "projection_screen_text",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "projection_screen",
+        "projection_screen_dismiss",
+        "projection_screen_text_sparkle"
+      ],
+      "note": "projection screen, not a projector"
+    },
+    "viewfinder.trianglebadge.exclamationmark": {
+      "fluent": "scan_dash",
+      "score": 58,
+      "alternatives": [
+        "warning",
+        "scan",
+        "alert"
+      ],
+      "note": "viewfinder, no warning badge"
     },
     "vision.pro": {
       "fluent": "headset_vr",
@@ -32370,6 +33733,27 @@
         "headset_vr_off"
       ],
       "note": "no warning badge"
+    },
+    "warninglight": {
+      "fluent": "warning",
+      "score": 40,
+      "alternatives": [
+        "call_warning",
+        "chat_warning",
+        "mail_warning"
+      ],
+      "note": "warning triangle, not a warning lamp"
+    },
+    "warninglight.fill": {
+      "fluent": "warning",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "call_warning",
+        "chat_warning",
+        "mail_warning"
+      ],
+      "note": "warning triangle, not a warning lamp"
     },
     "water.waves.and.arrow.trianglehead.down": {
       "fluent": "water",
@@ -33117,6 +34501,16 @@
       ],
       "note": "lead: filled circle with a bar, the same drawing"
     },
+    "xbox.logo": {
+      "fluent": "xbox_controller",
+      "score": 35,
+      "alternatives": [
+        "games",
+        "board_games",
+        "xbox_console"
+      ],
+      "note": "controller, not the logo"
+    },
     "xmark.circle.badge.airplane": {
       "fluent": "dismiss_circle",
       "score": 60,
@@ -33200,6 +34594,16 @@
         "dismiss_circle"
       ],
       "note": "two shapes, not four"
+    },
+    "xserve": {
+      "fluent": "server",
+      "score": 50,
+      "alternatives": [
+        "server_link",
+        "server_play",
+        "server_multiple"
+      ],
+      "note": "tower server, SF is a rack unit"
     },
     "yensign.arrow.trianglehead.counterclockwise.rotate.90": {
       "fluent": "money",
@@ -33313,6 +34717,16 @@
         "mail_warning"
       ],
       "note": "warning triangle points up with !, SF yield points down"
+    },
+    "zipper.page": {
+      "fluent": "document_one_page",
+      "score": 55,
+      "alternatives": [
+        "document",
+        "document_page_break",
+        "document_page_number"
+      ],
+      "note": "plain page: the zipper, which carries the meaning, is missing"
     }
   }
 }

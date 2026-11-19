@@ -161,3 +161,19 @@ curlybraces.square  braces  62  | braces without the square; same score for both
 curlybraces.square.fill  braces  62  | braces without the square; same score for both twins
 carrot.fill  food_carrot  90  | same drawing as its outline twin
 dog.circle.fill  animal_dog  55  | no circle, like the cat and hare circles (batch 9)
+
+# 2026-11-19, lead review of batch 11 (names lm through zipper, the last of the worklist).
+location.magnifyingglass  search  55  | a magnifier only: the location arrow, the object, is missing
+location.square.fill  location_arrow  62  | location arrow without the square (missing-enclosure default)
+sparkles.tv  tv  62  | plain TV, the sparkles are missing (missing-badge default)
+sparkles.tv.fill  tv  62  | plain TV, the sparkles are missing (missing-badge default)
+video.badge.checkmark  video  62  | plain camera, the checkmark badge is missing (missing-badge default)
+video.fill.badge.checkmark  video  62  | plain camera, the checkmark badge is missing (missing-badge default)
+sparkle.text.clipboard  clipboard_text_ltr  62  | clipboard with text, the sparkle is missing (missing-badge default)
+sparkle.text.clipboard.fill  clipboard_text_ltr  62  | clipboard with text, the sparkle is missing (missing-badge default)
+repeat.badge.xmark  arrow_repeat_all  62  | repeat arrows, the x badge is missing (missing-badge default)
+selection.pin.in.out  crop  65  | crop corners without the selection pins
+zipper.page  document_one_page  55  | plain page: the zipper, which carries the meaning, is missing
+parentheses  subtract_parentheses  60  | parentheses with a minus inside, SF draws them empty
+tshirt.circle  shirt  65  | shirt without the circle; same score for both twins
+tshirt.circle.fill  shirt  65  | shirt without the circle; same score for both twins
