@@ -32,3 +32,14 @@ rectangle.fill.badge.minus  rectangle_landscape  55  | filled rectangle, the min
 rectangle.fill.badge.xmark  rectangle_landscape  55  | filled rectangle, the xmark badge is missing
 rectangle.fill.on.rectangle.fill  copy  80  | two overlapping filled rectangles
 rectangle.stack.fill.badge.minus  subtract_square_multiple  62  | filled stack with a minus inside rather than in a badge
+
+# 2026-11-19, lead review of batch 3 (circles, squares, persons, iPads, clouds, locks, buttons, minus, lights, waves).
+light.beacon.max  alert_on  50  | a bell with rays, SF draws a beacon (siren) with rays
+light.beacon.max.fill  alert_on  50  | a bell with rays, SF draws a beacon (siren) with rays
+circle.filled.iphone  phone  55  | plain phone, the filled circle inside is the point
+circle.filled.iphone.fill  phone  55  | plain phone, the filled circle inside is the point
+circle.filled.ipad.landscape  tablet  55  | plain tablet, the filled circle inside is the point
+circle.filled.ipad.landscape.fill  tablet  55  | plain tablet, the filled circle inside is the point
+circle.square.fill  record  55  | the outer square is missing, as for circle.square
+person.2.badge.key  person_key  62  | one person instead of two, key badge kept (passes said 55 and 70)
+person.2.badge.key.fill  person_key  62  | one person instead of two, key badge kept (passes said 55 and 70)
