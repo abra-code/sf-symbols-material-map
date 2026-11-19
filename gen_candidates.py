@@ -267,6 +267,12 @@ FLUENT_SEED = {
     "charger": ["plug", "charge"], "beats": ["headphones", "earbuds", "speaker"],
     "fitpro": ["earbuds"], "powerbeats": ["earbuds"], "studiobuds": ["earbuds"],
     "beats.pill": ["speaker"],
+    # batch 5: waveforms are Fluent pulses and sound waves; capsules are pills and ovals; SF's
+    # point.* are points and paths; dot.* draw a dot or record mark
+    "waveform": ["pulse", "sound", "wave", "data", "line"], "capsule": ["pill", "oval"],
+    "digitalcrown": ["smartwatch", "crown"], "ipod": ["music", "note"],
+    "dot": ["record", "circle", "dot"], "point": ["point", "flow", "dot"],
+    "character": ["text", "font"],
     "cloud.bolt": ["thunderstorm"], "cloud.sun": ["partly", "cloudy", "day"],
     "cloud.moon": ["partly", "cloudy", "night"], "sun": ["sunny"], "snow": ["snow", "snowflake"],
     "exclamationmark": ["error", "warning", "alert"], "questionmark": ["question"],

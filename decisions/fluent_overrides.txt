@@ -43,3 +43,15 @@ circle.filled.ipad.landscape.fill  tablet  55  | plain tablet, the filled circle
 circle.square.fill  record  55  | the outer square is missing, as for circle.square
 person.2.badge.key  person_key  62  | one person instead of two, key badge kept (passes said 55 and 70)
 person.2.badge.key.fill  person_key  62  | one person instead of two, key badge kept (passes said 55 and 70)
+
+# 2026-11-19, lead review of batch 5 (points, pointers, sun, Vision Pro, bolts, capsules, flags, thermometers,
+# waveforms, sliders, envelopes, marks, photos, clocks, documents, dots, hearts, plus, stars and more).
+exclamationmark.lock  lock_closed  60  | plain lock, the exclamation badge is missing (as for lock.badge.*)
+exclamationmark.lock.fill  lock_closed  60  | plain lock, the exclamation badge is missing (as for lock.badge.*)
+thermometer.medium.slash  temperature  50  | plain thermometer, the slash ("off") is missing
+bolt.trianglebadge.exclamationmark  flash  62  | plain bolt like its filled twin; flash_add's plus badge would say "add"
+heart.badge.bolt  heart  62  | plain heart, the bolt badge is missing; same score for both twins
+heart.badge.bolt.fill  heart  62  | plain heart, the bolt badge is missing; same score for both twins
+document.badge.ellipsis  document  62  | plain document, the ellipsis badge is missing; same score for both twins
+document.badge.ellipsis.fill  document  62  | plain document, the ellipsis badge is missing; same score for both twins
+plus.arrow.trianglehead.clockwise  arrow_clockwise  55  | clockwise arrow without the plus, which is the point
