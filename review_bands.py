@@ -118,7 +118,7 @@ def fluent_row(i, d, candidates, material_row):
     """One Fluent row: SF, the pick (or no match), score, the other candidates as glyphs with their
     sheet index, and the Material pick the map dropped."""
     sf, pick, score = d["sf"], d.get("fluent"), d["score"]
-    fill = d.get("filled", sf.endswith(".fill"))
+    fill = d.get("filled", "fill" in sf.split("."))
     fv = 1.0 if fill else 0.0
     note = ('<div class="note">%s</div>' % html.escape(d["note"])) if d.get("note") else ""
     fb = '<span class="fill">filled</span>' if fill else ""

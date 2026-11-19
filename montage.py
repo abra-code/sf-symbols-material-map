@@ -47,12 +47,13 @@ TIER = {
     "ambiguous": {"glyph": 110, "cells": None, "cols": 2},
 }
 IDX_W, PAD, CAP_H, MARGIN = 32, 8, 22, 12
+IDX_W_WIDE = 46                 # "#387" in the 18 px font needs ~40 px; 32 px cut it to "#38"
 
 
-def plan_grid(spec):
+def plan_grid(spec, idx_w=IDX_W):
     """cols/rows-per-sheet/sheet-width that respect MAX_PIXELS and MAX_EDGE."""
     cell = spec["glyph"] + PAD
-    block_w = IDX_W + spec["cells"] * cell
+    block_w = idx_w + spec["cells"] * cell
     row_h = spec["glyph"] + PAD + CAP_H
     cols = spec["cols"]
     sheet_w = MARGIN + cols * block_w + MARGIN
@@ -97,7 +98,7 @@ def build(names, prefix, only=None, careful=False, target=None, extra=None):
         cands = [n for n, _ in ranked[:gc.MAX_CANDS]]
         if sf in current and sf in extra:
             cands = [current[sf]] + [n for n, _ in ranked if n != current[sf]][:gc.MAX_CANDS - 1]
-        items.append({"sf": sf, "fill": sf.endswith(".fill"), "tier": tier,
+        items.append({"sf": sf, "fill": gc.is_filled(sf, tname), "tier": tier,
                       "top": cands[0], "candidates": cands})
     # strong first (cheap glance), then ambiguous; stable ids across the run
     items.sort(key=lambda it: (it["tier"] != "strong", it["sf"]))
@@ -126,7 +127,8 @@ def build(names, prefix, only=None, careful=False, target=None, extra=None):
         spec = dict(TIER[tier])
         if spec["cells"] is None:
             spec["cells"] = 1 + target["show"]
-        cols, rows, sheet_w, block_w, row_h, cell = plan_grid(spec)
+        idx_w = IDX_W_WIDE if max(it["id"] for it in tier_items) >= 100 else IDX_W
+        cols, rows, sheet_w, block_w, row_h, cell = plan_grid(spec, idx_w)
         glyph = spec["glyph"]
         ncell = spec["cells"]
         per_sheet = cols * rows
@@ -141,7 +143,7 @@ def build(names, prefix, only=None, careful=False, target=None, extra=None):
                 y0 = MARGIN + r * row_h
                 d.text((x0, y0 + glyph // 2 - 8), "#%d" % it["id"], fill=(0, 0, 0), font=font_idx)
                 # SF reference cell
-                sx = x0 + IDX_W
+                sx = x0 + idx_w
                 sheet.paste(render.load_on_white(sf_img(it["sf"]), glyph), (sx, y0))
                 d.rectangle([sx, y0, sx + glyph, y0 + glyph], outline=(120, 120, 220))
                 d.text((sx, y0 + glyph + 2),

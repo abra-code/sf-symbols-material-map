@@ -98,7 +98,7 @@ def main_fluent(target):
         if not d.get("fluent") or d["sf"] in covered:
             continue
         entry = {"fluent": d["fluent"]}
-        if d.get("filled", d["sf"].endswith(".fill")):
+        if d.get("filled", "fill" in d["sf"].split(".")):
             entry["filled"] = True
         entry["score"] = d["score"]
         entry["alternatives"] = d.get("alts", [])

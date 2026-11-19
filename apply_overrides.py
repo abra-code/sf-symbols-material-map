@@ -39,6 +39,13 @@ same file reproduces the same store.
 
     python3 apply_overrides.py decisions/overrides.txt
     python3 finalize.py
+
+--target=fluent applies decisions/fluent_overrides.txt to decisions/fluent_decisions.jsonl:
+the same line format with a Fluent base name (`.fill`/`.nofill` choose the filled or regular
+face; Fluent has no weight axis, so `@<weight>` is refused), validated against the face it names.
+
+    python3 apply_overrides.py decisions/fluent_overrides.txt --target=fluent
+    python3 finalize.py --target=fluent
 """
 import json
 import os
@@ -46,6 +53,7 @@ import sys
 
 import gen_candidates as gc
 import render
+import targets
 
 DECISIONS = os.path.join(render.ROOT, "decisions", "decisions.jsonl")
 ALT_KEEP = 3
@@ -133,7 +141,10 @@ def main():
         print(__doc__)
         return
     overrides = parse(args[0])
-    ok = gc.renderable()
+    target = targets.from_argv()
+    tname, key, fill_key = target["name"], target["key"], target["fill_key"]
+    DECISIONS = target["decisions"]
+    ok, ok_filled = gc.renderable(tname), gc.renderable(tname, filled=True)
 
     store = {}
     if os.path.exists(DECISIONS):
@@ -147,7 +158,14 @@ def main():
     for sf, material, weight, fill, score, note in overrides:
         # Handle null material (no match)
         is_null = material.lower() in ("none", "null")
-        if not is_null and material not in ok:
+        # explicit .fill/.nofill on the token wins; else auto-detect from SF name
+        eff_fill = fill if fill is not None else gc.is_filled(sf, tname)
+        if tname == "fluent" and weight != DEFAULT_WEIGHT:
+            print("  ! Fluent has no weight axis, skipping: %s -> %s@%d" % (sf, material, weight))
+            invalid += 1
+            continue
+        valid = ok_filled if (tname == "fluent" and eff_fill) else ok
+        if not is_null and material not in valid:
             print("  ! INVALID material (not renderable): %s -> %s" % (sf, material))
             invalid += 1
             continue
@@ -155,26 +173,26 @@ def main():
         if rec is None:
             print("  ! UNKNOWN sf (not in store), creating fresh: %s" % sf)
             unknown += 1
-            rec = {"sf": sf, "material": None, "fill": sf.endswith(".fill"),
+            rec = {"sf": sf, key: None, fill_key: eff_fill,
                    "alts": [], "note": "", "tier": "manual"}
-        prev = rec.get("material")
+        prev = rec.get(key)
         # preserve the previous pick as an alternative, dedup, keep order
         alts = [a for a in ([prev] + rec.get("alts", [])) if a and a != material]
         seen, deduped = set(), []
         for a in alts:
             if a not in seen:
                 seen.add(a); deduped.append(a)
-        # explicit .fill/.nofill on the token wins; else auto-detect from SF name
-        eff_fill = fill if fill is not None else sf.endswith(".fill")
         # provenance (the displaced pick) lives in alts[0], so the note stays
         # exactly what the human wrote -> re-running the same file is idempotent.
         rec_out = {
-            "sf": sf, "material": None if is_null else material, "score": score,
-            "fill": eff_fill,
+            "sf": sf, key: None if is_null else material, "score": score,
+            fill_key: eff_fill,
             "alts": deduped[:ALT_KEEP],
             "note": note,
             "tier": "manual",
         }
+        if rec.get("candidates"):            # Fluent rows keep their sheet candidates for the review
+            rec_out["candidates"] = rec["candidates"]
         if weight != DEFAULT_WEIGHT:        # keep the store minimal for regular
             rec_out["weight"] = weight
         store[sf] = rec_out

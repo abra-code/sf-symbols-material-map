@@ -136,7 +136,8 @@ def main():
     for cid, it in items.items():
         if tier_filter and it["tier"] != tier_filter:
             continue
-        ok = gc.ok_for(it["sf"], tname, ok_all, ok_filled)
+        # validate against the face the manifest drew (what the scorer saw, and what is stored)
+        ok = ok_filled if (tname == "fluent" and it["fill"]) else ok_all
         material, score, note, status = resolve(it, batch.get(cid), ok, provisional)
         if status == "MISSING":
             print("  ! MISSING score for %s #%d %s (candidates: %s)"
@@ -168,7 +169,7 @@ def main():
 
     # record script's no-candidate icons as known gaps (material=null), once
     for sf in manifest.get("none", []):
-        store.setdefault(sf, {"sf": sf, key: None, "score": 0, fill_key: sf.endswith(".fill"),
+        store.setdefault(sf, {"sf": sf, key: None, "score": 0, fill_key: gc.is_filled(sf, tname),
                               "alts": [], "note": "no %s equivalent (script found no candidate)"
                               % target["label"], "tier": "none"})
 

@@ -243,10 +243,23 @@ FLUENT_SEED = {
     "fall": ["fall"], "american": ["american football"], "football": ["american football"],
     "soccer": ["soccer"], "basketball": ["basketball"], "baseball": ["baseball"],
     "hockey": ["hockey"], "cricket": ["cricket"], "tennis": ["tennis"],
+    # insets: a filled region inside a frame is a Fluent panel or layout; SF says where it sits
+    "inset": ["panel", "layout"], "rectangle": ["rectangle", "landscape"],
+    "on.rectangle": ["multiple"], "stack": ["multiple", "stack"],
+    "lefthalf": ["left"], "leadinghalf": ["left"], "righthalf": ["right"], "trailinghalf": ["right"],
+    "tophalf": ["top"], "bottomhalf": ["bottom"], "leftthird": ["left", "third"],
+    "leadingthird": ["left", "third"], "rightthird": ["right", "third"],
+    "trailingthird": ["right", "third"], "topthird": ["top"], "bottomthird": ["bottom"],
+    "topleft": ["top", "left"], "topleading": ["top", "left"], "topright": ["top", "right"],
+    "toptrailing": ["top", "right"], "bottomleft": ["bottom", "left"],
+    "bottomleading": ["bottom", "left"], "bottomright": ["bottom", "right"],
+    "bottomtrailing": ["bottom", "right"],
+    # cars and phones: Fluent's side view of a car is vehicle_car_profile; a phone with waves vibrates
+    "side": ["profile"], "radiowaves": ["vibrate"],
 }
 
 # SF words that say nothing about a Fluent drawing.
-FLUENT_DROP = {"trianglehead", "compact"}
+FLUENT_DROP = {"trianglehead", "compact", "filled", "gen1", "gen2", "gen3", "homebutton", "crop"}
 
 # Multi-word seed phrases checked against the dotted base before single tokens.
 PHRASES = sorted([k for k in SEED if "." in k], key=lambda s: -s.count("."))
@@ -349,6 +362,14 @@ def ranked_for(sf, pop, maxpop, tag_index, ok, target="material", extra=None):
     terms = expand(sf, concept, target)
     extra = [w.lower() for w in (extra or []) if len(w) > 1]
     terms |= set(extra)
+    obj = set()
+    if target == "fluent" and toks:
+        # the object word always counts, even one the shared DROP or FLUENT_DROP list treats as a
+        # variant (rectangle.*, square.*, circle.* draw that shape; crop.rotate draws a crop)
+        obj = expand(toks[0], [toks[0]], target) | ({toks[0]} if len(toks[0]) > 1 else set())
+        if "portrait" in toks:
+            obj.discard("landscape")      # the rectangle seed's landscape is for the plain rectangle
+        terms |= obj
 
     # How many query terms each candidate matches in its tags.
     tag_hits = {}
@@ -386,8 +407,7 @@ def ranked_for(sf, pop, maxpop, tag_index, ok, target="material", extra=None):
         # enclosure (circle, square) counts as asked for, and a name that has it ranks up.
         enclosure = {t for t in toks if t in ("circle", "square")}
         # The SF name's first word is the object drawn (arrow, chevron, figure); a name that
-        # matches only a modifier (`line`, `next`) is not a candidate for it.
-        obj = expand(toks[0], [toks[0]], target) if toks else set()
+        # matches only a modifier (`line`, `next`) is not a candidate for it (obj, from above).
         obj_tagged = set().union(*(tag_index.get(t, set()) for t in obj)) if obj else set()
         for n in list(score):
             ntok = set(n.split("_"))
@@ -435,9 +455,17 @@ def candidates_for(sf, pop, maxpop, tag_index, ok, target="material"):
     return [n for n, _ in ranked[:MAX_CANDS]]
 
 
+def is_filled(sf, target="material"):
+    """Whether an SF name draws its filled variant. Material keeps its original rule (a `.fill`
+    suffix); for Fluent a `fill` word anywhere counts (rectangle.fill.badge.minus is filled)."""
+    if target == "fluent":
+        return "fill" in sf.split(".")
+    return sf.endswith(".fill")
+
+
 def ok_for(sf, target, ok, ok_filled):
-    """The renderable set a given SF row may pick from (Fluent .fill rows: filled faces only)."""
-    return ok_filled if (target == "fluent" and sf.endswith(".fill")) else ok
+    """The renderable set a given SF row may pick from (Fluent filled rows: filled faces only)."""
+    return ok_filled if (target == "fluent" and is_filled(sf, target)) else ok
 
 
 def gen_for_names(names, target="material"):
@@ -447,7 +475,7 @@ def gen_for_names(names, target="material"):
     for sf in names:
         out.append({
             "sf": sf,
-            "fill": sf.endswith(".fill"),
+            "fill": is_filled(sf, target),
             "candidates": candidates_for(sf, pop, maxpop, tag_index, ok_for(sf, target, ok, ok_filled),
                                          target),
         })

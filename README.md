@@ -201,6 +201,17 @@ better drawing under other words. Feed those lines back as `<sf> | kw: <words>`
 in a names file: `montage.py` shows the current pick as candidate 0 and the
 best new candidates for the SF name plus those words after it.
 
+Name-keyed corrections go in `decisions/fluent_overrides.txt` (the same line
+format as `overrides.txt`, with a Fluent base name; `.fill`/`.nofill` pick the
+face, there is no `@weight`):
+```bash
+python3 apply_overrides.py decisions/fluent_overrides.txt --target=fluent
+python3 finalize.py --target=fluent
+```
+An SF name with `fill` anywhere in it (`rectangle.fill.badge.minus`) is scored
+against Fluent's filled face; the Material map keeps its original rule (a
+`.fill` suffix).
+
 ---
 
 ## Known traps
