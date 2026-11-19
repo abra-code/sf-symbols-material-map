@@ -55,3 +55,8 @@ heart.badge.bolt.fill  heart  62  | plain heart, the bolt badge is missing; same
 document.badge.ellipsis  document  62  | plain document, the ellipsis badge is missing; same score for both twins
 document.badge.ellipsis.fill  document  62  | plain document, the ellipsis badge is missing; same score for both twins
 plus.arrow.trianglehead.clockwise  arrow_clockwise  55  | clockwise arrow without the plus, which is the point
+
+# 2026-11-19, lead review of batch 6 (Apple computers, cars parts, numbers, apps, cameras, calendars, music and more).
+15.arrow.trianglehead.counterclockwise  skip_back_15  72  | SF arrow turns back (arrowhead top left); the scorer read it as forward
+10.arrow.trianglehead.counterclockwise  skip_back_10  72  | same drawing as the other exact-number skips (arc over the number, no circle)
+envelope.circle.fill  mail  60  | plain envelope without the circle, like its outline twin

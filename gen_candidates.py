@@ -273,6 +273,13 @@ FLUENT_SEED = {
     "digitalcrown": ["smartwatch", "crown"], "ipod": ["music", "note"],
     "dot": ["record", "circle", "dot"], "point": ["point", "flow", "dot"],
     "character": ["text", "font"],
+    # batch 6: Apple computers and TV are Fluent laptops, desktops and TVs; car parts are vehicle
+    # glyphs; a humidifier is a drop; Photos memories are images
+    "macbook": ["laptop"], "macmini": ["desktop"], "macpro": ["desktop", "server"],
+    "appletv": ["tv"], "batteryblock": ["battery"], "windshield": ["vehicle", "car"],
+    "headlight": ["lightbulb", "vehicle", "car"], "axle": ["vehicle", "car"],
+    "engine": ["vehicle", "car"], "humidifier": ["drop", "humidity"],
+    "memories": ["image", "photo"], "distribute": ["distributed", "align"],
     "cloud.bolt": ["thunderstorm"], "cloud.sun": ["partly", "cloudy", "day"],
     "cloud.moon": ["partly", "cloudy", "night"], "sun": ["sunny"], "snow": ["snow", "snowflake"],
     "exclamationmark": ["error", "warning", "alert"], "questionmark": ["question"],
@@ -402,6 +409,12 @@ def ranked_for(sf, pop, maxpop, tag_index, ok, target="material", extra=None):
             obj.discard("closed")         # an open lock is lock_open; lock_closed stays the plain
             terms.discard("closed")       # lock and the fallback for lock.badge.*, lock.ipad, ...
         terms |= obj
+        if toks[0].isdigit() and set(toks[1:]) <= ENCLOSED_MODIFIERS | {"alt"}:
+            # 4.square: expand() drops one-character words, so the digit itself would be lost;
+            # Fluent draws digits as number_circle_<n>. Only a digit in an enclosure: in
+            # 1.calendar, 4.lane, 15.arrow.* the digit labels another object, which stays obj
+            terms |= {"number", toks[0]}
+            obj |= {"number", toks[0]}
 
     # How many query terms each candidate matches in its tags.
     tag_hits = {}
