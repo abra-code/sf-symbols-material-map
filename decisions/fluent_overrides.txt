@@ -85,3 +85,54 @@ apps.iphone.badge.plus  phone_add  65  | phone with a plus badge, the app grid o
 phone.badge.clock  call  62  | plain handset, the clock badge is missing; same score for both twins
 phone.connection  call  62  | plain handset, the connection dots are missing; same score for both twins
 phone.connection.fill  call  62  | plain handset, the connection dots are missing; same score for both twins
+
+# 2026-11-19, lead review of batch 9 (animals, letters, comparison signs, digits, cubes, cylinders, windows, badges and more).
+0.square  number_circle_0  65  | same digit in a circle, like the other digit squares
+0.square.fill  number_circle_0  65  | same digit in a circle, like the other digit squares
+3.square  number_circle_3  65  | same digit in a circle, like the other digit squares
+3.square.fill  number_circle_3  65  | same digit in a circle, like the other digit squares
+7.square  number_circle_7  65  | same digit in a circle, like the other digit squares
+7.square.fill  number_circle_7  65  | same digit in a circle, like the other digit squares
+8.square  number_circle_8  65  | same digit in a circle, like the other digit squares
+8.square.fill  number_circle_8  65  | same digit in a circle, like the other digit squares
+greaterthan.square  chevron_circle_right  62  | circle not square, like the chevron squares
+greaterthan.square.fill  chevron_circle_right  62  | circle not square, like the chevron squares
+lessthan.square  chevron_circle_left  62  | circle not square, like the chevron squares
+lessthan.square.fill  chevron_circle_left  62  | circle not square, like the chevron squares
+info.triangle  warning  50  | exclamation mark instead of the i: a different meaning
+info.triangle.fill  warning  50  | exclamation mark instead of the i: a different meaning
+ellipsis.curlybraces  braces_variable  60  | braces with an x inside instead of the dots
+tablecells.fill  table.fill  85  | filled table grid (the script found no candidate: Fluent has no seed for tablecells)
+tablecells.badge.ellipsis  table  62  | plain table, the ellipsis badge is missing; same score for both twins
+tablecells.fill.badge.ellipsis  table  62  | plain table, the ellipsis badge is missing; same score for both twins
+gear.badge.checkmark  settings  62  | plain gear, the badge is missing (missing-badge default)
+gear.badge.questionmark  settings  62  | plain gear, the badge is missing (missing-badge default)
+gear.badge.xmark  settings  62  | plain gear, the badge is missing (missing-badge default)
+hourglass.badge.eye  hourglass  60  | plain hourglass, the badge is missing (missing-badge default)
+hourglass.badge.lock  hourglass  60  | plain hourglass, the badge is missing (missing-badge default)
+hourglass.badge.plus  hourglass  60  | plain hourglass, the badge is missing (missing-badge default)
+microphone.badge.plus  mic  62  | plain mic, the badge is missing (missing-badge default)
+microphone.badge.plus.fill  mic  62  | plain mic, the badge is missing (missing-badge default)
+umbrella.percent  umbrella  62  | plain umbrella, the percent badge is missing (missing-badge default)
+umbrella.percent.fill  umbrella  62  | plain umbrella, the percent badge is missing (missing-badge default)
+desktopcomputer.trianglebadge.exclamationmark  desktop  62  | plain desktop, the warning badge is missing (missing-badge default)
+playpause.circle  play_circle  55  | play without the pause bars, which are half the symbol; same score for both twins
+playpause.circle.fill  play_circle  55  | play without the pause bars, which are half the symbol; same score for both twins
+ant.circle  bug  55  | a bug, not an ant, and no circle; same score for both twins
+ant.circle.fill  bug  55  | a bug, not an ant, and no circle; same score for both twins
+cat.circle.fill  animal_cat  55  | no circle, like its outline twin
+hare.circle.fill  animal_rabbit  55  | no circle, like its outline twin
+tortoise.circle  animal_turtle  65  | no circle; same score for both twins
+cube.circle.fill  cube  60  | no circle, like its outline twin
+cube.transparent  cube  62  | solid cube without the hidden edges; same score for both twins
+film.circle  filmstrip  60  | no circle; same score for both twins
+film.stack.fill  filmstrip  60  | one filmstrip, no stack, like its outline twin
+wind.snow.circle  weather_blowing_snow  65  | no circle; same score for both twins
+diamond.bottomhalf.filled  diamond  55  | outline diamond without the half fill, which carries the meaning (like the ovals and portrait rectangles)
+diamond.lefthalf.filled  diamond  55  | outline diamond without the half fill, which carries the meaning (like the ovals and portrait rectangles)
+diamond.righthalf.filled  diamond  55  | outline diamond without the half fill, which carries the meaning (like the ovals and portrait rectangles)
+diamond.tophalf.filled  diamond  55  | outline diamond without the half fill, which carries the meaning (like the ovals and portrait rectangles)
+triangle.lefthalf.filled  triangle  55  | outline triangle without the half fill, like the other half-filled triangles
+triangle.righthalf.filled  triangle  55  | outline triangle without the half fill, like the other half-filled triangles
+oval.righthalf.filled  oval  50  | outline oval without the half fill, like oval.lefthalf and oval.bottomhalf (batch 5 scored two of the four at 62)
+oval.tophalf.filled  oval  50  | outline oval without the half fill, like oval.lefthalf and oval.bottomhalf (batch 5 scored two of the four at 62)
