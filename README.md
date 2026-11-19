@@ -212,6 +212,30 @@ An SF name with `fill` anywhere in it (`rectangle.fill.badge.minus`) is scored
 against Fluent's filled face; the Material map keeps its original rule (a
 `.fill` suffix).
 
+**Prerequisites for mixing Material and Fluent in one UI.** Both tables hold
+per-symbol choices only: the icon name, the filled face, and for Material the
+`wght` axis where a lighter stroke matches SF better. No row carries a stroke
+or size correction for Fluent, because the gap between the sets is the same for
+every glyph; an integrator that draws Fluent fill-ins beside Material icons
+applies two set-wide rules itself:
+- **Stroke weight.** Measured with `weight_calib.py`'s stroke metric
+  (2 x ink area / perimeter, glyphs scaled to the same size) on close outline
+  matches: Fluent regular draws at about 0.87 of SF regular's stroke (median of
+  90 rows scored 80 or more; quartiles 0.78-1.05), Material at weight 400 at
+  about 1.03, Material at 300 at about 0.81. Beside Material 400, Fluent looks
+  about 15% lighter: thicken Fluent strokes by about 18% (an outline of about
+  9% of the stroke width on each side) or draw the Material icons lighter.
+- **Size.** Every glyph here is compared cropped to its ink box, so the tables
+  record no size offset. Each set pads its glyphs differently inside its design
+  grid, so scale Fluent fill-ins to the ink size of the Material icons around
+  them (or by one measured per-set factor) rather than by point size alone.
+
+Scores below 60 mean "no stand-in": a runtime draws nothing rather than a glyph
+that says something else. A badge that changes the message (forbidden or a
+slash, plus, minus, xmark) is part of the meaning, so a glyph without it scores
+below 60 in both tables; an informational badge (clock, checkmark, question
+mark) may be missing at 60-62.
+
 ---
 
 ## Known traps
