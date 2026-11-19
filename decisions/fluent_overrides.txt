@@ -177,3 +177,46 @@ zipper.page  document_one_page  55  | plain page: the zipper, which carries the 
 parentheses  subtract_parentheses  60  | parentheses with a minus inside, SF draws them empty
 tshirt.circle  shirt  65  | shirt without the circle; same score for both twins
 tshirt.circle.fill  shirt  65  | shirt without the circle; same score for both twins
+
+# 2026-11-19, owner's badge rule: a badge that changes the message (forbidden or slash, plus,
+# minus, xmark) keeps a plain stand-in below 60 when the badge is missing or replaced by another
+# message; a badge with a similar message (an x for a minus, prohibited for an x) caps at 60;
+# informational badges (clock, checkmark, question) keep the 60-62 default.
+hifispeaker.badge.minus  speaker_box  55  | the minus badge, which changes the message, is missing
+hifispeaker.badge.minus.fill  speaker_box  55  | the minus badge, which changes the message, is missing
+hifispeaker.badge.plus  speaker_box  55  | the plus badge, which changes the message, is missing
+hifispeaker.badge.plus.fill  speaker_box  55  | the plus badge, which changes the message, is missing
+envelope.badge.minus  mail_dismiss  60  | an x badge where SF has a minus: a similar message, capped at 60
+envelope.badge.minus.fill  mail_dismiss.fill  60  | an x badge where SF has a minus: a similar message, capped at 60
+bag.badge.minus  shopping_bag_dismiss  60  | an x badge where SF has a minus: a similar message, capped at 60
+checkmark.circle.badge.plus  checkmark_circle  55  | the plus badge, which changes the message, is missing
+checkmark.circle.badge.plus.fill  checkmark_circle  55  | the plus badge, which changes the message, is missing
+microphone.badge.plus  mic  55  | the plus badge, which changes the message, is missing
+microphone.badge.plus.fill  mic  55  | the plus badge, which changes the message, is missing
+hourglass.badge.plus  hourglass  55  | the plus badge, which changes the message, is missing
+arrow.down.circle.badge.xmark  arrow_circle_down  55  | the xmark badge, which changes the message, is missing
+arrow.down.circle.badge.xmark.fill  arrow_circle_down  55  | the xmark badge, which changes the message, is missing
+bolt.badge.xmark  flash  55  | plain bolt: flash_add's plus badge says the opposite of the xmark
+bolt.badge.xmark.fill  flash  55  | plain bolt: flash_add's plus badge says the opposite of the xmark
+bolt.badge.clock  flash  62  | plain bolt: flash_add's plus badge would say "add"; the clock badge is informational
+bolt.badge.clock.fill  flash  62  | plain bolt: flash_add's plus badge would say "add"; the clock badge is informational
+eraser.badge.xmark  eraser  55  | the xmark badge, which changes the message, is missing
+eraser.badge.xmark.fill  eraser  55  | the xmark badge, which changes the message, is missing
+gear.badge.xmark  settings  55  | the xmark badge, which changes the message, is missing
+microphone.badge.xmark  mic_prohibited  60  | a prohibited sign where SF has an x: a similar message, capped at 60
+microphone.badge.xmark.fill  mic_prohibited.fill  60  | a prohibited sign where SF has an x: a similar message, capped at 60
+repeat.badge.xmark  arrow_repeat_all_off  60  | repeat with a slash where SF has an x badge: a similar message, capped at 60
+square.and.arrow.down.badge.xmark  arrow_square_down  55  | the xmark badge, which changes the message, is missing
+square.and.arrow.down.badge.xmark.fill  arrow_square_down  55  | the xmark badge, which changes the message, is missing
+parentheses  subtract_parentheses  55  | a minus inside where SF draws empty parentheses: the extra sign changes the message
+# Names the Material badge corrections took below 60, now in the Fluent gap (judged by the lead).
+at.badge.minus  mention  55  | plain at sign: the minus badge, which changes the message, is missing
+at.badge.plus  mention  55  | plain at sign: the plus badge, which changes the message, is missing
+bag.fill.badge.minus  shopping_bag_dismiss.fill  60  | an x badge where SF has a minus: a similar message, capped at 60
+externaldrive.badge.minus  hard_drive  55  | plain drive: the minus badge, which changes the message, is missing
+externaldrive.badge.plus  hard_drive  55  | plain drive: the plus badge, which changes the message, is missing
+externaldrive.badge.xmark  hard_drive  55  | plain drive: the xmark badge, which changes the message, is missing
+externaldrive.fill.badge.minus  hard_drive.fill  55  | plain drive: the minus badge, which changes the message, is missing
+externaldrive.fill.badge.plus  hard_drive.fill  55  | plain drive: the plus badge, which changes the message, is missing
+externaldrive.fill.badge.xmark  hard_drive.fill  55  | plain drive: the xmark badge, which changes the message, is missing
+cable.connector.slash  usb_off  50  | a slashed USB plug: a different connector, the slash kept

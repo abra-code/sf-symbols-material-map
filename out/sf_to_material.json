@@ -8163,24 +8163,24 @@
     "at.badge.minus": {
       "material": "alternate_email",
       "weight": 300,
-      "score": 80,
+      "score": 55,
       "alternatives": [
         "remove",
         "email",
         "remove_circle_outline"
       ],
-      "note": "Mat@400 28.60px vs SF 21.24px; @300 21.66px closer"
+      "note": "plain at sign: the minus badge, which changes the message, is missing"
     },
     "at.badge.plus": {
       "material": "alternate_email",
       "weight": 300,
-      "score": 80,
+      "score": 55,
       "alternatives": [
         "add",
         "email",
         "add_photo_alternate"
       ],
-      "note": "Mat@400 28.60px vs SF 19.66px; @300 21.66px closer"
+      "note": "plain at sign: the plus badge, which changes the message, is missing"
     },
     "at.circle": {
       "material": "alternate_email",
@@ -8687,23 +8687,23 @@
     },
     "bag.fill.badge.minus": {
       "material": "shopping_bag",
-      "score": 80,
+      "score": 55,
       "alternatives": [
         "remove",
         "remove_shopping_cart",
         "shopping_bag_speed"
       ],
-      "note": "bag.fill.badge.minus \u2192 shopping_bag: badge extra"
+      "note": "plain bag: the minus badge, which changes the message, is missing"
     },
     "bag.fill.badge.plus": {
       "material": "shopping_bag",
-      "score": 80,
+      "score": 55,
       "alternatives": [
         "add",
         "add_shopping_cart",
         "shopping_bag_speed"
       ],
-      "note": "bag.fill.badge.plus \u2192 shopping_bag"
+      "note": "plain bag: the plus badge, which changes the message, is missing"
     },
     "bag.fill.badge.questionmark": {
       "material": "personal_bag_question",
@@ -10776,24 +10776,24 @@
     "bookmark.slash": {
       "material": "bookmark_remove",
       "weight": 300,
-      "score": 65,
+      "score": 60,
       "alternatives": [
         "bookmark",
         "bookmark_border",
         "bookmark_add"
       ],
-      "note": "Mat@400 29.34px vs SF 23.22px; @300 23.31px closer"
+      "note": "a minus where SF has a slash: a similar message, capped at 60"
     },
     "bookmark.slash.fill": {
       "material": "bookmark_remove",
       "fill": true,
-      "score": 65,
+      "score": 60,
       "alternatives": [
         "bookmark",
         "bookmark_border",
         "bookmark_add"
       ],
-      "note": ""
+      "note": "a minus where SF has a slash: a similar message, capped at 60"
     },
     "bookmark.square": {
       "material": "bookmark",
@@ -11825,13 +11825,13 @@
     "cable.connector.slash": {
       "material": "cable",
       "weight": 300,
-      "score": 60,
+      "score": 50,
       "alternatives": [
         "cable_car",
         "trolley_cable_car",
         "settings_ethernet"
       ],
-      "note": "Mat@400 43.06px vs SF 23.15px; @300 34.47px closer"
+      "note": "plain cable, a different connector, and the slash is missing"
     },
     "cable.connector.video": {
       "material": "cable",
@@ -11931,13 +11931,13 @@
     },
     "calendar.badge.minus": {
       "material": "event_busy",
-      "score": 68,
+      "score": 60,
       "alternatives": [
         "event",
         "remove",
         "calendar_today"
       ],
-      "note": "calendar + minus -> event_busy"
+      "note": "an x on the calendar where SF has a minus badge: a similar message, capped at 60"
     },
     "calendar.badge.plus": {
       "material": "calendar_add_on",
@@ -13909,24 +13909,24 @@
     "checkmark.circle.badge.xmark": {
       "material": "check_circle",
       "weight": 300,
-      "score": 80,
+      "score": 50,
       "alternatives": [
         "cancel",
         "playlist_add_check_circle",
         "check"
       ],
-      "note": "Mat@400 28.17px vs SF 22.68px; @300 21.51px closer"
+      "note": "plain check circle says the opposite of the xmark badge"
     },
     "checkmark.circle.badge.xmark.fill": {
       "material": "check_circle",
       "fill": true,
-      "score": 80,
+      "score": 50,
       "alternatives": [
         "cancel",
         "playlist_add_check_circle",
         "check"
       ],
-      "note": "checkmark.circle.badge.xmark.fill \u2192 check_circle"
+      "note": "plain check circle says the opposite of the xmark badge"
     },
     "checkmark.circle.dotted": {
       "material": "check_circle",
@@ -21260,13 +21260,13 @@
     "externaldrive.badge.minus": {
       "material": "hard_drive",
       "weight": 300,
-      "score": 60,
+      "score": 55,
       "alternatives": [
         "storage",
         "remove",
         "hard_drive_2"
       ],
-      "note": "Mat@400 29.33px vs SF 19.55px; @300 21.92px closer"
+      "note": "plain drive: the minus badge, which changes the message, is missing"
     },
     "externaldrive.badge.person.crop": {
       "material": "hard_drive",
@@ -21282,13 +21282,13 @@
     "externaldrive.badge.plus": {
       "material": "hard_drive",
       "weight": 300,
-      "score": 60,
+      "score": 55,
       "alternatives": [
         "storage",
         "add",
         "add_to_drive"
       ],
-      "note": "Mat@400 29.33px vs SF 17.97px; @300 21.92px closer"
+      "note": "plain drive: the plus badge, which changes the message, is missing"
     },
     "externaldrive.badge.questionmark": {
       "material": "hard_drive",
@@ -21326,13 +21326,13 @@
     "externaldrive.badge.xmark": {
       "material": "hard_drive",
       "weight": 300,
-      "score": 60,
+      "score": 55,
       "alternatives": [
         "storage",
         "close",
         "cancel"
       ],
-      "note": "Mat@400 29.33px vs SF 18.36px; @300 21.92px closer"
+      "note": "plain drive: the xmark badge, which changes the message, is missing"
     },
     "externaldrive.connected.to.line.below": {
       "material": "hard_drive",
@@ -21399,13 +21399,13 @@
     },
     "externaldrive.fill.badge.minus": {
       "material": "hard_drive",
-      "score": 60,
+      "score": 55,
       "alternatives": [
         "storage",
         "remove",
         "hard_drive_2"
       ],
-      "note": ""
+      "note": "plain drive: the minus badge, which changes the message, is missing"
     },
     "externaldrive.fill.badge.person.crop": {
       "material": "hard_drive",
@@ -21419,13 +21419,13 @@
     },
     "externaldrive.fill.badge.plus": {
       "material": "hard_drive",
-      "score": 60,
+      "score": 55,
       "alternatives": [
         "storage",
         "add",
         "add_to_drive"
       ],
-      "note": ""
+      "note": "plain drive: the plus badge, which changes the message, is missing"
     },
     "externaldrive.fill.badge.questionmark": {
       "material": "hard_drive",
@@ -21459,13 +21459,13 @@
     },
     "externaldrive.fill.badge.xmark": {
       "material": "hard_drive",
-      "score": 60,
+      "score": 55,
       "alternatives": [
         "storage",
         "close",
         "cancel"
       ],
-      "note": ""
+      "note": "plain drive: the xmark badge, which changes the message, is missing"
     },
     "externaldrive.fill.trianglebadge.exclamationmark": {
       "material": "hard_drive",
@@ -26349,13 +26349,13 @@
     "folder.badge.minus": {
       "material": "folder_delete",
       "weight": 300,
-      "score": 70,
+      "score": 60,
       "alternatives": [
         "folder",
         "remove",
         "remove_circle_outline"
       ],
-      "note": "Mat@400 27.23px vs SF 20.86px; @300 20.33px closer"
+      "note": "a trash can where SF has a minus badge: a similar message, capped at 60"
     },
     "folder.badge.person.crop": {
       "material": "folder_shared",
@@ -26430,13 +26430,13 @@
     "folder.fill.badge.minus": {
       "material": "folder_delete",
       "fill": true,
-      "score": 62,
+      "score": 60,
       "alternatives": [
         "folder",
         "remove",
         "remove_circle_outline"
       ],
-      "note": "folder + removal; current plain `folder` dropped the minus. trash != minus badge, conceptual"
+      "note": "filled folder with a trash can where SF has a minus badge: a similar message, capped at 60 (keeps the filled face the row had)"
     },
     "folder.fill.badge.person.crop": {
       "material": "folder_shared",
@@ -26835,24 +26835,24 @@
     "fuelpump.slash": {
       "material": "local_gas_station",
       "weight": 300,
-      "score": 60,
+      "score": 55,
       "alternatives": [
         "gas_meter",
         "ev_station",
         "oil_barrel"
       ],
-      "note": "Mat@400 28.37px vs SF 19.61px; @300 21.60px closer"
+      "note": "plain pump: the slash, which changes the message, is missing"
     },
     "fuelpump.slash.fill": {
       "material": "local_gas_station",
       "fill": true,
-      "score": 60,
+      "score": 55,
       "alternatives": [
         "gas_meter",
         "ev_station",
         "oil_barrel"
       ],
-      "note": ""
+      "note": "plain pump: the slash, which changes the message, is missing"
     },
     "function": {
       "material": "function",
@@ -28095,26 +28095,26 @@
       "note": "hand.raised.palm.facing.fill \u2192 front_hand"
     },
     "hand.raised.slash": {
-      "material": "front_hand",
+      "material": "do_not_touch",
       "weight": 300,
-      "score": 82,
+      "score": 72,
       "alternatives": [
+        "front_hand",
         "block",
-        "video_camera_front_off",
-        "hand_gesture_off"
+        "video_camera_front_off"
       ],
-      "note": "Mat@400 21.68px vs SF 17.01px; @300 16.96px closer"
+      "note": "Material's slashed hand keeps the slash (front_hand dropped it); the hand is tilted"
     },
     "hand.raised.slash.fill": {
-      "material": "front_hand",
+      "material": "do_not_touch",
       "fill": true,
-      "score": 80,
+      "score": 72,
       "alternatives": [
+        "front_hand",
         "block",
-        "video_camera_front_off",
-        "hand_gesture_off"
+        "video_camera_front_off"
       ],
-      "note": "hand.raised.slash.fill \u2192 front_hand"
+      "note": "Material's slashed hand keeps the slash, like its outline twin"
     },
     "hand.raised.square": {
       "material": "front_hand",
@@ -28709,15 +28709,15 @@
       "note": ""
     },
     "headphones.slash": {
-      "material": "headphones",
+      "material": "headset_off",
       "weight": 300,
-      "score": 82,
+      "score": 70,
       "alternatives": [
+        "headphones",
         "headphones_battery",
-        "support",
-        "headset_mic"
+        "support"
       ],
-      "note": "Mat@400 36.88px vs SF 26.66px; @300 27.89px closer"
+      "note": "slashed headset keeps the slash; the headset adds a microphone"
     },
     "headset": {
       "material": "headset",
@@ -28905,13 +28905,13 @@
     },
     "heart.slash.circle": {
       "material": "heart_minus",
-      "score": 66,
+      "score": 60,
       "alternatives": [
         "heart_broken",
         "favorite",
         "favorite_border"
       ],
-      "note": "slash=negate -> minus; heart_broken meant heartbreak"
+      "note": "a minus where SF has a slash: a similar message, capped at 60"
     },
     "heart.slash.circle.fill": {
       "material": "heart_minus",
@@ -28927,13 +28927,13 @@
     "heart.slash.fill": {
       "material": "heart_minus",
       "fill": true,
-      "score": 66,
+      "score": 60,
       "alternatives": [
         "heart_broken",
         "favorite",
         "favorite_border"
       ],
-      "note": ".fill mirror"
+      "note": "a minus where SF has a slash: a similar message, capped at 60"
     },
     "heart.square": {
       "material": "favorite",
@@ -33185,20 +33185,20 @@
     "ladybug.slash.circle": {
       "material": "pest_control",
       "weight": 300,
-      "score": 62,
+      "score": 50,
       "alternatives": [
         "emoji_nature"
       ],
-      "note": "Mat@400 31.49px vs SF 22.17px; @300 24.50px closer"
+      "note": "plain bug: the slash and the circle are missing"
     },
     "ladybug.slash.circle.fill": {
       "material": "pest_control",
       "fill": true,
-      "score": 62,
+      "score": 50,
       "alternatives": [
         "emoji_nature"
       ],
-      "note": "mirror of ladybug.slash.circle"
+      "note": "plain bug: the slash and the circle are missing"
     },
     "ladybug.slash.fill": {
       "material": "emoji_nature",
@@ -33365,13 +33365,13 @@
     "laptopcomputer.slash": {
       "material": "laptop",
       "weight": 300,
-      "score": 80,
+      "score": 55,
       "alternatives": [
         "laptop_mac",
         "laptop_chromebook",
         "laptop_windows"
       ],
-      "note": "Mat@400 21.75px vs SF 16.72px; @300 16.06px closer"
+      "note": "plain laptop: the slash, which changes the message, is missing"
     },
     "laptopcomputer.trianglebadge.exclamationmark": {
       "material": "laptop",
@@ -41517,26 +41517,26 @@
       "note": "pin.fill \u2192 push_pin"
     },
     "pin.slash": {
-      "material": "push_pin",
+      "material": "keep_off",
       "weight": 300,
-      "score": 80,
+      "score": 78,
       "alternatives": [
+        "push_pin",
         "place",
-        "pin",
-        "offline_pin_off"
+        "pin"
       ],
-      "note": "Mat@400 29.14px vs SF 20.42px; @300 23.03px closer"
+      "note": "slashed push pin keeps the slash (push_pin dropped it)"
     },
     "pin.slash.fill": {
-      "material": "push_pin",
+      "material": "keep_off",
       "fill": true,
-      "score": 50,
+      "score": 78,
       "alternatives": [
+        "push_pin",
         "place",
-        "pin",
-        "offline_pin_off"
+        "pin"
       ],
-      "note": "pin slashed"
+      "note": "slashed push pin, like its outline twin (was push_pin 50)"
     },
     "pin.square": {
       "material": "push_pin",

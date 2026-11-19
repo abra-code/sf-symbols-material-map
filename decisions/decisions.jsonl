@@ -1051,8 +1051,8 @@
 {"sf": "asterisk.circle", "material": "asterisk", "score": 75, "fill": false, "alts": ["mail_asterisk", "inbox_text_asterisk", "settings_suggest"], "note": "Mat@400 34.94px vs SF 24.02px; @300 26.35px closer", "tier": "manual", "weight": 300}
 {"sf": "asterisk.circle.fill", "material": "asterisk", "score": 75, "fill": true, "alts": ["mail_asterisk", "inbox_text_asterisk", "settings_suggest"], "note": "", "tier": "strong"}
 {"sf": "at", "material": "alternate_email", "score": 95, "fill": false, "alts": ["email", "add_photo_alternate", "mark_email_read"], "note": "Mat@400 28.60px vs SF 21.72px; @300 21.66px closer", "tier": "manual", "weight": 300}
-{"sf": "at.badge.minus", "material": "alternate_email", "score": 80, "fill": false, "alts": ["remove", "email", "remove_circle_outline"], "note": "Mat@400 28.60px vs SF 21.24px; @300 21.66px closer", "tier": "manual", "weight": 300}
-{"sf": "at.badge.plus", "material": "alternate_email", "score": 80, "fill": false, "alts": ["add", "email", "add_photo_alternate"], "note": "Mat@400 28.60px vs SF 19.66px; @300 21.66px closer", "tier": "manual", "weight": 300}
+{"sf": "at.badge.minus", "material": "alternate_email", "score": 55, "fill": false, "alts": ["remove", "email", "remove_circle_outline"], "note": "plain at sign: the minus badge, which changes the message, is missing", "tier": "manual", "weight": 300}
+{"sf": "at.badge.plus", "material": "alternate_email", "score": 55, "fill": false, "alts": ["add", "email", "add_photo_alternate"], "note": "plain at sign: the plus badge, which changes the message, is missing", "tier": "manual", "weight": 300}
 {"sf": "at.circle", "material": "alternate_email", "score": 80, "fill": false, "alts": ["email", "swap_horizontal_circle", "add_photo_alternate"], "note": "Mat@400 28.60px vs SF 21.89px; @300 21.66px closer", "tier": "manual", "weight": 300}
 {"sf": "at.circle.fill", "material": "alternate_email", "score": 80, "fill": true, "alts": ["email", "swap_horizontal_circle", "add_photo_alternate"], "note": "at.circle.fill → alternate_email", "tier": "strong"}
 {"sf": "atom", "material": null, "score": 0, "fill": false, "alts": ["science", "feed", "rss_feed"], "note": "atomic orbitals; \"science\" is a flask (wrong); no Material atom", "tier": "manual"}
@@ -1135,8 +1135,8 @@
 {"sf": "bag.circle", "material": "shopping_bag", "score": 65, "fill": false, "alts": ["shopping_bag_speed", "shopping_cart", "shopping_basket"], "note": "bag in circle -> shopping_bag", "tier": "ambiguous"}
 {"sf": "bag.circle.fill", "material": "shopping_bag", "score": 65, "fill": true, "alts": ["shopping_bag_speed", "shopping_cart", "shopping_basket"], "note": "", "tier": "ambiguous"}
 {"sf": "bag.fill", "material": "shopping_bag", "score": 95, "fill": true, "alts": ["shopping_bag_speed", "shopping_cart", "shopping_basket"], "note": "", "tier": "strong"}
-{"sf": "bag.fill.badge.minus", "material": "shopping_bag", "score": 80, "fill": false, "alts": ["remove", "remove_shopping_cart", "shopping_bag_speed"], "note": "bag.fill.badge.minus → shopping_bag: badge extra", "tier": "strong"}
-{"sf": "bag.fill.badge.plus", "material": "shopping_bag", "score": 80, "fill": false, "alts": ["add", "add_shopping_cart", "shopping_bag_speed"], "note": "bag.fill.badge.plus → shopping_bag", "tier": "strong"}
+{"sf": "bag.fill.badge.minus", "material": "shopping_bag", "score": 55, "fill": false, "alts": ["remove", "remove_shopping_cart", "shopping_bag_speed"], "note": "plain bag: the minus badge, which changes the message, is missing", "tier": "manual"}
+{"sf": "bag.fill.badge.plus", "material": "shopping_bag", "score": 55, "fill": false, "alts": ["add", "add_shopping_cart", "shopping_bag_speed"], "note": "plain bag: the plus badge, which changes the message, is missing", "tier": "manual"}
 {"sf": "bag.fill.badge.questionmark", "material": "personal_bag_question", "score": 75, "fill": false, "alts": ["shopping_bag", "help", "shopping_bag_speed"], "note": "filled bag + question badge, exact", "tier": "manual"}
 {"sf": "bahtsign", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "bahtsign.arrow.trianglehead.counterclockwise.rotate.90", "material": "autorenew", "score": 42, "fill": false, "alts": ["sync", "rotate_90_degrees_ccw", "rotate_90_degrees_cw"], "note": "baht + sync", "tier": "ambiguous"}
@@ -1362,8 +1362,8 @@
 {"sf": "bookmark.circle", "material": "bookmark", "score": 75, "fill": false, "alts": ["bookmark_border", "bookmark_add", "bookmark_added"], "note": "bookmark", "tier": "strong"}
 {"sf": "bookmark.circle.fill", "material": "bookmark", "score": 75, "fill": true, "alts": ["bookmark_border", "bookmark_add", "bookmark_added"], "note": "", "tier": "strong"}
 {"sf": "bookmark.fill", "material": "bookmark", "score": 94, "fill": true, "alts": [], "note": "", "tier": "pilot"}
-{"sf": "bookmark.slash", "material": "bookmark_remove", "score": 65, "fill": false, "alts": ["bookmark", "bookmark_border", "bookmark_add"], "note": "Mat@400 29.34px vs SF 23.22px; @300 23.31px closer", "tier": "manual", "weight": 300}
-{"sf": "bookmark.slash.fill", "material": "bookmark_remove", "score": 65, "fill": true, "alts": ["bookmark", "bookmark_border", "bookmark_add"], "note": "", "tier": "strong"}
+{"sf": "bookmark.slash", "material": "bookmark_remove", "score": 60, "fill": false, "alts": ["bookmark", "bookmark_border", "bookmark_add"], "note": "a minus where SF has a slash: a similar message, capped at 60", "tier": "manual", "weight": 300}
+{"sf": "bookmark.slash.fill", "material": "bookmark_remove", "score": 60, "fill": true, "alts": ["bookmark", "bookmark_border", "bookmark_add"], "note": "a minus where SF has a slash: a similar message, capped at 60", "tier": "manual"}
 {"sf": "bookmark.square", "material": "bookmark", "score": 65, "fill": false, "alts": ["bookmark_border", "bookmark_add", "bookmark_added"], "note": "bookmark in square", "tier": "strong"}
 {"sf": "bookmark.square.fill", "material": "bookmark", "score": 65, "fill": true, "alts": ["bookmark_border", "bookmark_add", "bookmark_added"], "note": "", "tier": "strong"}
 {"sf": "books.vertical", "material": "library_books", "score": 95, "fill": false, "alts": ["local_library", "books_movies_and_music", "video_library"], "note": "Mat@400 30.70px vs SF 17.94px; @300 24.58px closer", "tier": "manual", "weight": 300}
@@ -1475,7 +1475,7 @@
 {"sf": "cable.coaxial", "material": "cable", "score": 70, "fill": false, "alts": ["cable_car", "trolley_cable_car", "settings_ethernet"], "note": "Mat@400 43.06px vs SF 21.43px; @300 34.47px closer", "tier": "manual", "weight": 300}
 {"sf": "cable.connector", "material": "cable", "score": 80, "fill": false, "alts": ["cable_car", "trolley_cable_car", "settings_ethernet"], "note": "Mat@400 43.06px vs SF 36.54px; @300 34.47px closer", "tier": "manual", "weight": 300}
 {"sf": "cable.connector.horizontal", "material": "cable", "score": 82, "fill": false, "alts": ["horizontal_rule", "swap_horizontal_circle", "horizontal_split"], "note": "Mat@400 43.06px vs SF 36.70px; @300 34.47px closer", "tier": "manual", "weight": 300}
-{"sf": "cable.connector.slash", "material": "cable", "score": 60, "fill": false, "alts": ["cable_car", "trolley_cable_car", "settings_ethernet"], "note": "Mat@400 43.06px vs SF 23.15px; @300 34.47px closer", "tier": "manual", "weight": 300}
+{"sf": "cable.connector.slash", "material": "cable", "score": 50, "fill": false, "alts": ["cable_car", "trolley_cable_car", "settings_ethernet"], "note": "plain cable, a different connector, and the slash is missing", "tier": "manual", "weight": 300}
 {"sf": "cable.connector.video", "material": "cable", "score": 62, "fill": false, "alts": ["videocam", "video_library", "ondemand_video"], "note": "Mat@400 43.06px vs SF 28.05px; @300 34.47px closer", "tier": "manual", "weight": 300}
 {"sf": "cablecar", "material": "cable_car", "score": 75, "fill": false, "alts": [], "note": "weight: @100 -> @200 (thin)", "tier": "manual", "weight": 200}
 {"sf": "cablecar.fill", "material": "cable_car", "score": 75, "fill": true, "alts": [], "note": "weight: @100 -> @200 (thin)", "tier": "manual", "weight": 200}
@@ -1486,7 +1486,7 @@
 {"sf": "calendar.badge.clock", "material": "calendar_clock", "score": 80, "fill": false, "alts": ["schedule", "event", "calendar_month"], "note": "calendar + clock -> calendar_clock", "tier": "ambiguous"}
 {"sf": "calendar.badge.exclamationmark", "material": "event", "score": 55, "fill": false, "alts": ["priority", "warning", "error"], "note": "calendar + exclamation -> event", "tier": "ambiguous"}
 {"sf": "calendar.badge.lock", "material": "calendar_lock", "score": 80, "fill": false, "alts": ["event", "lock", "calendar_today"], "note": "calendar + lock -> calendar_lock", "tier": "ambiguous"}
-{"sf": "calendar.badge.minus", "material": "event_busy", "score": 68, "fill": false, "alts": ["event", "remove", "calendar_today"], "note": "calendar + minus -> event_busy", "tier": "ambiguous"}
+{"sf": "calendar.badge.minus", "material": "event_busy", "score": 60, "fill": false, "alts": ["event", "remove", "calendar_today"], "note": "an x on the calendar where SF has a minus badge: a similar message, capped at 60", "tier": "manual"}
 {"sf": "calendar.badge.plus", "material": "calendar_add_on", "score": 78, "fill": false, "alts": ["event", "add", "notification_add"], "note": "calendar + plus -> calendar_add_on", "tier": "ambiguous"}
 {"sf": "calendar.circle", "material": "event", "score": 80, "fill": false, "alts": ["calendar_today", "date_range", "calendar_month"], "note": "Mat@400 28.62px vs SF 19.73px; @300 21.81px closer", "tier": "manual", "weight": 300}
 {"sf": "calendar.circle.fill", "material": "event", "score": 70, "fill": true, "alts": ["calendar_today", "date_range", "calendar_month"], "note": "calendar = event", "tier": "strong"}
@@ -1903,8 +1903,8 @@
 {"sf": "checkmark.circle.badge.plus.fill", "material": "check_circle", "score": 58, "fill": true, "alts": ["playlist_add_check_circle", "playlist_add_circle", "add_circle"], "note": "", "tier": "ambiguous"}
 {"sf": "checkmark.circle.badge.questionmark", "material": "check_circle", "score": 80, "fill": false, "alts": ["playlist_add_check_circle", "check", "task"], "note": "Mat@400 28.17px vs SF 22.97px; @300 21.51px closer", "tier": "manual", "weight": 300}
 {"sf": "checkmark.circle.badge.questionmark.fill", "material": "check_circle", "score": 80, "fill": true, "alts": ["playlist_add_check_circle", "check", "task"], "note": "checkmark.circle.badge.questionmark.fill → check_circle", "tier": "strong"}
-{"sf": "checkmark.circle.badge.xmark", "material": "check_circle", "score": 80, "fill": false, "alts": ["cancel", "playlist_add_check_circle", "check"], "note": "Mat@400 28.17px vs SF 22.68px; @300 21.51px closer", "tier": "manual", "weight": 300}
-{"sf": "checkmark.circle.badge.xmark.fill", "material": "check_circle", "score": 80, "fill": true, "alts": ["cancel", "playlist_add_check_circle", "check"], "note": "checkmark.circle.badge.xmark.fill → check_circle", "tier": "strong"}
+{"sf": "checkmark.circle.badge.xmark", "material": "check_circle", "score": 50, "fill": false, "alts": ["cancel", "playlist_add_check_circle", "check"], "note": "plain check circle says the opposite of the xmark badge", "tier": "manual", "weight": 300}
+{"sf": "checkmark.circle.badge.xmark.fill", "material": "check_circle", "score": 50, "fill": true, "alts": ["cancel", "playlist_add_check_circle", "check"], "note": "plain check circle says the opposite of the xmark badge", "tier": "manual"}
 {"sf": "checkmark.circle.dotted", "material": "check_circle", "score": 80, "fill": false, "alts": ["playlist_add_check_circle", "check", "task"], "note": "Mat@400 28.17px vs SF 14.50px; @300 21.51px closer", "tier": "manual", "weight": 300}
 {"sf": "checkmark.circle.fill", "material": "check_circle", "score": 95, "fill": true, "alts": [], "note": "", "tier": "pilot"}
 {"sf": "checkmark.circle.trianglebadge.exclamationmark", "material": "check_circle", "score": 60, "fill": false, "alts": ["playlist_add_check_circle", "check", "priority"], "note": "Mat@400 28.17px vs SF 21.62px; @300 21.51px closer", "tier": "manual", "weight": 300}
@@ -2755,26 +2755,26 @@
 {"sf": "externaldrive.badge.checkmark", "material": "hard_drive", "score": 60, "fill": false, "alts": ["task", "check", "storage"], "note": "Mat@400 29.33px vs SF 19.05px; @300 21.92px closer", "tier": "manual", "weight": 300}
 {"sf": "externaldrive.badge.exclamationmark", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "priority", "warning"], "note": "Mat@400 29.33px vs SF 19.53px; @300 21.92px closer", "tier": "manual", "weight": 300}
 {"sf": "externaldrive.badge.icloud", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "hard_drive_2", "bluetooth_drive"], "note": "Mat@400 29.33px vs SF 21.02px; @300 21.92px closer", "tier": "manual", "weight": 300}
-{"sf": "externaldrive.badge.minus", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "remove", "hard_drive_2"], "note": "Mat@400 29.33px vs SF 19.55px; @300 21.92px closer", "tier": "manual", "weight": 300}
+{"sf": "externaldrive.badge.minus", "material": "hard_drive", "score": 55, "fill": false, "alts": ["storage", "remove", "hard_drive_2"], "note": "plain drive: the minus badge, which changes the message, is missing", "tier": "manual", "weight": 300}
 {"sf": "externaldrive.badge.person.crop", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "person", "crop"], "note": "Mat@400 29.33px vs SF 17.23px; @300 21.92px closer", "tier": "manual", "weight": 300}
-{"sf": "externaldrive.badge.plus", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "add", "add_to_drive"], "note": "Mat@400 29.33px vs SF 17.97px; @300 21.92px closer", "tier": "manual", "weight": 300}
+{"sf": "externaldrive.badge.plus", "material": "hard_drive", "score": 55, "fill": false, "alts": ["storage", "add", "add_to_drive"], "note": "plain drive: the plus badge, which changes the message, is missing", "tier": "manual", "weight": 300}
 {"sf": "externaldrive.badge.questionmark", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "help", "hard_drive_2"], "note": "Mat@400 29.33px vs SF 18.64px; @300 21.92px closer", "tier": "manual", "weight": 300}
 {"sf": "externaldrive.badge.timemachine", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "hard_drive_2", "bluetooth_drive"], "note": "Mat@400 29.33px vs SF 13.83px; @300 21.92px closer", "tier": "manual", "weight": 300}
 {"sf": "externaldrive.badge.wifi", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "wifi", "hard_drive_2"], "note": "Mat@400 29.33px vs SF 15.33px; @300 21.92px closer", "tier": "manual", "weight": 300}
-{"sf": "externaldrive.badge.xmark", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "close", "cancel"], "note": "Mat@400 29.33px vs SF 18.36px; @300 21.92px closer", "tier": "manual", "weight": 300}
+{"sf": "externaldrive.badge.xmark", "material": "hard_drive", "score": 55, "fill": false, "alts": ["storage", "close", "cancel"], "note": "plain drive: the xmark badge, which changes the message, is missing", "tier": "manual", "weight": 300}
 {"sf": "externaldrive.connected.to.line.below", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "hard_drive_2", "bluetooth_drive"], "note": "Mat@400 29.33px vs SF 21.53px; @300 21.92px closer", "tier": "manual", "weight": 300}
 {"sf": "externaldrive.connected.to.line.below.fill", "material": "hard_drive", "score": 60, "fill": true, "alts": ["storage", "hard_drive_2", "bluetooth_drive"], "note": "", "tier": "ambiguous"}
 {"sf": "externaldrive.fill", "material": "hard_drive", "score": 75, "fill": true, "alts": ["storage", "hard_drive_2", "bluetooth_drive"], "note": "solid external drive", "tier": "ambiguous"}
 {"sf": "externaldrive.fill.badge.checkmark", "material": "hard_drive", "score": 60, "fill": false, "alts": ["task", "check", "storage"], "note": "drive+check badge", "tier": "ambiguous"}
 {"sf": "externaldrive.fill.badge.exclamationmark", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "priority", "warning"], "note": "", "tier": "ambiguous"}
 {"sf": "externaldrive.fill.badge.icloud", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "hard_drive_2", "bluetooth_drive"], "note": "", "tier": "ambiguous"}
-{"sf": "externaldrive.fill.badge.minus", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "remove", "hard_drive_2"], "note": "", "tier": "ambiguous"}
+{"sf": "externaldrive.fill.badge.minus", "material": "hard_drive", "score": 55, "fill": false, "alts": ["storage", "remove", "hard_drive_2"], "note": "plain drive: the minus badge, which changes the message, is missing", "tier": "manual"}
 {"sf": "externaldrive.fill.badge.person.crop", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "person", "crop"], "note": "", "tier": "ambiguous"}
-{"sf": "externaldrive.fill.badge.plus", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "add", "add_to_drive"], "note": "", "tier": "ambiguous"}
+{"sf": "externaldrive.fill.badge.plus", "material": "hard_drive", "score": 55, "fill": false, "alts": ["storage", "add", "add_to_drive"], "note": "plain drive: the plus badge, which changes the message, is missing", "tier": "manual"}
 {"sf": "externaldrive.fill.badge.questionmark", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "help", "hard_drive_2"], "note": "", "tier": "ambiguous"}
 {"sf": "externaldrive.fill.badge.timemachine", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "hard_drive_2", "bluetooth_drive"], "note": "drive badge", "tier": "ambiguous"}
 {"sf": "externaldrive.fill.badge.wifi", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "wifi", "hard_drive_2"], "note": "", "tier": "ambiguous"}
-{"sf": "externaldrive.fill.badge.xmark", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "close", "cancel"], "note": "", "tier": "ambiguous"}
+{"sf": "externaldrive.fill.badge.xmark", "material": "hard_drive", "score": 55, "fill": false, "alts": ["storage", "close", "cancel"], "note": "plain drive: the xmark badge, which changes the message, is missing", "tier": "manual"}
 {"sf": "externaldrive.fill.trianglebadge.exclamationmark", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "priority", "warning"], "note": "", "tier": "ambiguous"}
 {"sf": "externaldrive.trianglebadge.exclamationmark", "material": "hard_drive", "score": 60, "fill": false, "alts": ["storage", "priority", "warning"], "note": "Mat@400 29.33px vs SF 18.63px; @300 21.92px closer", "tier": "manual", "weight": 300}
 {"sf": "eye", "material": "visibility", "score": 95, "fill": false, "alts": [], "note": "", "tier": "pilot"}
@@ -3299,7 +3299,7 @@
 {"sf": "fn", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "folder", "material": "folder", "score": 94, "fill": false, "alts": ["folder_open"], "note": "Mat@400 30.34px vs SF 21.33px; @300 22.62px closer", "tier": "manual", "weight": 300}
 {"sf": "folder.badge.gearshape", "material": "folder_managed", "score": 60, "fill": false, "alts": ["settings", "folder", "admin_panel_settings"], "note": "Mat@400 26.77px vs SF 19.26px; @300 20.76px closer", "tier": "manual", "weight": 300}
-{"sf": "folder.badge.minus", "material": "folder_delete", "score": 70, "fill": false, "alts": ["folder", "remove", "remove_circle_outline"], "note": "Mat@400 27.23px vs SF 20.86px; @300 20.33px closer", "tier": "manual", "weight": 300}
+{"sf": "folder.badge.minus", "material": "folder_delete", "score": 60, "fill": false, "alts": ["folder", "remove", "remove_circle_outline"], "note": "a trash can where SF has a minus badge: a similar message, capped at 60", "tier": "manual", "weight": 300}
 {"sf": "folder.badge.person.crop", "material": "folder_shared", "score": 70, "fill": false, "alts": ["person", "folder", "crop"], "note": "Mat@400 29.18px vs SF 18.43px; @300 22.50px closer", "tier": "manual", "weight": 300}
 {"sf": "folder.badge.plus", "material": "create_new_folder", "score": 80, "fill": false, "alts": ["add", "folder", "note_add"], "note": "Mat@400 29.20px vs SF 19.20px; @300 21.89px closer", "tier": "manual", "weight": 300}
 {"sf": "folder.badge.questionmark", "material": "folder", "score": 55, "fill": false, "alts": ["help", "folder_info", "help_outline"], "note": "folder+?", "tier": "ambiguous"}
@@ -3307,7 +3307,7 @@
 {"sf": "folder.circle.fill", "material": "folder", "score": 85, "fill": true, "alts": ["folder_open", "create_new_folder", "folder_shared"], "note": "folder", "tier": "strong"}
 {"sf": "folder.fill", "material": "folder", "score": 92, "fill": true, "alts": [], "note": "", "tier": "pilot"}
 {"sf": "folder.fill.badge.gearshape", "material": "folder_managed", "score": 60, "fill": false, "alts": ["settings", "folder", "admin_panel_settings"], "note": "folder+gear ~ folder_managed", "tier": "ambiguous"}
-{"sf": "folder.fill.badge.minus", "material": "folder_delete", "score": 62, "fill": true, "alts": ["folder", "remove", "remove_circle_outline"], "note": "folder + removal; current plain `folder` dropped the minus. trash != minus badge, conceptual", "tier": "manual"}
+{"sf": "folder.fill.badge.minus", "material": "folder_delete", "score": 60, "fill": true, "alts": ["folder", "remove", "remove_circle_outline"], "note": "filled folder with a trash can where SF has a minus badge: a similar message, capped at 60 (keeps the filled face the row had)", "tier": "manual"}
 {"sf": "folder.fill.badge.person.crop", "material": "folder_shared", "score": 70, "fill": false, "alts": ["person", "folder", "crop"], "note": "folder+person", "tier": "ambiguous"}
 {"sf": "folder.fill.badge.plus", "material": "create_new_folder", "score": 80, "fill": false, "alts": ["add", "folder", "note_add"], "note": "folder+plus", "tier": "ambiguous"}
 {"sf": "folder.fill.badge.questionmark", "material": "folder_info", "score": 62, "fill": false, "alts": ["folder", "help", "help_outline"], "note": "folder + badge (? -> info; no folder_question exists)", "tier": "manual"}
@@ -3356,8 +3356,8 @@
 {"sf": "fuelpump.exclamationmark", "material": "local_gas_station", "score": 50, "fill": false, "alts": ["priority", "warning", "error"], "note": "fuel pump+!", "tier": "ambiguous"}
 {"sf": "fuelpump.exclamationmark.fill", "material": "local_gas_station", "score": 50, "fill": true, "alts": ["priority", "warning", "error"], "note": "", "tier": "ambiguous"}
 {"sf": "fuelpump.fill", "material": "local_gas_station", "score": 80, "fill": true, "alts": ["gas_meter", "ev_station", "oil_barrel"], "note": "fuel pump fill", "tier": "ambiguous"}
-{"sf": "fuelpump.slash", "material": "local_gas_station", "score": 60, "fill": false, "alts": ["gas_meter", "ev_station", "oil_barrel"], "note": "Mat@400 28.37px vs SF 19.61px; @300 21.60px closer", "tier": "manual", "weight": 300}
-{"sf": "fuelpump.slash.fill", "material": "local_gas_station", "score": 60, "fill": true, "alts": ["gas_meter", "ev_station", "oil_barrel"], "note": "", "tier": "ambiguous"}
+{"sf": "fuelpump.slash", "material": "local_gas_station", "score": 55, "fill": false, "alts": ["gas_meter", "ev_station", "oil_barrel"], "note": "plain pump: the slash, which changes the message, is missing", "tier": "manual", "weight": 300}
+{"sf": "fuelpump.slash.fill", "material": "local_gas_station", "score": 55, "fill": true, "alts": ["gas_meter", "ev_station", "oil_barrel"], "note": "plain pump: the slash, which changes the message, is missing", "tier": "manual"}
 {"sf": "fuelpump.thermometer", "material": null, "score": 0, "fill": false, "alts": ["thermometer", "thermostat", "device_thermostat"], "note": "user: no faithful Material equivalent (automotive/AR)", "tier": "manual"}
 {"sf": "fuelpump.thermometer.fill", "material": null, "score": 0, "fill": true, "alts": ["thermometer", "thermostat", "device_thermostat"], "note": "user: no faithful Material equivalent (automotive/AR)", "tier": "manual"}
 {"sf": "function", "material": "function", "score": 85, "fill": false, "alts": ["functions", "save", "apps"], "note": "Mat@400 32.44px vs SF 16.59px; @300 23.66px closer", "tier": "manual", "weight": 300}
@@ -3515,8 +3515,8 @@
 {"sf": "hand.raised.fingers.spread.fill", "material": "front_hand", "score": 88, "fill": true, "alts": ["block", "person_raised_hand", "back_hand"], "note": "hand.raised.fingers.spread.fill → front_hand", "tier": "strong"}
 {"sf": "hand.raised.palm.facing", "material": "front_hand", "score": 90, "fill": false, "alts": ["block", "person_raised_hand", "back_hand"], "note": "Mat@400 21.68px vs SF 16.32px; @300 16.96px closer", "tier": "manual", "weight": 300}
 {"sf": "hand.raised.palm.facing.fill", "material": "front_hand", "score": 88, "fill": true, "alts": ["block", "person_raised_hand", "back_hand"], "note": "hand.raised.palm.facing.fill → front_hand", "tier": "strong"}
-{"sf": "hand.raised.slash", "material": "front_hand", "score": 82, "fill": false, "alts": ["block", "video_camera_front_off", "hand_gesture_off"], "note": "Mat@400 21.68px vs SF 17.01px; @300 16.96px closer", "tier": "manual", "weight": 300}
-{"sf": "hand.raised.slash.fill", "material": "front_hand", "score": 80, "fill": true, "alts": ["block", "video_camera_front_off", "hand_gesture_off"], "note": "hand.raised.slash.fill → front_hand", "tier": "strong"}
+{"sf": "hand.raised.slash", "material": "do_not_touch", "score": 72, "fill": false, "alts": ["front_hand", "block", "video_camera_front_off"], "note": "Material's slashed hand keeps the slash (front_hand dropped it); the hand is tilted", "tier": "manual", "weight": 300}
+{"sf": "hand.raised.slash.fill", "material": "do_not_touch", "score": 72, "fill": true, "alts": ["front_hand", "block", "video_camera_front_off"], "note": "Material's slashed hand keeps the slash, like its outline twin", "tier": "manual"}
 {"sf": "hand.raised.square", "material": "front_hand", "score": 82, "fill": false, "alts": ["block", "person_raised_hand", "cancel"], "note": "hand.raised.square → front_hand: square wrapper", "tier": "strong"}
 {"sf": "hand.raised.square.fill", "material": "front_hand", "score": 80, "fill": true, "alts": ["block", "person_raised_hand", "cancel"], "note": "hand.raised.square.fill → front_hand", "tier": "strong"}
 {"sf": "hand.raised.square.on.square", "material": "front_hand", "score": 45, "fill": false, "alts": ["block", "person_raised_hand", "cancel"], "note": "hand+squares", "tier": "strong"}
@@ -3580,7 +3580,7 @@
 {"sf": "headphones.over.ear", "material": "headphones", "score": 88, "fill": false, "alts": ["hearing", "hearing_disabled", "headphones_battery"], "note": "headphones", "tier": "ambiguous"}
 {"sf": "headphones.sensor.tag.radiowaves.left.and.right", "material": "sell", "score": 35, "fill": false, "alts": ["east", "west", "label"], "note": "headphones+sensor", "tier": "ambiguous"}
 {"sf": "headphones.sensor.tag.radiowaves.left.and.right.fill", "material": "sell", "score": 35, "fill": true, "alts": ["east", "west", "label"], "note": "", "tier": "ambiguous"}
-{"sf": "headphones.slash", "material": "headphones", "score": 82, "fill": false, "alts": ["headphones_battery", "support", "headset_mic"], "note": "Mat@400 36.88px vs SF 26.66px; @300 27.89px closer", "tier": "manual", "weight": 300}
+{"sf": "headphones.slash", "material": "headset_off", "score": 70, "fill": false, "alts": ["headphones", "headphones_battery", "support"], "note": "slashed headset keeps the slash; the headset adds a microphone", "tier": "manual", "weight": 300}
 {"sf": "headset", "material": "headset", "score": 93, "fill": false, "alts": ["headset_mic", "headset_off", "support_agent"], "note": "Mat@400 36.88px vs SF 25.30px; @300 27.89px closer", "tier": "manual", "weight": 300}
 {"sf": "headset.circle", "material": "headset", "score": 88, "fill": false, "alts": ["headset_mic", "headset_off", "support_agent"], "note": "Mat@400 36.88px vs SF 22.88px; @300 27.89px closer", "tier": "manual", "weight": 300}
 {"sf": "headset.circle.fill", "material": "headset", "score": 85, "fill": true, "alts": ["headset_mic", "headset_off", "support_agent"], "note": "headset.circle.fill → headset", "tier": "strong"}
@@ -3600,9 +3600,9 @@
 {"sf": "heart.rectangle", "material": "favorite", "score": 82, "fill": false, "alts": ["favorite_border", "heart_broken", "heart_plus"], "note": "heart.rectangle → favorite: rect wrapper", "tier": "strong"}
 {"sf": "heart.rectangle.fill", "material": "favorite", "score": 80, "fill": true, "alts": ["favorite_border", "heart_broken", "heart_plus"], "note": "heart.rectangle.fill → favorite", "tier": "strong"}
 {"sf": "heart.slash", "material": "heart_broken", "score": 50, "fill": false, "alts": ["favorite"], "note": "No Material 'slashed heart'. heart_broken is a different metaphor - needs a manual choice.", "tier": "pilot"}
-{"sf": "heart.slash.circle", "material": "heart_minus", "score": 66, "fill": false, "alts": ["heart_broken", "favorite", "favorite_border"], "note": "slash=negate -> minus; heart_broken meant heartbreak", "tier": "manual"}
+{"sf": "heart.slash.circle", "material": "heart_minus", "score": 60, "fill": false, "alts": ["heart_broken", "favorite", "favorite_border"], "note": "a minus where SF has a slash: a similar message, capped at 60", "tier": "manual"}
 {"sf": "heart.slash.circle.fill", "material": "heart_minus", "score": 66, "fill": true, "alts": ["heart_broken", "favorite", "favorite_border"], "note": ".fill mirror", "tier": "manual"}
-{"sf": "heart.slash.fill", "material": "heart_minus", "score": 66, "fill": true, "alts": ["heart_broken", "favorite", "favorite_border"], "note": ".fill mirror", "tier": "manual"}
+{"sf": "heart.slash.fill", "material": "heart_minus", "score": 60, "fill": true, "alts": ["heart_broken", "favorite", "favorite_border"], "note": "a minus where SF has a slash: a similar message, capped at 60", "tier": "manual"}
 {"sf": "heart.square", "material": "favorite", "score": 82, "fill": false, "alts": ["favorite_border", "heart_broken", "heart_plus"], "note": "heart.square → favorite: square wrapper", "tier": "strong"}
 {"sf": "heart.square.fill", "material": "favorite", "score": 80, "fill": true, "alts": ["favorite_border", "heart_broken", "heart_plus"], "note": "heart.square.fill → favorite", "tier": "strong"}
 {"sf": "heart.text.clipboard", "material": "favorite", "score": 45, "fill": false, "alts": ["text_format", "format_color_text", "format_text_overflow"], "note": "heart+clipboard", "tier": "ambiguous"}
@@ -4165,8 +4165,8 @@
 {"sf": "ladybug.circle.fill", "material": "emoji_nature", "score": 60, "fill": true, "alts": [], "note": "", "tier": "ambiguous"}
 {"sf": "ladybug.fill", "material": "bug_report", "score": 64, "fill": true, "alts": ["emoji_nature"], "note": ".fill mirror", "tier": "manual"}
 {"sf": "ladybug.slash", "material": "emoji_nature", "score": 50, "fill": false, "alts": [], "note": "ladybug slashed", "tier": "ambiguous"}
-{"sf": "ladybug.slash.circle", "material": "pest_control", "score": 62, "fill": false, "alts": ["emoji_nature"], "note": "Mat@400 31.49px vs SF 22.17px; @300 24.50px closer", "tier": "manual", "weight": 300}
-{"sf": "ladybug.slash.circle.fill", "material": "pest_control", "score": 62, "fill": true, "alts": ["emoji_nature"], "note": "mirror of ladybug.slash.circle", "tier": "manual"}
+{"sf": "ladybug.slash.circle", "material": "pest_control", "score": 50, "fill": false, "alts": ["emoji_nature"], "note": "plain bug: the slash and the circle are missing", "tier": "manual", "weight": 300}
+{"sf": "ladybug.slash.circle.fill", "material": "pest_control", "score": 50, "fill": true, "alts": ["emoji_nature"], "note": "plain bug: the slash and the circle are missing", "tier": "manual"}
 {"sf": "ladybug.slash.fill", "material": "emoji_nature", "score": 50, "fill": true, "alts": [], "note": "", "tier": "ambiguous"}
 {"sf": "lamp.ceiling", "material": "light", "score": 85, "fill": false, "alts": ["floor_lamp", "table_lamp", "wall_lamp"], "note": "Mat@400 31.98px vs SF 17.72px; @300 23.75px closer", "tier": "manual", "weight": 300}
 {"sf": "lamp.ceiling.fill", "material": "light", "score": 85, "fill": true, "alts": ["floor_lamp", "table_lamp", "wall_lamp"], "note": "mirror of lamp.ceiling", "tier": "manual"}
@@ -4183,7 +4183,7 @@
 {"sf": "laptopcomputer", "material": "laptop", "score": 95, "fill": false, "alts": ["laptop_mac", "laptop_chromebook", "laptop_windows"], "note": "Mat@400 21.75px vs SF 16.98px; @300 16.06px closer", "tier": "manual", "weight": 300}
 {"sf": "laptopcomputer.and.arrow.down", "material": "laptop", "score": 60, "fill": false, "alts": ["arrow_downward", "arrow_downward_alt", "arrow_cool_down"], "note": "Mat@400 21.75px vs SF 16.70px; @300 16.06px closer", "tier": "manual", "weight": 300}
 {"sf": "laptopcomputer.badge.checkmark", "material": "laptop", "score": 55, "fill": false, "alts": ["check", "task", "done"], "note": "laptop+check", "tier": "ambiguous"}
-{"sf": "laptopcomputer.slash", "material": "laptop", "score": 80, "fill": false, "alts": ["laptop_mac", "laptop_chromebook", "laptop_windows"], "note": "Mat@400 21.75px vs SF 16.72px; @300 16.06px closer", "tier": "manual", "weight": 300}
+{"sf": "laptopcomputer.slash", "material": "laptop", "score": 55, "fill": false, "alts": ["laptop_mac", "laptop_chromebook", "laptop_windows"], "note": "plain laptop: the slash, which changes the message, is missing", "tier": "manual", "weight": 300}
 {"sf": "laptopcomputer.trianglebadge.exclamationmark", "material": "laptop", "score": 55, "fill": false, "alts": ["priority", "warning", "error"], "note": "laptop+!", "tier": "ambiguous"}
 {"sf": "larisign", "material": null, "score": 0, "fill": false, "alts": [], "note": "no Material equivalent (script found no candidate)", "tier": "none"}
 {"sf": "larisign.arrow.trianglehead.counterclockwise.rotate.90", "material": null, "score": 0, "fill": false, "alts": ["autorenew", "sync", "rotate_90_degrees_ccw"], "note": "user: no match (currency symbol in gauge/ring; no Material equivalent)", "tier": "manual"}
@@ -5196,8 +5196,8 @@
 {"sf": "pin.circle", "material": "push_pin", "score": 88, "fill": false, "alts": ["place", "pin", "person_pin_circle"], "note": "pin.circle → push_pin: circle wrapper", "tier": "strong"}
 {"sf": "pin.circle.fill", "material": "push_pin", "score": 85, "fill": true, "alts": ["place", "pin", "person_pin_circle"], "note": "pin.circle.fill → push_pin", "tier": "strong"}
 {"sf": "pin.fill", "material": "push_pin", "score": 90, "fill": true, "alts": ["place", "pin", "pin_drop"], "note": "pin.fill → push_pin", "tier": "strong"}
-{"sf": "pin.slash", "material": "push_pin", "score": 80, "fill": false, "alts": ["place", "pin", "offline_pin_off"], "note": "Mat@400 29.14px vs SF 20.42px; @300 23.03px closer", "tier": "manual", "weight": 300}
-{"sf": "pin.slash.fill", "material": "push_pin", "score": 50, "fill": true, "alts": ["place", "pin", "offline_pin_off"], "note": "pin slashed", "tier": "strong"}
+{"sf": "pin.slash", "material": "keep_off", "score": 78, "fill": false, "alts": ["push_pin", "place", "pin"], "note": "slashed push pin keeps the slash (push_pin dropped it)", "tier": "manual", "weight": 300}
+{"sf": "pin.slash.fill", "material": "keep_off", "score": 78, "fill": true, "alts": ["push_pin", "place", "pin"], "note": "slashed push pin, like its outline twin (was push_pin 50)", "tier": "manual"}
 {"sf": "pin.square", "material": "push_pin", "score": 82, "fill": false, "alts": ["place", "pin", "person_pin_circle"], "note": "pin.square → push_pin: square wrapper", "tier": "strong"}
 {"sf": "pin.square.fill", "material": "push_pin", "score": 80, "fill": true, "alts": ["place", "pin", "person_pin_circle"], "note": "pin.square.fill → push_pin", "tier": "strong"}
 {"sf": "pip", "material": "pip", "score": 88, "fill": false, "alts": ["pip_exit", "picture_in_picture", "picture_in_picture_alt"], "note": "Mat@400 29.30px vs SF 18.53px; @300 23.26px closer", "tier": "manual", "weight": 300}

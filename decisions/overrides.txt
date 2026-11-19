@@ -3386,3 +3386,39 @@ chevron.right.dotted.chevron.right  keyboard_double_arrow_right@light  65  | dou
 chevron.backward.chevron.backward.dotted  keyboard_double_arrow_left@light  65  | double chevron left; SF second chevron dotted (was a single chevron at 45)
 chevron.forward.dotted.chevron.forward  keyboard_double_arrow_right@light  65  | double chevron right; SF first chevron dotted (was a single chevron at 45)
 arrow.trianglehead.branch  call_split@light  85  | stem splitting into two up-arrows, same drawing; heads are angled rather than triangular
+
+# 2026-11-19, owner's badge rule: a badge that changes the message (forbidden or slash, plus,
+# minus, xmark) keeps a plain stand-in below 60 when the badge is missing or replaced by another
+# message; a badge with a similar message (a trash or an x for a minus, a minus for a slash) caps
+# at 60; informational badges keep their scores. Weights kept as the rows had them.
+hand.raised.slash  do_not_touch@300  72  | Material's slashed hand keeps the slash (front_hand dropped it); the hand is tilted
+hand.raised.slash.fill  do_not_touch.fill  72  | Material's slashed hand keeps the slash, like its outline twin
+headphones.slash  headset_off@300  70  | slashed headset keeps the slash; the headset adds a microphone
+pin.slash  keep_off@300  78  | slashed push pin keeps the slash (push_pin dropped it)
+pin.slash.fill  keep_off.fill  78  | slashed push pin, like its outline twin (was push_pin 50)
+laptopcomputer.slash  laptop@300  55  | plain laptop: the slash, which changes the message, is missing
+cable.connector.slash  cable@300  50  | plain cable, a different connector, and the slash is missing
+fuelpump.slash  local_gas_station@300  55  | plain pump: the slash, which changes the message, is missing
+fuelpump.slash.fill  local_gas_station  55  | plain pump: the slash, which changes the message, is missing
+ladybug.slash.circle  pest_control@300  50  | plain bug: the slash and the circle are missing
+ladybug.slash.circle.fill  pest_control  50  | plain bug: the slash and the circle are missing
+calendar.badge.minus  event_busy  60  | an x on the calendar where SF has a minus badge: a similar message, capped at 60
+folder.badge.minus  folder_delete@300  60  | a trash can where SF has a minus badge: a similar message, capped at 60
+folder.fill.badge.minus  folder_delete  60  | a trash can where SF has a minus badge: a similar message, capped at 60
+heart.slash.fill  heart_minus  60  | a minus where SF has a slash: a similar message, capped at 60
+heart.slash.circle  heart_minus  60  | a minus where SF has a slash: a similar message, capped at 60
+bookmark.slash  bookmark_remove@300  60  | a minus where SF has a slash: a similar message, capped at 60
+bookmark.slash.fill  bookmark_remove  60  | a minus where SF has a slash: a similar message, capped at 60
+at.badge.minus  alternate_email@300  55  | plain at sign: the minus badge, which changes the message, is missing
+at.badge.plus  alternate_email@300  55  | plain at sign: the plus badge, which changes the message, is missing
+bag.fill.badge.minus  shopping_bag  55  | plain bag: the minus badge, which changes the message, is missing
+bag.fill.badge.plus  shopping_bag  55  | plain bag: the plus badge, which changes the message, is missing
+externaldrive.badge.minus  hard_drive@300  55  | plain drive: the minus badge, which changes the message, is missing
+externaldrive.fill.badge.minus  hard_drive  55  | plain drive: the minus badge, which changes the message, is missing
+externaldrive.badge.plus  hard_drive@300  55  | plain drive: the plus badge, which changes the message, is missing
+externaldrive.fill.badge.plus  hard_drive  55  | plain drive: the plus badge, which changes the message, is missing
+externaldrive.badge.xmark  hard_drive@300  55  | plain drive: the xmark badge, which changes the message, is missing
+externaldrive.fill.badge.xmark  hard_drive  55  | plain drive: the xmark badge, which changes the message, is missing
+checkmark.circle.badge.xmark  check_circle@300  50  | plain check circle says the opposite of the xmark badge
+checkmark.circle.badge.xmark.fill  check_circle  50  | plain check circle says the opposite of the xmark badge
+folder.fill.badge.minus  folder_delete.fill  60  | filled folder with a trash can where SF has a minus badge: a similar message, capped at 60 (keeps the filled face the row had)

@@ -136,6 +136,11 @@ Be strict — reserve 95+ for near-identical; if you hesitate between bands, pic
 4. **Variants:** `.fill` → same name, montage already renders it FILLED (score the filled glyph);
    `.slash` → `<base>_off`; `.circle`/`.square` → prefer an enclosed Material glyph, else score the
    un-enclosed base lower (and likely defer).
+   **Judge a badge by its message:** a badge that changes the message (forbidden or a slash,
+   plus, minus, xmark) carries the meaning, so a glyph without it, or with a badge of a different
+   message, scores below 60; a badge with a similar message (a trash can or an x for a minus)
+   scores at most 60; an informational badge (clock, checkmark, question mark) may be missing at
+   60-62.
 5. **SF 7.2 naming:** `microphone` (not `mic`), `document` (not `doc`).
 
 ---

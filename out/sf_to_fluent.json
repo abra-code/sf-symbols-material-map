@@ -3,7 +3,7 @@
     "sf_symbols_version": "7.2",
     "fluent_family": "Fluent System Icons, Resizable (base names; a renderer picks its size)",
     "generated": "2026-11-19",
-    "count": 3381,
+    "count": 3398,
     "scope": "SF names without a usable Material match (no Material row scored 60 or more).",
     "scoring": "0-100 visual-similarity judgement (vision pass), the same scale as sf_to_material.json.",
     "filled": "filled=true => draw Fluent's filled face of the same name; .fill rows were scored against it. Omitted when false."
@@ -3737,24 +3737,24 @@
     },
     "arrow.down.circle.badge.xmark": {
       "fluent": "arrow_circle_down",
-      "score": 75,
+      "score": 55,
       "alternatives": [
         "arrow_circle_down_up",
         "arrow_circle_down_right",
         "arrow_circle_down_split"
       ],
-      "note": "no x badge"
+      "note": "the xmark badge, which changes the message, is missing"
     },
     "arrow.down.circle.badge.xmark.fill": {
       "fluent": "arrow_circle_down",
       "filled": true,
-      "score": 75,
+      "score": 55,
       "alternatives": [
         "arrow_circle_down_up",
         "arrow_circle_down_right",
         "arrow_circle_down_split"
       ],
-      "note": "no x badge"
+      "note": "the xmark badge, which changes the message, is missing"
     },
     "arrow.down.forward.topleading.rectangle": {
       "fluent": "arrow_down_right",
@@ -5008,6 +5008,26 @@
       ],
       "note": "no square"
     },
+    "at.badge.minus": {
+      "fluent": "mention",
+      "score": 55,
+      "alternatives": [
+        "subtract",
+        "shape_subtract",
+        "subtract_circle"
+      ],
+      "note": "plain at sign: the minus badge, which changes the message, is missing"
+    },
+    "at.badge.plus": {
+      "fluent": "mention",
+      "score": 55,
+      "alternatives": [
+        "add",
+        "stack_add",
+        "book_add"
+      ],
+      "note": "plain at sign: the plus badge, which changes the message, is missing"
+    },
     "atom": {
       "fluent": "molecule",
       "score": 40,
@@ -5405,14 +5425,14 @@
       "note": "no badge with radio waves"
     },
     "bag.badge.minus": {
-      "fluent": "shopping_bag",
+      "fluent": "shopping_bag_dismiss",
       "score": 60,
       "alternatives": [
+        "shopping_bag",
         "shopping_bag_add",
-        "shopping_bag_tag",
-        "shopping_bag_play"
+        "shopping_bag_tag"
       ],
-      "note": "different bag shape, no minus badge"
+      "note": "an x badge where SF has a minus: a similar message, capped at 60"
     },
     "bag.badge.plus": {
       "fluent": "shopping_bag_add",
@@ -5423,6 +5443,28 @@
         "shopping_bag_play"
       ],
       "note": "shopping bag with plus badge; SF handbag, badge on left"
+    },
+    "bag.fill.badge.minus": {
+      "fluent": "shopping_bag_dismiss",
+      "filled": true,
+      "score": 60,
+      "alternatives": [
+        "shopping_bag",
+        "shopping_bag_add",
+        "shopping_bag_tag"
+      ],
+      "note": "an x badge where SF has a minus: a similar message, capped at 60"
+    },
+    "bag.fill.badge.plus": {
+      "fluent": "shopping_bag_add",
+      "filled": true,
+      "score": 75,
+      "alternatives": [
+        "shopping_bag",
+        "shopping_bag_tag",
+        "shopping_bag_play"
+      ],
+      "note": "lead: bag with a plus badge; Fluent's bag is taller and the badge sits bottom right"
     },
     "bahtsign": {
       "fluent": "money",
@@ -6313,46 +6355,46 @@
       "note": ""
     },
     "bolt.badge.clock": {
-      "fluent": "flash_add",
-      "score": 72,
+      "fluent": "flash",
+      "score": 62,
       "alternatives": [
-        "flash",
+        "flash_add",
         "clock",
         "flash_off"
       ],
-      "note": "plus badge instead of clock"
+      "note": "plain bolt: flash_add's plus badge would say \"add\"; the clock badge is informational"
     },
     "bolt.badge.clock.fill": {
-      "fluent": "flash_add",
+      "fluent": "flash",
       "filled": true,
-      "score": 65,
+      "score": 62,
       "alternatives": [
-        "flash",
+        "flash_add",
         "flash_off",
         "flash_auto"
       ],
-      "note": "plus badge instead of clock"
+      "note": "plain bolt: flash_add's plus badge would say \"add\"; the clock badge is informational"
     },
     "bolt.badge.xmark": {
-      "fluent": "flash_add",
-      "score": 74,
+      "fluent": "flash",
+      "score": 55,
       "alternatives": [
-        "flash",
+        "flash_add",
         "dismiss",
         "flash_off"
       ],
-      "note": "plus badge instead of xmark"
+      "note": "plain bolt: flash_add's plus badge says the opposite of the xmark"
     },
     "bolt.badge.xmark.fill": {
-      "fluent": "flash_add",
+      "fluent": "flash",
       "filled": true,
-      "score": 68,
+      "score": 55,
       "alternatives": [
-        "flash",
+        "flash_add",
         "flash_off",
         "flash_auto"
       ],
-      "note": "plus badge instead of xmark"
+      "note": "plain bolt: flash_add's plus badge says the opposite of the xmark"
     },
     "bolt.brakesignal": {
       "fluent": "flash",
@@ -6973,6 +7015,15 @@
         "arrow_down_right"
       ],
       "note": "arrow points out, wrong way"
+    },
+    "cable.connector.slash": {
+      "fluent": "usb_off",
+      "score": 50,
+      "alternatives": [
+        "connector",
+        "vehicle_cable_car"
+      ],
+      "note": "a slashed USB plug: a different connector, the slash kept"
     },
     "calendar.badge.exclamationmark": {
       "fluent": "calendar_error",
@@ -10043,24 +10094,45 @@
     },
     "checkmark.circle.badge.plus": {
       "fluent": "checkmark_circle",
-      "score": 72,
+      "score": 55,
       "alternatives": [
         "checkmark",
         "checkmark_circle_hint",
         "checkmark_circle_square"
       ],
-      "note": "no plus badge"
+      "note": "the plus badge, which changes the message, is missing"
     },
     "checkmark.circle.badge.plus.fill": {
       "fluent": "checkmark_circle",
       "filled": true,
-      "score": 72,
+      "score": 55,
       "alternatives": [
         "checkmark",
         "checkmark_circle_hint",
         "checkmark_circle_square"
       ],
-      "note": "no plus badge"
+      "note": "the plus badge, which changes the message, is missing"
+    },
+    "checkmark.circle.badge.xmark": {
+      "fluent": "checkmark_circle",
+      "score": 50,
+      "alternatives": [
+        "checkmark",
+        "checkmark_circle_hint",
+        "checkmark_circle_square"
+      ],
+      "note": "lead: plain check circle says the opposite of the xmark badge"
+    },
+    "checkmark.circle.badge.xmark.fill": {
+      "fluent": "checkmark_circle",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "checkmark",
+        "checkmark_circle_hint",
+        "checkmark_circle_square"
+      ],
+      "note": "lead: plain check circle says the opposite of the xmark badge"
     },
     "checkmark.diamond.fill": {
       "fluent": "checkmark",
@@ -13876,24 +13948,24 @@
     },
     "envelope.badge.minus": {
       "fluent": "mail_dismiss",
-      "score": 62,
+      "score": 60,
       "alternatives": [
         "mail",
         "subtract",
         "dismiss"
       ],
-      "note": "x badge top right instead of minus"
+      "note": "an x badge where SF has a minus: a similar message, capped at 60"
     },
     "envelope.badge.minus.fill": {
-      "fluent": "mail",
+      "fluent": "mail_dismiss",
       "filled": true,
-      "score": 65,
+      "score": 60,
       "alternatives": [
+        "mail",
         "mail_off",
-        "mail_add",
-        "mail_copy"
+        "mail_add"
       ],
-      "note": "no minus badge"
+      "note": "an x badge where SF has a minus: a similar message, capped at 60"
     },
     "envelope.badge.plus": {
       "fluent": "mail_add",
@@ -13939,24 +14011,24 @@
     },
     "eraser.badge.xmark": {
       "fluent": "eraser",
-      "score": 68,
+      "score": 55,
       "alternatives": [
         "circle_eraser",
         "square_eraser",
         "eraser_tool"
       ],
-      "note": "no xmark badge"
+      "note": "the xmark badge, which changes the message, is missing"
     },
     "eraser.badge.xmark.fill": {
       "fluent": "eraser",
       "filled": true,
-      "score": 68,
+      "score": 55,
       "alternatives": [
         "circle_eraser",
         "square_eraser",
         "eraser_tool"
       ],
-      "note": "no xmark badge"
+      "note": "the xmark badge, which changes the message, is missing"
     },
     "eraser.line.dashed": {
       "fluent": "eraser",
@@ -14456,6 +14528,69 @@
         "alert"
       ],
       "note": "no warning light rays"
+    },
+    "externaldrive.badge.minus": {
+      "fluent": "hard_drive",
+      "score": 55,
+      "alternatives": [
+        "subtract",
+        "shape_subtract",
+        "subtract_circle"
+      ],
+      "note": "plain drive: the minus badge, which changes the message, is missing"
+    },
+    "externaldrive.badge.plus": {
+      "fluent": "hard_drive",
+      "score": 55,
+      "alternatives": [
+        "add",
+        "stack_add",
+        "book_add"
+      ],
+      "note": "plain drive: the plus badge, which changes the message, is missing"
+    },
+    "externaldrive.badge.xmark": {
+      "fluent": "hard_drive",
+      "score": 55,
+      "alternatives": [
+        "dismiss",
+        "pen_dismiss",
+        "diamond_dismiss"
+      ],
+      "note": "plain drive: the xmark badge, which changes the message, is missing"
+    },
+    "externaldrive.fill.badge.minus": {
+      "fluent": "hard_drive",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "subtract",
+        "shape_subtract",
+        "subtract_circle"
+      ],
+      "note": "plain drive: the minus badge, which changes the message, is missing"
+    },
+    "externaldrive.fill.badge.plus": {
+      "fluent": "hard_drive",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "add",
+        "stack_add",
+        "book_add"
+      ],
+      "note": "plain drive: the plus badge, which changes the message, is missing"
+    },
+    "externaldrive.fill.badge.xmark": {
+      "fluent": "hard_drive",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "dismiss",
+        "pen_dismiss",
+        "diamond_dismiss"
+      ],
+      "note": "plain drive: the xmark badge, which changes the message, is missing"
     },
     "eye.trianglebadge.exclamationmark": {
       "fluent": "eye",
@@ -17419,6 +17554,27 @@
       ],
       "note": "no exclamation"
     },
+    "fuelpump.slash": {
+      "fluent": "gas_pump",
+      "score": 55,
+      "alternatives": [
+        "gas",
+        "gas_propane",
+        "engine"
+      ],
+      "note": "lead: plain pump, the slash, which changes the message, is missing"
+    },
+    "fuelpump.slash.fill": {
+      "fluent": "gas_pump",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "gas",
+        "gas_propane",
+        "engine"
+      ],
+      "note": "lead: plain pump, the slash, which changes the message, is missing"
+    },
     "fuelpump.thermometer": {
       "fluent": "gas_pump",
       "score": 62,
@@ -17462,13 +17618,13 @@
     },
     "gear.badge.xmark": {
       "fluent": "settings",
-      "score": 62,
+      "score": 55,
       "alternatives": [
         "dismiss",
         "text_grammar_dismiss",
         "text_grammar_settings"
       ],
-      "note": "plain gear, the badge is missing (missing-badge default)"
+      "note": "the xmark badge, which changes the message, is missing"
     },
     "gearshift.layout.sixspeed": {
       "fluent": "layout_infographic",
@@ -18595,45 +18751,45 @@
     },
     "hifispeaker.badge.minus": {
       "fluent": "speaker_box",
-      "score": 70,
+      "score": 55,
       "alternatives": [
         "speaker_off",
         "speaker_0",
         "speaker_1"
       ],
-      "note": "speaker box, no minus badge"
+      "note": "the minus badge, which changes the message, is missing"
     },
     "hifispeaker.badge.minus.fill": {
       "fluent": "speaker_box",
       "filled": true,
-      "score": 70,
+      "score": 55,
       "alternatives": [
         "speaker_off",
         "speaker_0",
         "speaker_1"
       ],
-      "note": "speaker box, no minus badge"
+      "note": "the minus badge, which changes the message, is missing"
     },
     "hifispeaker.badge.plus": {
       "fluent": "speaker_box",
-      "score": 70,
+      "score": 55,
       "alternatives": [
         "speaker_off",
         "speaker_0",
         "speaker_1"
       ],
-      "note": "speaker box, no plus badge"
+      "note": "the plus badge, which changes the message, is missing"
     },
     "hifispeaker.badge.plus.fill": {
       "fluent": "speaker_box",
       "filled": true,
-      "score": 70,
+      "score": 55,
       "alternatives": [
         "speaker_off",
         "speaker_0",
         "speaker_1"
       ],
-      "note": "speaker box, no plus badge"
+      "note": "the plus badge, which changes the message, is missing"
     },
     "highlighter.badge.ellipsis": {
       "fluent": "highlight",
@@ -19081,13 +19237,13 @@
     },
     "hourglass.badge.plus": {
       "fluent": "hourglass",
-      "score": 60,
+      "score": 55,
       "alternatives": [
         "add",
         "stack_add",
         "book_add"
       ],
-      "note": "plain hourglass, the badge is missing (missing-badge default)"
+      "note": "the plus badge, which changes the message, is missing"
     },
     "house.slash": {
       "fluent": "home",
@@ -21864,6 +22020,25 @@
       ],
       "note": "bug with prohibited badge instead of slashed ladybug"
     },
+    "ladybug.slash.circle": {
+      "fluent": "bug_prohibited",
+      "score": 55,
+      "alternatives": [
+        "bug",
+        "bug_arrow_counterclockwise"
+      ],
+      "note": "lead: a bug with a prohibited badge; SF draws a slashed ladybug in a circle"
+    },
+    "ladybug.slash.circle.fill": {
+      "fluent": "bug_prohibited",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "bug",
+        "bug_arrow_counterclockwise"
+      ],
+      "note": "lead: a bug with a prohibited badge; SF draws a slashed ladybug in a circle"
+    },
     "ladybug.slash.fill": {
       "fluent": "bug_prohibited",
       "filled": true,
@@ -21884,6 +22059,16 @@
         "phone_laptop"
       ],
       "note": "check badge style slightly different"
+    },
+    "laptopcomputer.slash": {
+      "fluent": "laptop_off",
+      "score": 88,
+      "alternatives": [
+        "laptop",
+        "phone_laptop",
+        "laptop_person"
+      ],
+      "note": "lead: slashed laptop, the same drawing"
     },
     "laptopcomputer.trianglebadge.exclamationmark": {
       "fluent": "laptop",
@@ -24042,45 +24227,45 @@
     },
     "microphone.badge.plus": {
       "fluent": "mic",
-      "score": 62,
+      "score": 55,
       "alternatives": [
         "mic_off",
         "mic_link",
         "mic_sync"
       ],
-      "note": "plain mic, the badge is missing (missing-badge default)"
+      "note": "the plus badge, which changes the message, is missing"
     },
     "microphone.badge.plus.fill": {
       "fluent": "mic",
       "filled": true,
-      "score": 62,
+      "score": 55,
       "alternatives": [
         "mic_off",
         "mic_link",
         "mic_sync"
       ],
-      "note": "plain mic, the badge is missing (missing-badge default)"
+      "note": "the plus badge, which changes the message, is missing"
     },
     "microphone.badge.xmark": {
-      "fluent": "mic",
-      "score": 62,
+      "fluent": "mic_prohibited",
+      "score": 60,
       "alternatives": [
+        "mic",
         "mic_off",
-        "mic_link",
-        "mic_sync"
+        "mic_link"
       ],
-      "note": "mic without x badge"
+      "note": "a prohibited sign where SF has an x: a similar message, capped at 60"
     },
     "microphone.badge.xmark.fill": {
-      "fluent": "mic",
+      "fluent": "mic_prohibited",
       "filled": true,
-      "score": 62,
+      "score": 60,
       "alternatives": [
+        "mic",
         "mic_off",
-        "mic_link",
-        "mic_sync"
+        "mic_link"
       ],
-      "note": "mic without x badge"
+      "note": "a prohibited sign where SF has an x: a similar message, capped at 60"
     },
     "millsign": {
       "fluent": "money",
@@ -25506,9 +25691,9 @@
     },
     "parentheses": {
       "fluent": "subtract_parentheses",
-      "score": 60,
+      "score": 55,
       "alternatives": [],
-      "note": "parentheses with a minus inside, SF draws them empty"
+      "note": "a minus inside where SF draws empty parentheses: the extra sign changes the message"
     },
     "parkinglight": {
       "fluent": "vehicle_car_parking",
@@ -26838,17 +27023,6 @@
       "score": 62,
       "alternatives": [],
       "note": "plain pi, the square is missing; same score for both twins"
-    },
-    "pin.slash.fill": {
-      "fluent": "pin_off",
-      "filled": true,
-      "score": 85,
-      "alternatives": [
-        "pin",
-        "map_pin",
-        "note_pin"
-      ],
-      "note": "slashed pin, angled pushpin vs upright"
     },
     "pipe.and.drop": {
       "fluent": "drop",
@@ -28719,14 +28893,14 @@
       "note": "divided panel, half not filled"
     },
     "repeat.badge.xmark": {
-      "fluent": "arrow_repeat_all",
-      "score": 62,
+      "fluent": "arrow_repeat_all_off",
+      "score": 60,
       "alternatives": [
-        "arrow_repeat_all_off",
+        "arrow_repeat_all",
         "arrow_repeat_1",
         "table_arrow_repeat_all"
       ],
-      "note": "repeat arrows, the x badge is missing (missing-badge default)"
+      "note": "repeat with a slash where SF has an x badge: a similar message, capped at 60"
     },
     "retarder.brakesignal": {
       "fluent": "warning",
@@ -30176,24 +30350,24 @@
     },
     "square.and.arrow.down.badge.xmark": {
       "fluent": "arrow_square_down",
-      "score": 60,
+      "score": 55,
       "alternatives": [
         "square",
         "dismiss_square",
         "square_dismiss"
       ],
-      "note": "arrow into square, no xmark badge"
+      "note": "the xmark badge, which changes the message, is missing"
     },
     "square.and.arrow.down.badge.xmark.fill": {
       "fluent": "arrow_square_down",
       "filled": true,
-      "score": 60,
+      "score": 55,
       "alternatives": [
         "square",
         "dismiss_square",
         "square_dismiss"
       ],
-      "note": "arrow into square, no xmark badge"
+      "note": "the xmark badge, which changes the message, is missing"
     },
     "square.and.line.vertical.and.square": {
       "fluent": "split_vertical",
