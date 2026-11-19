@@ -307,6 +307,17 @@ FLUENT_SEED = {
     "recordingtape": ["voicemail"], "smoke": ["weather", "fog", "haze"], "icloud": ["cloud"],
     "retarder": ["warning", "vehicle"], "traction": ["vehicle", "car"], "carbon": ["cloud", "weather"],
     "squares": ["square", "multiple"],
+    # batch 10: Apple products and services are Fluent earbuds, pens, apps, code and phones;
+    # cellular bars, braces, glasses, guitars, livephoto (live) and the like match Fluent words
+    "airpod": ["earbuds"], "appclip": ["apps"], "applescript": ["code"], "arkit": ["cube"],
+    "applepencil": ["pen"], "audio.jack": ["plug", "headphones"], "barometer": ["gauge"],
+    "beziercurve": ["bezier", "curve", "pen"], "candybarphone": ["phone"], "flipphone": ["phone"],
+    "cellularbars": ["cellular", "data"], "chandelier": ["lightbulb", "light"],
+    "curlybraces": ["braces"], "dehumidifier": ["drop", "humidity"], "deskview": ["desk", "camera"],
+    "esim": ["sim"], "eyeglasses": ["glasses"], "eyes": ["eye"], "firewall": ["shield", "fire"],
+    "greetingcard": ["mail", "card"], "guitars": ["guitar"], "hands.clap": ["hand", "emoji"],
+    "heater": ["fire", "temperature"], "ivfluid": ["drop", "medical"], "inhaler": ["pill", "medical"],
+    "lightswitch": ["toggle"], "livephoto": ["live", "image"],
     "cloud.bolt": ["thunderstorm"], "cloud.sun": ["partly", "cloudy", "day"],
     "cloud.moon": ["partly", "cloudy", "night"], "sun": ["sunny"], "snow": ["snow", "snowflake"],
     "exclamationmark": ["error", "warning", "alert"], "questionmark": ["question"],

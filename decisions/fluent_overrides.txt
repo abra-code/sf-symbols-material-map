@@ -136,3 +136,28 @@ triangle.lefthalf.filled  triangle  55  | outline triangle without the half fill
 triangle.righthalf.filled  triangle  55  | outline triangle without the half fill, like the other half-filled triangles
 oval.righthalf.filled  oval  50  | outline oval without the half fill, like oval.lefthalf and oval.bottomhalf (batch 5 scored two of the four at 62)
 oval.tophalf.filled  oval  50  | outline oval without the half fill, like oval.lefthalf and oval.bottomhalf (batch 5 scored two of the four at 62)
+
+# 2026-11-19, lead review of batch 10 (names 60 through livephoto).
+60.arrow.trianglehead.clockwise  arrow_clockwise  55  | rotate arrow without the number, which carries the meaning
+60.arrow.trianglehead.counterclockwise  arrow_counterclockwise  55  | rotate arrow without the number, which carries the meaning
+75.arrow.trianglehead.clockwise  arrow_clockwise  55  | rotate arrow without the number (the first-pass scorer read the arrow as counterclockwise)
+75.arrow.trianglehead.counterclockwise  arrow_counterclockwise  55  | rotate arrow without the number, which carries the meaning
+90.arrow.trianglehead.counterclockwise  arrow_counterclockwise  55  | rotate arrow without the number, which carries the meaning
+dots.and.line.vertical.and.pointer.arrow.rectangle  split_vertical  55  | a split frame only, without the dots and the pointer
+firewall  shield  62  | plain shield, the detail is missing (missing-badge default)
+firewall.fill  shield  62  | plain shield, the detail is missing (missing-badge default)
+display.trianglebadge.exclamationmark  desktop  62  | plain desktop, the warning badge is missing (missing-badge default)
+laptopcomputer.trianglebadge.exclamationmark  laptop  62  | plain laptop, the warning badge is missing (missing-badge default)
+eye.trianglebadge.exclamationmark  eye  62  | plain eye, the warning badge is missing (missing-badge default)
+eye.trianglebadge.exclamationmark.fill  eye  62  | plain eye, the warning badge is missing (missing-badge default)
+cart.badge.questionmark  cart  62  | plain cart, the question badge is missing (missing-badge default)
+folder.badge.questionmark  folder  62  | plain folder, the question badge is missing (missing-badge default)
+applewatch.radiowaves.left.and.right  smartwatch  62  | plain watch, the waves are missing (missing-badge default)
+applepencil.doubletap  pen  60  | plain pen, the double-tap gesture is the point
+applepencil.squeeze  pen  60  | plain pen, the squeeze gesture is the point
+command.square  key_command  62  | command sign without the square; same score for both twins
+command.square.fill  key_command  62  | command sign without the square; same score for both twins
+curlybraces.square  braces  62  | braces without the square; same score for both twins
+curlybraces.square.fill  braces  62  | braces without the square; same score for both twins
+carrot.fill  food_carrot  90  | same drawing as its outline twin
+dog.circle.fill  animal_dog  55  | no circle, like the cat and hare circles (batch 9)

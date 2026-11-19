@@ -3,7 +3,7 @@
     "sf_symbols_version": "7.2",
     "fluent_family": "Fluent System Icons, Resizable (base names; a renderer picks its size)",
     "generated": "2026-11-19",
-    "count": 3085,
+    "count": 3242,
     "scope": "SF names without a usable Material match (no Material row scored 60 or more).",
     "scoring": "0-100 visual-similarity judgement (vision pass), the same scale as sf_to_material.json.",
     "filled": "filled=true => draw Fluent's filled face of the same name; .fill rows were scored against it. Omitted when false."
@@ -2582,6 +2582,26 @@
       ],
       "note": "circle instead of square"
     },
+    "60.arrow.trianglehead.clockwise": {
+      "fluent": "arrow_clockwise",
+      "score": 55,
+      "alternatives": [
+        "fps_60",
+        "arrow_rotate_clockwise",
+        "arrow_clockwise_dashes"
+      ],
+      "note": "rotate arrow without the number, which carries the meaning"
+    },
+    "60.arrow.trianglehead.counterclockwise": {
+      "fluent": "arrow_counterclockwise",
+      "score": 55,
+      "alternatives": [
+        "fps_60",
+        "arrow_rotate_counterclockwise",
+        "calendar_arrow_counterclockwise"
+      ],
+      "note": "rotate arrow without the number, which carries the meaning"
+    },
     "7.lane": {
       "fluent": "road",
       "score": 40,
@@ -2610,6 +2630,26 @@
         "battery_7"
       ],
       "note": "same digit in a circle, like the other digit squares"
+    },
+    "75.arrow.trianglehead.clockwise": {
+      "fluent": "arrow_clockwise",
+      "score": 55,
+      "alternatives": [
+        "arrow_rotate_counterclockwise",
+        "arrow_rotate_clockwise",
+        "arrow_clockwise_dashes"
+      ],
+      "note": "rotate arrow without the number (the first-pass scorer read the arrow as counterclockwise)"
+    },
+    "75.arrow.trianglehead.counterclockwise": {
+      "fluent": "arrow_counterclockwise",
+      "score": 55,
+      "alternatives": [
+        "arrow_rotate_counterclockwise",
+        "calendar_arrow_counterclockwise",
+        "arrow_rotate_clockwise"
+      ],
+      "note": "rotate arrow without the number, which carries the meaning"
     },
     "8.lane": {
       "fluent": "road",
@@ -2713,6 +2753,16 @@
       ],
       "note": "circle instead of square"
     },
+    "90.arrow.trianglehead.counterclockwise": {
+      "fluent": "arrow_counterclockwise",
+      "score": 55,
+      "alternatives": [
+        "textbox_rotate_90",
+        "arrow_rotate_counterclockwise",
+        "calendar_arrow_counterclockwise"
+      ],
+      "note": "rotate arrow without the number, which carries the meaning"
+    },
     "abs": {
       "fluent": "warning",
       "score": 15,
@@ -2763,6 +2813,16 @@
         "vehicle_car_profile"
       ],
       "note": "no ABS in filled circle"
+    },
+    "accessibility.badge.arrow.up.right": {
+      "fluent": "accessibility",
+      "score": 55,
+      "alternatives": [
+        "accessibility_more",
+        "accessibility_error",
+        "accessibility_checkmark"
+      ],
+      "note": "no circle, no arrow badge"
     },
     "air.conditioner.horizontal.fill": {
       "fluent": "weather_snowflake",
@@ -2859,6 +2919,26 @@
       ],
       "note": "sedan profile for SUV, no AIR text"
     },
+    "airpod.gen3.left": {
+      "fluent": "surface_earbuds",
+      "score": 45,
+      "alternatives": [
+        "list_rtl",
+        "hand_left",
+        "align_left"
+      ],
+      "note": "earbuds pair, not a single AirPod stem"
+    },
+    "airpod.gen3.right": {
+      "fluent": "surface_earbuds",
+      "score": 45,
+      "alternatives": [
+        "hand_right",
+        "align_right",
+        "arrow_right"
+      ],
+      "note": "earbuds pair, not a single AirPod stem"
+    },
     "airpods.gen4.right": {
       "fluent": "surface_earbuds",
       "score": 50,
@@ -2916,6 +2996,16 @@
       ],
       "note": "two round earbuds, SF is one AirPod"
     },
+    "airport.extreme.tower": {
+      "fluent": "desktop_tower",
+      "score": 40,
+      "alternatives": [
+        "router",
+        "router_off",
+        "desktop"
+      ],
+      "note": "tower with monitor, SF is a plain tall tower"
+    },
     "airtag": {
       "fluent": "circle",
       "score": 50,
@@ -2957,6 +3047,48 @@
         "location_add_right"
       ],
       "note": "no tag with waves"
+    },
+    "alarm.waves.left.and.right": {
+      "fluent": "clock_alarm",
+      "score": 75,
+      "alternatives": [
+        "alert",
+        "timer",
+        "snooze"
+      ],
+      "note": "alarm clock, no side waves"
+    },
+    "alarm.waves.left.and.right.fill": {
+      "fluent": "clock_alarm",
+      "filled": true,
+      "score": 75,
+      "alternatives": [
+        "alert",
+        "timer",
+        "snooze"
+      ],
+      "note": "alarm clock, no side waves"
+    },
+    "allergens": {
+      "fluent": "dust",
+      "score": 55,
+      "alternatives": [
+        "mold",
+        "plant_grass",
+        "plant_ragweed"
+      ],
+      "note": "clustered blobs with dots, SF is scattered circles"
+    },
+    "allergens.fill": {
+      "fluent": "dust",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "mold",
+        "plant_grass",
+        "plant_ragweed"
+      ],
+      "note": "clustered blobs with dots, SF is scattered circles"
     },
     "ant": {
       "fluent": "bug",
@@ -3122,6 +3254,37 @@
       ],
       "note": "no translucent stripes"
     },
+    "appclip": {
+      "fluent": "square",
+      "score": 55,
+      "alternatives": [
+        "apps",
+        "square_hint_apps",
+        "tasks_app"
+      ],
+      "note": "plain square, no dashed ring"
+    },
+    "append.page": {
+      "fluent": "document_one_page",
+      "score": 55,
+      "alternatives": [
+        "page_fit",
+        "phone_page_header",
+        "document_page_break"
+      ],
+      "note": "page with lines, no quote marks"
+    },
+    "append.page.fill": {
+      "fluent": "document_one_page",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "page_fit",
+        "phone_page_header",
+        "document_page_break"
+      ],
+      "note": "page with lines, no quote marks"
+    },
     "apple.classical.pages": {
       "fluent": "note",
       "score": 40,
@@ -3214,6 +3377,47 @@
       ],
       "note": ""
     },
+    "applepencil.doubletap": {
+      "fluent": "pen",
+      "score": 60,
+      "alternatives": [
+        "pen_off",
+        "pen_sync",
+        "pen_dismiss"
+      ],
+      "note": "plain pen, the double-tap gesture is the point"
+    },
+    "applepencil.squeeze": {
+      "fluent": "pen",
+      "score": 60,
+      "alternatives": [
+        "pen_off",
+        "pen_sync",
+        "pen_dismiss"
+      ],
+      "note": "plain pen, the squeeze gesture is the point"
+    },
+    "applescript": {
+      "fluent": "script",
+      "score": 55,
+      "alternatives": [
+        "code",
+        "code_off",
+        "phone_vertical_scroll"
+      ],
+      "note": "scroll, not drawn diagonally"
+    },
+    "applescript.fill": {
+      "fluent": "script",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "code",
+        "code_off",
+        "phone_vertical_scroll"
+      ],
+      "note": "scroll, not drawn diagonally"
+    },
     "appletv": {
       "fluent": "tv",
       "score": 60,
@@ -3276,6 +3480,16 @@
         "tv_arrow_right"
       ],
       "note": "box with logo vs monitor on stand"
+    },
+    "applewatch.radiowaves.left.and.right": {
+      "fluent": "smartwatch",
+      "score": 62,
+      "alternatives": [
+        "smartwatch_dot",
+        "arrow_bidirectional_left_right",
+        "border_left_right"
+      ],
+      "note": "plain watch, the waves are missing (missing-badge default)"
     },
     "apps.ipad.badge.checkmark": {
       "fluent": "box_checkmark",
@@ -3406,6 +3620,26 @@
         "hdr"
       ],
       "note": "joystick, no up-down arrows"
+    },
+    "arkit": {
+      "fluent": "cube",
+      "score": 58,
+      "alternatives": [
+        "scan",
+        "scan_dash",
+        "scan_text"
+      ],
+      "note": "solid cube, SF is dashed cube with outward arrows"
+    },
+    "arkit.badge.xmark": {
+      "fluent": "cube",
+      "score": 50,
+      "alternatives": [
+        "dismiss",
+        "pen_dismiss",
+        "diamond_dismiss"
+      ],
+      "note": "cube, no xmark badge, not dashed"
     },
     "arrow.down.and.line.horizontal.and.arrow.up": {
       "fluent": "arrow_minimize_vertical",
@@ -4327,6 +4561,16 @@
       ],
       "note": "diagonal arrow in square"
     },
+    "arrowkeys": {
+      "fluent": "keyboard",
+      "score": 45,
+      "alternatives": [
+        "keyboard_tab",
+        "keyboard_shift",
+        "keyboard_off"
+      ],
+      "note": "keyboard, not arrow keys"
+    },
     "arrowkeys.fill": {
       "fluent": "keyboard",
       "filled": true,
@@ -4764,6 +5008,36 @@
       ],
       "note": "no square"
     },
+    "atom": {
+      "fluent": "molecule",
+      "score": 40,
+      "alternatives": [
+        "beaker",
+        "scales",
+        "beaker_off"
+      ],
+      "note": "molecule, not atom"
+    },
+    "audio.jack.mono": {
+      "fluent": "usb_plug",
+      "score": 45,
+      "alternatives": [
+        "headphones",
+        "plug_connected",
+        "plug_disconnected"
+      ],
+      "note": "plug, not a jack pin"
+    },
+    "audio.jack.stereo": {
+      "fluent": "usb_plug",
+      "score": 45,
+      "alternatives": [
+        "headphones",
+        "plug_connected",
+        "plug_disconnected"
+      ],
+      "note": "plug, not a jack pin"
+    },
     "australiandollarsign": {
       "fluent": "currency_dollar_euro",
       "score": 45,
@@ -5110,6 +5384,46 @@
       ],
       "note": "no axle with lock"
     },
+    "badge.plus.radiowaves.forward": {
+      "fluent": "badge",
+      "score": 30,
+      "alternatives": [
+        "add",
+        "next",
+        "panel_right_add"
+      ],
+      "note": "no badge with radio waves"
+    },
+    "badge.plus.radiowaves.right": {
+      "fluent": "badge",
+      "score": 30,
+      "alternatives": [
+        "add",
+        "panel_right_add",
+        "location_add_right"
+      ],
+      "note": "no badge with radio waves"
+    },
+    "bag.badge.minus": {
+      "fluent": "shopping_bag",
+      "score": 60,
+      "alternatives": [
+        "shopping_bag_add",
+        "shopping_bag_tag",
+        "shopping_bag_play"
+      ],
+      "note": "different bag shape, no minus badge"
+    },
+    "bag.badge.plus": {
+      "fluent": "shopping_bag_add",
+      "score": 72,
+      "alternatives": [
+        "shopping_bag",
+        "shopping_bag_tag",
+        "shopping_bag_play"
+      ],
+      "note": "shopping bag with plus badge; SF handbag, badge on left"
+    },
     "bahtsign": {
       "fluent": "money",
       "score": 25,
@@ -5245,6 +5559,44 @@
       "score": 90,
       "alternatives": [],
       "note": ""
+    },
+    "barometer": {
+      "fluent": "gauge",
+      "score": 72,
+      "alternatives": [
+        "gauge_add",
+        "gauge_rotate_0",
+        "gauge_rotate_315"
+      ],
+      "note": "gauge with ticks ring, needle differs"
+    },
+    "base.unit": {
+      "fluent": "mountain_location_top",
+      "score": 20,
+      "alternatives": [
+        "mountain_location_bottom"
+      ],
+      "note": "no H-shaped base unit"
+    },
+    "baseball.diamond.bases": {
+      "fluent": "diamond",
+      "score": 30,
+      "alternatives": [
+        "sport_baseball",
+        "diamond_link",
+        "diamond_dismiss"
+      ],
+      "note": "single diamond, SF draws three bases"
+    },
+    "baseball.diamond.bases.outs.indicator": {
+      "fluent": "diamond",
+      "score": 25,
+      "alternatives": [
+        "sport_baseball",
+        "diamond_link",
+        "diamond_dismiss"
+      ],
+      "note": "single diamond, SF draws bases with dots"
     },
     "battery.0percent": {
       "fluent": "battery_0",
@@ -5768,6 +6120,16 @@
       ],
       "note": "single earbud vs a pair"
     },
+    "beziercurve": {
+      "fluent": "bezier_curve_square",
+      "score": 60,
+      "alternatives": [
+        "pen",
+        "pen_off",
+        "pen_sync"
+      ],
+      "note": "curve in a square, no control points"
+    },
     "binoculars": {
       "fluent": "glasses",
       "score": 40,
@@ -5805,6 +6167,17 @@
         "emoji_meme"
       ],
       "note": "glasses, not binoculars"
+    },
+    "bird.circle.fill": {
+      "fluent": "animal_cat",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "animal_dog",
+        "animal_rabbit",
+        "animal_turtle"
+      ],
+      "note": "no bird"
     },
     "bitcoinsign.arrow.trianglehead.counterclockwise.rotate.90": {
       "fluent": "money",
@@ -5897,6 +6270,26 @@
         "money_hand"
       ],
       "note": "generic banknote, no bitcoin sign"
+    },
+    "bold.italic.underline": {
+      "fluent": "text_bold",
+      "score": 50,
+      "alternatives": [
+        "text_number_format",
+        "text_italic",
+        "text_underline"
+      ],
+      "note": "bold B only"
+    },
+    "bold.underline": {
+      "fluent": "text_bold",
+      "score": 50,
+      "alternatives": [
+        "text_underline",
+        "text_underline_double",
+        "checkmark_underline_circle"
+      ],
+      "note": "bold only, no underline"
     },
     "bolt.badge.checkmark": {
       "fluent": "flash_checkmark",
@@ -6076,6 +6469,47 @@
       ],
       "note": "no warning badge"
     },
+    "book.and.wrench": {
+      "fluent": "book_open",
+      "score": 60,
+      "alternatives": [
+        "book",
+        "wrench",
+        "toolbox"
+      ],
+      "note": "open book, no wrench"
+    },
+    "book.and.wrench.fill": {
+      "fluent": "book_open",
+      "filled": true,
+      "score": 60,
+      "alternatives": [
+        "book",
+        "wrench",
+        "toolbox"
+      ],
+      "note": "open book, no wrench"
+    },
+    "brakesignal": {
+      "fluent": "circle",
+      "score": 50,
+      "alternatives": [
+        "warning",
+        "checkmark_circle_warning",
+        "circle_off"
+      ],
+      "note": "circle without side arcs"
+    },
+    "brakesignal.dashed": {
+      "fluent": "circle",
+      "score": 45,
+      "alternatives": [
+        "warning",
+        "checkmark_circle_warning",
+        "circle_off"
+      ],
+      "note": "circle without dashed arcs"
+    },
     "brazilianrealsign": {
       "fluent": "money",
       "score": 25,
@@ -6229,6 +6663,12 @@
         "comment_off"
       ],
       "note": "bubble tail on wrong side, no circle"
+    },
+    "burn": {
+      "fluent": "fire",
+      "score": 30,
+      "alternatives": [],
+      "note": "flame, not radiation sign"
     },
     "button.angledbottom.horizontal.left": {
       "fluent": "button",
@@ -6701,6 +7141,16 @@
         "camera_add"
       ],
       "note": "no shutter-press tick"
+    },
+    "candybarphone": {
+      "fluent": "phone",
+      "score": 55,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "plain phone, no keypad"
     },
     "capsule.bottomhalf.filled": {
       "fluent": "panel_bottom",
@@ -8684,6 +9134,19 @@
       ],
       "note": "plain cloud, no CO text or bubbles"
     },
+    "carrot": {
+      "fluent": "food_carrot",
+      "score": 90,
+      "alternatives": [],
+      "note": ""
+    },
+    "carrot.fill": {
+      "fluent": "food_carrot",
+      "filled": true,
+      "score": 90,
+      "alternatives": [],
+      "note": "same drawing as its outline twin"
+    },
     "carseat.left": {
       "fluent": "seat",
       "score": 50,
@@ -9062,6 +9525,37 @@
       ],
       "note": "front-view seat, no up/down arrows"
     },
+    "cart.badge.questionmark": {
+      "fluent": "cart",
+      "score": 62,
+      "alternatives": [
+        "shopping_bag",
+        "shopping_bag_add",
+        "shopping_bag_tag"
+      ],
+      "note": "plain cart, the question badge is missing (missing-badge default)"
+    },
+    "case": {
+      "fluent": "briefcase",
+      "score": 84,
+      "alternatives": [
+        "text_case_title",
+        "briefcase_off",
+        "briefcase_search"
+      ],
+      "note": "briefcase has a center latch"
+    },
+    "case.fill": {
+      "fluent": "briefcase",
+      "filled": true,
+      "score": 84,
+      "alternatives": [
+        "text_case_title",
+        "briefcase_off",
+        "briefcase_search"
+      ],
+      "note": "briefcase has a center latch"
+    },
     "cat": {
       "fluent": "animal_cat",
       "score": 68,
@@ -9206,6 +9700,27 @@
       ],
       "note": "generic banknote, no cedi sign"
     },
+    "cellularbars.circle": {
+      "fluent": "cellular_data_1",
+      "score": 65,
+      "alternatives": [
+        "cellular_data_2",
+        "cellular_data_3",
+        "cellular_data_4"
+      ],
+      "note": "bars without the circle"
+    },
+    "cellularbars.circle.fill": {
+      "fluent": "cellular_data_1",
+      "filled": true,
+      "score": 65,
+      "alternatives": [
+        "cellular_data_2",
+        "cellular_data_3",
+        "cellular_data_4"
+      ],
+      "note": "bars without the filled circle"
+    },
     "centsign": {
       "fluent": "money",
       "score": 25,
@@ -9307,6 +9822,27 @@
         "money_hand"
       ],
       "note": "generic banknote, no cent sign"
+    },
+    "chandelier": {
+      "fluent": "lightbulb",
+      "score": 30,
+      "alternatives": [
+        "lightbulb_pulse",
+        "lightbulb_circle",
+        "person_lightbulb"
+      ],
+      "note": "no chandelier"
+    },
+    "chandelier.fill": {
+      "fluent": "lightbulb",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "lightbulb_pulse",
+        "lightbulb_circle",
+        "person_lightbulb"
+      ],
+      "note": "no chandelier"
     },
     "character.book.closed": {
       "fluent": "book_letter",
@@ -10548,6 +11084,27 @@
       ],
       "note": "the outer square is missing, as for circle.square"
     },
+    "circlebadge.2": {
+      "fluent": "circle",
+      "score": 45,
+      "alternatives": [
+        "tap_double",
+        "circle_multiple_concentric",
+        "circle_multiple_hint_checkmark"
+      ],
+      "note": "single circle where SF draws two"
+    },
+    "circlebadge.2.fill": {
+      "fluent": "circle",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "tap_double",
+        "circle_multiple_concentric",
+        "circle_multiple_hint_checkmark"
+      ],
+      "note": "single circle where SF draws two"
+    },
     "clock.badge.airplane": {
       "fluent": "clock",
       "score": 62,
@@ -11126,6 +11683,52 @@
       ],
       "note": "generic banknote, no colon sign"
     },
+    "command.square": {
+      "fluent": "key_command",
+      "score": 62,
+      "alternatives": [],
+      "note": "command sign without the square; same score for both twins"
+    },
+    "command.square.fill": {
+      "fluent": "key_command",
+      "filled": true,
+      "score": 62,
+      "alternatives": [],
+      "note": "command sign without the square; same score for both twins"
+    },
+    "cone": {
+      "fluent": "road_cone",
+      "score": 55,
+      "alternatives": [],
+      "note": "traffic cone with stripes and base, not a plain cone"
+    },
+    "cone.fill": {
+      "fluent": "road_cone",
+      "filled": true,
+      "score": 55,
+      "alternatives": [],
+      "note": "traffic cone with stripes and base, not a plain cone"
+    },
+    "contextualmenu.and.pointer.arrow": {
+      "fluent": "cursor",
+      "score": 45,
+      "alternatives": [
+        "cursor_click",
+        "cursor_hover",
+        "cursor_hover_off"
+      ],
+      "note": "cursor without menu"
+    },
+    "control": {
+      "fluent": "chevron_up",
+      "score": 95,
+      "alternatives": [
+        "control_button",
+        "chevron_down_up",
+        "chevron_up_down"
+      ],
+      "note": ""
+    },
     "convertible.side": {
       "fluent": "vehicle_car_profile",
       "score": 70,
@@ -11504,6 +12107,37 @@
       ],
       "note": "car profile, no open lock"
     },
+    "creditcard.arrow.trianglehead.2.clockwise.rotate.90": {
+      "fluent": "payment",
+      "score": 55,
+      "alternatives": [
+        "arrow_rotate_clockwise",
+        "arrow_sync",
+        "arrow_sync_off"
+      ],
+      "note": "card without rotating arrows"
+    },
+    "cross.vial": {
+      "fluent": "briefcase_medical",
+      "score": 55,
+      "alternatives": [
+        "pill",
+        "person_pill",
+        "document_pill"
+      ],
+      "note": "medical case, not a vial"
+    },
+    "cross.vial.fill": {
+      "fluent": "briefcase_medical",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "pill",
+        "person_pill",
+        "document_pill"
+      ],
+      "note": "medical case, not a vial"
+    },
     "cruzeirosign": {
       "fluent": "money",
       "score": 25,
@@ -11647,6 +12281,23 @@
         "cube_sync"
       ],
       "note": "solid cube, no dashed edges"
+    },
+    "curlybraces.square": {
+      "fluent": "braces",
+      "score": 62,
+      "alternatives": [
+        "braces_variable"
+      ],
+      "note": "braces without the square; same score for both twins"
+    },
+    "curlybraces.square.fill": {
+      "fluent": "braces",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "braces_variable"
+      ],
+      "note": "braces without the square; same score for both twins"
     },
     "cylinder": {
       "fluent": "database",
@@ -11810,6 +12461,27 @@
       ],
       "note": ""
     },
+    "dehumidifier": {
+      "fluent": "drop",
+      "score": 40,
+      "alternatives": [
+        "weather_humidity",
+        "eyedropper",
+        "eyedropper_off"
+      ],
+      "note": "drop only, no appliance"
+    },
+    "dehumidifier.fill": {
+      "fluent": "drop",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "weather_humidity",
+        "eyedropper",
+        "eyedropper_off"
+      ],
+      "note": "drop only, no appliance"
+    },
     "delete.forward": {
       "fluent": "backspace",
       "score": 55,
@@ -11881,6 +12553,27 @@
         "desktop_off"
       ],
       "note": "plain desktop, the warning badge is missing (missing-badge default)"
+    },
+    "deskview": {
+      "fluent": "camera",
+      "score": 30,
+      "alternatives": [
+        "desk",
+        "camera_off",
+        "scan_camera"
+      ],
+      "note": "camera, not a desk view stand"
+    },
+    "deskview.fill": {
+      "fluent": "camera",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "desk",
+        "camera_off",
+        "scan_camera"
+      ],
+      "note": "camera, not a desk view stand"
     },
     "dial.high": {
       "fluent": "brightness_high",
@@ -12122,6 +12815,26 @@
       ],
       "note": "no digital crown"
     },
+    "display.and.arrow.down": {
+      "fluent": "desktop_arrow_down",
+      "score": 75,
+      "alternatives": [
+        "desktop_arrow_down_off",
+        "desktop",
+        "desktop_arrow_right"
+      ],
+      "note": "monitor with down arrow in a badge, SF arrow inside the screen"
+    },
+    "display.trianglebadge.exclamationmark": {
+      "fluent": "desktop",
+      "score": 62,
+      "alternatives": [
+        "warning",
+        "alert",
+        "desktop_off"
+      ],
+      "note": "plain desktop, the warning badge is missing (missing-badge default)"
+    },
     "distribute.vertical.bottom": {
       "fluent": "align_end_vertical",
       "score": 62,
@@ -12237,6 +12950,26 @@
       ],
       "note": "no divide in filled square"
     },
+    "dock.arrow.down.rectangle": {
+      "fluent": "arrow_download",
+      "score": 60,
+      "alternatives": [
+        "keyboard_dock",
+        "arrow_download_off",
+        "clock_arrow_download"
+      ],
+      "note": "no rectangle around arrow"
+    },
+    "dock.arrow.up.rectangle": {
+      "fluent": "dock",
+      "score": 72,
+      "alternatives": [
+        "dock_row",
+        "extended_dock",
+        "keyboard_dock"
+      ],
+      "note": "open tray vs closed rectangle"
+    },
     "document.badge.clock": {
       "fluent": "document_text_clock",
       "score": 78,
@@ -12341,6 +13074,24 @@
         "document_border"
       ],
       "note": "no trash"
+    },
+    "dog.circle.fill": {
+      "fluent": "animal_dog",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "animal_paw_print"
+      ],
+      "note": "no circle, like the cat and hare circles (batch 9)"
+    },
+    "dog.fill": {
+      "fluent": "animal_dog",
+      "filled": true,
+      "score": 68,
+      "alternatives": [
+        "animal_paw_print"
+      ],
+      "note": "sitting dog vs standing dog"
     },
     "dollarsign.gauge.chart.lefthalf.righthalf": {
       "fluent": "currency_dollar_euro",
@@ -12667,6 +13418,36 @@
       ],
       "note": "no split square"
     },
+    "dots.and.line.vertical.and.pointer.arrow.rectangle": {
+      "fluent": "split_vertical",
+      "score": 55,
+      "alternatives": [
+        "re_order_dots_vertical",
+        "cursor",
+        "line"
+      ],
+      "note": "a split frame only, without the dots and the pointer"
+    },
+    "dpad.down.filled": {
+      "fluent": "arrow_down",
+      "score": 30,
+      "alternatives": [
+        "people_game_controller",
+        "game_controller_button_a",
+        "game_controller_button_b"
+      ],
+      "note": "no dpad"
+    },
+    "dpad.up.filled": {
+      "fluent": "arrow_up",
+      "score": 30,
+      "alternatives": [
+        "people_game_controller",
+        "game_controller_button_a",
+        "game_controller_button_b"
+      ],
+      "note": "no dpad"
+    },
     "drop.degreesign": {
       "fluent": "drop",
       "score": 70,
@@ -12758,6 +13539,80 @@
         "eyedropper_off"
       ],
       "note": "triangle without the drop"
+    },
+    "dryer.circle": {
+      "fluent": "washer",
+      "score": 60,
+      "alternatives": [],
+      "note": "washer in rounded square, SF dryer in circle"
+    },
+    "dryer.circle.fill": {
+      "fluent": "washer",
+      "filled": true,
+      "score": 60,
+      "alternatives": [],
+      "note": "washer in rounded square, SF dryer in circle"
+    },
+    "duffle.bag": {
+      "fluent": "shopping_bag",
+      "score": 45,
+      "alternatives": [
+        "shopping_bag_add",
+        "shopping_bag_tag",
+        "shopping_bag_play"
+      ],
+      "note": "shopping bag not duffle"
+    },
+    "duffle.bag.fill": {
+      "fluent": "shopping_bag",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "shopping_bag_add",
+        "shopping_bag_tag",
+        "shopping_bag_play"
+      ],
+      "note": "shopping bag not duffle"
+    },
+    "ear.badge.checkmark": {
+      "fluent": "checkmark",
+      "score": 40,
+      "alternatives": [
+        "box_checkmark",
+        "call_checkmark",
+        "chat_checkmark"
+      ],
+      "note": "checkmark only, no ear"
+    },
+    "ear.trianglebadge.exclamationmark": {
+      "fluent": "warning",
+      "score": 40,
+      "alternatives": [
+        "alert",
+        "warning_shield",
+        "call_warning"
+      ],
+      "note": "no ear"
+    },
+    "earbuds.bone.conduction.right": {
+      "fluent": "surface_earbuds",
+      "score": 40,
+      "alternatives": [
+        "hand_right",
+        "align_right",
+        "arrow_right"
+      ],
+      "note": "different earbud shape"
+    },
+    "earbuds.stemless.right": {
+      "fluent": "surface_earbuds",
+      "score": 55,
+      "alternatives": [
+        "hand_right",
+        "align_right",
+        "arrow_right"
+      ],
+      "note": "two earbuds, different shape"
     },
     "electronic.toll.collection": {
       "fluent": "payment",
@@ -13144,6 +13999,19 @@
         "eraser_tool"
       ],
       "note": "no warning triangle badge"
+    },
+    "esim": {
+      "fluent": "sim",
+      "score": 45,
+      "alternatives": [],
+      "note": "SIM card vs chip with card"
+    },
+    "esim.fill": {
+      "fluent": "sim",
+      "filled": true,
+      "score": 45,
+      "alternatives": [],
+      "note": "SIM card vs chip with card"
     },
     "eurosign.arrow.trianglehead.counterclockwise.rotate.90": {
       "fluent": "currency_dollar_euro",
@@ -13589,6 +14457,56 @@
       ],
       "note": "no warning light rays"
     },
+    "eye.trianglebadge.exclamationmark": {
+      "fluent": "eye",
+      "score": 62,
+      "alternatives": [
+        "eye_off",
+        "notebook_eye",
+        "eye_lines"
+      ],
+      "note": "plain eye, the warning badge is missing (missing-badge default)"
+    },
+    "eye.trianglebadge.exclamationmark.fill": {
+      "fluent": "eye",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "eye_off",
+        "notebook_eye",
+        "eye_lines"
+      ],
+      "note": "plain eye, the warning badge is missing (missing-badge default)"
+    },
+    "eyeglasses.slash": {
+      "fluent": "glasses_off",
+      "score": 82,
+      "alternatives": [
+        "glasses",
+        "emoji_meme"
+      ],
+      "note": "glasses with slash, different frame shape"
+    },
+    "eyes": {
+      "fluent": "eye",
+      "score": 40,
+      "alternatives": [
+        "eye_off",
+        "notebook_eye",
+        "eye_lines"
+      ],
+      "note": "single eye where SF draws two"
+    },
+    "eyes.inverse": {
+      "fluent": "eye",
+      "score": 40,
+      "alternatives": [
+        "eye_off",
+        "notebook_eye",
+        "eye_lines"
+      ],
+      "note": "single eye where SF draws two"
+    },
     "fan.and.light.ceiling": {
       "fluent": "lightbulb",
       "score": 35,
@@ -13619,6 +14537,27 @@
         "gift_open"
       ],
       "note": "gauge ring, no fan"
+    },
+    "field.of.view.ultrawide": {
+      "fluent": "text_field",
+      "score": 15,
+      "alternatives": [
+        "text_column_wide",
+        "view_desktop",
+        "content_view"
+      ],
+      "note": "no field-of-view fan"
+    },
+    "field.of.view.ultrawide.fill": {
+      "fluent": "text_field",
+      "filled": true,
+      "score": 15,
+      "alternatives": [
+        "text_column_wide",
+        "view_desktop",
+        "content_view"
+      ],
+      "note": "no field-of-view fan"
     },
     "figure.2.left.holdinghands": {
       "fluent": "people",
@@ -15902,6 +16841,26 @@
       ],
       "note": "yoga pose in a filled circle"
     },
+    "filemenu.and.pointer.arrow": {
+      "fluent": "cursor_hover",
+      "score": 55,
+      "alternatives": [
+        "cursor",
+        "cursor_click",
+        "cursor_hover_off"
+      ],
+      "note": "frame with cursor, no menu lines"
+    },
+    "filemenu.and.selection": {
+      "fluent": "copy_select",
+      "score": 55,
+      "alternatives": [
+        "pair",
+        "select_object",
+        "select_all_off"
+      ],
+      "note": "panel with bars, no selection highlight"
+    },
     "film.circle": {
       "fluent": "filmstrip",
       "score": 60,
@@ -15943,6 +16902,27 @@
         "filmstrip_globe"
       ],
       "note": "one filmstrip, no stack, like its outline twin"
+    },
+    "firewall": {
+      "fluent": "shield",
+      "score": 62,
+      "alternatives": [
+        "fire",
+        "apps_shield",
+        "arrow_swap"
+      ],
+      "note": "plain shield, the detail is missing (missing-badge default)"
+    },
+    "firewall.fill": {
+      "fluent": "shield",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "fire",
+        "apps_shield",
+        "arrow_swap"
+      ],
+      "note": "plain shield, the detail is missing (missing-badge default)"
     },
     "fish": {
       "fluent": "food_fish",
@@ -16132,6 +17112,26 @@
       ],
       "note": "no square"
     },
+    "flame.gauge.open": {
+      "fluent": "fire",
+      "score": 50,
+      "alternatives": [
+        "fireplace",
+        "open",
+        "gauge"
+      ],
+      "note": "flame without gauge arc"
+    },
+    "flipphone": {
+      "fluent": "phone",
+      "score": 50,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "plain phone, no flip shape"
+    },
     "florinsign": {
       "fluent": "money",
       "score": 25,
@@ -16234,6 +17234,16 @@
       ],
       "note": ""
     },
+    "folder.badge.questionmark": {
+      "fluent": "folder",
+      "score": 62,
+      "alternatives": [
+        "document_folder",
+        "folder_multiple",
+        "folder_lightning"
+      ],
+      "note": "plain folder, the question badge is missing (missing-badge default)"
+    },
     "francsign.arrow.trianglehead.counterclockwise.rotate.90": {
       "fluent": "money",
       "score": 25,
@@ -16325,6 +17335,16 @@
         "money_hand"
       ],
       "note": ""
+    },
+    "fuel.filter.water": {
+      "fluent": "water",
+      "score": 30,
+      "alternatives": [
+        "filter",
+        "filter_add",
+        "filter_sync"
+      ],
+      "note": "no fuel filter"
     },
     "fuelpump.and.filter": {
       "fluent": "gas_pump",
@@ -16450,6 +17470,47 @@
       ],
       "note": "plain gear, the badge is missing (missing-badge default)"
     },
+    "gearshift.layout.sixspeed": {
+      "fluent": "layout_infographic",
+      "score": 20,
+      "alternatives": [
+        "keyboard_shift",
+        "keyboard_shift_uppercase",
+        "slide_layout"
+      ],
+      "note": "no gearshift pattern"
+    },
+    "globe.badge.clock": {
+      "fluent": "globe_clock",
+      "score": 90,
+      "alternatives": [
+        "globe",
+        "globe_off",
+        "shield_globe"
+      ],
+      "note": ""
+    },
+    "globe.badge.clock.fill": {
+      "fluent": "globe_clock",
+      "filled": true,
+      "score": 90,
+      "alternatives": [
+        "globe",
+        "globe_off",
+        "shield_globe"
+      ],
+      "note": ""
+    },
+    "graph.3d": {
+      "fluent": "space_3d",
+      "score": 40,
+      "alternatives": [
+        "chart_multiple",
+        "gantt_chart",
+        "chart_person"
+      ],
+      "note": "perspective grid, no 3D graph points"
+    },
     "greaterthan.circle": {
       "fluent": "chevron_circle_right",
       "score": 90,
@@ -16543,6 +17604,27 @@
         "equal_off"
       ],
       "note": "equals in filled circle; not greater-or-equal in square"
+    },
+    "greetingcard": {
+      "fluent": "mail",
+      "score": 45,
+      "alternatives": [
+        "contact_card",
+        "card_ui",
+        "gift_card"
+      ],
+      "note": "envelope, not a folded card"
+    },
+    "greetingcard.fill": {
+      "fluent": "mail",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "contact_card",
+        "card_ui",
+        "gift_card"
+      ],
+      "note": "envelope, not a folded card"
     },
     "guaranisign": {
       "fluent": "money",
@@ -16685,6 +17767,19 @@
         "data_line"
       ],
       "note": "no guide point with number"
+    },
+    "guitars": {
+      "fluent": "guitar",
+      "score": 50,
+      "alternatives": [],
+      "note": "one guitar where SF draws three"
+    },
+    "guitars.fill": {
+      "fluent": "guitar",
+      "filled": true,
+      "score": 50,
+      "alternatives": [],
+      "note": "one guitar where SF draws three"
     },
     "hand.draw.badge.ellipsis": {
       "fluent": "hand_draw",
@@ -16906,6 +18001,48 @@
       ],
       "note": "raised hand without square stack"
     },
+    "handbag.sensor.tag.radiowaves.left.and.right": {
+      "fluent": "shopping_bag_tag",
+      "score": 40,
+      "alternatives": [
+        "tag",
+        "location",
+        "location_arrow_left"
+      ],
+      "note": "no sensor waves"
+    },
+    "handbag.sensor.tag.radiowaves.left.and.right.fill": {
+      "fluent": "shopping_bag_tag",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "tag",
+        "location",
+        "location_arrow_left"
+      ],
+      "note": "no sensor waves"
+    },
+    "hands.clap": {
+      "fluent": "hand_wave",
+      "score": 55,
+      "alternatives": [
+        "emoji",
+        "emoji_hand",
+        "hand_draw"
+      ],
+      "note": "single waving hand, not clapping"
+    },
+    "hands.clap.fill": {
+      "fluent": "hand_wave",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "emoji",
+        "emoji_hand",
+        "hand_draw"
+      ],
+      "note": "single waving hand, not clapping"
+    },
     "hare": {
       "fluent": "animal_rabbit",
       "score": 65,
@@ -17007,6 +18144,16 @@
       ],
       "note": "filled warning with exclamation, SF draws nested triangle"
     },
+    "head.profile.vision.pro.remove": {
+      "fluent": "person_head_hint",
+      "score": 35,
+      "alternatives": [
+        "person",
+        "edit_person",
+        "link_person"
+      ],
+      "note": "no head profile"
+    },
     "headlight.daytime": {
       "fluent": "lightbulb",
       "score": 30,
@@ -17090,6 +18237,48 @@
         "vehicle_car_profile"
       ],
       "note": "bulb, not a headlight"
+    },
+    "headphones.sensor.tag.radiowaves.left.and.right": {
+      "fluent": "headphones",
+      "score": 40,
+      "alternatives": [
+        "headphones_monoaural",
+        "headphones_convertible",
+        "headphones_sound_wave"
+      ],
+      "note": "no circle or sensor waves"
+    },
+    "headphones.sensor.tag.radiowaves.left.and.right.fill": {
+      "fluent": "headphones",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "headphones_monoaural",
+        "headphones_convertible",
+        "headphones_sound_wave"
+      ],
+      "note": "no circle or sensor waves"
+    },
+    "hearingdevice.and.signal.meter": {
+      "fluent": "desktop_signal",
+      "score": 25,
+      "alternatives": [
+        "router",
+        "network_check",
+        "sine_wave_dots"
+      ],
+      "note": "no hearing device"
+    },
+    "hearingdevice.and.signal.meter.fill": {
+      "fluent": "desktop_signal",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "router",
+        "network_check",
+        "sine_wave_dots"
+      ],
+      "note": "no hearing device"
     },
     "heart.badge.bolt": {
       "fluent": "heart",
@@ -17194,6 +18383,47 @@
         "document_heart_pulse"
       ],
       "note": "document with heart, not a square with text"
+    },
+    "heat.waves.and.fan": {
+      "fluent": "stove",
+      "score": 35,
+      "alternatives": [
+        "fire",
+        "oven",
+        "fireplace"
+      ],
+      "note": "steam waves only, no fan"
+    },
+    "heat.waves.gauge.open": {
+      "fluent": "gauge",
+      "score": 50,
+      "alternatives": [
+        "fire",
+        "open",
+        "gauge_add"
+      ],
+      "note": "gauge without heat waves"
+    },
+    "heater.vertical": {
+      "fluent": "temperature",
+      "score": 35,
+      "alternatives": [
+        "fire",
+        "flip_vertical",
+        "more_vertical"
+      ],
+      "note": "no heater"
+    },
+    "heater.vertical.fill": {
+      "fluent": "temperature",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "fire",
+        "flip_vertical",
+        "more_vertical"
+      ],
+      "note": "no heater"
     },
     "hifispeaker.2.badge.minus": {
       "fluent": "speaker_box",
@@ -17405,6 +18635,16 @@
       ],
       "note": "speaker box, no plus badge"
     },
+    "highlighter.badge.ellipsis": {
+      "fluent": "highlight",
+      "score": 50,
+      "alternatives": [
+        "home_more",
+        "text_more",
+        "more_circle"
+      ],
+      "note": "highlighter tip, no ellipsis badge"
+    },
     "hockey.puck": {
       "fluent": "sport_hockey",
       "score": 55,
@@ -17430,6 +18670,16 @@
       "score": 55,
       "alternatives": [],
       "note": "puck tilted"
+    },
+    "hold.brakesignal": {
+      "fluent": "warning",
+      "score": 15,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "no hold brake signal"
     },
     "homepod.2.badge.minus": {
       "fluent": "speaker_box",
@@ -17839,6 +19089,27 @@
       ],
       "note": "plain hourglass, the badge is missing (missing-badge default)"
     },
+    "house.slash": {
+      "fluent": "home",
+      "score": 55,
+      "alternatives": [
+        "home_add",
+        "home_more",
+        "home_heart"
+      ],
+      "note": "no slash"
+    },
+    "house.slash.fill": {
+      "fluent": "home",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "home_add",
+        "home_more",
+        "home_heart"
+      ],
+      "note": "no slash"
+    },
     "hryvniasign": {
       "fluent": "money",
       "score": 25,
@@ -18136,6 +19407,27 @@
         "search_info"
       ],
       "note": "info circle, no windshield"
+    },
+    "inhaler": {
+      "fluent": "pill",
+      "score": 35,
+      "alternatives": [
+        "person_pill",
+        "document_pill",
+        "briefcase_medical"
+      ],
+      "note": "pill, no inhaler"
+    },
+    "inhaler.fill": {
+      "fluent": "pill",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "person_pill",
+        "document_pill",
+        "briefcase_medical"
+      ],
+      "note": "pill, no inhaler"
     },
     "inset.filled.bottomhalf.rectangle": {
       "fluent": "panel_bottom",
@@ -20066,6 +21358,27 @@
       ],
       "note": "phone without slash"
     },
+    "ivfluid.bag": {
+      "fluent": "drop",
+      "score": 40,
+      "alternatives": [
+        "shopping_bag",
+        "shopping_bag_add",
+        "shopping_bag_tag"
+      ],
+      "note": "drop only, no IV bag"
+    },
+    "ivfluid.bag.fill": {
+      "fluent": "drop",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "shopping_bag",
+        "shopping_bag_add",
+        "shopping_bag_tag"
+      ],
+      "note": "drop only, no IV bag"
+    },
     "jacket.circle": {
       "fluent": "shirt",
       "score": 40,
@@ -20499,6 +21812,89 @@
       ],
       "note": "gauge for KPH text"
     },
+    "l3.button.angledbottom.horizontal.left": {
+      "fluent": "button",
+      "score": 40,
+      "alternatives": [
+        "game_controller_button_a",
+        "game_controller_button_b",
+        "game_controller_button_x"
+      ],
+      "note": "no L3 button shape"
+    },
+    "l3.button.angledbottom.horizontal.left.fill": {
+      "fluent": "button",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "game_controller_button_a",
+        "game_controller_button_b",
+        "game_controller_button_x"
+      ],
+      "note": "no L3 button shape"
+    },
+    "l4.button.horizontal": {
+      "fluent": "control_button",
+      "score": 40,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl not L4"
+    },
+    "l4.button.horizontal.fill": {
+      "fluent": "control_button",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "button",
+        "radio_button",
+        "flip_horizontal"
+      ],
+      "note": "rounded key shape but Ctrl not L4"
+    },
+    "ladybug.slash": {
+      "fluent": "bug_prohibited",
+      "score": 62,
+      "alternatives": [
+        "bug",
+        "alert_off",
+        "stack_off"
+      ],
+      "note": "bug with prohibited badge instead of slashed ladybug"
+    },
+    "ladybug.slash.fill": {
+      "fluent": "bug_prohibited",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "bug",
+        "alert_off",
+        "stack_off"
+      ],
+      "note": "bug with prohibited badge instead of slashed ladybug"
+    },
+    "laptopcomputer.badge.checkmark": {
+      "fluent": "laptop_checkmark",
+      "score": 85,
+      "alternatives": [
+        "laptop",
+        "laptop_off",
+        "phone_laptop"
+      ],
+      "note": "check badge style slightly different"
+    },
+    "laptopcomputer.trianglebadge.exclamationmark": {
+      "fluent": "laptop",
+      "score": 62,
+      "alternatives": [
+        "warning",
+        "alert",
+        "laptop_off"
+      ],
+      "note": "plain laptop, the warning badge is missing (missing-badge default)"
+    },
     "larisign": {
       "fluent": "money",
       "score": 25,
@@ -20600,6 +21996,57 @@
         "money_hand"
       ],
       "note": ""
+    },
+    "laser.burst": {
+      "fluent": "laser_tool",
+      "score": 40,
+      "alternatives": [
+        "sparkle",
+        "sparkle_off",
+        "chat_sparkle"
+      ],
+      "note": "laser tool with small burst"
+    },
+    "lasso.badge.sparkles": {
+      "fluent": "lasso",
+      "score": 62,
+      "alternatives": [
+        "sparkle",
+        "sparkle_off",
+        "chat_sparkle"
+      ],
+      "note": "dashed lasso, no sparkle badge"
+    },
+    "latch.2.case": {
+      "fluent": "toolbox",
+      "score": 88,
+      "alternatives": [
+        "tap_double",
+        "briefcase",
+        "briefcase_off"
+      ],
+      "note": "toolbox, latches differ"
+    },
+    "latch.2.case.fill": {
+      "fluent": "toolbox",
+      "filled": true,
+      "score": 88,
+      "alternatives": [
+        "tap_double",
+        "briefcase",
+        "briefcase_off"
+      ],
+      "note": "toolbox, latches differ"
+    },
+    "left": {
+      "fluent": "list_rtl",
+      "score": 15,
+      "alternatives": [
+        "text_align_left",
+        "text_grammar_arrow_left",
+        "text_direction_horizontal_left"
+      ],
+      "note": "no letter L"
     },
     "lessthan.circle": {
       "fluent": "chevron_circle_left",
@@ -20945,6 +22392,58 @@
       ],
       "note": "no light strip"
     },
+    "lightbulb.slash": {
+      "fluent": "lightbulb",
+      "score": 55,
+      "alternatives": [
+        "alert_off",
+        "stack_off",
+        "speaker_off"
+      ],
+      "note": "no slash"
+    },
+    "lightbulb.slash.fill": {
+      "fluent": "lightbulb",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "alert_off",
+        "stack_off",
+        "speaker_off"
+      ],
+      "note": "no slash"
+    },
+    "lightspectrum.horizontal": {
+      "fluent": "flip_horizontal",
+      "score": 20,
+      "alternatives": [
+        "more_horizontal",
+        "poll_horizontal",
+        "split_horizontal"
+      ],
+      "note": "no striped circle"
+    },
+    "lightswitch.on.square": {
+      "fluent": "toggle_left",
+      "score": 40,
+      "alternatives": [
+        "video_switch",
+        "table_switch",
+        "camera_switch"
+      ],
+      "note": "toggle, not a wall switch"
+    },
+    "lightswitch.on.square.fill": {
+      "fluent": "toggle_left",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "video_switch",
+        "table_switch",
+        "camera_switch"
+      ],
+      "note": "toggle, not a wall switch"
+    },
     "line.3.horizontal.button.angledtop.vertical.right": {
       "fluent": "line_horizontal_3",
       "score": 40,
@@ -21007,6 +22506,37 @@
         "line_horizontal_3"
       ],
       "note": "star with lines beside, not between two lines"
+    },
+    "lines.measurement.horizontal.aligned.bottom": {
+      "fluent": "ruler",
+      "score": 45,
+      "alternatives": [
+        "eye_lines",
+        "align_bottom",
+        "delete_lines"
+      ],
+      "note": "ruler ticks, not spaced bars"
+    },
+    "link.icloud": {
+      "fluent": "cloud_link",
+      "score": 70,
+      "alternatives": [
+        "link",
+        "link_off",
+        "link_add"
+      ],
+      "note": "link badge on cloud, SF link inside cloud"
+    },
+    "link.icloud.fill": {
+      "fluent": "cloud_link",
+      "filled": true,
+      "score": 70,
+      "alternatives": [
+        "link",
+        "link_off",
+        "link_add"
+      ],
+      "note": "link badge on cloud, SF link inside cloud"
     },
     "lirasign": {
       "fluent": "money",
@@ -21170,6 +22700,26 @@
         "folder_list"
       ],
       "note": "square bullets instead of triangles"
+    },
+    "livephoto": {
+      "fluent": "live",
+      "score": 55,
+      "alternatives": [
+        "image",
+        "photo_filter",
+        "live_off"
+      ],
+      "note": "broadcast waves, not concentric dotted circles"
+    },
+    "livephoto.slash": {
+      "fluent": "live_off",
+      "score": 55,
+      "alternatives": [
+        "image_off",
+        "image_multiple_off",
+        "live"
+      ],
+      "note": "broadcast waves slashed, not concentric dotted circles"
     },
     "lizard": {
       "fluent": "animal_turtle",
