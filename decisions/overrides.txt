@@ -3376,3 +3376,13 @@ rectangle.and.pencil.and.ellipsis  edit.fill@ultralight  50  | SF solid pencil
 # Compared by eye: SF beside ActionUI's Material Rounded font (glyphsvg --font-file).
 app.dashed  crop_free@light  65  | dashed rounded square; crop_free keeps the four rounded corners of the outline, select (dotted) reads as a selection
 checkmark.diamond  task_alt@light  60  | check inside a closed outline; Material has no check in a diamond (diamond is a gem), approval and verified are other shapes
+
+# 2026-11-19: owner review of Fluent batch 1. A dotted second chevron (or a dotted pair) against Material's
+# solid double chevron scores like the Fluent double chevrons (65); branch matches call_split nearly exactly.
+chevron.down.dotted.2  keyboard_double_arrow_down@light  65  | double chevron down; SF chevrons are dotted, Material's solid
+chevron.up.dotted.2  keyboard_double_arrow_up@light  65  | double chevron up; SF chevrons are dotted, Material's solid
+chevron.left.chevron.left.dotted  keyboard_double_arrow_left@light  65  | double chevron left; SF second chevron dotted
+chevron.right.dotted.chevron.right  keyboard_double_arrow_right@light  65  | double chevron right; SF first chevron dotted
+chevron.backward.chevron.backward.dotted  keyboard_double_arrow_left@light  65  | double chevron left; SF second chevron dotted (was a single chevron at 45)
+chevron.forward.dotted.chevron.forward  keyboard_double_arrow_right@light  65  | double chevron right; SF first chevron dotted (was a single chevron at 45)
+arrow.trianglehead.branch  call_split@light  85  | stem splitting into two up-arrows, same drawing; heads are angled rather than triangular

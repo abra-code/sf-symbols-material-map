@@ -750,7 +750,7 @@
 {"sf": "arrow.trianglehead.2.counterclockwise", "material": "autorenew", "score": 78, "fill": false, "alts": ["sync", "sync_arrow_down", "sync_arrow_up"], "note": "Mat@400 28.14px vs SF 21.10px; @300 20.91px closer", "tier": "manual", "weight": 300}
 {"sf": "arrow.trianglehead.2.counterclockwise.rotate.90", "material": "autorenew", "score": 70, "fill": false, "alts": ["sync", "rotate_90_degrees_ccw", "rotate_90_degrees_cw"], "note": "Mat@400 28.14px vs SF 21.10px; @300 20.91px closer", "tier": "manual", "weight": 300}
 {"sf": "arrow.trianglehead.bottomleft.capsulepath.clockwise", "material": "refresh", "score": 65, "fill": false, "alts": ["autorenew", "sync", "sync_arrow_down"], "note": "Mat@400 39.44px vs SF 22.47px; @300 28.38px closer", "tier": "manual", "weight": 300}
-{"sf": "arrow.trianglehead.branch", "material": "call_split", "score": 55, "fill": false, "alts": ["autorenew", "sync", "sync_arrow_down"], "note": "branch arrow", "tier": "ambiguous"}
+{"sf": "arrow.trianglehead.branch", "material": "call_split", "score": 85, "fill": false, "alts": ["autorenew", "sync", "sync_arrow_down"], "note": "stem splitting into two up-arrows, same drawing; heads are angled rather than triangular", "tier": "manual", "weight": 300}
 {"sf": "arrow.trianglehead.clockwise", "material": "refresh", "score": 82, "fill": false, "alts": ["autorenew", "sync", "sync_arrow_down"], "note": "Mat@400 39.44px vs SF 22.78px; @300 28.38px closer", "tier": "manual", "weight": 300}
 {"sf": "arrow.trianglehead.clockwise.heart", "material": "refresh", "score": 45, "fill": false, "alts": ["autorenew", "sync", "favorite"], "note": "clockwise + heart", "tier": "ambiguous"}
 {"sf": "arrow.trianglehead.clockwise.heart.fill", "material": "refresh", "score": 45, "fill": true, "alts": ["autorenew", "sync", "favorite"], "note": "", "tier": "ambiguous"}
@@ -1931,7 +1931,7 @@
 {"sf": "checkmark.square.fill", "material": "select_check_box", "score": 70, "fill": true, "alts": ["check", "task", "done"], "note": "", "tier": "ambiguous"}
 {"sf": "chevron.backward", "material": "chevron_backward", "score": 80, "fill": false, "alts": ["expand", "arrow_back_ios", "chevron_left"], "note": "Mat@400 51.80px vs SF 35.22px; @300 40.34px closer", "tier": "manual", "weight": 300}
 {"sf": "chevron.backward.2", "material": "keyboard_double_arrow_left", "score": 78, "fill": false, "alts": ["expand", "chevron_backward", "arrow_back_ios"], "note": "Mat@400 42.54px vs SF 32.63px; @300 33.59px closer", "tier": "manual", "weight": 300}
-{"sf": "chevron.backward.chevron.backward.dotted", "material": "chevron_backward", "score": 45, "fill": false, "alts": ["expand", "arrow_back_ios", "chevron_left"], "note": "dotted chevrons", "tier": "ambiguous"}
+{"sf": "chevron.backward.chevron.backward.dotted", "material": "keyboard_double_arrow_left", "score": 65, "fill": false, "alts": ["chevron_backward", "expand", "arrow_back_ios"], "note": "double chevron left; SF second chevron dotted (was a single chevron at 45)", "tier": "manual", "weight": 300}
 {"sf": "chevron.backward.circle", "material": "chevron_backward", "score": 55, "fill": false, "alts": ["expand", "arrow_back_ios", "chevron_left"], "note": "chevron in circle", "tier": "ambiguous"}
 {"sf": "chevron.backward.circle.fill", "material": "chevron_backward", "score": 62, "fill": true, "alts": ["expand", "arrow_back_ios", "chevron_left"], "note": "AUDIT TRIM: back chevron (circle lost)", "tier": "manual"}
 {"sf": "chevron.backward.square", "material": "chevron_backward", "score": 55, "fill": false, "alts": ["expand", "arrow_back_ios", "chevron_left"], "note": "square", "tier": "ambiguous"}
@@ -1950,7 +1950,7 @@
 {"sf": "chevron.down.2", "material": "keyboard_double_arrow_down", "score": 75, "fill": false, "alts": ["expand", "expand_circle_down", "arrow_downward_alt"], "note": "Mat@400 42.62px vs SF 32.58px; @300 32.97px closer", "tier": "manual", "weight": 300}
 {"sf": "chevron.down.circle", "material": "expand_circle_down", "score": 82, "fill": false, "alts": ["expand", "arrow_drop_down_circle", "arrows_up_down_circle"], "note": "chevron down in circle -> expand_circle_down", "tier": "ambiguous"}
 {"sf": "chevron.down.circle.fill", "material": "expand_circle_down", "score": 82, "fill": true, "alts": ["expand", "arrow_drop_down_circle", "arrows_up_down_circle"], "note": "", "tier": "ambiguous"}
-{"sf": "chevron.down.dotted.2", "material": "keyboard_double_arrow_down", "score": 55, "fill": false, "alts": ["expand", "expand_circle_down", "arrow_downward_alt"], "note": "dotted double down", "tier": "ambiguous"}
+{"sf": "chevron.down.dotted.2", "material": "keyboard_double_arrow_down", "score": 65, "fill": false, "alts": ["expand", "expand_circle_down", "arrow_downward_alt"], "note": "double chevron down; SF chevrons are dotted, Material's solid", "tier": "manual", "weight": 300}
 {"sf": "chevron.down.forward.2", "material": "fast_forward", "score": 45, "fill": false, "alts": ["forward", "expand", "expand_circle_down"], "note": "double chevron", "tier": "strong"}
 {"sf": "chevron.down.forward.dotted.2", "material": "fast_forward", "score": 45, "fill": false, "alts": ["forward", "expand", "expand_circle_down"], "note": "", "tier": "strong"}
 {"sf": "chevron.down.right.2", "material": "east", "score": 48, "fill": false, "alts": ["forward", "expand_circle_right", "chevron_right"], "note": "down-right double chevron", "tier": "ambiguous"}
@@ -1961,13 +1961,13 @@
 {"sf": "chevron.forward.2", "material": "chevron_right", "score": 60, "fill": false, "alts": ["fast_forward", "forward", "expand"], "note": "Mat@400 51.41px vs SF 32.56px; @300 40.24px closer", "tier": "manual", "weight": 300}
 {"sf": "chevron.forward.circle", "material": "forward_circle", "score": 60, "fill": false, "alts": ["fast_forward", "forward", "expand"], "note": "chevron in circle", "tier": "strong"}
 {"sf": "chevron.forward.circle.fill", "material": "forward_circle", "score": 60, "fill": true, "alts": ["fast_forward", "forward", "expand"], "note": "", "tier": "strong"}
-{"sf": "chevron.forward.dotted.chevron.forward", "material": "chevron_right", "score": 45, "fill": false, "alts": ["fast_forward", "forward", "expand"], "note": "", "tier": "strong"}
+{"sf": "chevron.forward.dotted.chevron.forward", "material": "keyboard_double_arrow_right", "score": 65, "fill": false, "alts": ["chevron_right", "fast_forward", "forward"], "note": "double chevron right; SF first chevron dotted (was a single chevron at 45)", "tier": "manual", "weight": 300}
 {"sf": "chevron.forward.square", "material": "chevron_forward", "score": 55, "fill": false, "alts": ["fast_forward", "forward", "expand"], "note": "chevron in square", "tier": "strong"}
 {"sf": "chevron.forward.square.fill", "material": "chevron_forward", "score": 55, "fill": true, "alts": ["fast_forward", "forward", "expand"], "note": "", "tier": "strong"}
 {"sf": "chevron.forward.to.line", "material": "chevron_line_up", "score": 55, "fill": false, "alts": ["fast_forward", "forward", "expand"], "note": "chevron to line", "tier": "strong"}
 {"sf": "chevron.left", "material": "chevron_left", "score": 97, "fill": false, "alts": ["arrow_back_ios"], "note": "Mat@400 51.80px vs SF 35.22px; @300 40.34px closer", "tier": "manual", "weight": 300}
 {"sf": "chevron.left.2", "material": "keyboard_double_arrow_left", "score": 78, "fill": false, "alts": ["west", "expand", "chevron_left"], "note": "Mat@400 42.54px vs SF 32.63px; @300 33.59px closer", "tier": "manual", "weight": 300}
-{"sf": "chevron.left.chevron.left.dotted", "material": "keyboard_double_arrow_left", "score": 55, "fill": false, "alts": ["west", "expand", "chevron_left"], "note": "dotted <<", "tier": "ambiguous"}
+{"sf": "chevron.left.chevron.left.dotted", "material": "keyboard_double_arrow_left", "score": 65, "fill": false, "alts": ["west", "expand", "chevron_left"], "note": "double chevron left; SF second chevron dotted", "tier": "manual", "weight": 300}
 {"sf": "chevron.left.chevron.right", "material": "code", "score": 65, "fill": false, "alts": ["west", "east", "forward"], "note": "Mat@400 31.87px vs SF 25.41px; @300 23.83px closer", "tier": "manual", "weight": 300}
 {"sf": "chevron.left.circle", "material": "chevron_left", "score": 55, "fill": false, "alts": ["west", "expand", "arrows_left_right_circle"], "note": "left chevron in circle", "tier": "ambiguous"}
 {"sf": "chevron.left.circle.fill", "material": "chevron_left", "score": 55, "fill": true, "alts": ["west", "expand", "arrows_left_right_circle"], "note": "", "tier": "ambiguous"}
@@ -1979,7 +1979,7 @@
 {"sf": "chevron.right.2", "material": "keyboard_double_arrow_right", "score": 78, "fill": false, "alts": ["east", "forward", "chevron_right"], "note": "Mat@400 42.25px vs SF 32.56px; @300 33.57px closer", "tier": "manual", "weight": 300}
 {"sf": "chevron.right.circle", "material": "expand_circle_right", "score": 80, "fill": false, "alts": ["chevron_right", "east", "forward"], "note": "right chevron in circle; expand_circle_right shows chevron in circle", "tier": "manual"}
 {"sf": "chevron.right.circle.fill", "material": "expand_circle_right", "score": 75, "fill": true, "alts": ["chevron_right", "east", "forward"], "note": "chevron in circle; consistent with chevron.right.circle", "tier": "manual"}
-{"sf": "chevron.right.dotted.chevron.right", "material": "keyboard_double_arrow_right", "score": 55, "fill": false, "alts": ["east", "forward", "chevron_right"], "note": "dotted >>", "tier": "ambiguous"}
+{"sf": "chevron.right.dotted.chevron.right", "material": "keyboard_double_arrow_right", "score": 65, "fill": false, "alts": ["east", "forward", "chevron_right"], "note": "double chevron right; SF first chevron dotted", "tier": "manual", "weight": 300}
 {"sf": "chevron.right.square", "material": "chevron_right", "score": 55, "fill": false, "alts": ["east", "forward", "expand"], "note": "right chevron square", "tier": "ambiguous"}
 {"sf": "chevron.right.square.fill", "material": "chevron_right", "score": 55, "fill": true, "alts": ["east", "forward", "expand"], "note": "", "tier": "ambiguous"}
 {"sf": "chevron.right.to.line", "material": "last_page", "score": 65, "fill": false, "alts": ["east", "forward", "chevron_right"], "note": "Mat@400 57.79px vs SF 30.76px; @300 46.11px closer", "tier": "manual", "weight": 300}
@@ -1991,7 +1991,7 @@
 {"sf": "chevron.up.chevron.right.chevron.down.chevron.left", "material": "west", "score": 45, "fill": false, "alts": ["east", "forward", "expand_circle_right"], "note": "4-way chevrons", "tier": "ambiguous"}
 {"sf": "chevron.up.circle", "material": "expand_circle_up", "score": 82, "fill": false, "alts": ["expand", "chevron_line_up", "arrows_up_down_circle"], "note": "chevron up in circle -> expand_circle_up", "tier": "ambiguous"}
 {"sf": "chevron.up.circle.fill", "material": "expand_circle_up", "score": 82, "fill": true, "alts": ["expand", "chevron_line_up", "arrows_up_down_circle"], "note": "chevron up in circle -> expand_circle_up", "tier": "ambiguous"}
-{"sf": "chevron.up.dotted.2", "material": "keyboard_double_arrow_up", "score": 55, "fill": false, "alts": ["expand", "expand_circle_up", "chevron_line_up"], "note": "dotted ^^", "tier": "ambiguous"}
+{"sf": "chevron.up.dotted.2", "material": "keyboard_double_arrow_up", "score": 65, "fill": false, "alts": ["expand", "expand_circle_up", "chevron_line_up"], "note": "double chevron up; SF chevrons are dotted, Material's solid", "tier": "manual", "weight": 300}
 {"sf": "chevron.up.forward.2", "material": "fast_forward", "score": 45, "fill": false, "alts": ["forward", "expand", "chevron_forward"], "note": "double chevron up", "tier": "strong"}
 {"sf": "chevron.up.forward.dotted.2", "material": "fast_forward", "score": 45, "fill": false, "alts": ["forward", "expand", "chevron_forward"], "note": "", "tier": "strong"}
 {"sf": "chevron.up.right.2", "material": "east", "score": 48, "fill": false, "alts": ["forward", "chevron_right", "expand"], "note": "up-right double chevron", "tier": "ambiguous"}

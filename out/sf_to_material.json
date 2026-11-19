@@ -2,7 +2,7 @@
   "_meta": {
     "sf_symbols_version": "7.2",
     "material_style": "rounded",
-    "generated": "2026-11-13",
+    "generated": "2026-11-19",
     "count": 5422,
     "scoring": "0-100 visual-similarity judgement (vision pass).",
     "fill": "fill=true => set Material FILL axis to 1 (same Material name); .fill rows were scored against the FILLED Material glyph. Omitted when false.",
@@ -4969,13 +4969,14 @@
     },
     "arrow.trianglehead.branch": {
       "material": "call_split",
-      "score": 55,
+      "weight": 300,
+      "score": 85,
       "alternatives": [
         "autorenew",
         "sync",
         "sync_arrow_down"
       ],
-      "note": "branch arrow"
+      "note": "stem splitting into two up-arrows, same drawing; heads are angled rather than triangular"
     },
     "arrow.trianglehead.clockwise": {
       "material": "refresh",
@@ -14205,14 +14206,15 @@
       "note": "Mat@400 42.54px vs SF 32.63px; @300 33.59px closer"
     },
     "chevron.backward.chevron.backward.dotted": {
-      "material": "chevron_backward",
-      "score": 45,
+      "material": "keyboard_double_arrow_left",
+      "weight": 300,
+      "score": 65,
       "alternatives": [
+        "chevron_backward",
         "expand",
-        "arrow_back_ios",
-        "chevron_left"
+        "arrow_back_ios"
       ],
-      "note": "dotted chevrons"
+      "note": "double chevron left; SF second chevron dotted (was a single chevron at 45)"
     },
     "chevron.backward.circle": {
       "material": "chevron_backward",
@@ -14407,13 +14409,14 @@
     },
     "chevron.down.dotted.2": {
       "material": "keyboard_double_arrow_down",
-      "score": 55,
+      "weight": 300,
+      "score": 65,
       "alternatives": [
         "expand",
         "expand_circle_down",
         "arrow_downward_alt"
       ],
-      "note": "dotted double down"
+      "note": "double chevron down; SF chevrons are dotted, Material's solid"
     },
     "chevron.down.forward.2": {
       "material": "fast_forward",
@@ -14520,14 +14523,15 @@
       "note": ""
     },
     "chevron.forward.dotted.chevron.forward": {
-      "material": "chevron_right",
-      "score": 45,
+      "material": "keyboard_double_arrow_right",
+      "weight": 300,
+      "score": 65,
       "alternatives": [
+        "chevron_right",
         "fast_forward",
-        "forward",
-        "expand"
+        "forward"
       ],
-      "note": ""
+      "note": "double chevron right; SF first chevron dotted (was a single chevron at 45)"
     },
     "chevron.forward.square": {
       "material": "chevron_forward",
@@ -14582,13 +14586,14 @@
     },
     "chevron.left.chevron.left.dotted": {
       "material": "keyboard_double_arrow_left",
-      "score": 55,
+      "weight": 300,
+      "score": 65,
       "alternatives": [
         "west",
         "expand",
         "chevron_left"
       ],
-      "note": "dotted <<"
+      "note": "double chevron left; SF second chevron dotted"
     },
     "chevron.left.chevron.right": {
       "material": "code",
@@ -14708,13 +14713,14 @@
     },
     "chevron.right.dotted.chevron.right": {
       "material": "keyboard_double_arrow_right",
-      "score": 55,
+      "weight": 300,
+      "score": 65,
       "alternatives": [
         "east",
         "forward",
         "chevron_right"
       ],
-      "note": "dotted >>"
+      "note": "double chevron right; SF first chevron dotted"
     },
     "chevron.right.square": {
       "material": "chevron_right",
@@ -14832,13 +14838,14 @@
     },
     "chevron.up.dotted.2": {
       "material": "keyboard_double_arrow_up",
-      "score": 55,
+      "weight": 300,
+      "score": 65,
       "alternatives": [
         "expand",
         "expand_circle_up",
         "chevron_line_up"
       ],
-      "note": "dotted ^^"
+      "note": "double chevron up; SF chevrons are dotted, Material's solid"
     },
     "chevron.up.forward.2": {
       "material": "fast_forward",
