@@ -3,7 +3,7 @@
     "sf_symbols_version": "7.2",
     "fluent_family": "Fluent System Icons, Resizable (base names; a renderer picks its size)",
     "generated": "2026-11-19",
-    "count": 1118,
+    "count": 1428,
     "scope": "SF names without a usable Material match (no Material row scored 60 or more).",
     "scoring": "0-100 visual-similarity judgement (vision pass), the same scale as sf_to_material.json.",
     "filled": "filled=true => draw Fluent's filled face of the same name; .fill rows were scored against it. Omitted when false."
@@ -1365,6 +1365,383 @@
         "triangle_down"
       ],
       "note": "no square"
+    },
+    "beats.fitpro": {
+      "fluent": "surface_earbuds",
+      "score": 50,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "earbuds, different shape; no Beats earbud"
+    },
+    "beats.fitpro.chargingcase": {
+      "fluent": "surface_earbuds",
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "text_case_title",
+        "text_change_case"
+      ],
+      "note": "earbuds, not a charging case"
+    },
+    "beats.fitpro.chargingcase.fill": {
+      "fluent": "surface_earbuds",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "text_case_title",
+        "text_change_case"
+      ],
+      "note": "earbuds, not a charging case"
+    },
+    "beats.fitpro.left": {
+      "fluent": "surface_earbuds",
+      "score": 45,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single earbud vs a pair"
+    },
+    "beats.fitpro.right": {
+      "fluent": "surface_earbuds",
+      "score": 45,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single earbud vs a pair"
+    },
+    "beats.pill": {
+      "fluent": "pill",
+      "score": 40,
+      "alternatives": [
+        "speaker_0",
+        "bluetooth",
+        "speaker_bluetooth"
+      ],
+      "note": "diagonal medicine pill, not a speaker"
+    },
+    "beats.pill.fill": {
+      "fluent": "pill",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "speaker_0",
+        "bluetooth",
+        "speaker_bluetooth"
+      ],
+      "note": "diagonal medicine pill, not a speaker"
+    },
+    "beats.powerbeats": {
+      "fluent": "surface_earbuds",
+      "score": 45,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "ear-hook earbuds, different shape"
+    },
+    "beats.powerbeats.left": {
+      "fluent": "surface_earbuds",
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single ear-hook earbud vs a pair"
+    },
+    "beats.powerbeats.pro": {
+      "fluent": "surface_earbuds",
+      "score": 45,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "ear-hook earbuds, different shape"
+    },
+    "beats.powerbeats.pro.2": {
+      "fluent": "surface_earbuds",
+      "score": 45,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "ear-hook earbuds, different shape"
+    },
+    "beats.powerbeats.pro.2.chargingcase": {
+      "fluent": "surface_earbuds",
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "text_case_title",
+        "text_change_case"
+      ],
+      "note": "earbuds, not a charging case"
+    },
+    "beats.powerbeats.pro.2.chargingcase.fill": {
+      "fluent": "surface_earbuds",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "text_case_title",
+        "text_change_case"
+      ],
+      "note": "earbuds, not a charging case"
+    },
+    "beats.powerbeats.pro.2.left": {
+      "fluent": "surface_earbuds",
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single ear-hook earbud vs a pair"
+    },
+    "beats.powerbeats.pro.2.right": {
+      "fluent": "surface_earbuds",
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single ear-hook earbud vs a pair"
+    },
+    "beats.powerbeats.pro.chargingcase": {
+      "fluent": "surface_earbuds",
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "text_case_title",
+        "text_change_case"
+      ],
+      "note": "earbuds, not a charging case"
+    },
+    "beats.powerbeats.pro.chargingcase.fill": {
+      "fluent": "surface_earbuds",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "text_case_title",
+        "text_change_case"
+      ],
+      "note": "earbuds, not a charging case"
+    },
+    "beats.powerbeats.pro.left": {
+      "fluent": "surface_earbuds",
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single ear-hook earbud vs a pair"
+    },
+    "beats.powerbeats.pro.right": {
+      "fluent": "surface_earbuds",
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single ear-hook earbud vs a pair"
+    },
+    "beats.powerbeats.right": {
+      "fluent": "surface_earbuds",
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single ear-hook earbud vs a pair"
+    },
+    "beats.powerbeats3": {
+      "fluent": "surface_earbuds",
+      "score": 45,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "ear-hook earbuds, different shape"
+    },
+    "beats.powerbeats3.left": {
+      "fluent": "surface_earbuds",
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single ear-hook earbud vs a pair"
+    },
+    "beats.powerbeats3.right": {
+      "fluent": "surface_earbuds",
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single ear-hook earbud vs a pair"
+    },
+    "beats.solobuds.chargingcase": {
+      "fluent": "surface_earbuds",
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "text_case_title",
+        "text_change_case"
+      ],
+      "note": "earbuds, not a charging case"
+    },
+    "beats.solobuds.chargingcase.fill": {
+      "fluent": "surface_earbuds",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "text_case_title",
+        "text_change_case"
+      ],
+      "note": "earbuds, not a charging case"
+    },
+    "beats.solobuds.left": {
+      "fluent": "surface_earbuds",
+      "score": 45,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single earbud vs a pair"
+    },
+    "beats.solobuds.right": {
+      "fluent": "surface_earbuds",
+      "score": 45,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single earbud vs a pair"
+    },
+    "beats.studiobuds": {
+      "fluent": "surface_earbuds",
+      "score": 50,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "earbuds, different shape; no Beats earbud"
+    },
+    "beats.studiobuds.chargingcase": {
+      "fluent": "surface_earbuds",
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "text_case_title",
+        "text_change_case"
+      ],
+      "note": "earbuds, not a charging case"
+    },
+    "beats.studiobuds.chargingcase.fill": {
+      "fluent": "surface_earbuds",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "headphones",
+        "text_case_title",
+        "text_change_case"
+      ],
+      "note": "earbuds, not a charging case"
+    },
+    "beats.studiobuds.left": {
+      "fluent": "surface_earbuds",
+      "score": 45,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single earbud vs a pair"
+    },
+    "beats.studiobuds.plus": {
+      "fluent": "surface_earbuds",
+      "score": 50,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "earbuds, different shape; no Beats earbud"
+    },
+    "beats.studiobuds.plus.chargingcase": {
+      "fluent": "surface_earbuds",
+      "score": 40,
+      "alternatives": [
+        "add",
+        "headphones",
+        "text_case_title"
+      ],
+      "note": "earbuds, not a case"
+    },
+    "beats.studiobuds.plus.chargingcase.fill": {
+      "fluent": "surface_earbuds",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "add",
+        "headphones",
+        "text_case_title"
+      ],
+      "note": "earbuds, not a case"
+    },
+    "beats.studiobuds.plus.left": {
+      "fluent": "surface_earbuds",
+      "score": 45,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single earbud vs a pair"
+    },
+    "beats.studiobuds.plus.right": {
+      "fluent": "surface_earbuds",
+      "score": 45,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single earbud vs a pair"
+    },
+    "beats.studiobuds.right": {
+      "fluent": "surface_earbuds",
+      "score": 45,
+      "alternatives": [
+        "headphones",
+        "speaker_off",
+        "speaker_0"
+      ],
+      "note": "single earbud vs a pair"
     },
     "button.angledbottom.horizontal.left": {
       "fluent": "button",
@@ -3467,6 +3844,384 @@
       ],
       "note": "car window with x"
     },
+    "carseat.left": {
+      "fluent": "seat",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_bus",
+        "vehicle_cab"
+      ],
+      "note": "front-view seat, SF is side view"
+    },
+    "carseat.left.1": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_bus",
+        "vehicle_cab"
+      ],
+      "note": "front-view seat, no number"
+    },
+    "carseat.left.1.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_bus",
+        "vehicle_cab"
+      ],
+      "note": "front-view seat, no number"
+    },
+    "carseat.left.2": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "chevron_double_left",
+        "vehicle_bus"
+      ],
+      "note": "front-view seat, no number"
+    },
+    "carseat.left.2.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "chevron_double_left",
+        "vehicle_bus"
+      ],
+      "note": "front-view seat, no number"
+    },
+    "carseat.left.3": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_bus",
+        "vehicle_cab"
+      ],
+      "note": "front-view seat, no number"
+    },
+    "carseat.left.3.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_bus",
+        "vehicle_cab"
+      ],
+      "note": "front-view seat, no number"
+    },
+    "carseat.left.and.heat.waves": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_bus",
+        "vehicle_cab"
+      ],
+      "note": "front-view seat, no heat waves"
+    },
+    "carseat.left.and.heat.waves.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_bus",
+        "vehicle_cab"
+      ],
+      "note": "front-view seat, no heat waves"
+    },
+    "carseat.left.backrest.up.and.down": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "vehicle_trailer_arrow_down",
+        "chevron_up_down",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "front-view seat, no recline arrows"
+    },
+    "carseat.left.backrest.up.and.down.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_trailer_arrow_down",
+        "chevron_up_down",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "front-view seat, no recline arrows"
+    },
+    "carseat.left.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_bus",
+        "vehicle_cab"
+      ],
+      "note": "front-view seat, SF is side view"
+    },
+    "carseat.left.forward.and.backward": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "next",
+        "previous",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "front-view seat, no arrows"
+    },
+    "carseat.left.forward.and.backward.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "next",
+        "previous",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "front-view seat, no arrows"
+    },
+    "carseat.left.massage": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_bus",
+        "vehicle_cab"
+      ],
+      "note": "front-view seat, no massage marks"
+    },
+    "carseat.left.massage.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_bus",
+        "vehicle_cab"
+      ],
+      "note": "front-view seat, no massage marks"
+    },
+    "carseat.left.up.and.down": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "vehicle_trailer_arrow_down",
+        "chevron_up_down",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "front-view seat, no up/down arrows"
+    },
+    "carseat.left.up.and.down.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_trailer_arrow_down",
+        "chevron_up_down",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "front-view seat, no up/down arrows"
+    },
+    "carseat.right": {
+      "fluent": "seat",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_bus"
+      ],
+      "note": "front-view seat, SF is side view"
+    },
+    "carseat.right.1": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_bus"
+      ],
+      "note": "front-view seat, no number"
+    },
+    "carseat.right.1.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_bus"
+      ],
+      "note": "front-view seat, no number"
+    },
+    "carseat.right.2": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_ltr_clock",
+        "chevron_double_right"
+      ],
+      "note": "front-view seat, no number"
+    },
+    "carseat.right.2.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_ltr_clock",
+        "chevron_double_right"
+      ],
+      "note": "front-view seat, no number"
+    },
+    "carseat.right.3": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_bus"
+      ],
+      "note": "front-view seat, no number"
+    },
+    "carseat.right.3.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_bus"
+      ],
+      "note": "front-view seat, no number"
+    },
+    "carseat.right.and.heat.waves": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_bus"
+      ],
+      "note": "front-view seat, no heat waves"
+    },
+    "carseat.right.and.heat.waves.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_bus"
+      ],
+      "note": "front-view seat, no heat waves"
+    },
+    "carseat.right.backrest.up.and.down": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "vehicle_trailer_arrow_down",
+        "chevron_up_down",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "front-view seat, no recline arrows"
+    },
+    "carseat.right.backrest.up.and.down.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_trailer_arrow_down",
+        "chevron_up_down",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "front-view seat, no recline arrows"
+    },
+    "carseat.right.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_bus"
+      ],
+      "note": "front-view seat, SF is side view"
+    },
+    "carseat.right.forward.and.backward": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "next",
+        "previous",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "front-view seat, no arrows"
+    },
+    "carseat.right.forward.and.backward.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "next",
+        "previous",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "front-view seat, no arrows"
+    },
+    "carseat.right.massage": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_bus"
+      ],
+      "note": "front-view seat, no massage marks"
+    },
+    "carseat.right.massage.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car"
+      ],
+      "note": "front-view seat, no massage marks"
+    },
+    "carseat.right.up.and.down": {
+      "fluent": "seat",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car"
+      ],
+      "note": "front-view seat, no up/down arrows"
+    },
+    "carseat.right.up.and.down.fill": {
+      "fluent": "seat",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car"
+      ],
+      "note": "front-view seat, no up/down arrows"
+    },
     "chevron.backward.circle": {
       "fluent": "chevron_circle_left",
       "score": 95,
@@ -4638,6 +5393,573 @@
         "cloud"
       ],
       "note": ""
+    },
+    "convertible.side": {
+      "fluent": "vehicle_car_profile",
+      "score": 70,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, SF is open convertible"
+    },
+    "convertible.side.air.fresh": {
+      "fluent": "vehicle_car_profile",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, no roof arrow"
+    },
+    "convertible.side.air.fresh.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, no roof arrow"
+    },
+    "convertible.side.and.exclamationmark": {
+      "fluent": "vehicle_car_profile",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, no exclamation mark"
+    },
+    "convertible.side.and.exclamationmark.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, no exclamation mark"
+    },
+    "convertible.side.arrow.left.and.right": {
+      "fluent": "vehicle_car_profile_ltr",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl",
+        "vehicle_car_profile"
+      ],
+      "note": "hardtop car, no double arrow below"
+    },
+    "convertible.side.arrow.left.and.right.fill": {
+      "fluent": "vehicle_car_profile_ltr",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl",
+        "vehicle_car_profile"
+      ],
+      "note": "hardtop car, no double arrow below"
+    },
+    "convertible.side.arrow.trianglehead.backward": {
+      "fluent": "vehicle_car_profile_rtl",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "hardtop car, no roof arrow"
+    },
+    "convertible.side.arrow.trianglehead.backward.fill": {
+      "fluent": "vehicle_car_profile_rtl",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "hardtop car, no roof arrow"
+    },
+    "convertible.side.arrow.trianglehead.forward": {
+      "fluent": "vehicle_car_profile_ltr",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, no roof arrow"
+    },
+    "convertible.side.arrow.trianglehead.forward.and.backward": {
+      "fluent": "vehicle_car_profile_ltr",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl",
+        "vehicle_car_profile"
+      ],
+      "note": "hardtop car, no roof arrow"
+    },
+    "convertible.side.arrow.trianglehead.forward.and.backward.fill": {
+      "fluent": "vehicle_car_profile_ltr",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl",
+        "vehicle_car_profile"
+      ],
+      "note": "hardtop car, no roof arrow"
+    },
+    "convertible.side.arrow.trianglehead.forward.fill": {
+      "fluent": "vehicle_car_profile_ltr",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, no roof arrow"
+    },
+    "convertible.side.arrowtriangle.down": {
+      "fluent": "vehicle_car_profile",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, no down triangle"
+    },
+    "convertible.side.arrowtriangle.down.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, no down triangle"
+    },
+    "convertible.side.arrowtriangle.up": {
+      "fluent": "vehicle_car_profile",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, no up triangle"
+    },
+    "convertible.side.arrowtriangle.up.arrowtriangle.down": {
+      "fluent": "vehicle_car_profile",
+      "score": 52,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, no up/down triangles"
+    },
+    "convertible.side.arrowtriangle.up.arrowtriangle.down.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 52,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, no up/down triangles"
+    },
+    "convertible.side.arrowtriangle.up.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, no up triangle"
+    },
+    "convertible.side.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 70,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, SF is open convertible"
+    },
+    "convertible.side.front.open": {
+      "fluent": "vehicle_car_profile",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, SF has open hood"
+    },
+    "convertible.side.front.open.crop": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "SF is a close-up of an open hood"
+    },
+    "convertible.side.front.open.crop.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "SF is a close-up of an open hood"
+    },
+    "convertible.side.front.open.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "hardtop car, SF has open hood"
+    },
+    "convertible.side.hill.descent.control": {
+      "fluent": "vehicle_car_profile",
+      "score": 45,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car on level ground, no slope or badge"
+    },
+    "convertible.side.hill.descent.control.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car on level ground, no slope or badge"
+    },
+    "convertible.side.hill.down": {
+      "fluent": "vehicle_car_profile",
+      "score": 45,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car on level ground, no slope or badge"
+    },
+    "convertible.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle": {
+      "fluent": "vehicle_car_profile",
+      "score": 45,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car on level ground, no slope or badge"
+    },
+    "convertible.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car on level ground, no slope or badge"
+    },
+    "convertible.side.hill.down.fill": {
+      "fluent": "vehicle_car_profile_ltr",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car on level ground, no slope or badge"
+    },
+    "convertible.side.hill.up": {
+      "fluent": "vehicle_car_profile_ltr",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car profile not tilted, hard top"
+    },
+    "convertible.side.hill.up.fill": {
+      "fluent": "vehicle_car_profile_ltr",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car profile not tilted, hard top"
+    },
+    "convertible.side.lock": {
+      "fluent": "vehicle_car_profile_ltr",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "sedan, no lock, not a convertible"
+    },
+    "convertible.side.lock.fill": {
+      "fluent": "vehicle_car_profile_ltr",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car profile, no lock"
+    },
+    "convertible.side.lock.open": {
+      "fluent": "vehicle_car_profile_ltr",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car profile, no open lock"
+    },
+    "convertible.side.lock.open.fill": {
+      "fluent": "vehicle_car_profile_ltr",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car profile, no open lock"
+    },
+    "ev.charger.slash": {
+      "fluent": "gas_pump",
+      "score": 45,
+      "alternatives": [
+        "battery_charge",
+        "gas",
+        "gas_propane"
+      ],
+      "note": "fuel pump, no slash"
+    },
+    "ev.charger.slash.fill": {
+      "fluent": "gas_pump",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "battery_charge",
+        "gas",
+        "gas_propane"
+      ],
+      "note": "fuel pump, no slash"
+    },
+    "ev.plug.ac.gb.t": {
+      "fluent": "connector",
+      "score": 35,
+      "alternatives": [
+        "battery_charge",
+        "usb_plug",
+        "plug_connected"
+      ],
+      "note": "plug, SF is a round socket face"
+    },
+    "ev.plug.ac.gb.t.fill": {
+      "fluent": "connector",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "battery_charge",
+        "usb_plug",
+        "plug_connected"
+      ],
+      "note": "plug, SF is a round socket face"
+    },
+    "ev.plug.ac.type.1": {
+      "fluent": "battery_charge",
+      "score": 10,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "no plug socket"
+    },
+    "ev.plug.ac.type.1.fill": {
+      "fluent": "battery_charge",
+      "filled": true,
+      "score": 10,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "no plug socket"
+    },
+    "ev.plug.ac.type.2": {
+      "fluent": "battery_charge",
+      "score": 10,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "no plug socket"
+    },
+    "ev.plug.ac.type.2.fill": {
+      "fluent": "battery_charge",
+      "filled": true,
+      "score": 10,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "no plug socket"
+    },
+    "ev.plug.dc.ccs1": {
+      "fluent": "battery_charge",
+      "score": 10,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "no plug socket"
+    },
+    "ev.plug.dc.ccs1.fill": {
+      "fluent": "battery_charge",
+      "filled": true,
+      "score": 10,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "no plug socket"
+    },
+    "ev.plug.dc.ccs2": {
+      "fluent": "battery_charge",
+      "score": 10,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "no plug socket"
+    },
+    "ev.plug.dc.ccs2.fill": {
+      "fluent": "battery_charge",
+      "filled": true,
+      "score": 10,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "no plug socket"
+    },
+    "ev.plug.dc.chademo": {
+      "fluent": "battery_charge",
+      "score": 10,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "no plug socket"
+    },
+    "ev.plug.dc.chademo.fill": {
+      "fluent": "battery_charge",
+      "filled": true,
+      "score": 10,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "no plug socket"
+    },
+    "ev.plug.dc.gb.t": {
+      "fluent": "battery_charge",
+      "score": 10,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "no plug socket"
+    },
+    "ev.plug.dc.gb.t.fill": {
+      "fluent": "battery_charge",
+      "filled": true,
+      "score": 10,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "no plug socket"
+    },
+    "ev.plug.dc.nacs": {
+      "fluent": "battery_charge",
+      "score": 10,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "no plug socket"
+    },
+    "ev.plug.dc.nacs.fill": {
+      "fluent": "battery_charge",
+      "filled": true,
+      "score": 10,
+      "alternatives": [
+        "vehicle_bus",
+        "vehicle_cab",
+        "vehicle_car"
+      ],
+      "note": "no plug socket"
     },
     "figure.2.left.holdinghands": {
       "fluent": "people",
@@ -6921,6 +8243,772 @@
       ],
       "note": "yoga pose in a filled circle"
     },
+    "hand.draw.badge.ellipsis": {
+      "fluent": "hand_draw",
+      "score": 62,
+      "alternatives": [
+        "hand_left",
+        "hand_wave",
+        "emoji_hand"
+      ],
+      "note": "finger drawing squiggle; no ellipsis badge"
+    },
+    "hand.draw.badge.ellipsis.fill": {
+      "fluent": "hand_draw",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "hand_left",
+        "hand_wave",
+        "emoji_hand"
+      ],
+      "note": "finger drawing squiggle; no ellipsis badge"
+    },
+    "hand.point.down": {
+      "fluent": "hand_point",
+      "score": 40,
+      "alternatives": [
+        "hand_draw",
+        "hand_left",
+        "hand_wave"
+      ],
+      "note": "hand points up, SF points down"
+    },
+    "hand.point.down.fill": {
+      "fluent": "hand_point",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "hand_draw",
+        "hand_left",
+        "hand_wave"
+      ],
+      "note": "hand points up, SF points down"
+    },
+    "hand.point.left": {
+      "fluent": "hand_point",
+      "score": 45,
+      "alternatives": [
+        "hand_left",
+        "hand_left_chat",
+        "hand_draw"
+      ],
+      "note": "hand points up, SF points left"
+    },
+    "hand.point.left.fill": {
+      "fluent": "hand_point",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "hand_left",
+        "hand_left_chat",
+        "hand_draw"
+      ],
+      "note": "points up, SF points left"
+    },
+    "hand.point.right": {
+      "fluent": "hand_point",
+      "score": 50,
+      "alternatives": [
+        "hand_right",
+        "hand_right_off",
+        "hand_draw"
+      ],
+      "note": "points up, SF points right"
+    },
+    "hand.point.right.fill": {
+      "fluent": "hand_point",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "hand_right",
+        "hand_right_off",
+        "hand_draw"
+      ],
+      "note": "points up, SF points right"
+    },
+    "hand.point.up": {
+      "fluent": "hand_point",
+      "score": 72,
+      "alternatives": [
+        "hand_draw",
+        "hand_left",
+        "hand_wave"
+      ],
+      "note": "finger up, hand angled differently"
+    },
+    "hand.point.up.braille": {
+      "fluent": "hand_point",
+      "score": 50,
+      "alternatives": [
+        "hand_draw",
+        "hand_left",
+        "hand_wave"
+      ],
+      "note": "no braille dots"
+    },
+    "hand.point.up.braille.badge.ellipsis": {
+      "fluent": "hand_point",
+      "score": 45,
+      "alternatives": [
+        "hand_draw",
+        "hand_left",
+        "hand_wave"
+      ],
+      "note": "no braille dots, no ellipsis badge"
+    },
+    "hand.point.up.braille.badge.ellipsis.fill": {
+      "fluent": "hand_point",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "hand_draw",
+        "hand_left",
+        "hand_wave"
+      ],
+      "note": "no braille dots, no ellipsis badge"
+    },
+    "hand.point.up.braille.fill": {
+      "fluent": "hand_point",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "hand_draw",
+        "hand_left",
+        "hand_wave"
+      ],
+      "note": "no braille dots"
+    },
+    "hand.point.up.fill": {
+      "fluent": "hand_point",
+      "filled": true,
+      "score": 72,
+      "alternatives": [
+        "hand_draw",
+        "hand_left",
+        "hand_wave"
+      ],
+      "note": "finger up, hand angled differently"
+    },
+    "hand.point.up.left": {
+      "fluent": "hand_point",
+      "score": 72,
+      "alternatives": [
+        "hand_left",
+        "hand_left_chat",
+        "hand_draw"
+      ],
+      "note": "points straight up, SF tilted up-left"
+    },
+    "hand.point.up.left.and.text": {
+      "fluent": "hand_point",
+      "score": 62,
+      "alternatives": [
+        "hand_left",
+        "hand_left_chat",
+        "hand_draw"
+      ],
+      "note": "points up, no motion lines"
+    },
+    "hand.point.up.left.and.text.fill": {
+      "fluent": "hand_point",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "hand_left",
+        "hand_left_chat",
+        "hand_draw"
+      ],
+      "note": "points up, no motion lines"
+    },
+    "hand.point.up.left.fill": {
+      "fluent": "hand_point",
+      "filled": true,
+      "score": 72,
+      "alternatives": [
+        "hand_left",
+        "hand_left_chat",
+        "hand_draw"
+      ],
+      "note": "points straight up, SF tilted up-left"
+    },
+    "hand.raised.brakesignal.slash": {
+      "fluent": "hand_right_off",
+      "score": 35,
+      "alternatives": [
+        "hand_draw",
+        "hand_left",
+        "hand_wave"
+      ],
+      "note": "slashed hand, no brake circle arcs"
+    },
+    "hand.raised.square.on.square": {
+      "fluent": "hand_left",
+      "score": 55,
+      "alternatives": [
+        "square",
+        "add_square",
+        "square_eraser"
+      ],
+      "note": "bare hand, no stacked squares"
+    },
+    "hand.raised.square.on.square.fill": {
+      "fluent": "hand_left",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "hand_draw",
+        "hand_wave",
+        "emoji_hand"
+      ],
+      "note": "raised hand without square stack"
+    },
+    "hifispeaker.2.badge.minus": {
+      "fluent": "speaker_box",
+      "score": 45,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "single speaker, no second speaker or minus badge"
+    },
+    "hifispeaker.2.badge.minus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "single speaker, no second speaker or minus badge"
+    },
+    "hifispeaker.2.badge.plus": {
+      "fluent": "speaker_box",
+      "score": 45,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "single speaker, no second speaker or plus badge"
+    },
+    "hifispeaker.2.badge.plus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "single speaker, no second speaker or plus badge"
+    },
+    "hifispeaker.and.appletv": {
+      "fluent": "speaker_box",
+      "score": 40,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker only, no Apple TV box"
+    },
+    "hifispeaker.and.appletv.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker only, no Apple TV box"
+    },
+    "hifispeaker.and.homepod.badge.minus": {
+      "fluent": "speaker_box",
+      "score": 40,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker only, no HomePod or minus badge"
+    },
+    "hifispeaker.and.homepod.badge.minus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker only, no HomePod or minus badge"
+    },
+    "hifispeaker.and.homepod.badge.plus": {
+      "fluent": "speaker_box",
+      "score": 40,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker only, no HomePod or plus badge"
+    },
+    "hifispeaker.and.homepod.badge.plus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker only, no HomePod or plus badge"
+    },
+    "hifispeaker.and.homepod.mini.badge.minus": {
+      "fluent": "speaker_box",
+      "score": 40,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker only, no HomePod mini or minus badge"
+    },
+    "hifispeaker.and.homepod.mini.badge.minus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker only, no HomePod mini or minus badge"
+    },
+    "hifispeaker.and.homepod.mini.badge.plus": {
+      "fluent": "speaker_box",
+      "score": 40,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker only, no HomePod mini or plus badge"
+    },
+    "hifispeaker.and.homepod.mini.badge.plus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker only, no HomePod mini or plus badge"
+    },
+    "hifispeaker.arrow.forward": {
+      "fluent": "speaker_box",
+      "score": 60,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker box, no arrow"
+    },
+    "hifispeaker.arrow.forward.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 60,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker box, no arrow"
+    },
+    "hifispeaker.badge.minus": {
+      "fluent": "speaker_box",
+      "score": 70,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker box, no minus badge"
+    },
+    "hifispeaker.badge.minus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 70,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker box, no minus badge"
+    },
+    "hifispeaker.badge.plus": {
+      "fluent": "speaker_box",
+      "score": 70,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker box, no plus badge"
+    },
+    "hifispeaker.badge.plus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 70,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "speaker box, no plus badge"
+    },
+    "homepod.2.badge.minus": {
+      "fluent": "speaker_box",
+      "score": 30,
+      "alternatives": [
+        "add",
+        "subtract",
+        "add_subtract_circle"
+      ],
+      "note": "single speaker, no badge"
+    },
+    "homepod.2.badge.minus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "no HomePod cylinders"
+    },
+    "homepod.2.badge.plus": {
+      "fluent": "speaker_box",
+      "score": 30,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "no HomePod cylinders"
+    },
+    "homepod.2.badge.plus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "speaker_off",
+        "speaker_0",
+        "speaker_1"
+      ],
+      "note": "no HomePod cylinders"
+    },
+    "homepod.and.appletv": {
+      "fluent": "speaker_box",
+      "score": 35,
+      "alternatives": [
+        "tv",
+        "speaker_off",
+        "tv_usb"
+      ],
+      "note": "speaker only, no Apple TV box"
+    },
+    "homepod.and.appletv.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "tv",
+        "speaker_off",
+        "tv_usb"
+      ],
+      "note": "speaker only, no Apple TV box"
+    },
+    "homepod.and.homepod.mini.badge.minus": {
+      "fluent": "speaker_box",
+      "score": 30,
+      "alternatives": [
+        "subtract",
+        "subtract_square_multiple",
+        "chat_multiple_minus"
+      ],
+      "note": "single speaker, no badge"
+    },
+    "homepod.and.homepod.mini.badge.minus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "subtract",
+        "subtract_square_multiple",
+        "chat_multiple_minus"
+      ],
+      "note": "single speaker, no badge"
+    },
+    "homepod.and.homepod.mini.badge.plus": {
+      "fluent": "speaker_box",
+      "score": 30,
+      "alternatives": [
+        "add",
+        "add_square_multiple",
+        "tab_desktop_multiple_add"
+      ],
+      "note": "single speaker, no badge"
+    },
+    "homepod.and.homepod.mini.badge.plus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "add",
+        "add_square_multiple",
+        "tab_desktop_multiple_add"
+      ],
+      "note": "single speaker, no badge"
+    },
+    "homepod.arrow.forward": {
+      "fluent": "speaker_box",
+      "score": 30,
+      "alternatives": [
+        "globe_arrow_forward",
+        "next",
+        "arrow_next"
+      ],
+      "note": "speaker, no arrow"
+    },
+    "homepod.arrow.forward.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "globe_arrow_forward",
+        "next",
+        "arrow_next"
+      ],
+      "note": "speaker, no arrow"
+    },
+    "homepod.badge.checkmark": {
+      "fluent": "speaker_box",
+      "score": 35,
+      "alternatives": [
+        "add",
+        "checkmark",
+        "speaker_off"
+      ],
+      "note": "speaker for HomePod, no badge"
+    },
+    "homepod.badge.checkmark.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "add",
+        "checkmark",
+        "speaker_off"
+      ],
+      "note": "speaker for HomePod, no badge"
+    },
+    "homepod.badge.minus": {
+      "fluent": "speaker_box",
+      "score": 35,
+      "alternatives": [
+        "add",
+        "checkmark",
+        "subtract"
+      ],
+      "note": "speaker for HomePod, no badge"
+    },
+    "homepod.badge.minus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "add",
+        "checkmark",
+        "subtract"
+      ],
+      "note": "speaker for HomePod, no badge"
+    },
+    "homepod.badge.plus": {
+      "fluent": "speaker_box",
+      "score": 35,
+      "alternatives": [
+        "add",
+        "checkmark",
+        "stack_add"
+      ],
+      "note": "speaker for HomePod, no badge"
+    },
+    "homepod.badge.plus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "add",
+        "checkmark",
+        "stack_add"
+      ],
+      "note": "speaker for HomePod, no badge"
+    },
+    "homepod.mini.2.badge.minus": {
+      "fluent": "speaker_box",
+      "score": 30,
+      "alternatives": [
+        "subtract",
+        "subtract_square_multiple",
+        "chat_multiple_minus"
+      ],
+      "note": "single speaker for two HomePod minis, no badge"
+    },
+    "homepod.mini.2.badge.minus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "subtract",
+        "subtract_square_multiple",
+        "chat_multiple_minus"
+      ],
+      "note": "single speaker for two HomePod minis, no badge"
+    },
+    "homepod.mini.2.badge.plus": {
+      "fluent": "speaker_box",
+      "score": 30,
+      "alternatives": [
+        "add",
+        "add_square_multiple",
+        "tab_desktop_multiple_add"
+      ],
+      "note": "single speaker for two HomePod minis, no badge"
+    },
+    "homepod.mini.2.badge.plus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "add",
+        "add_square_multiple",
+        "tab_desktop_multiple_add"
+      ],
+      "note": "single speaker for two HomePod minis, no badge"
+    },
+    "homepod.mini.and.appletv": {
+      "fluent": "speaker_box",
+      "score": 35,
+      "alternatives": [
+        "tv",
+        "speaker_off",
+        "tv_usb"
+      ],
+      "note": "speaker only, no Apple TV box"
+    },
+    "homepod.mini.and.appletv.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "tv",
+        "speaker_off",
+        "tv_usb"
+      ],
+      "note": "speaker only, no Apple TV box"
+    },
+    "homepod.mini.arrow.forward": {
+      "fluent": "speaker_box",
+      "score": 30,
+      "alternatives": [
+        "globe_arrow_forward",
+        "next",
+        "arrow_next"
+      ],
+      "note": "speaker, no HomePod or arrow"
+    },
+    "homepod.mini.arrow.forward.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "globe_arrow_forward",
+        "next",
+        "arrow_next"
+      ],
+      "note": "speaker, no HomePod or arrow"
+    },
+    "homepod.mini.badge.checkmark": {
+      "fluent": "speaker_box",
+      "score": 35,
+      "alternatives": [
+        "add",
+        "checkmark",
+        "speaker_off"
+      ],
+      "note": "speaker for HomePod mini, no badge"
+    },
+    "homepod.mini.badge.checkmark.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "add",
+        "checkmark",
+        "speaker_off"
+      ],
+      "note": "speaker for HomePod mini, no badge"
+    },
+    "homepod.mini.badge.minus": {
+      "fluent": "speaker_box",
+      "score": 35,
+      "alternatives": [
+        "add",
+        "checkmark",
+        "subtract"
+      ],
+      "note": "speaker for HomePod mini, no badge"
+    },
+    "homepod.mini.badge.minus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "add",
+        "checkmark",
+        "subtract"
+      ],
+      "note": "speaker for HomePod mini, no badge"
+    },
+    "homepod.mini.badge.plus": {
+      "fluent": "speaker_box",
+      "score": 35,
+      "alternatives": [
+        "add",
+        "checkmark",
+        "stack_add"
+      ],
+      "note": "speaker for HomePod mini, no badge"
+    },
+    "homepod.mini.badge.plus.fill": {
+      "fluent": "speaker_box",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "add",
+        "checkmark",
+        "stack_add"
+      ],
+      "note": "speaker for HomePod mini, no badge"
+    },
     "inset.filled.bottomhalf.rectangle": {
       "fluent": "panel_bottom",
       "score": 65,
@@ -8749,6 +10837,205 @@
         "phone_chat"
       ],
       "note": "phone outline, SF has battery case bottom"
+    },
+    "key.car.radiowaves.forward": {
+      "fluent": "phone_key",
+      "score": 55,
+      "alternatives": [
+        "key",
+        "key_reset",
+        "person_key"
+      ],
+      "note": "key on phone, no radio waves"
+    },
+    "key.car.radiowaves.forward.fill": {
+      "fluent": "phone_key",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "key",
+        "key_reset",
+        "person_key"
+      ],
+      "note": "key on phone, no radio waves"
+    },
+    "key.car.side": {
+      "fluent": "vehicle_car_profile",
+      "score": 52,
+      "alternatives": [
+        "key",
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock"
+      ],
+      "note": "car side profile, no key"
+    },
+    "key.car.side.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 52,
+      "alternatives": [
+        "key",
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock"
+      ],
+      "note": "car side profile, no key"
+    },
+    "key.card": {
+      "fluent": "phone_key",
+      "score": 65,
+      "alternatives": [
+        "key",
+        "key_reset",
+        "person_key"
+      ],
+      "note": "key on a rounded card-like rectangle, key offset"
+    },
+    "key.card.fill": {
+      "fluent": "phone_key",
+      "filled": true,
+      "score": 65,
+      "alternatives": [
+        "key",
+        "key_reset",
+        "person_key"
+      ],
+      "note": "key on a rounded card-like rectangle, key offset"
+    },
+    "key.convertible.side": {
+      "fluent": "vehicle_car_profile",
+      "score": 50,
+      "alternatives": [
+        "key",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "sedan profile, not convertible, no key"
+    },
+    "key.convertible.side.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "key",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "sedan profile, not convertible, no key"
+    },
+    "key.icloud": {
+      "fluent": "cloud",
+      "score": 55,
+      "alternatives": [
+        "key",
+        "cloud_off",
+        "phone_key"
+      ],
+      "note": "cloud, no key inside"
+    },
+    "key.icloud.fill": {
+      "fluent": "cloud",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "key",
+        "cloud_off",
+        "phone_key"
+      ],
+      "note": "cloud, no key inside"
+    },
+    "key.sensor.tag.radiowaves.left.and.right": {
+      "fluent": "key",
+      "score": 40,
+      "alternatives": [
+        "tag",
+        "panel_left_key",
+        "panel_left_header_key"
+      ],
+      "note": "bare key, no circle or radio waves"
+    },
+    "key.sensor.tag.radiowaves.left.and.right.fill": {
+      "fluent": "key",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "tag",
+        "panel_left_key",
+        "panel_left_header_key"
+      ],
+      "note": "bare key, no circle or radio waves"
+    },
+    "key.shield": {
+      "fluent": "shield_keyhole",
+      "score": 72,
+      "alternatives": [
+        "key",
+        "shield",
+        "lock_shield"
+      ],
+      "note": "shield with keyhole instead of key"
+    },
+    "key.shield.fill": {
+      "fluent": "shield_keyhole",
+      "filled": true,
+      "score": 72,
+      "alternatives": [
+        "key",
+        "shield",
+        "lock_shield"
+      ],
+      "note": "shield with keyhole instead of key"
+    },
+    "key.suv.side": {
+      "fluent": "vehicle_car_profile",
+      "score": 50,
+      "alternatives": [
+        "key",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "sedan profile, not SUV, no key"
+    },
+    "key.suv.side.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "key",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "sedan profile, not SUV, no key"
+    },
+    "key.truck.pickup.side": {
+      "fluent": "key",
+      "score": 42,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "bare key, no pickup truck"
+    },
+    "key.truck.pickup.side.fill": {
+      "fluent": "key",
+      "filled": true,
+      "score": 42,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "bare key, no pickup truck"
+    },
+    "key.viewfinder": {
+      "fluent": "key",
+      "score": 50,
+      "alternatives": [
+        "scan",
+        "phone_key",
+        "scan_dash"
+      ],
+      "note": "key without viewfinder corners"
     },
     "light.beacon.max": {
       "fluent": "alert_on",
@@ -11297,6 +13584,955 @@
         "square_eraser"
       ],
       "note": "no half fill"
+    },
+    "suv.side": {
+      "fluent": "vehicle_car_profile",
+      "score": 75,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "sedan profile vs SUV profile"
+    },
+    "suv.side.and.exclamationmark": {
+      "fluent": "vehicle_car_profile",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car profile, no exclamation"
+    },
+    "suv.side.and.exclamationmark.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car profile, no exclamation"
+    },
+    "suv.side.arrow.left.and.right": {
+      "fluent": "vehicle_car_profile_ltr_clock",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl",
+        "vehicle_car_profile"
+      ],
+      "note": "no left-right arrow under car"
+    },
+    "suv.side.arrow.left.and.right.fill": {
+      "fluent": "vehicle_car_profile_ltr_clock",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl",
+        "vehicle_car_profile"
+      ],
+      "note": "no left-right arrow under car"
+    },
+    "suv.side.arrowtriangle.down": {
+      "fluent": "vehicle_car_profile",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "no triangle indicator"
+    },
+    "suv.side.arrowtriangle.down.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "no triangle indicator"
+    },
+    "suv.side.arrowtriangle.up": {
+      "fluent": "vehicle_car_profile",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "no triangle indicator"
+    },
+    "suv.side.arrowtriangle.up.arrowtriangle.down": {
+      "fluent": "vehicle_car_profile",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "no triangle indicator"
+    },
+    "suv.side.arrowtriangle.up.arrowtriangle.down.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "no triangle indicator"
+    },
+    "suv.side.arrowtriangle.up.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "no triangle indicator"
+    },
+    "suv.side.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 75,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "sedan profile vs SUV profile"
+    },
+    "suv.side.front.open": {
+      "fluent": "vehicle_car_profile",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "no open hood"
+    },
+    "suv.side.front.open.crop": {
+      "fluent": "vehicle_car_profile",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "zoomed front with open hood"
+    },
+    "suv.side.front.open.crop.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "zoomed front with open hood"
+    },
+    "suv.side.front.open.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "no open hood"
+    },
+    "suv.side.hill.descent.control": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car on slope; flat car only"
+    },
+    "suv.side.hill.descent.control.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car on slope; flat car only"
+    },
+    "suv.side.hill.down": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car on slope; flat car only"
+    },
+    "suv.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car on slope; flat car only"
+    },
+    "suv.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car on slope; flat car only"
+    },
+    "suv.side.hill.down.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car on slope; flat car only"
+    },
+    "suv.side.hill.up": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car on slope; flat car only"
+    },
+    "suv.side.hill.up.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car on slope; flat car only"
+    },
+    "suv.side.lock": {
+      "fluent": "vehicle_car_profile",
+      "score": 52,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car profile, no lock"
+    },
+    "suv.side.lock.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 52,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car profile, no lock"
+    },
+    "suv.side.lock.open": {
+      "fluent": "vehicle_car_profile",
+      "score": 52,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car profile, no lock"
+    },
+    "suv.side.lock.open.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 52,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car profile, no lock"
+    },
+    "suv.side.rear.open": {
+      "fluent": "vehicle_car_profile",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "no open tailgate"
+    },
+    "suv.side.rear.open.crop": {
+      "fluent": "vehicle_car_profile",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "zoomed rear with open tailgate"
+    },
+    "suv.side.rear.open.crop.fill": {
+      "fluent": "vehicle_car_profile_ltr",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "SF is rear-wheel closeup with open tailgate; car profile is a generic placeholder"
+    },
+    "suv.side.rear.open.fill": {
+      "fluent": "vehicle_car_profile_ltr",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "SUV with open rear hatch; car profile has no hatch, different body"
+    },
+    "suv.side.roof.cargo.carrier": {
+      "fluent": "vehicle_car_profile_ltr",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "SUV with roof cargo box; car profile lacks cargo box and longer body"
+    },
+    "suv.side.roof.cargo.carrier.fill": {
+      "fluent": "vehicle_car_profile_ltr",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "SUV with roof cargo box; car profile lacks cargo box"
+    },
+    "suv.side.roof.cargo.carrier.slash": {
+      "fluent": "vehicle_car_profile_ltr",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car, no roof cargo or slash"
+    },
+    "suv.side.roof.cargo.carrier.slash.fill": {
+      "fluent": "vehicle_car_profile_ltr",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "car, no roof cargo or slash"
+    },
+    "text.append": {
+      "fluent": "code_text",
+      "score": 50,
+      "alternatives": [
+        "text_wrap",
+        "arrow_wrap",
+        "text_wrap_off"
+      ],
+      "note": "text lines, no append arrow"
+    },
+    "text.badge.minus": {
+      "fluent": "code_text",
+      "score": 50,
+      "alternatives": [
+        "subtract",
+        "text_t",
+        "text_bold"
+      ],
+      "note": "text lines, no minus badge"
+    },
+    "text.badge.star": {
+      "fluent": "code_text",
+      "score": 45,
+      "alternatives": [
+        "text_t",
+        "star",
+        "text_asterisk"
+      ],
+      "note": "text lines, no star badge"
+    },
+    "text.badge.xmark": {
+      "fluent": "text_grammar_dismiss",
+      "score": 70,
+      "alternatives": [
+        "text_bullet_list_dismiss",
+        "panel_left_text_dismiss",
+        "text_t"
+      ],
+      "note": "text lines with x circle; badge bottom right instead of top left"
+    },
+    "text.below.folder": {
+      "fluent": "folder",
+      "score": 50,
+      "alternatives": [
+        "code_text",
+        "text_t",
+        "text_bold"
+      ],
+      "note": "folder only, no text lines below"
+    },
+    "text.below.folder.fill": {
+      "fluent": "folder",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "code_text",
+        "text_t",
+        "text_bold"
+      ],
+      "note": "folder only, no text lines below"
+    },
+    "text.below.photo": {
+      "fluent": "image_alt_text",
+      "score": 65,
+      "alternatives": [
+        "text_t",
+        "code_text",
+        "scan_text"
+      ],
+      "note": "photo above text lines; image with text, different layout"
+    },
+    "text.below.photo.fill": {
+      "fluent": "image_alt_text",
+      "filled": true,
+      "score": 65,
+      "alternatives": [
+        "text_t",
+        "code_text",
+        "scan_text"
+      ],
+      "note": "photo above text lines; image with text, different layout"
+    },
+    "text.line.2.summary.badge.xmark": {
+      "fluent": "text_grammar_dismiss",
+      "score": 45,
+      "alternatives": [
+        "text_position_line",
+        "dismiss",
+        "text_bullet_list_dismiss"
+      ],
+      "note": "lines with x badge, no curved arrow"
+    },
+    "text.line.first.and.arrowtriangle.forward": {
+      "fluent": "text_first_line",
+      "score": 78,
+      "alternatives": [
+        "text_align_right",
+        "text_line_spacing",
+        "text_position_line"
+      ],
+      "note": "chevron instead of solid triangle before first line"
+    },
+    "text.line.last.and.arrowtriangle.forward": {
+      "fluent": "text_grammar_arrow_right",
+      "score": 50,
+      "alternatives": [
+        "text_align_right",
+        "text_line_spacing",
+        "text_position_line"
+      ],
+      "note": "text lines with arrow marker on last line; arrow circle at end instead"
+    },
+    "text.line.magnify": {
+      "fluent": "text_position_line",
+      "score": 35,
+      "alternatives": [
+        "text_line_spacing",
+        "line",
+        "text_first_line"
+      ],
+      "note": ""
+    },
+    "text.pad.header": {
+      "fluent": "text_header_1_lines",
+      "score": 40,
+      "alternatives": [
+        "text_header_1",
+        "text_header_2",
+        "text_header_3"
+      ],
+      "note": "header text, no pad"
+    },
+    "text.pad.header.badge.clock": {
+      "fluent": "text_header_1_lines",
+      "score": 35,
+      "alternatives": [
+        "text_header_1",
+        "text_header_2",
+        "text_header_3"
+      ],
+      "note": "header text, no pad or clock"
+    },
+    "text.pad.header.badge.plus": {
+      "fluent": "text_add",
+      "score": 45,
+      "alternatives": [
+        "add",
+        "text_header_1",
+        "text_header_2"
+      ],
+      "note": "text with plus badge, no pad"
+    },
+    "text.page.slash": {
+      "fluent": "document_bullet_list_off",
+      "score": 62,
+      "alternatives": [
+        "text_wrap_off",
+        "text_font_size_off",
+        "document_arrow_down_off"
+      ],
+      "note": "slashed document with dog-ear and bullets"
+    },
+    "text.page.slash.fill": {
+      "fluent": "document_bullet_list_off",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "text_wrap_off",
+        "text_font_size_off",
+        "document_arrow_down_off"
+      ],
+      "note": "slashed document with dog-ear and bullets"
+    },
+    "text.rectangle": {
+      "fluent": "textbox",
+      "score": 70,
+      "alternatives": [
+        "code_text",
+        "textbox_more",
+        "textbox_settings"
+      ],
+      "note": "lines in a square box, SF is a wide rectangle"
+    },
+    "text.rectangle.fill": {
+      "fluent": "textbox",
+      "filled": true,
+      "score": 70,
+      "alternatives": [
+        "code_text",
+        "textbox_more",
+        "textbox_settings"
+      ],
+      "note": "lines in a square box, SF is a wide rectangle"
+    },
+    "text.rectangle.page": {
+      "fluent": "document_text",
+      "score": 58,
+      "alternatives": [
+        "code_text",
+        "image",
+        "document"
+      ],
+      "note": "document with lines, dog-ear, no filled block"
+    },
+    "text.rectangle.page.fill": {
+      "fluent": "document_text",
+      "filled": true,
+      "score": 58,
+      "alternatives": [
+        "code_text",
+        "image",
+        "document"
+      ],
+      "note": "document with lines, dog-ear, no filled block"
+    },
+    "text.redaction": {
+      "fluent": "code_text",
+      "score": 55,
+      "alternatives": [
+        "text_t",
+        "text_bold",
+        "text_font"
+      ],
+      "note": "thin lines, not redaction bars"
+    },
+    "text.square.filled": {
+      "fluent": "text_position_square_right",
+      "score": 50,
+      "alternatives": [
+        "text_position_square",
+        "square",
+        "text_position_square_left"
+      ],
+      "note": "arch block instead of filled square"
+    },
+    "truck.pickup.side.air.fresh": {
+      "fluent": "vehicle_car_profile",
+      "score": 50,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "car profile, not pickup"
+    },
+    "truck.pickup.side.air.fresh.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "car profile, not pickup"
+    },
+    "truck.pickup.side.and.exclamationmark": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup with alert; car profile without exclamation"
+    },
+    "truck.pickup.side.and.exclamationmark.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup with alert; car profile without exclamation"
+    },
+    "truck.pickup.side.arrow.left.and.right": {
+      "fluent": "vehicle_car_profile_ltr",
+      "score": 40,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_car_profile_ltr_clock"
+      ],
+      "note": "pickup with width arrow; car profile without arrow"
+    },
+    "truck.pickup.side.arrow.left.and.right.fill": {
+      "fluent": "vehicle_car_profile_ltr",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_car_profile_ltr_clock"
+      ],
+      "note": "pickup with width arrow; car profile without arrow"
+    },
+    "truck.pickup.side.arrowtriangle.down": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup with lowered suspension marker; car profile only"
+    },
+    "truck.pickup.side.arrowtriangle.down.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup with lowered suspension marker; car profile only"
+    },
+    "truck.pickup.side.arrowtriangle.up": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup with raise marker; car profile only"
+    },
+    "truck.pickup.side.arrowtriangle.up.arrowtriangle.down": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup with up/down marker; car profile only"
+    },
+    "truck.pickup.side.arrowtriangle.up.arrowtriangle.down.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup with up/down marker; car profile only"
+    },
+    "truck.pickup.side.arrowtriangle.up.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup with raise marker; car profile only"
+    },
+    "truck.pickup.side.front.open": {
+      "fluent": "vehicle_car_profile",
+      "score": 50,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "car profile, not pickup"
+    },
+    "truck.pickup.side.front.open.crop": {
+      "fluent": "vehicle_car_profile",
+      "score": 30,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup front closeup with open hood; generic placeholder"
+    },
+    "truck.pickup.side.front.open.crop.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup front closeup with open hood; generic placeholder"
+    },
+    "truck.pickup.side.front.open.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "car profile, not pickup"
+    },
+    "truck.pickup.side.hill.down": {
+      "fluent": "vehicle_car_profile",
+      "score": 30,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup on uphill slope; level car"
+    },
+    "truck.pickup.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle": {
+      "fluent": "vehicle_car_profile",
+      "score": 25,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup on slope with gauge; level car"
+    },
+    "truck.pickup.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup on slope with gauge; level car"
+    },
+    "truck.pickup.side.hill.down.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup on uphill slope; level car"
+    },
+    "truck.pickup.side.hill.up": {
+      "fluent": "vehicle_car_profile",
+      "score": 30,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup on downhill slope; level car"
+    },
+    "truck.pickup.side.hill.up.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup on downhill slope; level car"
+    },
+    "truck.pickup.side.lock": {
+      "fluent": "vehicle_car_profile",
+      "score": 48,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "lock_closed"
+      ],
+      "note": "car profile, not pickup, no lock"
+    },
+    "truck.pickup.side.lock.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 48,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "lock_closed"
+      ],
+      "note": "car profile, not pickup, no lock"
+    },
+    "truck.pickup.side.lock.open": {
+      "fluent": "vehicle_car_profile",
+      "score": 48,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "open"
+      ],
+      "note": "car profile, not pickup, no lock"
+    },
+    "truck.pickup.side.lock.open.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 48,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "open"
+      ],
+      "note": "car profile, not pickup, no lock"
+    },
+    "truck.side.hill.descent.control": {
+      "fluent": "vehicle_car_profile",
+      "score": 25,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup on slope with HDC text; level car"
+    },
+    "truck.side.hill.descent.control.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup on slope with HDC text; level car"
+    },
+    "truck.side.roof.cargo.carrier": {
+      "fluent": "vehicle_car_profile",
+      "score": 45,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup with roof cargo; car profile without cargo"
+    },
+    "truck.side.roof.cargo.carrier.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_truck_profile",
+        "vehicle_truck_bag"
+      ],
+      "note": "pickup with roof cargo; car profile without cargo"
+    },
+    "truck.side.roof.cargo.carrier.slash": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_truck_profile"
+      ],
+      "note": "car, no truck, roof cargo or slash"
+    },
+    "truck.side.roof.cargo.carrier.slash.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_truck",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_truck_profile"
+      ],
+      "note": "car, no truck, roof cargo or slash"
     },
     "wave.3.backward": {
       "fluent": "communication",
