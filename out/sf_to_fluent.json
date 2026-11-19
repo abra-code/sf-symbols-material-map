@@ -3,12 +3,471 @@
     "sf_symbols_version": "7.2",
     "fluent_family": "Fluent System Icons, Resizable (base names; a renderer picks its size)",
     "generated": "2026-11-19",
-    "count": 2514,
+    "count": 2834,
     "scope": "SF names without a usable Material match (no Material row scored 60 or more).",
     "scoring": "0-100 visual-similarity judgement (vision pass), the same scale as sf_to_material.json.",
     "filled": "filled=true => draw Fluent's filled face of the same name; .fill rows were scored against it. Omitted when false."
   },
   "map": {
+    "00.circle": {
+      "fluent": "number_circle_0",
+      "score": 50,
+      "alternatives": [
+        "number_circle_1",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single 0 where SF draws 00"
+    },
+    "00.circle.fill": {
+      "fluent": "number_circle_0",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_1",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single 0 where SF draws 00"
+    },
+    "00.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 00"
+    },
+    "00.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 00"
+    },
+    "01.circle": {
+      "fluent": "number_circle_1",
+      "score": 55,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "1 instead of 01"
+    },
+    "01.circle.fill": {
+      "fluent": "number_circle_1",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "1 instead of 01"
+    },
+    "01.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 01"
+    },
+    "01.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 01"
+    },
+    "02.circle": {
+      "fluent": "number_circle_2",
+      "score": 55,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "2 instead of 02"
+    },
+    "02.circle.fill": {
+      "fluent": "number_circle_2",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "2 instead of 02"
+    },
+    "02.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 02"
+    },
+    "02.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 02"
+    },
+    "03.circle": {
+      "fluent": "number_circle_3",
+      "score": 55,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "3 instead of 03"
+    },
+    "03.circle.fill": {
+      "fluent": "number_circle_3",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "3 instead of 03"
+    },
+    "03.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 03"
+    },
+    "03.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 03"
+    },
+    "04.circle": {
+      "fluent": "number_circle_4",
+      "score": 55,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "4 instead of 04"
+    },
+    "04.circle.fill": {
+      "fluent": "number_circle_4",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "4 instead of 04"
+    },
+    "04.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 04"
+    },
+    "04.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 04"
+    },
+    "05.circle": {
+      "fluent": "number_circle_0",
+      "score": 45,
+      "alternatives": [
+        "number_circle_1",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "wrong digit; kw: number circle 5"
+    },
+    "05.circle.fill": {
+      "fluent": "number_circle_0",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_circle_1",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "wrong digit; kw: number circle 5"
+    },
+    "05.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 05"
+    },
+    "05.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 05"
+    },
+    "06.circle": {
+      "fluent": "number_circle_0",
+      "score": 45,
+      "alternatives": [
+        "number_circle_1",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "wrong digit; kw: number circle 6"
+    },
+    "06.circle.fill": {
+      "fluent": "number_circle_0",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_circle_1",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "wrong digit; kw: number circle 6"
+    },
+    "06.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 06"
+    },
+    "06.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 06"
+    },
+    "07.circle": {
+      "fluent": "number_circle_0",
+      "score": 45,
+      "alternatives": [
+        "number_circle_1",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "wrong digit; kw: number circle 7"
+    },
+    "07.circle.fill": {
+      "fluent": "number_circle_0",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_circle_1",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "wrong digit; kw: number circle 7"
+    },
+    "07.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 07"
+    },
+    "07.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 07"
+    },
+    "08.circle": {
+      "fluent": "number_circle_0",
+      "score": 45,
+      "alternatives": [
+        "number_circle_1",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "wrong digit; kw: number circle 8"
+    },
+    "08.circle.fill": {
+      "fluent": "number_circle_0",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_circle_1",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "wrong digit; kw: number circle 8"
+    },
+    "08.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 08"
+    },
+    "08.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 08"
+    },
+    "09.circle": {
+      "fluent": "number_circle_0",
+      "score": 45,
+      "alternatives": [
+        "number_circle_1",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "wrong digit; kw: number circle 9"
+    },
+    "09.circle.fill": {
+      "fluent": "number_circle_0",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_circle_1",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "wrong digit; kw: number circle 9"
+    },
+    "09.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 09"
+    },
+    "09.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 09"
+    },
+    "1.brakesignal": {
+      "fluent": "circle",
+      "score": 45,
+      "alternatives": [
+        "warning",
+        "checkmark_circle_warning",
+        "circle_off"
+      ],
+      "note": "plain circle; no 1, no side arcs"
+    },
+    "1.lane": {
+      "fluent": "road",
+      "score": 45,
+      "alternatives": [
+        "highway"
+      ],
+      "note": "road lanes without the number 1"
+    },
+    "1.square": {
+      "fluent": "number_circle_1",
+      "score": 65,
+      "alternatives": [
+        "number_symbol_square",
+        "number_symbol",
+        "wifi_1"
+      ],
+      "note": "same digit in a circle, like the batch-6 digit squares (4, 6, 9)"
+    },
+    "1.square.fill": {
+      "fluent": "number_circle_1",
+      "filled": true,
+      "score": 65,
+      "alternatives": [
+        "number_symbol_square",
+        "number_symbol",
+        "wifi_1"
+      ],
+      "note": "same digit in a circle, like the batch-6 digit squares (4, 6, 9)"
+    },
     "10.arrow.trianglehead.clockwise": {
       "fluent": "skip_forward_10",
       "score": 72,
@@ -81,6 +540,190 @@
       ],
       "note": "hash, not 10"
     },
+    "11.circle": {
+      "fluent": "number_circle_1",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single 1 where SF draws 11"
+    },
+    "11.circle.fill": {
+      "fluent": "number_circle_1",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single 1 where SF draws 11"
+    },
+    "11.lane": {
+      "fluent": "road",
+      "score": 45,
+      "alternatives": [
+        "highway"
+      ],
+      "note": "road lanes without the number 11"
+    },
+    "11.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 11"
+    },
+    "11.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 11"
+    },
+    "12.circle": {
+      "fluent": "number_circle_1",
+      "score": 45,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "1 instead of 12"
+    },
+    "12.circle.fill": {
+      "fluent": "number_circle_1",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "1 instead of 12"
+    },
+    "12.lane": {
+      "fluent": "road",
+      "score": 45,
+      "alternatives": [
+        "highway"
+      ],
+      "note": "road lanes without the number 12"
+    },
+    "12.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 12"
+    },
+    "12.square.fill": {
+      "fluent": "number_row",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "square",
+        "number_symbol_square",
+        "add_square"
+      ],
+      "note": "digits 1 2 without the filled square"
+    },
+    "13.circle": {
+      "fluent": "number_circle_1",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single-digit 1 in circle, SF has 13"
+    },
+    "13.circle.fill": {
+      "fluent": "number_circle_1",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single-digit 1 in filled circle, SF has 13"
+    },
+    "13.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 13"
+    },
+    "13.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 13"
+    },
+    "14.circle": {
+      "fluent": "number_circle_1",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single-digit 1 in circle, SF has 14"
+    },
+    "14.circle.fill": {
+      "fluent": "number_circle_1",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single-digit 1 in filled circle, SF has 14"
+    },
+    "14.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 14"
+    },
+    "14.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 14"
+    },
     "15.arrow.trianglehead.clockwise": {
       "fluent": "skip_forward_15",
       "score": 72,
@@ -143,6 +786,635 @@
       ],
       "note": "hash, not 15"
     },
+    "16.circle": {
+      "fluent": "number_circle_1",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single-digit 1 in circle, SF has 16"
+    },
+    "16.circle.fill": {
+      "fluent": "number_circle_1",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single-digit 1 in filled circle, SF has 16"
+    },
+    "16.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 16"
+    },
+    "16.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 16"
+    },
+    "17.circle": {
+      "fluent": "number_circle_1",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single-digit 1 in circle, SF has 17"
+    },
+    "17.circle.fill": {
+      "fluent": "number_circle_1",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single-digit 1 in filled circle, SF has 17"
+    },
+    "17.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 17"
+    },
+    "17.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 17"
+    },
+    "18.circle": {
+      "fluent": "number_circle_1",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single-digit 1 in circle, SF has 18"
+    },
+    "18.circle.fill": {
+      "fluent": "number_circle_1",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single-digit 1 in filled circle, SF has 18"
+    },
+    "18.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 18"
+    },
+    "18.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 18"
+    },
+    "19.circle": {
+      "fluent": "number_circle_1",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single-digit 1 in circle, SF has 19"
+    },
+    "19.circle.fill": {
+      "fluent": "number_circle_1",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_2",
+        "number_circle_3"
+      ],
+      "note": "single-digit 1 in filled circle, SF has 19"
+    },
+    "19.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 19"
+    },
+    "19.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 19"
+    },
+    "2.brakesignal": {
+      "fluent": "number_circle_2",
+      "score": 55,
+      "alternatives": [
+        "tap_double",
+        "circle",
+        "number_circle_0"
+      ],
+      "note": "circled 2 without the brake arcs, which carry the meaning"
+    },
+    "2.lane": {
+      "fluent": "number_row",
+      "score": 40,
+      "alternatives": [
+        "tap_double",
+        "number_symbol",
+        "book_number"
+      ],
+      "note": "digits only; no lane bars"
+    },
+    "2.square": {
+      "fluent": "number_circle_2",
+      "score": 65,
+      "alternatives": [
+        "number_symbol_square",
+        "timer_2",
+        "number_symbol"
+      ],
+      "note": "same digit in a circle, like the batch-6 digit squares (4, 6, 9)"
+    },
+    "2.square.fill": {
+      "fluent": "number_circle_2",
+      "filled": true,
+      "score": 65,
+      "alternatives": [
+        "number_symbol_square",
+        "timer_2",
+        "number_symbol"
+      ],
+      "note": "same digit in a circle, like the batch-6 digit squares (4, 6, 9)"
+    },
+    "20.circle": {
+      "fluent": "number_circle_2",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in circle, SF has 20"
+    },
+    "20.circle.fill": {
+      "fluent": "number_circle_2",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in filled circle, SF has 20"
+    },
+    "20.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 20"
+    },
+    "20.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 20"
+    },
+    "21.circle": {
+      "fluent": "number_circle_2",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in circle, SF has 21"
+    },
+    "21.circle.fill": {
+      "fluent": "number_circle_2",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in filled circle, SF has 21"
+    },
+    "21.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 21"
+    },
+    "21.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 21"
+    },
+    "22.circle": {
+      "fluent": "number_circle_2",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in circle, SF has 22"
+    },
+    "22.circle.fill": {
+      "fluent": "number_circle_2",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in filled circle, SF has 22"
+    },
+    "22.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 22"
+    },
+    "22.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 22"
+    },
+    "23.circle": {
+      "fluent": "number_circle_2",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in circle, SF has 23"
+    },
+    "23.circle.fill": {
+      "fluent": "number_circle_2",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in filled circle, SF has 23"
+    },
+    "23.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 23"
+    },
+    "23.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 23"
+    },
+    "24.circle": {
+      "fluent": "number_circle_2",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in circle, SF has 24"
+    },
+    "24.circle.fill": {
+      "fluent": "number_circle_2",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in filled circle, SF has 24"
+    },
+    "24.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 24"
+    },
+    "24.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 24"
+    },
+    "25.circle": {
+      "fluent": "number_circle_2",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in circle, SF has 25"
+    },
+    "25.circle.fill": {
+      "fluent": "number_circle_2",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in filled circle, SF has 25"
+    },
+    "25.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 25"
+    },
+    "25.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 25"
+    },
+    "26.circle": {
+      "fluent": "number_circle_2",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in circle, SF has 26"
+    },
+    "26.circle.fill": {
+      "fluent": "number_circle_2",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in filled circle, SF has 26"
+    },
+    "26.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 26"
+    },
+    "26.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 26"
+    },
+    "27.circle": {
+      "fluent": "number_circle_2",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in circle, SF has 27"
+    },
+    "27.circle.fill": {
+      "fluent": "number_circle_2",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in filled circle, SF has 27"
+    },
+    "27.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 27"
+    },
+    "27.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 27"
+    },
+    "28.circle": {
+      "fluent": "number_circle_2",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in circle, SF has 28"
+    },
+    "28.circle.fill": {
+      "fluent": "number_circle_2",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in filled circle, SF has 28"
+    },
+    "28.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 28"
+    },
+    "28.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 28"
+    },
+    "29.circle": {
+      "fluent": "number_circle_2",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in circle, SF has 29"
+    },
+    "29.circle.fill": {
+      "fluent": "number_circle_2",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_3"
+      ],
+      "note": "single-digit 2 in filled circle, SF has 29"
+    },
+    "29.square": {
+      "fluent": "number_symbol_square",
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in square, not 29"
+    },
+    "29.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "# in filled square, not 29"
+    },
     "30.arrow.trianglehead.clockwise": {
       "fluent": "skip_forward_30",
       "score": 72,
@@ -204,6 +1476,384 @@
         "number_row"
       ],
       "note": "hash, not 30"
+    },
+    "31.circle": {
+      "fluent": "number_circle_3",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "single-digit 3 in circle, SF has 31"
+    },
+    "31.circle.fill": {
+      "fluent": "number_circle_3",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "31.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "31.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "32.circle": {
+      "fluent": "number_circle_3",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "32.circle.fill": {
+      "fluent": "number_circle_3",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "32.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "32.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "33.circle": {
+      "fluent": "number_circle_3",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "33.circle.fill": {
+      "fluent": "number_circle_3",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "33.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "33.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "34.circle": {
+      "fluent": "number_circle_3",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "34.circle.fill": {
+      "fluent": "number_circle_3",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "34.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "34.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "35.circle": {
+      "fluent": "number_circle_3",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "35.circle.fill": {
+      "fluent": "number_circle_3",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "35.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "35.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "36.circle": {
+      "fluent": "number_circle_3",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "36.circle.fill": {
+      "fluent": "number_circle_3",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "36.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "36.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "37.circle": {
+      "fluent": "number_circle_3",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "37.circle.fill": {
+      "fluent": "number_circle_3",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "37.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "37.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "38.circle": {
+      "fluent": "number_circle_3",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "38.circle.fill": {
+      "fluent": "number_circle_3",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "38.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "38.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "39.circle": {
+      "fluent": "number_circle_3",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "39.circle.fill": {
+      "fluent": "number_circle_3",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "39.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "39.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
     },
     "4.alt.circle": {
       "fluent": "number_circle_4",
@@ -278,6 +1928,216 @@
       ],
       "note": "circle instead of square"
     },
+    "40.circle": {
+      "fluent": "number_circle_4",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "40.circle.fill": {
+      "fluent": "number_circle_4",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "40.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "40.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "41.circle": {
+      "fluent": "number_circle_4",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "41.circle.fill": {
+      "fluent": "number_circle_4",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "41.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "41.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "42.circle": {
+      "fluent": "number_circle_4",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "42.circle.fill": {
+      "fluent": "number_circle_4",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "42.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "42.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "43.circle": {
+      "fluent": "number_circle_4",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "43.circle.fill": {
+      "fluent": "number_circle_4",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "43.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "43.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "44.circle": {
+      "fluent": "number_circle_4",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "44.circle.fill": {
+      "fluent": "number_circle_4",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "44.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "44.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
     "45.arrow.trianglehead.clockwise": {
       "fluent": "skip_forward_15",
       "score": 45,
@@ -339,6 +2199,265 @@
         "book_number"
       ],
       "note": "hash, not 45"
+    },
+    "46.circle": {
+      "fluent": "number_circle_4",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "46.circle.fill": {
+      "fluent": "number_circle_4",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "46.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "46.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in rounded square, not the number"
+    },
+    "47.circle": {
+      "fluent": "number_circle_4",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "one digit only; SF has two digits; Fluent has no two-digit numbers"
+    },
+    "47.circle.fill": {
+      "fluent": "number_circle_4",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "single digit in filled circle, not 47"
+    },
+    "47.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 47"
+    },
+    "47.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in filled square, not 47"
+    },
+    "48.circle": {
+      "fluent": "number_circle_4",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "single digit in circle, not 48"
+    },
+    "48.circle.fill": {
+      "fluent": "number_circle_4",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "single digit in filled circle, not 48"
+    },
+    "48.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 48"
+    },
+    "48.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in filled square, not 48"
+    },
+    "49.circle": {
+      "fluent": "number_circle_4",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "single digit in circle, not 49"
+    },
+    "49.circle.fill": {
+      "fluent": "number_circle_4",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "single digit in filled circle, not 49"
+    },
+    "49.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 49"
+    },
+    "49.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in filled square, not 49"
+    },
+    "5.arrow.trianglehead.clockwise": {
+      "fluent": "arrow_clockwise",
+      "score": 55,
+      "alternatives": [
+        "arrow_rotate_clockwise",
+        "arrow_clockwise_dashes",
+        "arrow_rotate_counterclockwise"
+      ],
+      "note": "clockwise arrow, no 5 inside"
+    },
+    "5.arrow.trianglehead.counterclockwise": {
+      "fluent": "arrow_counterclockwise",
+      "score": 55,
+      "alternatives": [
+        "arrow_rotate_counterclockwise",
+        "calendar_arrow_counterclockwise",
+        "arrow_rotate_clockwise"
+      ],
+      "note": "counterclockwise arrow, no 5 inside"
+    },
+    "5.lane": {
+      "fluent": "road",
+      "score": 40,
+      "alternatives": [
+        "highway"
+      ],
+      "note": "road lanes, no 5"
+    },
+    "5.square": {
+      "fluent": "number_circle_5",
+      "score": 65,
+      "alternatives": [
+        "number_symbol_square",
+        "person_5",
+        "number_symbol"
+      ],
+      "note": "same digit in a circle, like the batch-6 digit squares (4, 6, 9)"
+    },
+    "5.square.fill": {
+      "fluent": "number_circle_5",
+      "filled": true,
+      "score": 65,
+      "alternatives": [
+        "number_symbol_square",
+        "person_5",
+        "number_symbol"
+      ],
+      "note": "same digit in a circle, like the batch-6 digit squares (4, 6, 9)"
+    },
+    "50.circle": {
+      "fluent": "number_circle_4",
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "single digit in circle, not 50"
+    },
+    "50.circle.fill": {
+      "fluent": "number_circle_4",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "number_circle_0",
+        "number_circle_1",
+        "number_circle_2"
+      ],
+      "note": "single digit in filled circle, not 50"
+    },
+    "50.square": {
+      "fluent": "number_symbol_square",
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in square, not 50"
+    },
+    "50.square.fill": {
+      "fluent": "number_symbol_square",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "number_symbol",
+        "number_row",
+        "book_number"
+      ],
+      "note": "hash in filled square, not 50"
     },
     "6.alt.circle": {
       "fluent": "number_circle_6",
@@ -485,6 +2604,57 @@
         "battery_9"
       ],
       "note": "circle instead of square"
+    },
+    "abs": {
+      "fluent": "warning",
+      "score": 15,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "no ABS text glyph"
+    },
+    "abs.brakesignal": {
+      "fluent": "circle",
+      "score": 40,
+      "alternatives": [
+        "warning",
+        "checkmark_circle_warning",
+        "vehicle_car"
+      ],
+      "note": "plain circle; no ABS text, no side arcs"
+    },
+    "abs.brakesignal.slash": {
+      "fluent": "warning",
+      "score": 20,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "no brake signal off glyph"
+    },
+    "abs.circle": {
+      "fluent": "warning",
+      "score": 15,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "no ABS in circle"
+    },
+    "abs.circle.fill": {
+      "fluent": "warning",
+      "filled": true,
+      "score": 15,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "no ABS in filled circle"
     },
     "air.conditioner.horizontal.fill": {
       "fluent": "weather_snowflake",
@@ -637,6 +2807,48 @@
         "arrow_right"
       ],
       "note": "two round earbuds, SF is one AirPod"
+    },
+    "airtag": {
+      "fluent": "circle",
+      "score": 50,
+      "alternatives": [
+        "my_location",
+        "tag",
+        "tag_circle"
+      ],
+      "note": "plain circle; no inner ring or logo"
+    },
+    "airtag.fill": {
+      "fluent": "my_location",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "location",
+        "location_ripple",
+        "location_off"
+      ],
+      "note": "no tag glyph"
+    },
+    "airtag.radiowaves.forward": {
+      "fluent": "location",
+      "score": 30,
+      "alternatives": [
+        "tag",
+        "next",
+        "location_ripple"
+      ],
+      "note": "no tag with waves"
+    },
+    "airtag.radiowaves.forward.fill": {
+      "fluent": "location",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "location_ripple",
+        "location_arrow_right",
+        "location_add_right"
+      ],
+      "note": "no tag with waves"
     },
     "app.background.dotted": {
       "fluent": "app_title",
@@ -886,6 +3098,106 @@
         "tv_arrow_right"
       ],
       "note": "box with logo vs monitor on stand"
+    },
+    "apps.ipad.badge.checkmark": {
+      "fluent": "box_checkmark",
+      "score": 45,
+      "alternatives": [
+        "apps",
+        "tablet",
+        "checkmark"
+      ],
+      "note": "checkmark badge on a box, not a tablet"
+    },
+    "apps.ipad.badge.plus": {
+      "fluent": "apps_add_in",
+      "score": 45,
+      "alternatives": [
+        "add",
+        "tablet",
+        "apps"
+      ],
+      "note": "grid with plus; no tablet outline"
+    },
+    "apps.ipad.landscape": {
+      "fluent": "tablet",
+      "score": 62,
+      "alternatives": [
+        "apps",
+        "rectangle_landscape",
+        "phone_tablet"
+      ],
+      "note": "landscape tablet; no key grid"
+    },
+    "apps.ipad.on.rectangle.portrait.dashed": {
+      "fluent": "tablet",
+      "score": 40,
+      "alternatives": [
+        "apps",
+        "share_multiple",
+        "folder_multiple"
+      ],
+      "note": "tablet only; no dashed rectangle behind"
+    },
+    "apps.iphone.badge.plus": {
+      "fluent": "phone_add",
+      "score": 65,
+      "alternatives": [
+        "apps_add_in",
+        "add",
+        "phone"
+      ],
+      "note": "phone with a plus badge, the app grid on the screen is missing"
+    },
+    "arcade.stick.and.arrow.down": {
+      "fluent": "joystick",
+      "score": 55,
+      "alternatives": [
+        "games",
+        "board_games",
+        "hdr"
+      ],
+      "note": "joystick, no down arrow"
+    },
+    "arcade.stick.and.arrow.left": {
+      "fluent": "joystick",
+      "score": 55,
+      "alternatives": [
+        "games",
+        "board_games",
+        "hdr"
+      ],
+      "note": "joystick, no left arrow"
+    },
+    "arcade.stick.and.arrow.left.and.arrow.right.outward": {
+      "fluent": "joystick",
+      "score": 55,
+      "alternatives": [
+        "games",
+        "board_games",
+        "hdr"
+      ],
+      "note": "joystick, no left-right arrows"
+    },
+    "arcade.stick.and.arrow.right": {
+      "fluent": "joystick",
+      "score": 55,
+      "alternatives": [
+        "games",
+        "board_games",
+        "hdr"
+      ],
+      "note": "joystick, no right arrow"
+    },
+    "arcade.stick.and.arrow.up.and.arrow.down": {
+      "fluent": "joystick",
+      "score": 55,
+      "alternatives": [
+        "games",
+        "board_games",
+        "hdr"
+      ],
+      "note": "joystick, no up-down arrows"
     },
     "arrow.down.and.line.horizontal.and.arrow.up": {
       "fluent": "arrow_minimize_vertical",
@@ -2448,6 +4760,58 @@
       ],
       "note": "generic banknote, no austral sign"
     },
+    "automatic.brakesignal": {
+      "fluent": "warning",
+      "score": 25,
+      "alternatives": [
+        "tab_desktop_multiple_sparkle",
+        "vehicle_bus",
+        "vehicle_cab"
+      ],
+      "note": "no automatic brake signal"
+    },
+    "automatic.headlight.high.beam": {
+      "fluent": "lightbulb",
+      "score": 30,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "no headlight glyph"
+    },
+    "automatic.headlight.high.beam.fill": {
+      "fluent": "lightbulb",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "tab_desktop_multiple_sparkle",
+        "vehicle_car",
+        "vehicle_car_parking"
+      ],
+      "note": "no headlight glyph"
+    },
+    "automatic.headlight.low.beam": {
+      "fluent": "lightbulb",
+      "score": 25,
+      "alternatives": [
+        "tab_desktop_multiple_sparkle",
+        "vehicle_car",
+        "vehicle_car_parking"
+      ],
+      "note": "no headlight glyph"
+    },
+    "automatic.headlight.low.beam.fill": {
+      "fluent": "lightbulb",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "tab_desktop_multiple_sparkle",
+        "vehicle_car",
+        "vehicle_car_parking"
+      ],
+      "note": "no headlight glyph"
+    },
     "axle.2": {
       "fluent": "vehicle_car",
       "score": 25,
@@ -3523,6 +5887,58 @@
         "money_hand"
       ],
       "note": "generic banknote, no real sign"
+    },
+    "bubble.circle": {
+      "fluent": "comment",
+      "score": 55,
+      "alternatives": [
+        "chat",
+        "comment_off",
+        "chat_off"
+      ],
+      "note": "speech bubble, no circle"
+    },
+    "bubble.circle.fill": {
+      "fluent": "comment",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "chat",
+        "comment_off",
+        "chat_off"
+      ],
+      "note": "filled bubble, no circle"
+    },
+    "bubble.left.circle": {
+      "fluent": "comment",
+      "score": 55,
+      "alternatives": [
+        "chat",
+        "comment_arrow_left",
+        "hand_left_chat"
+      ],
+      "note": "speech bubble, no circle"
+    },
+    "bubble.left.circle.fill": {
+      "fluent": "comment",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "chat",
+        "comment_arrow_left",
+        "hand_left_chat"
+      ],
+      "note": "filled bubble, no circle"
+    },
+    "bubble.right.circle": {
+      "fluent": "comment",
+      "score": 50,
+      "alternatives": [
+        "chat",
+        "comment_arrow_right",
+        "comment_off"
+      ],
+      "note": "bubble tail on wrong side, no circle"
     },
     "button.angledbottom.horizontal.left": {
       "fluent": "button",
@@ -9165,6 +11581,58 @@
       ],
       "note": ""
     },
+    "divide": {
+      "fluent": "math_symbols",
+      "score": 35,
+      "alternatives": [
+        "symbols",
+        "math_formula",
+        "math_format_linear"
+      ],
+      "note": "divide sign only part of four-symbol glyph"
+    },
+    "divide.circle": {
+      "fluent": "equal_circle",
+      "score": 45,
+      "alternatives": [
+        "symbols",
+        "math_symbols",
+        "math_formula"
+      ],
+      "note": "equals in circle, not divide"
+    },
+    "divide.circle.fill": {
+      "fluent": "equal_circle",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "symbols",
+        "math_symbols",
+        "math_formula"
+      ],
+      "note": "equals in filled circle, not divide"
+    },
+    "divide.square": {
+      "fluent": "math_symbols",
+      "score": 30,
+      "alternatives": [
+        "symbols",
+        "math_formula",
+        "math_format_linear"
+      ],
+      "note": "no divide in square"
+    },
+    "divide.square.fill": {
+      "fluent": "math_symbols",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "symbols",
+        "math_formula",
+        "math_format_linear"
+      ],
+      "note": "no divide in filled square"
+    },
     "document.badge.clock": {
       "fluent": "document_text_clock",
       "score": 78,
@@ -9686,6 +12154,58 @@
         "eyedropper_off"
       ],
       "note": "triangle without the drop"
+    },
+    "electronic.toll.collection": {
+      "fluent": "payment",
+      "score": 30,
+      "alternatives": [
+        "payment_wireless",
+        "contact_card",
+        "card_ui"
+      ],
+      "note": "no ETC text glyph"
+    },
+    "electronic.toll.collection.rectangle.slash": {
+      "fluent": "payment",
+      "score": 20,
+      "alternatives": [
+        "payment_wireless",
+        "vehicle_bus",
+        "vehicle_cab"
+      ],
+      "note": "no ETC off glyph"
+    },
+    "electronic.toll.collection.rectangle.slash.fill": {
+      "fluent": "payment",
+      "filled": true,
+      "score": 20,
+      "alternatives": [
+        "payment_wireless",
+        "vehicle_bus",
+        "vehicle_cab"
+      ],
+      "note": "no ETC off glyph"
+    },
+    "electronic.toll.collection.rectangle.trianglebadge.exclamationmark": {
+      "fluent": "payment",
+      "score": 20,
+      "alternatives": [
+        "payment_wireless",
+        "vehicle_bus",
+        "vehicle_cab"
+      ],
+      "note": "no ETC warning glyph"
+    },
+    "electronic.toll.collection.rectangle.trianglebadge.exclamationmark.fill": {
+      "fluent": "payment",
+      "filled": true,
+      "score": 20,
+      "alternatives": [
+        "payment_wireless",
+        "vehicle_bus",
+        "vehicle_cab"
+      ],
+      "note": "no ETC warning glyph"
     },
     "engine.combustion": {
       "fluent": "engine",
@@ -13107,6 +15627,58 @@
         "engine"
       ],
       "note": "no thermometer"
+    },
+    "greaterthanorequalto": {
+      "fluent": "equal_off",
+      "score": 25,
+      "alternatives": [
+        "symbols",
+        "math_symbols",
+        "table_offset_less_than_or_equal_to"
+      ],
+      "note": "no greater-or-equal glyph"
+    },
+    "greaterthanorequalto.circle": {
+      "fluent": "equal_circle",
+      "score": 45,
+      "alternatives": [
+        "symbols",
+        "math_symbols",
+        "equal_off"
+      ],
+      "note": "equals in circle, not greater-or-equal"
+    },
+    "greaterthanorequalto.circle.fill": {
+      "fluent": "equal_circle",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "symbols",
+        "math_symbols",
+        "equal_off"
+      ],
+      "note": "equals in filled circle, not greater-or-equal"
+    },
+    "greaterthanorequalto.square": {
+      "fluent": "math_symbols",
+      "score": 30,
+      "alternatives": [
+        "symbols",
+        "equal_off",
+        "equal_circle"
+      ],
+      "note": "no greater-or-equal in square"
+    },
+    "greaterthanorequalto.square.fill": {
+      "fluent": "equal_circle",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "symbols",
+        "math_symbols",
+        "equal_off"
+      ],
+      "note": "equals in filled circle; not greater-or-equal in square"
     },
     "guaranisign": {
       "fluent": "money",
@@ -16816,6 +19388,58 @@
       ],
       "note": ""
     },
+    "lessthanorequalto": {
+      "fluent": "table_offset_less_than_or_equal_to",
+      "score": 40,
+      "alternatives": [
+        "symbols",
+        "math_symbols",
+        "equal_off"
+      ],
+      "note": "less-or-equal only as a badge on a table"
+    },
+    "lessthanorequalto.circle": {
+      "fluent": "equal_circle",
+      "score": 40,
+      "alternatives": [
+        "symbols",
+        "math_symbols",
+        "equal_off"
+      ],
+      "note": "equals in circle, SF is <= in circle"
+    },
+    "lessthanorequalto.circle.fill": {
+      "fluent": "equal_circle",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "symbols",
+        "math_symbols",
+        "equal_off"
+      ],
+      "note": "equals in filled circle, SF is <="
+    },
+    "lessthanorequalto.square": {
+      "fluent": "equal_circle",
+      "score": 30,
+      "alternatives": [
+        "symbols",
+        "math_symbols",
+        "equal_off"
+      ],
+      "note": "equals in circle, SF is <= in square"
+    },
+    "lessthanorequalto.square.fill": {
+      "fluent": "equal_circle",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "symbols",
+        "math_symbols",
+        "equal_off"
+      ],
+      "note": "equals in filled circle, SF is <= in filled square"
+    },
     "light.beacon.max": {
       "fluent": "alert_on",
       "score": 50,
@@ -18586,6 +21210,67 @@
       ],
       "note": "no side mirror with heat lines"
     },
+    "moonphase.new.moon": {
+      "fluent": "circle",
+      "filled": true,
+      "score": 90,
+      "alternatives": [
+        "weather_moon",
+        "weather_moon_off",
+        "weather_fog"
+      ],
+      "note": "SF draws the new moon as a solid disc: Fluent's filled circle, like the outline twin (inverse) at 90"
+    },
+    "moonphase.new.moon.inverse": {
+      "fluent": "circle",
+      "score": 90,
+      "alternatives": [
+        "weather_moon",
+        "new",
+        "weather_moon_off"
+      ],
+      "note": "plain circle; SF ring heavier"
+    },
+    "moonphase.waning.gibbous": {
+      "fluent": "weather_moon",
+      "score": 40,
+      "alternatives": [
+        "weather_moon_off",
+        "weather_fog",
+        "weather_haze"
+      ],
+      "note": "crescent, no circle outline for gibbous"
+    },
+    "moonphase.waning.gibbous.inverse": {
+      "fluent": "weather_moon",
+      "score": 50,
+      "alternatives": [
+        "weather_moon_off",
+        "weather_fog",
+        "weather_haze"
+      ],
+      "note": "crescent, SF is half-dark disc in circle"
+    },
+    "moonphase.waxing.gibbous": {
+      "fluent": "weather_moon",
+      "score": 40,
+      "alternatives": [
+        "weather_moon_off",
+        "weather_fog",
+        "weather_haze"
+      ],
+      "note": "crescent, no circle outline; faces other way"
+    },
+    "moonphase.waxing.gibbous.inverse": {
+      "fluent": "weather_moon",
+      "score": 50,
+      "alternatives": [
+        "weather_moon_off",
+        "weather_fog",
+        "weather_haze"
+      ],
+      "note": "crescent, SF is dark half in circle"
+    },
     "music.microphone": {
       "fluent": "mic",
       "score": 55,
@@ -18872,6 +21557,58 @@
       ],
       "note": "lead: prohibited sign, the clock badge is missing"
     },
+    "notequal": {
+      "fluent": "equal_off",
+      "score": 80,
+      "alternatives": [
+        "alert_off",
+        "stack_off",
+        "speaker_off"
+      ],
+      "note": "equal sign with slash; slash direction and length differ"
+    },
+    "notequal.circle": {
+      "fluent": "equal_off",
+      "score": 62,
+      "alternatives": [
+        "equal_circle",
+        "circle",
+        "circle_off"
+      ],
+      "note": "not-equal sign without the circle; equal_circle has no slash, which changes the meaning"
+    },
+    "notequal.circle.fill": {
+      "fluent": "equal_off",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "equal_circle",
+        "circle",
+        "circle_off"
+      ],
+      "note": "not-equal sign without the circle; equal_circle has no slash, which changes the meaning"
+    },
+    "notequal.square": {
+      "fluent": "equal_off",
+      "score": 62,
+      "alternatives": [
+        "alert_off",
+        "stack_off",
+        "speaker_off"
+      ],
+      "note": "plain not-equal, the square is missing; same score for both twins"
+    },
+    "notequal.square.fill": {
+      "fluent": "equal_off",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "alert_off",
+        "stack_off",
+        "speaker_off"
+      ],
+      "note": "plain not-equal, the square is missing; same score for both twins"
+    },
     "numbersign": {
       "fluent": "number_symbol",
       "score": 35,
@@ -18881,6 +21618,66 @@
         "number_row"
       ],
       "note": "# is not the numero sign"
+    },
+    "octagon": {
+      "fluent": "pentagon",
+      "score": 55,
+      "alternatives": [
+        "stop",
+        "shapes",
+        "record_stop"
+      ],
+      "note": "five sides, not eight: a different shape"
+    },
+    "octagon.bottomhalf.filled": {
+      "fluent": "pentagon",
+      "score": 35,
+      "alternatives": [
+        "shapes",
+        "circle_image",
+        "panel_bottom"
+      ],
+      "note": "pentagon, no half fill"
+    },
+    "octagon.fill": {
+      "fluent": "pentagon",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "shapes",
+        "circle_image"
+      ],
+      "note": "filled pentagon for filled octagon"
+    },
+    "octagon.lefthalf.filled": {
+      "fluent": "pentagon",
+      "score": 35,
+      "alternatives": [
+        "shapes",
+        "circle_image",
+        "panel_left"
+      ],
+      "note": "pentagon, no half fill"
+    },
+    "octagon.righthalf.filled": {
+      "fluent": "pentagon",
+      "score": 35,
+      "alternatives": [
+        "shapes",
+        "circle_image",
+        "panel_right"
+      ],
+      "note": "pentagon, no half fill"
+    },
+    "octagon.tophalf.filled": {
+      "fluent": "pentagon",
+      "score": 35,
+      "alternatives": [
+        "shapes",
+        "circle_image",
+        "panel_top_expand"
+      ],
+      "note": "pentagon, no half fill"
     },
     "oval": {
       "fluent": "oval",
@@ -19029,6 +21826,69 @@
         "fast_acceleration"
       ],
       "note": "car parking, no P with steering wheel"
+    },
+    "pedal.accelerator": {
+      "fluent": "vehicle_truck",
+      "score": 15,
+      "alternatives": [
+        "vehicle_bicycle",
+        "vehicle_truck_bag",
+        "vehicle_truck_cube"
+      ],
+      "note": "no pedal glyph"
+    },
+    "pedal.accelerator.fill": {
+      "fluent": "vehicle_truck",
+      "filled": true,
+      "score": 15,
+      "alternatives": [
+        "vehicle_bicycle",
+        "vehicle_truck_bag",
+        "vehicle_truck_cube"
+      ],
+      "note": "no pedal glyph"
+    },
+    "pedal.brake": {
+      "fluent": "vehicle_truck",
+      "score": 15,
+      "alternatives": [
+        "vehicle_bicycle",
+        "vehicle_truck_bag",
+        "vehicle_truck_cube"
+      ],
+      "note": "no pedal glyph"
+    },
+    "pedal.brake.fill": {
+      "fluent": "vehicle_truck",
+      "filled": true,
+      "score": 15,
+      "alternatives": [
+        "vehicle_bicycle",
+        "vehicle_truck_bag",
+        "vehicle_truck_cube"
+      ],
+      "note": "no pedal glyph"
+    },
+    "pedal.clutch": {
+      "fluent": "vehicle_truck",
+      "score": 15,
+      "alternatives": [
+        "vehicle_bicycle",
+        "vehicle_truck_bag",
+        "vehicle_truck_cube"
+      ],
+      "note": "no pedal glyph"
+    },
+    "pedal.clutch.fill": {
+      "fluent": "vehicle_truck",
+      "filled": true,
+      "score": 15,
+      "alternatives": [
+        "vehicle_bicycle",
+        "vehicle_truck_bag",
+        "vehicle_truck_cube"
+      ],
+      "note": "no pedal glyph"
     },
     "pencil.tip": {
       "fluent": "edit",
@@ -19948,6 +22808,69 @@
       ],
       "note": "generic money; Fluent lacks this currency sign"
     },
+    "phone.badge.checkmark": {
+      "fluent": "call_checkmark",
+      "score": 75,
+      "alternatives": [
+        "call",
+        "phone",
+        "phone_checkmark"
+      ],
+      "note": "call with check, no circle on check"
+    },
+    "phone.badge.clock": {
+      "fluent": "call",
+      "score": 62,
+      "alternatives": [
+        "clock",
+        "phone",
+        "clock_lock"
+      ],
+      "note": "plain handset, the clock badge is missing; same score for both twins"
+    },
+    "phone.badge.clock.fill": {
+      "fluent": "call",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "phone",
+        "people_call",
+        "person_call"
+      ],
+      "note": "plain call, no clock badge"
+    },
+    "phone.connection": {
+      "fluent": "call",
+      "score": 62,
+      "alternatives": [
+        "connected",
+        "phone",
+        "people_call"
+      ],
+      "note": "plain handset, the connection dots are missing; same score for both twins"
+    },
+    "phone.connection.fill": {
+      "fluent": "call",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "phone",
+        "people_call",
+        "person_call"
+      ],
+      "note": "plain handset, the connection dots are missing; same score for both twins"
+    },
+    "phone.fill.badge.checkmark": {
+      "fluent": "call_checkmark",
+      "filled": true,
+      "score": 75,
+      "alternatives": [
+        "call",
+        "phone",
+        "phone_checkmark"
+      ],
+      "note": "call with check, no circle badge"
+    },
     "photo.artframe.circle": {
       "fluent": "image_circle",
       "score": 65,
@@ -20062,6 +22985,38 @@
         "image_table"
       ],
       "note": "image without tv stand"
+    },
+    "pi": {
+      "fluent": "pi",
+      "score": 92,
+      "alternatives": [],
+      "note": ""
+    },
+    "pi.circle": {
+      "fluent": "pi",
+      "score": 62,
+      "alternatives": [],
+      "note": "plain pi, the circle is missing; same score for both twins"
+    },
+    "pi.circle.fill": {
+      "fluent": "pi",
+      "filled": true,
+      "score": 62,
+      "alternatives": [],
+      "note": "plain pi, the circle is missing; same score for both twins"
+    },
+    "pi.square": {
+      "fluent": "pi",
+      "score": 62,
+      "alternatives": [],
+      "note": "plain pi, the square is missing; same score for both twins"
+    },
+    "pi.square.fill": {
+      "fluent": "pi",
+      "filled": true,
+      "score": 62,
+      "alternatives": [],
+      "note": "plain pi, the square is missing; same score for both twins"
     },
     "platter.2.filled.ipad": {
       "fluent": "phone",
@@ -22211,6 +25166,111 @@
       ],
       "note": "dotted sun, no slider"
     },
+    "soccerball.circle": {
+      "fluent": "sport_soccer",
+      "score": 55,
+      "alternatives": [
+        "sport",
+        "sport_hockey",
+        "sport_baseball"
+      ],
+      "note": "soccer ball without the ring enclosure"
+    },
+    "soccerball.circle.fill": {
+      "fluent": "sport_soccer",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "sport",
+        "sport_hockey",
+        "sport_baseball"
+      ],
+      "note": "soccer ball, no ring"
+    },
+    "soccerball.circle.fill.inverse": {
+      "fluent": "sport_soccer",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "sport",
+        "sport_hockey",
+        "sport_baseball"
+      ],
+      "note": "soccer ball, no ring"
+    },
+    "soccerball.circle.inverse": {
+      "fluent": "sport_soccer",
+      "score": 55,
+      "alternatives": [
+        "sport",
+        "sport_hockey",
+        "sport_baseball"
+      ],
+      "note": "soccer ball, no ring"
+    },
+    "soccerball.inverse": {
+      "fluent": "sport_soccer",
+      "score": 85,
+      "alternatives": [
+        "sport",
+        "sport_hockey",
+        "sport_baseball"
+      ],
+      "note": "filled soccer ball; patch layout differs"
+    },
+    "spatial.capture.fill": {
+      "fluent": "image",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "camera",
+        "video",
+        "hexagon"
+      ],
+      "note": "image without hexagon frame"
+    },
+    "spatial.capture.on.hexagon": {
+      "fluent": "camera",
+      "score": 25,
+      "alternatives": [
+        "video",
+        "video_off",
+        "video_add"
+      ],
+      "note": "no spatial capture"
+    },
+    "spatial.capture.on.hexagon.fill": {
+      "fluent": "camera",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "video",
+        "video_off",
+        "video_add"
+      ],
+      "note": "no spatial capture"
+    },
+    "spatial.capture.slash": {
+      "fluent": "video_off",
+      "score": 45,
+      "alternatives": [
+        "camera_off",
+        "video",
+        "video_clip_off"
+      ],
+      "note": "video slash, SF is spatial capture slashed"
+    },
+    "spatial.capture.slash.fill": {
+      "fluent": "video_off",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "camera_off",
+        "video",
+        "video_clip_off"
+      ],
+      "note": "video slash, SF is spatial capture slashed"
+    },
     "speaker.badge.exclamationmark": {
       "fluent": "speaker_0",
       "score": 60,
@@ -22803,6 +25863,66 @@
       ],
       "note": "no half fill"
     },
+    "squareshape.controlhandles.on.squareshape.controlhandles": {
+      "fluent": "square",
+      "score": 55,
+      "alternatives": [
+        "edit",
+        "shapes",
+        "square_multiple"
+      ],
+      "note": "plain square; no corner handles"
+    },
+    "squareshape.dotted.squareshape": {
+      "fluent": "square",
+      "score": 40,
+      "alternatives": [
+        "shapes",
+        "square_multiple",
+        "add_square_multiple"
+      ],
+      "note": "plain square, no dotted inner square"
+    },
+    "squareshape.split.2x2.dotted.inside": {
+      "fluent": "square",
+      "score": 50,
+      "alternatives": [
+        "shapes",
+        "square_multiple",
+        "add_square_multiple"
+      ],
+      "note": "plain square; no dotted split lines"
+    },
+    "squareshape.split.2x2.dotted.inside.and.outside": {
+      "fluent": "square",
+      "score": 25,
+      "alternatives": [
+        "shapes",
+        "square_multiple",
+        "add_square_multiple"
+      ],
+      "note": "square solid, SF all dotted with split"
+    },
+    "squareshape.split.2x2.dotted.outside": {
+      "fluent": "square",
+      "score": 25,
+      "alternatives": [
+        "shapes",
+        "square_multiple",
+        "add_square_multiple"
+      ],
+      "note": "no split cross, not dotted"
+    },
+    "squareshape.squareshape.dotted": {
+      "fluent": "square",
+      "score": 40,
+      "alternatives": [
+        "shapes",
+        "square_multiple",
+        "add_square_multiple"
+      ],
+      "note": "square without dotted outer ring"
+    },
     "star.hexagon": {
       "fluent": "star",
       "score": 60,
@@ -23164,6 +26284,61 @@
         "money_hand"
       ],
       "note": "generic banknote, different currency sign"
+    },
+    "suit.club": {
+      "fluent": "board_games",
+      "score": 50,
+      "alternatives": [
+        "playing_cards"
+      ],
+      "note": "club only as part of board games glyph"
+    },
+    "suit.club.fill": {
+      "fluent": "board_games",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "playing_cards"
+      ],
+      "note": "club only as part of board games glyph"
+    },
+    "suit.diamond": {
+      "fluent": "diamond",
+      "score": 80,
+      "alternatives": [
+        "diamond_link",
+        "diamond_dismiss",
+        "premium"
+      ],
+      "note": "Fluent diamond is wider, square rotated"
+    },
+    "suit.diamond.fill": {
+      "fluent": "diamond",
+      "filled": true,
+      "score": 80,
+      "alternatives": [
+        "diamond_link",
+        "diamond_dismiss",
+        "premium"
+      ],
+      "note": "Fluent diamond is wider, square rotated"
+    },
+    "suit.spade": {
+      "fluent": "playing_cards",
+      "score": 45,
+      "alternatives": [
+        "board_games"
+      ],
+      "note": "no spade; cards metaphor"
+    },
+    "suit.spade.fill": {
+      "fluent": "playing_cards",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "board_games"
+      ],
+      "note": "no spade; cards metaphor"
     },
     "suitcase.rolling.and.film": {
       "fluent": "luggage",
@@ -24397,6 +27572,69 @@
       ],
       "note": "thermometer without clock badge"
     },
+    "trash.slash": {
+      "fluent": "delete_off",
+      "score": 92,
+      "alternatives": [
+        "delete",
+        "delete_lines",
+        "delete_dismiss"
+      ],
+      "note": ""
+    },
+    "trash.slash.circle": {
+      "fluent": "delete_off",
+      "score": 70,
+      "alternatives": [
+        "delete",
+        "circle_eraser",
+        "delete_lines"
+      ],
+      "note": "no circle enclosure"
+    },
+    "trash.slash.circle.fill": {
+      "fluent": "delete_off",
+      "filled": true,
+      "score": 70,
+      "alternatives": [
+        "delete",
+        "circle_eraser",
+        "delete_lines"
+      ],
+      "note": "crossed-out bin without the circle, like its outline twin"
+    },
+    "trash.slash.fill": {
+      "fluent": "delete_off",
+      "filled": true,
+      "score": 92,
+      "alternatives": [
+        "delete",
+        "delete_lines",
+        "delete_dismiss"
+      ],
+      "note": ""
+    },
+    "trash.slash.square": {
+      "fluent": "delete_off",
+      "score": 70,
+      "alternatives": [
+        "delete",
+        "square_eraser",
+        "delete_lines"
+      ],
+      "note": "no square enclosure"
+    },
+    "trash.slash.square.fill": {
+      "fluent": "delete_off",
+      "filled": true,
+      "score": 70,
+      "alternatives": [
+        "delete",
+        "square_eraser",
+        "delete_lines"
+      ],
+      "note": "crossed-out bin without the square, like its outline twin"
+    },
     "truck.pickup.side.air.fresh": {
       "fluent": "vehicle_car_profile",
       "score": 50,
@@ -25512,6 +28750,66 @@
         "document_data"
       ],
       "note": "heart pulse on a dog-eared page"
+    },
+    "widget.extralarge": {
+      "fluent": "card_ui",
+      "score": 55,
+      "alternatives": [
+        "apps",
+        "grid",
+        "slide_grid"
+      ],
+      "note": "card with lines, SF widget card with dot"
+    },
+    "widget.extralarge.badge.plus": {
+      "fluent": "gift_card_add",
+      "score": 55,
+      "alternatives": [
+        "add",
+        "apps",
+        "grid"
+      ],
+      "note": "card with plus badge; not a widget"
+    },
+    "widget.large": {
+      "fluent": "card_ui",
+      "score": 50,
+      "alternatives": [
+        "apps",
+        "grid",
+        "slide_grid"
+      ],
+      "note": "card with lines, SF is taller widget"
+    },
+    "widget.large.badge.plus": {
+      "fluent": "gift_card_add",
+      "score": 42,
+      "alternatives": [
+        "apps",
+        "grid",
+        "apps_add_in"
+      ],
+      "note": "gift card with plus badge"
+    },
+    "widget.medium.badge.plus": {
+      "fluent": "gift_card_add",
+      "score": 45,
+      "alternatives": [
+        "apps",
+        "grid",
+        "apps_add_in"
+      ],
+      "note": "gift card with plus badge"
+    },
+    "widget.small.badge.plus": {
+      "fluent": "gift_card_add",
+      "score": 40,
+      "alternatives": [
+        "apps",
+        "grid",
+        "apps_add_in"
+      ],
+      "note": "gift card with plus badge"
     },
     "windshield.front.and.spray": {
       "fluent": "vehicle_car",

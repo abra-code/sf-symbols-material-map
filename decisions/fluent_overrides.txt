@@ -60,3 +60,28 @@ plus.arrow.trianglehead.clockwise  arrow_clockwise  55  | clockwise arrow withou
 15.arrow.trianglehead.counterclockwise  skip_back_15  72  | SF arrow turns back (arrowhead top left); the scorer read it as forward
 10.arrow.trianglehead.counterclockwise  skip_back_10  72  | same drawing as the other exact-number skips (arc over the number, no circle)
 envelope.circle.fill  mail  60  | plain envelope without the circle, like its outline twin
+
+# 2026-11-19, lead review of batch 8 (two-digit numbers, moon phases, suits, trash, phones, math signs and more).
+1.square  number_circle_1  65  | same digit in a circle, like the batch-6 digit squares (4, 6, 9)
+1.square.fill  number_circle_1  65  | same digit in a circle, like the batch-6 digit squares (4, 6, 9)
+2.square  number_circle_2  65  | same digit in a circle, like the batch-6 digit squares (4, 6, 9)
+2.square.fill  number_circle_2  65  | same digit in a circle, like the batch-6 digit squares (4, 6, 9)
+5.square  number_circle_5  65  | same digit in a circle, like the batch-6 digit squares (4, 6, 9)
+5.square.fill  number_circle_5  65  | same digit in a circle, like the batch-6 digit squares (4, 6, 9)
+trash.slash.circle.fill  delete_off  70  | crossed-out bin without the circle, like its outline twin
+trash.slash.square.fill  delete_off  70  | crossed-out bin without the square, like its outline twin
+pi.circle  pi  62  | plain pi, the circle is missing; same score for both twins
+pi.circle.fill  pi  62  | plain pi, the circle is missing; same score for both twins
+pi.square  pi  62  | plain pi, the square is missing; same score for both twins
+pi.square.fill  pi  62  | plain pi, the square is missing; same score for both twins
+notequal.square  equal_off  62  | plain not-equal, the square is missing; same score for both twins
+notequal.square.fill  equal_off  62  | plain not-equal, the square is missing; same score for both twins
+moonphase.new.moon  circle.fill  90  | SF draws the new moon as a solid disc: Fluent's filled circle, like the outline twin (inverse) at 90
+2.brakesignal  number_circle_2  55  | circled 2 without the brake arcs, which carry the meaning
+notequal.circle  equal_off  62  | not-equal sign without the circle; equal_circle has no slash, which changes the meaning
+notequal.circle.fill  equal_off.fill  62  | not-equal sign without the circle; equal_circle has no slash, which changes the meaning
+octagon  pentagon  55  | five sides, not eight: a different shape
+apps.iphone.badge.plus  phone_add  65  | phone with a plus badge, the app grid on the screen is missing
+phone.badge.clock  call  62  | plain handset, the clock badge is missing; same score for both twins
+phone.connection  call  62  | plain handset, the connection dots are missing; same score for both twins
+phone.connection.fill  call  62  | plain handset, the connection dots are missing; same score for both twins

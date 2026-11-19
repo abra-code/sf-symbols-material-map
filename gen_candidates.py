@@ -280,6 +280,18 @@ FLUENT_SEED = {
     "headlight": ["lightbulb", "vehicle", "car"], "axle": ["vehicle", "car"],
     "engine": ["vehicle", "car"], "humidifier": ["drop", "humidity"],
     "memories": ["image", "photo"], "distribute": ["distributed", "align"],
+    # batch 8: moon phases are Fluent moons; card suits are playing cards; comparison signs are
+    # math symbols (notequal is equal_off); car indicators are vehicle glyphs; an arcade stick is
+    # a joystick; toll tags are wireless payment; an AirTag is a location ripple
+    "moonphase": ["weather", "moon"], "octagon": ["pentagon", "shapes"],
+    "suit.diamond": ["diamond"], "suit.club": ["playing", "cards"],
+    "suit.spade": ["playing", "cards"], "widget": ["apps", "grid", "card"],
+    "divide": ["math", "symbols"], "greaterthanorequalto": ["math", "symbols", "equal"],
+    "lessthanorequalto": ["math", "symbols", "equal"], "notequal": ["equal", "off"],
+    "soccerball": ["sport", "soccer"], "arcade": ["joystick", "games"],
+    "brakesignal": ["warning", "vehicle"], "abs": ["vehicle", "car", "warning"],
+    "electronic": ["payment", "wireless", "vehicle"], "airtag": ["location", "ripple"],
+    "squareshape": ["square", "shapes", "multiple"], "spatial": ["camera", "video"],
     "cloud.bolt": ["thunderstorm"], "cloud.sun": ["partly", "cloudy", "day"],
     "cloud.moon": ["partly", "cloudy", "night"], "sun": ["sunny"], "snow": ["snow", "snowflake"],
     "exclamationmark": ["error", "warning", "alert"], "questionmark": ["question"],
