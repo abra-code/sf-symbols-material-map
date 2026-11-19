@@ -3,7 +3,7 @@
     "sf_symbols_version": "7.2",
     "fluent_family": "Fluent System Icons, Resizable (base names; a renderer picks its size)",
     "generated": "2026-11-19",
-    "count": 2087,
+    "count": 2514,
     "scope": "SF names without a usable Material match (no Material row scored 60 or more).",
     "scoring": "0-100 visual-similarity judgement (vision pass), the same scale as sf_to_material.json.",
     "filled": "filled=true => draw Fluent's filled face of the same name; .fill rows were scored against it. Omitted when false."
@@ -2244,6 +2244,210 @@
       ],
       "note": "no square"
     },
+    "australiandollarsign": {
+      "fluent": "currency_dollar_euro",
+      "score": 45,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "A$ vs $ plus euro; kw: currency dollar"
+    },
+    "australiandollarsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "currency_dollar_euro",
+      "score": 35,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "A$ vs $ plus euro, no enclosure"
+    },
+    "australiandollarsign.circle": {
+      "fluent": "currency_dollar_euro",
+      "score": 40,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "A$ vs $ plus euro, no circle"
+    },
+    "australiandollarsign.circle.fill": {
+      "fluent": "currency_dollar_euro",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "A$ vs $ plus euro, no circle"
+    },
+    "australiandollarsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "currency_dollar_euro",
+      "score": 35,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "A$ vs $ plus euro, no enclosure"
+    },
+    "australiandollarsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "currency_dollar_euro",
+      "score": 35,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "A$ vs $ plus euro, no enclosure"
+    },
+    "australiandollarsign.ring": {
+      "fluent": "currency_dollar_euro",
+      "score": 40,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "A$ vs $ plus euro, no circle"
+    },
+    "australiandollarsign.ring.dashed": {
+      "fluent": "currency_dollar_euro",
+      "score": 35,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "A$ vs $ plus euro, no dashed ring"
+    },
+    "australiandollarsign.square": {
+      "fluent": "currency_dollar_euro",
+      "score": 40,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "A$ vs $ plus euro, no square"
+    },
+    "australiandollarsign.square.fill": {
+      "fluent": "currency_dollar_euro",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "A$ vs $ plus euro, no square"
+    },
+    "australsign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no austral sign"
+    },
+    "australsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no austral sign"
+    },
+    "australsign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no austral sign"
+    },
+    "australsign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no austral sign"
+    },
+    "australsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no austral sign"
+    },
+    "australsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no austral sign"
+    },
+    "australsign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no austral sign"
+    },
+    "australsign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no austral sign"
+    },
+    "australsign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no austral sign"
+    },
+    "australsign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no austral sign"
+    },
     "axle.2": {
       "fluent": "vehicle_car",
       "score": 25,
@@ -2323,6 +2527,108 @@
         "vehicle_car_collision"
       ],
       "note": "no axle with lock"
+    },
+    "bahtsign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no baht sign"
+    },
+    "bahtsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no baht sign"
+    },
+    "bahtsign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no baht sign"
+    },
+    "bahtsign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no baht sign"
+    },
+    "bahtsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no baht sign"
+    },
+    "bahtsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no baht sign"
+    },
+    "bahtsign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no baht sign"
+    },
+    "bahtsign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no baht sign"
+    },
+    "bahtsign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no baht sign"
+    },
+    "bahtsign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no baht sign"
     },
     "battery.0percent": {
       "fluent": "battery_0",
@@ -2846,6 +3152,98 @@
       ],
       "note": "single earbud vs a pair"
     },
+    "bitcoinsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no bitcoin sign"
+    },
+    "bitcoinsign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no bitcoin sign"
+    },
+    "bitcoinsign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no bitcoin sign"
+    },
+    "bitcoinsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no bitcoin sign"
+    },
+    "bitcoinsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no bitcoin sign"
+    },
+    "bitcoinsign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no bitcoin sign"
+    },
+    "bitcoinsign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no bitcoin sign"
+    },
+    "bitcoinsign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no bitcoin sign"
+    },
+    "bitcoinsign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no bitcoin sign"
+    },
     "bolt.badge.checkmark": {
       "fluent": "flash_checkmark",
       "score": 93,
@@ -3023,6 +3421,108 @@
         "flash_auto"
       ],
       "note": "no warning badge"
+    },
+    "brazilianrealsign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no real sign"
+    },
+    "brazilianrealsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no real sign"
+    },
+    "brazilianrealsign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no real sign"
+    },
+    "brazilianrealsign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no real sign"
+    },
+    "brazilianrealsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no real sign"
+    },
+    "brazilianrealsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no real sign"
+    },
+    "brazilianrealsign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no real sign"
+    },
+    "brazilianrealsign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no real sign"
+    },
+    "brazilianrealsign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no real sign"
+    },
+    "brazilianrealsign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no real sign"
     },
     "button.angledbottom.horizontal.left": {
       "fluent": "button",
@@ -5814,6 +6314,210 @@
       ],
       "note": "front-view seat, no up/down arrows"
     },
+    "cedisign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cedi sign"
+    },
+    "cedisign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cedi sign"
+    },
+    "cedisign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cedi sign"
+    },
+    "cedisign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cedi sign"
+    },
+    "cedisign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cedi sign"
+    },
+    "cedisign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cedi sign"
+    },
+    "cedisign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cedi sign"
+    },
+    "cedisign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cedi sign"
+    },
+    "cedisign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cedi sign"
+    },
+    "cedisign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cedi sign"
+    },
+    "centsign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cent sign"
+    },
+    "centsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cent sign"
+    },
+    "centsign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cent sign"
+    },
+    "centsign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cent sign"
+    },
+    "centsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cent sign"
+    },
+    "centsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cent sign"
+    },
+    "centsign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cent sign"
+    },
+    "centsign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cent sign"
+    },
+    "centsign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cent sign"
+    },
+    "centsign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cent sign"
+    },
     "character.book.closed": {
       "fluent": "book_letter",
       "score": 85,
@@ -6414,6 +7118,98 @@
         "chevron_up"
       ],
       "note": "circle not square, like the other chevron squares"
+    },
+    "chineseyuanrenminbisign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no yuan sign"
+    },
+    "chineseyuanrenminbisign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no yuan sign"
+    },
+    "chineseyuanrenminbisign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no yuan sign"
+    },
+    "chineseyuanrenminbisign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no yuan sign"
+    },
+    "chineseyuanrenminbisign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no yuan sign"
+    },
+    "chineseyuanrenminbisign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no yuan sign"
+    },
+    "chineseyuanrenminbisign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no yuan sign"
+    },
+    "chineseyuanrenminbisign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no yuan sign"
+    },
+    "chineseyuanrenminbisign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no yuan sign"
     },
     "circle.and.line.horizontal": {
       "fluent": "circle_line",
@@ -7404,6 +8200,108 @@
       ],
       "note": ""
     },
+    "coloncurrencysign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no colon sign"
+    },
+    "coloncurrencysign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no colon sign"
+    },
+    "coloncurrencysign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no colon sign"
+    },
+    "coloncurrencysign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no colon sign"
+    },
+    "coloncurrencysign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no colon sign"
+    },
+    "coloncurrencysign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no colon sign"
+    },
+    "coloncurrencysign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no colon sign"
+    },
+    "coloncurrencysign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no colon sign"
+    },
+    "coloncurrencysign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no colon sign"
+    },
+    "coloncurrencysign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no colon sign"
+    },
     "convertible.side": {
       "fluent": "vehicle_car_profile",
       "score": 70,
@@ -7782,6 +8680,228 @@
       ],
       "note": "car profile, no open lock"
     },
+    "cruzeirosign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cruzeiro sign"
+    },
+    "cruzeirosign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cruzeiro sign"
+    },
+    "cruzeirosign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cruzeiro sign"
+    },
+    "cruzeirosign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cruzeiro sign"
+    },
+    "cruzeirosign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cruzeiro sign"
+    },
+    "cruzeirosign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cruzeiro sign"
+    },
+    "cruzeirosign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cruzeiro sign"
+    },
+    "cruzeirosign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cruzeiro sign"
+    },
+    "cruzeirosign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cruzeiro sign"
+    },
+    "cruzeirosign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no cruzeiro sign"
+    },
+    "danishkronesign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no krone sign"
+    },
+    "danishkronesign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, no krone sign"
+    },
+    "danishkronesign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money, no kr. sign; kw: currency krone"
+    },
+    "danishkronesign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "danishkronesign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "danishkronesign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "danishkronesign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "danishkronesign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "danishkronesign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "danishkronesign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "degreesign.celsius": {
+      "fluent": "temperature_degree_celsius",
+      "score": 97,
+      "alternatives": [
+        "temperature",
+        "temperature_degree_fahrenheit"
+      ],
+      "note": ""
+    },
+    "degreesign.fahrenheit": {
+      "fluent": "temperature_degree_fahrenheit",
+      "score": 97,
+      "alternatives": [
+        "temperature",
+        "temperature_degree_celsius"
+      ],
+      "note": ""
+    },
     "dial.high": {
       "fluent": "brightness_high",
       "score": 50,
@@ -8149,6 +9269,148 @@
         "document_border"
       ],
       "note": "no trash"
+    },
+    "dollarsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "currency_dollar_euro",
+      "score": 40,
+      "alternatives": [
+        "currency_dollar_rupee",
+        "decimal_arrow_left",
+        "decimal_arrow_right"
+      ],
+      "note": "extra euro, no gauge; kw: currency dollar"
+    },
+    "dollarsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "currency_dollar_euro",
+      "score": 40,
+      "alternatives": [
+        "currency_dollar_rupee",
+        "decimal_arrow_left",
+        "decimal_arrow_right"
+      ],
+      "note": "extra euro, no gauge; kw: currency dollar"
+    },
+    "dollarsign.ring": {
+      "fluent": "currency_dollar_euro",
+      "score": 45,
+      "alternatives": [
+        "currency_dollar_rupee",
+        "money",
+        "payment"
+      ],
+      "note": "extra euro, no ring; kw: currency dollar"
+    },
+    "dollarsign.ring.dashed": {
+      "fluent": "currency_dollar_euro",
+      "score": 40,
+      "alternatives": [
+        "currency_dollar_rupee",
+        "money",
+        "payment"
+      ],
+      "note": "extra euro, no dashed ring; kw: currency dollar"
+    },
+    "dongsign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money, no dong sign; kw: currency dong"
+    },
+    "dongsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "dongsign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "dongsign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "dongsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "dongsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "dongsign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "dongsign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "dongsign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "dongsign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
     },
     "door.french.closed": {
       "fluent": "door",
@@ -8685,6 +9947,148 @@
         "eraser_tool"
       ],
       "note": "no warning triangle badge"
+    },
+    "eurosign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "currency_dollar_euro",
+      "score": 35,
+      "alternatives": [
+        "decimal_arrow_left",
+        "decimal_arrow_right",
+        "currency_dollar_rupee"
+      ],
+      "note": "extra dollar, no circular arrow; kw: currency euro"
+    },
+    "eurosign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "currency_dollar_euro",
+      "score": 40,
+      "alternatives": [
+        "decimal_arrow_left",
+        "decimal_arrow_right",
+        "currency_dollar_rupee"
+      ],
+      "note": "extra dollar, no gauge; kw: currency euro"
+    },
+    "eurosign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "currency_dollar_euro",
+      "score": 40,
+      "alternatives": [
+        "decimal_arrow_left",
+        "decimal_arrow_right",
+        "currency_dollar_rupee"
+      ],
+      "note": "extra dollar, no gauge; kw: currency euro"
+    },
+    "eurosign.ring.dashed": {
+      "fluent": "currency_dollar_euro",
+      "score": 40,
+      "alternatives": [
+        "currency_dollar_rupee",
+        "money",
+        "payment"
+      ],
+      "note": "extra dollar, no dashed ring; kw: currency euro"
+    },
+    "eurozonesign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "currency_dollar_euro",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "no eurozone EZ glyph"
+    },
+    "eurozonesign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "currency_dollar_euro",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "no eurozone EZ glyph"
+    },
+    "eurozonesign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "currency_dollar_euro",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "no eurozone EZ glyph"
+    },
+    "eurozonesign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "currency_dollar_euro",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "no eurozone EZ glyph"
+    },
+    "eurozonesign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "currency_dollar_euro",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "no eurozone EZ glyph"
+    },
+    "eurozonesign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "currency_dollar_euro",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "no eurozone EZ glyph"
+    },
+    "eurozonesign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "currency_dollar_euro",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "no eurozone EZ glyph"
+    },
+    "eurozonesign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "currency_dollar_euro",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "no eurozone EZ glyph"
+    },
+    "eurozonesign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "currency_dollar_euro",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "no eurozone EZ glyph"
+    },
+    "eurozonesign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "currency_dollar_euro",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "no eurozone EZ glyph"
     },
     "ev.charger.slash": {
       "fluent": "gas_pump",
@@ -11416,6 +12820,200 @@
       ],
       "note": "no square"
     },
+    "florinsign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money, no florin sign; kw: currency florin"
+    },
+    "florinsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "florinsign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "florinsign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "florinsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "florinsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "florinsign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "florinsign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "florinsign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "florinsign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "francsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money, no franc sign; kw: currency franc"
+    },
+    "francsign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "francsign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "francsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "francsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "francsign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "francsign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "francsign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "francsign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
     "fuelpump.and.filter": {
       "fluent": "gas_pump",
       "score": 65,
@@ -11509,6 +13107,108 @@
         "engine"
       ],
       "note": "no thermometer"
+    },
+    "guaranisign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money, no guarani sign; kw: currency guarani"
+    },
+    "guaranisign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "guaranisign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "guaranisign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "guaranisign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "guaranisign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "guaranisign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "guaranisign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "guaranisign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "guaranisign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
     },
     "hand.draw.badge.ellipsis": {
       "fluent": "hand_draw",
@@ -11729,6 +13429,27 @@
         "emoji_hand"
       ],
       "note": "raised hand without square stack"
+    },
+    "hazardsign": {
+      "fluent": "triangle",
+      "score": 60,
+      "alternatives": [
+        "warning",
+        "triangle_down",
+        "triangle_left"
+      ],
+      "note": "lead: outer triangle without the inner one"
+    },
+    "hazardsign.fill": {
+      "fluent": "warning",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "call_warning",
+        "chat_warning",
+        "mail_warning"
+      ],
+      "note": "filled warning with exclamation, SF draws nested triangle"
     },
     "headlight.daytime": {
       "fluent": "lightbulb",
@@ -12464,6 +14185,108 @@
       ],
       "note": "speaker for HomePod mini, no badge"
     },
+    "hryvniasign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money, no hryvnia sign; kw: currency hryvnia"
+    },
+    "hryvniasign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "hryvniasign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "hryvniasign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "hryvniasign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "hryvniasign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "hryvniasign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "hryvniasign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "hryvniasign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "hryvniasign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
     "humidifier": {
       "fluent": "drop",
       "score": 30,
@@ -12526,6 +14349,77 @@
         "eyedropper_off"
       ],
       "note": ""
+    },
+    "indianrupeesign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "currency_dollar_rupee",
+      "score": 35,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "extra dollar, no circular arrow; kw: currency rupee"
+    },
+    "indianrupeesign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "currency_dollar_rupee",
+      "score": 40,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "extra dollar, no gauge; kw: currency rupee"
+    },
+    "indianrupeesign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "currency_dollar_rupee",
+      "score": 40,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "extra dollar, no gauge; kw: currency rupee"
+    },
+    "indianrupeesign.ring": {
+      "fluent": "currency_dollar_rupee",
+      "score": 45,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "extra dollar, no ring; kw: currency rupee"
+    },
+    "indianrupeesign.ring.dashed": {
+      "fluent": "currency_dollar_rupee",
+      "score": 40,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "extra dollar, no dashed ring; kw: currency rupee"
+    },
+    "indianrupeesign.square": {
+      "fluent": "currency_dollar_rupee",
+      "score": 45,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "extra dollar, no square; kw: currency rupee"
+    },
+    "indianrupeesign.square.fill": {
+      "fluent": "currency_dollar_rupee",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "extra dollar, no square; kw: currency rupee"
     },
     "inset.filled.bottomhalf.rectangle": {
       "fluent": "panel_bottom",
@@ -14718,6 +16612,210 @@
       ],
       "note": "no one-handed arrow, keys not offset"
     },
+    "kipsign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money, no kip sign; kw: currency kip"
+    },
+    "kipsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "kipsign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "kipsign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "kipsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "kipsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "kipsign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "kipsign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "kipsign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "kipsign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "larisign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money, no lari sign; kw: currency lari"
+    },
+    "larisign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "larisign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "larisign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "larisign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "larisign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "larisign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "larisign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "larisign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "larisign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
     "light.beacon.max": {
       "fluent": "alert_on",
       "score": 50,
@@ -15030,6 +17128,108 @@
         "line_horizontal_3"
       ],
       "note": "star with lines beside, not between two lines"
+    },
+    "lirasign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money, no lira sign; kw: currency lira pound"
+    },
+    "lirasign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "lirasign.circle": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "lirasign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "lirasign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "lirasign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "lirasign.ring": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "lirasign.ring.dashed": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "lirasign.square": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
+    },
+    "lirasign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": ""
     },
     "list.and.film": {
       "fluent": "list",
@@ -15689,6 +17889,210 @@
       ],
       "note": "tower, not a rack unit"
     },
+    "malaysianringgitsign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money, no RM text; kw: currency ringgit"
+    },
+    "malaysianringgitsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "malaysianringgitsign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "malaysianringgitsign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "malaysianringgitsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "malaysianringgitsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "malaysianringgitsign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "malaysianringgitsign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "malaysianringgitsign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "malaysianringgitsign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "manatsign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; no glyph for this currency sign"
+    },
+    "manatsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "manatsign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "manatsign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "manatsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "manatsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "manatsign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "manatsign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "manatsign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "manatsign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
     "memories": {
       "fluent": "arrow_rotate_counterclockwise",
       "score": 55,
@@ -15748,6 +18152,108 @@
         "image_table"
       ],
       "note": "SF is slashed circular arrow with play"
+    },
+    "millsign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; no glyph for this currency sign"
+    },
+    "millsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "millsign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "millsign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "millsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "millsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "millsign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "millsign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "millsign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "millsign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
     },
     "minus.arrow.trianglehead.clockwise": {
       "fluent": "subtract_circle_arrow_forward",
@@ -16152,6 +18658,230 @@
       ],
       "note": "SF draws three notes"
     },
+    "nairasign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; no glyph for this currency sign"
+    },
+    "nairasign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "nairasign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "nairasign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "nairasign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "nairasign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "nairasign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "nairasign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "nairasign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "nairasign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "norwegiankronesign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; no glyph for this currency sign"
+    },
+    "norwegiankronesign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "norwegiankronesign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "norwegiankronesign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "norwegiankronesign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "norwegiankronesign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "norwegiankronesign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "norwegiankronesign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "norwegiankronesign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "norwegiankronesign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "nosign.badge.clock": {
+      "fluent": "prohibited",
+      "score": 65,
+      "alternatives": [
+        "clock",
+        "clock_lock",
+        "flag_clock"
+      ],
+      "note": "lead: prohibited sign, the clock badge is missing"
+    },
+    "numbersign": {
+      "fluent": "number_symbol",
+      "score": 35,
+      "alternatives": [
+        "number_symbol_square",
+        "number_symbol_dismiss",
+        "number_row"
+      ],
+      "note": "# is not the numero sign"
+    },
     "oval": {
       "fluent": "oval",
       "score": 82,
@@ -16244,6 +18974,61 @@
         "panel_top_contract"
       ],
       "note": "plain oval, no half fill"
+    },
+    "parkingsign.brakesignal.slash": {
+      "fluent": "vehicle_car_parking",
+      "score": 25,
+      "alternatives": [],
+      "note": "no parking brake glyph"
+    },
+    "parkingsign.radiowaves.down.right.off": {
+      "fluent": "vehicle_car_parking",
+      "score": 30,
+      "alternatives": [
+        "hand_right_off",
+        "arrow_down_right",
+        "caret_down_right"
+      ],
+      "note": "car parking, no P with waves off"
+    },
+    "parkingsign.radiowaves.left.and.right": {
+      "fluent": "vehicle_car_parking",
+      "score": 30,
+      "alternatives": [
+        "arrow_bidirectional_left_right",
+        "border_left_right",
+        "arrow_turn_left_right"
+      ],
+      "note": "car parking, no P with waves"
+    },
+    "parkingsign.radiowaves.left.and.right.slash": {
+      "fluent": "vehicle_car_parking",
+      "score": 30,
+      "alternatives": [
+        "hand_right_off",
+        "arrow_bidirectional_left_right",
+        "border_left_right"
+      ],
+      "note": "car parking, no slashed P with waves"
+    },
+    "parkingsign.radiowaves.right.and.safetycone": {
+      "fluent": "vehicle_car_parking",
+      "score": 30,
+      "alternatives": [
+        "hand_right",
+        "align_right",
+        "arrow_right"
+      ],
+      "note": "car parking, no P with waves and cone"
+    },
+    "parkingsign.steeringwheel": {
+      "fluent": "vehicle_car_parking",
+      "score": 30,
+      "alternatives": [
+        "drive_train",
+        "fast_acceleration"
+      ],
+      "note": "car parking, no P with steering wheel"
     },
     "pencil.tip": {
       "fluent": "edit",
@@ -16856,6 +19641,312 @@
         "contact_card_link"
       ],
       "note": "no card"
+    },
+    "peruviansolessign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; no glyph for this currency sign"
+    },
+    "peruviansolessign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "peruviansolessign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "peruviansolessign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "peruviansolessign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "peruviansolessign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "peruviansolessign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "peruviansolessign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "peruviansolessign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "peruviansolessign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesetasign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; no glyph for this currency sign"
+    },
+    "pesetasign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesetasign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesetasign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesetasign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesetasign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesetasign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesetasign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesetasign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesetasign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesosign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; no glyph for this currency sign"
+    },
+    "pesosign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesosign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesosign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesosign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesosign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesosign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesosign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesosign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "pesosign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
     },
     "photo.artframe.circle": {
       "fluent": "image_circle",
@@ -17618,6 +20709,108 @@
         "cursor_hover_off"
       ],
       "note": "no filled square"
+    },
+    "polishzlotysign": {
+      "fluent": "money",
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; no glyph for this currency sign"
+    },
+    "polishzlotysign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "polishzlotysign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "polishzlotysign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "polishzlotysign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "polishzlotysign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "polishzlotysign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "polishzlotysign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "polishzlotysign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
+    },
+    "polishzlotysign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic money; Fluent lacks this currency sign"
     },
     "questionmark.app": {
       "fluent": "question_circle",
@@ -18396,6 +21589,312 @@
       ],
       "note": "divided panel, half not filled"
     },
+    "rublesign": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, not a ruble sign; kw: currency ruble"
+    },
+    "rublesign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "rublesign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "rublesign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "rublesign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "rublesign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "rublesign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "rublesign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "rublesign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "rublesign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "rupeesign": {
+      "fluent": "currency_dollar_rupee",
+      "score": 35,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "Rs is a different glyph from the rupee sign"
+    },
+    "rupeesign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "currency_dollar_rupee",
+      "score": 30,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "Rs vs $ plus rupee sign, no circular arrow"
+    },
+    "rupeesign.circle": {
+      "fluent": "currency_dollar_rupee",
+      "score": 35,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "Rs vs $ plus rupee sign, no circle"
+    },
+    "rupeesign.circle.fill": {
+      "fluent": "currency_dollar_rupee",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "Rs vs $ plus rupee sign, no circle"
+    },
+    "rupeesign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "currency_dollar_rupee",
+      "score": 30,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "Rs vs $ plus rupee sign, no gauge"
+    },
+    "rupeesign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "currency_dollar_rupee",
+      "score": 30,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "Rs vs $ plus rupee sign, no gauge"
+    },
+    "rupeesign.ring": {
+      "fluent": "currency_dollar_rupee",
+      "score": 35,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "Rs vs $ plus rupee sign, no ring"
+    },
+    "rupeesign.ring.dashed": {
+      "fluent": "currency_dollar_rupee",
+      "score": 30,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "Rs vs $ plus rupee sign, no dashed ring"
+    },
+    "rupeesign.square": {
+      "fluent": "currency_dollar_rupee",
+      "score": 35,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "Rs vs $ plus rupee sign, no square"
+    },
+    "rupeesign.square.fill": {
+      "fluent": "currency_dollar_rupee",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "money",
+        "money_off",
+        "receipt_money"
+      ],
+      "note": "Rs vs $ plus rupee sign, no square"
+    },
+    "shekelsign": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, not a shekel sign; kw: currency shekel"
+    },
+    "shekelsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "shekelsign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "shekelsign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "shekelsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "shekelsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "shekelsign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "shekelsign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "shekelsign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "shekelsign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
     "shoe.2": {
       "fluent": "tap_double",
       "score": 20,
@@ -18479,6 +21978,108 @@
         "arrow_curve_up_right"
       ],
       "note": "no shoe; arrow only"
+    },
+    "singaporedollarsign": {
+      "fluent": "currency_dollar_euro",
+      "score": 45,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "S$ vs $ plus euro; kw: currency dollar"
+    },
+    "singaporedollarsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "currency_dollar_euro",
+      "score": 35,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "S$ vs $ plus euro, no circular arrow"
+    },
+    "singaporedollarsign.circle": {
+      "fluent": "currency_dollar_euro",
+      "score": 40,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "S$ vs $ plus euro, no circle"
+    },
+    "singaporedollarsign.circle.fill": {
+      "fluent": "currency_dollar_euro",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "S$ vs $ plus euro, no circle"
+    },
+    "singaporedollarsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "currency_dollar_euro",
+      "score": 35,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "S$ vs $ plus euro, no gauge"
+    },
+    "singaporedollarsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "currency_dollar_euro",
+      "score": 35,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "S$ vs $ plus euro, no gauge"
+    },
+    "singaporedollarsign.ring": {
+      "fluent": "currency_dollar_euro",
+      "score": 40,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "S$ vs $ plus euro, no ring"
+    },
+    "singaporedollarsign.ring.dashed": {
+      "fluent": "currency_dollar_euro",
+      "score": 35,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "S$ vs $ plus euro, no dashed ring"
+    },
+    "singaporedollarsign.square": {
+      "fluent": "currency_dollar_euro",
+      "score": 40,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "S$ vs $ plus euro, no square"
+    },
+    "singaporedollarsign.square.fill": {
+      "fluent": "currency_dollar_euro",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "money",
+        "currency_dollar_rupee",
+        "money_off"
+      ],
+      "note": "S$ vs $ plus euro, no square"
     },
     "slider.horizontal.2.arrow.trianglehead.counterclockwise": {
       "fluent": "options",
@@ -19462,6 +23063,108 @@
       ],
       "note": "no slash, not steering wheel"
     },
+    "sterlingsign": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, not a pound sign; kw: currency pound"
+    },
+    "sterlingsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "sterlingsign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "sterlingsign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "sterlingsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "sterlingsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "sterlingsign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "sterlingsign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "sterlingsign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "sterlingsign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
     "suitcase.rolling.and.film": {
       "fluent": "luggage",
       "score": 55,
@@ -20111,6 +23814,210 @@
         "vehicle_car_profile_rtl"
       ],
       "note": "car, no roof cargo or slash"
+    },
+    "swedishkronasign": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, not kr letters; kw: currency krona"
+    },
+    "swedishkronasign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "swedishkronasign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "swedishkronasign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "swedishkronasign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "swedishkronasign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "swedishkronasign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "swedishkronasign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "swedishkronasign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "swedishkronasign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tengesign": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, not a tenge sign; kw: currency tenge"
+    },
+    "tengesign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tengesign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tengesign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tengesign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tengesign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tengesign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tengesign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tengesign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tengesign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
     },
     "text.append": {
       "fluent": "code_text",
@@ -20826,6 +24733,210 @@
       ],
       "note": "car, no truck, roof cargo or slash"
     },
+    "tugriksign": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, not a tugrik sign; kw: currency tugrik"
+    },
+    "tugriksign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tugriksign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tugriksign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tugriksign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tugriksign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tugriksign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tugriksign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tugriksign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "tugriksign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "turkishlirasign": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, not a lira sign; kw: currency lira"
+    },
+    "turkishlirasign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "turkishlirasign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "turkishlirasign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "turkishlirasign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "turkishlirasign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "turkishlirasign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "turkishlirasign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "turkishlirasign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "turkishlirasign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
     "vision.pro": {
       "fluent": "headset_vr",
       "score": 65,
@@ -21492,6 +25603,129 @@
       ],
       "note": "no rear wiper"
     },
+    "wonsign": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, not a won sign; kw: currency won"
+    },
+    "wonsign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "wonsign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "wonsign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "wonsign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "wonsign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "wonsign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "wonsign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "wonsign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "wonsign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "wrongwaysign": {
+      "fluent": "subtract_circle",
+      "score": 90,
+      "alternatives": [
+        "prohibited",
+        "add_subtract_circle",
+        "circle"
+      ],
+      "note": "lead: circle with a horizontal bar, the same drawing"
+    },
+    "wrongwaysign.fill": {
+      "fluent": "subtract_circle",
+      "filled": true,
+      "score": 90,
+      "alternatives": [
+        "prohibited",
+        "add_subtract_circle",
+        "circle"
+      ],
+      "note": "lead: filled circle with a bar, the same drawing"
+    },
     "xmark.circle.badge.airplane": {
       "fluent": "dismiss_circle",
       "score": 60,
@@ -21575,6 +25809,119 @@
         "dismiss_circle"
       ],
       "note": "two shapes, not four"
+    },
+    "yensign.arrow.trianglehead.counterclockwise.rotate.90": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, not a yen sign; kw: currency yen"
+    },
+    "yensign.circle": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "yensign.circle.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "yensign.gauge.chart.lefthalf.righthalf": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "yensign.gauge.chart.leftthird.topthird.rightthird": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "yensign.ring": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "yensign.ring.dashed": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "yensign.square": {
+      "fluent": "money",
+      "score": 30,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "generic banknote, different currency sign"
+    },
+    "yensign.square.fill": {
+      "fluent": "money",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "money_off",
+        "receipt_money",
+        "money_hand"
+      ],
+      "note": "no yen glyph; kw: currency yen"
+    },
+    "yieldsign": {
+      "fluent": "warning",
+      "score": 45,
+      "alternatives": [
+        "call_warning",
+        "chat_warning",
+        "mail_warning"
+      ],
+      "note": "warning triangle points up with !, SF yield points down, empty"
+    },
+    "yieldsign.fill": {
+      "fluent": "warning",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "call_warning",
+        "chat_warning",
+        "mail_warning"
+      ],
+      "note": "warning triangle points up with !, SF yield points down"
     }
   }
 }

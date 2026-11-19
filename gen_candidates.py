@@ -289,6 +289,32 @@ FLUENT_SEED = {
 ENCLOSED_MODIFIERS = DROP | STOP | {"filled", "dashed", "dotted", "lefthalf", "righthalf", "tophalf",
                                     "bottomhalf", "bottomrighthalf", "slash", "fill"}
 
+# batch 7: SF's currency signs. Fluent draws money in general (money, coin_stack, ...) and only
+# dollar, euro and rupee by name, so every other currency gets the general words.
+CURRENCY_SIGNS = (
+    "australiandollarsign", "australsign", "bahtsign", "bitcoinsign", "brazilianrealsign", "cedisign",
+    "centsign", "chineseyuanrenminbisign", "coloncurrencysign", "cruzeirosign", "danishkronesign",
+    "dollarsign", "dongsign", "eurosign", "eurozonesign", "florinsign", "francsign", "guaranisign",
+    "hryvniasign", "indianrupeesign", "kipsign", "larisign", "lirasign", "malaysianringgitsign",
+    "manatsign", "millsign", "nairasign", "norwegiankronesign", "peruviansolessign", "pesetasign",
+    "pesosign", "polishzlotysign", "rublesign", "rupeesign", "shekelsign", "singaporedollarsign",
+    "sterlingsign", "swedishkronasign", "tengesign", "tugriksign", "turkishlirasign", "wonsign",
+    "yensign")
+for _sign in CURRENCY_SIGNS:
+    _words = ["currency", "money", "coin"]
+    for _known in ("dollar", "euro", "rupee"):
+        if _known in _sign:
+            _words.append(_known)
+    FLUENT_SEED.setdefault(_sign, _words)
+FLUENT_SEED.setdefault("degreesign", ["temperature", "degree"])
+FLUENT_SEED.setdefault("hazardsign", ["warning"])
+FLUENT_SEED.setdefault("nosign", ["prohibited"])
+FLUENT_SEED.setdefault("numbersign", ["number", "symbol"])
+FLUENT_SEED.setdefault("parkingsign", ["parking"])
+FLUENT_SEED.setdefault("wrongwaysign", ["prohibited"])
+FLUENT_SEED.setdefault("yieldsign", ["warning"])
+FLUENT_SEED.setdefault("ring", ["circle"])
+
 # SF words that say nothing about a Fluent drawing.
 FLUENT_DROP = {"trianglehead", "compact", "filled", "gen1", "gen2", "gen3", "homebutton", "crop"}
 
