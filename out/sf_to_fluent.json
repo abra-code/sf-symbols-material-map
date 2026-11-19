@@ -3,7 +3,7 @@
     "sf_symbols_version": "7.2",
     "fluent_family": "Fluent System Icons, Resizable (base names; a renderer picks its size)",
     "generated": "2026-11-19",
-    "count": 380,
+    "count": 765,
     "scope": "SF names without a usable Material match (no Material row scored 60 or more).",
     "scoring": "0-100 visual-similarity judgement (vision pass), the same scale as sf_to_material.json.",
     "filled": "filled=true => draw Fluent's filled face of the same name; .fill rows were scored against it. Omitted when false."
@@ -1366,6 +1366,1803 @@
       ],
       "note": "no square"
     },
+    "car.2.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "one car, SF has two"
+    },
+    "car.front.waves.down": {
+      "fluent": "vehicle_car",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "plain car, the waves carry the meaning"
+    },
+    "car.front.waves.down.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "plain car, the waves carry the meaning"
+    },
+    "car.front.waves.left.and.right.and.up": {
+      "fluent": "vehicle_car",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "plain car, the waves carry the meaning"
+    },
+    "car.front.waves.left.and.right.and.up.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "plain car, the waves carry the meaning"
+    },
+    "car.front.waves.up": {
+      "fluent": "vehicle_car",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "plain car, the waves carry the meaning"
+    },
+    "car.front.waves.up.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "plain car, the waves carry the meaning"
+    },
+    "car.rear.and.collision.road.lane": {
+      "fluent": "vehicle_car_collision",
+      "score": 45,
+      "alternatives": [
+        "vehicle_car",
+        "road",
+        "vehicle_car_parking"
+      ],
+      "note": "front car with collision, no lane lines"
+    },
+    "car.rear.and.collision.road.lane.slash": {
+      "fluent": "vehicle_car_collision",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car",
+        "road",
+        "vehicle_car_parking"
+      ],
+      "note": "no slash or lane lines"
+    },
+    "car.rear.and.tire.marks": {
+      "fluent": "vehicle_car",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "front view, no tire marks"
+    },
+    "car.rear.and.tire.marks.off": {
+      "fluent": "vehicle_car",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "no skid tracks or OFF text"
+    },
+    "car.rear.and.tire.marks.slash": {
+      "fluent": "vehicle_car",
+      "score": 45,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "no tire marks or slash"
+    },
+    "car.rear.hazardsign": {
+      "fluent": "warning",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "triangle without car"
+    },
+    "car.rear.hazardsign.fill": {
+      "fluent": "warning",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "triangle without car"
+    },
+    "car.rear.road.lane": {
+      "fluent": "vehicle_car",
+      "score": 50,
+      "alternatives": [
+        "road",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "no road lanes"
+    },
+    "car.rear.road.lane.dashed": {
+      "fluent": "vehicle_car",
+      "score": 40,
+      "alternatives": [
+        "road",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "no lane lines"
+    },
+    "car.rear.road.lane.dashed.arrowtriangle.2.outward": {
+      "fluent": "vehicle_car",
+      "score": 40,
+      "alternatives": [
+        "road",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "no lane lines or arrows"
+    },
+    "car.rear.road.lane.distance.1": {
+      "fluent": "vehicle_car",
+      "score": 40,
+      "alternatives": [
+        "road",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "no lane lines"
+    },
+    "car.rear.road.lane.distance.1.and.gauge.open.with.lines.needle.67percent.and.arrowtriangle": {
+      "fluent": "vehicle_car",
+      "score": 45,
+      "alternatives": [
+        "road",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "front car only, no lane lines or gauge"
+    },
+    "car.rear.road.lane.distance.2": {
+      "fluent": "vehicle_car",
+      "score": 45,
+      "alternatives": [
+        "road",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "front car only, no lane lines or gauge"
+    },
+    "car.rear.road.lane.distance.2.and.gauge.open.with.lines.needle.67percent.and.arrowtriangle": {
+      "fluent": "vehicle_car",
+      "score": 45,
+      "alternatives": [
+        "road",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "front car only, no lane lines or gauge"
+    },
+    "car.rear.road.lane.distance.3": {
+      "fluent": "vehicle_car",
+      "score": 45,
+      "alternatives": [
+        "road",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "front car only, no lane lines or gauge"
+    },
+    "car.rear.road.lane.distance.3.and.gauge.open.with.lines.needle.67percent.and.arrowtriangle": {
+      "fluent": "vehicle_car",
+      "score": 45,
+      "alternatives": [
+        "road",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "front car only, no lane lines or gauge"
+    },
+    "car.rear.road.lane.distance.4": {
+      "fluent": "vehicle_car",
+      "score": 45,
+      "alternatives": [
+        "road",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "front car only, no lane lines or gauge"
+    },
+    "car.rear.road.lane.distance.4.and.gauge.open.with.lines.needle.67percent.and.arrowtriangle": {
+      "fluent": "vehicle_car",
+      "score": 45,
+      "alternatives": [
+        "road",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "front car only, no lane lines or gauge"
+    },
+    "car.rear.road.lane.distance.5": {
+      "fluent": "vehicle_car",
+      "score": 45,
+      "alternatives": [
+        "road",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "front car only, no lane lines or gauge"
+    },
+    "car.rear.road.lane.distance.5.and.gauge.open.with.lines.needle.67percent.and.arrowtriangle": {
+      "fluent": "vehicle_car",
+      "score": 45,
+      "alternatives": [
+        "road",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "front car only, no lane lines or gauge"
+    },
+    "car.rear.road.lane.off": {
+      "fluent": "vehicle_car",
+      "score": 40,
+      "alternatives": [
+        "road",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "no lane lines or OFF text"
+    },
+    "car.rear.road.lane.wave.up": {
+      "fluent": "vehicle_car",
+      "score": 45,
+      "alternatives": [
+        "road",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "no lanes or signal waves"
+    },
+    "car.rear.tilt.road.lanes.curved.right": {
+      "fluent": "vehicle_car",
+      "score": 40,
+      "alternatives": [
+        "road",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "car not tilted, no road curves"
+    },
+    "car.rear.waves.up": {
+      "fluent": "vehicle_car",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "plain car, the waves carry the meaning"
+    },
+    "car.rear.waves.up.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "plain car, the waves carry the meaning"
+    },
+    "car.side.air.fresh": {
+      "fluent": "vehicle_car_profile",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "plain side car, no air arrow"
+    },
+    "car.side.air.fresh.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "plain side car, no air arrow"
+    },
+    "car.side.and.exclamationmark": {
+      "fluent": "vehicle_car_profile",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no exclamation mark"
+    },
+    "car.side.and.exclamationmark.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no exclamation mark"
+    },
+    "car.side.arrow.left.and.right": {
+      "fluent": "vehicle_car_profile_ltr",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "no left-right arrow under car"
+    },
+    "car.side.arrow.left.and.right.fill": {
+      "fluent": "vehicle_car_profile_ltr",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "no left-right arrow under car"
+    },
+    "car.side.arrowtriangle.down": {
+      "fluent": "vehicle_car_profile",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no down triangle"
+    },
+    "car.side.arrowtriangle.down.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no down triangle"
+    },
+    "car.side.arrowtriangle.up": {
+      "fluent": "vehicle_car_profile",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no up triangle"
+    },
+    "car.side.arrowtriangle.up.arrowtriangle.down": {
+      "fluent": "vehicle_car_profile",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no up-down triangles"
+    },
+    "car.side.arrowtriangle.up.arrowtriangle.down.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no up-down triangles"
+    },
+    "car.side.arrowtriangle.up.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no up triangle"
+    },
+    "car.side.front.open": {
+      "fluent": "vehicle_car_profile",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "hood not open"
+    },
+    "car.side.front.open.crop": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "SF cropped front with open hood"
+    },
+    "car.side.front.open.crop.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "SF cropped front with open hood"
+    },
+    "car.side.front.open.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "hood not open"
+    },
+    "car.side.hill.descent.control": {
+      "fluent": "vehicle_car_profile",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no slope or HDC text"
+    },
+    "car.side.hill.descent.control.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no slope or HDC text"
+    },
+    "car.side.hill.down": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no slope or arrow"
+    },
+    "car.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no slope or gauge"
+    },
+    "car.side.hill.down.and.gauge.open.with.lines.needle.25percent.and.arrowtriangle.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no slope or gauge"
+    },
+    "car.side.hill.down.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no slope or arrow"
+    },
+    "car.side.hill.up": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no slope or arrow"
+    },
+    "car.side.hill.up.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no slope or arrow"
+    },
+    "car.side.lock.open": {
+      "fluent": "vehicle_car_profile",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no open lock"
+    },
+    "car.side.lock.open.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no open lock"
+    },
+    "car.side.rear.and.collision.and.car.side.front": {
+      "fluent": "vehicle_car_collision",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock"
+      ],
+      "note": "SF two cars rear-ending; collision glyph is front view"
+    },
+    "car.side.rear.and.collision.and.car.side.front.and.arrow.forward": {
+      "fluent": "vehicle_car_collision",
+      "score": 30,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "SF two cars rear collision with arrow"
+    },
+    "car.side.rear.and.collision.and.car.side.front.and.steeringwheel": {
+      "fluent": "vehicle_car_collision",
+      "score": 30,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock"
+      ],
+      "note": "SF two cars, steering wheel, burst"
+    },
+    "car.side.rear.and.collision.and.car.side.front.slash": {
+      "fluent": "vehicle_car_collision",
+      "score": 30,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile",
+        "vehicle_car_profile_ltr_clock"
+      ],
+      "note": "SF slashed collision"
+    },
+    "car.side.rear.and.exclamationmark.and.car.side.front": {
+      "fluent": "vehicle_car_profile",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "SF two cars with exclamation"
+    },
+    "car.side.rear.and.exclamationmark.and.car.side.front.off": {
+      "fluent": "vehicle_car_profile",
+      "score": 30,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "SF two cars with OFF text"
+    },
+    "car.side.rear.and.wave.3.and.car.side.front": {
+      "fluent": "vehicle_car_profile",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "SF two cars with waves"
+    },
+    "car.side.rear.crop.trunk.partition": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "SF cropped rear with marker"
+    },
+    "car.side.rear.crop.trunk.partition.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "SF cropped rear with marker"
+    },
+    "car.side.rear.open": {
+      "fluent": "vehicle_car_profile",
+      "score": 50,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "trunk not open"
+    },
+    "car.side.rear.open.crop": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "SF cropped rear with open trunk"
+    },
+    "car.side.rear.open.crop.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "SF cropped rear with open trunk"
+    },
+    "car.side.rear.open.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "trunk not open"
+    },
+    "car.side.rear.tow.hitch": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "SF cropped rear with tow hitch"
+    },
+    "car.side.rear.tow.hitch.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "SF cropped rear with tow hitch"
+    },
+    "car.side.roof.cargo.carrier": {
+      "fluent": "vehicle_car_profile",
+      "score": 55,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no roof cargo box"
+    },
+    "car.side.roof.cargo.carrier.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no roof cargo box"
+    },
+    "car.side.roof.cargo.carrier.slash": {
+      "fluent": "vehicle_car_profile",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no slash, no roof cargo"
+    },
+    "car.side.roof.cargo.carrier.slash.fill": {
+      "fluent": "vehicle_car_profile",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "no slash, no roof cargo"
+    },
+    "car.top.arrowtriangle.front.left": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car with side arrow; Fluent front view"
+    },
+    "car.top.arrowtriangle.front.left.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car with side arrow; Fluent front view"
+    },
+    "car.top.arrowtriangle.front.right": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car with side arrow; Fluent front view"
+    },
+    "car.top.arrowtriangle.front.right.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car with side arrow; Fluent front view"
+    },
+    "car.top.arrowtriangle.rear.left": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car with side arrow; Fluent front view"
+    },
+    "car.top.arrowtriangle.rear.left.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car with side arrow; Fluent front view"
+    },
+    "car.top.arrowtriangle.rear.right": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car with side arrow; Fluent front view"
+    },
+    "car.top.arrowtriangle.rear.right.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car with side arrow; Fluent front view"
+    },
+    "car.top.door.front.left.and.front.right.and.rear.left.and.rear.right.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.left.and.front.right.and.rear.left.and.rear.right.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.left.and.front.right.and.rear.left.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.left.and.front.right.and.rear.left.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.left.and.front.right.and.rear.right.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.left.and.front.right.and.rear.right.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.left.and.front.right.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.left.and.front.right.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.left.and.rear.left.and.rear.right.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.left.and.rear.left.and.rear.right.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.left.and.rear.left.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.left.and.rear.left.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.left.and.rear.right.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.left.and.rear.right.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.left.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.left.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.right.and.rear.left.and.rear.right.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.right.and.rear.left.and.rear.right.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.right.and.rear.left.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.right.and.rear.left.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.right.and.rear.right.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.right.and.rear.right.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.right.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.front.right.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.rear.left.and.rear.right.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.rear.left.and.rear.right.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.rear.left.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.rear.left.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car with open doors; Fluent front view"
+    },
+    "car.top.door.rear.right.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car with open door; Fluent front view"
+    },
+    "car.top.door.rear.right.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car with open door; Fluent front view"
+    },
+    "car.top.door.sliding.left.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car with sliding door; Fluent front view"
+    },
+    "car.top.door.sliding.left.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car with sliding door; Fluent front view"
+    },
+    "car.top.door.sliding.right.open": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car with sliding door; Fluent front view"
+    },
+    "car.top.door.sliding.right.open.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car with sliding door; Fluent front view"
+    },
+    "car.top.front.radiowaves.front.left.and.front.and.front.right": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with radar arcs; Fluent front view"
+    },
+    "car.top.front.radiowaves.front.left.and.front.and.front.right.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with radar arcs; Fluent front view"
+    },
+    "car.top.lane.dashed.arrowtriangle.inward": {
+      "fluent": "vehicle_car",
+      "score": 40,
+      "alternatives": [
+        "triangle",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "front view, no lane arrows"
+    },
+    "car.top.lane.dashed.arrowtriangle.inward.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "triangle",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "front view, no lane arrows"
+    },
+    "car.top.lane.dashed.badge.steeringwheel": {
+      "fluent": "vehicle_car",
+      "score": 25,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "top view car in lane with steering wheel badge"
+    },
+    "car.top.lane.dashed.badge.steeringwheel.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "top view car in lane with steering wheel badge"
+    },
+    "car.top.lane.dashed.departure.left": {
+      "fluent": "vehicle_car",
+      "score": 25,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car drifting across lane line"
+    },
+    "car.top.lane.dashed.departure.left.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car drifting across lane line"
+    },
+    "car.top.lane.dashed.departure.left.slash": {
+      "fluent": "vehicle_car",
+      "score": 20,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car in lane with slash"
+    },
+    "car.top.lane.dashed.departure.left.slash.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 20,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car in lane with slash"
+    },
+    "car.top.lane.dashed.departure.right": {
+      "fluent": "vehicle_car",
+      "score": 25,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car drifting across lane line"
+    },
+    "car.top.lane.dashed.departure.right.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 25,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car drifting across lane line"
+    },
+    "car.top.lane.dashed.departure.right.slash": {
+      "fluent": "vehicle_car",
+      "score": 20,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car in lane with slash"
+    },
+    "car.top.lane.dashed.departure.right.slash.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 20,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car in lane with slash"
+    },
+    "car.top.radiowaves.2.front.left.front.front.right": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with radio waves; Fluent front view"
+    },
+    "car.top.radiowaves.2.front.left.front.front.right.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with radio waves; Fluent front view"
+    },
+    "car.top.radiowaves.2.rear.left.rear.rear.right": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with radio waves; Fluent front view"
+    },
+    "car.top.radiowaves.2.rear.left.rear.rear.right.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with radio waves; Fluent front view"
+    },
+    "car.top.radiowaves.front": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "top view car with radio waves; Fluent front view"
+    },
+    "car.top.radiowaves.front.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "top view car with radio waves; Fluent front view"
+    },
+    "car.top.radiowaves.rear": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "top view car with radio waves; Fluent front view"
+    },
+    "car.top.radiowaves.rear.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "vehicle_car_parking",
+        "vehicle_car_profile",
+        "vehicle_car_collision"
+      ],
+      "note": "top view car with radio waves; Fluent front view"
+    },
+    "car.top.radiowaves.rear.left": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car with radio waves; Fluent front view"
+    },
+    "car.top.radiowaves.rear.left.and.rear.right": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with radio waves; Fluent front view"
+    },
+    "car.top.radiowaves.rear.left.and.rear.right.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "top view car with waves; front view"
+    },
+    "car.top.radiowaves.rear.left.car.top.front": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "two top-view cars with waves"
+    },
+    "car.top.radiowaves.rear.left.car.top.front.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "two top-view cars with waves"
+    },
+    "car.top.radiowaves.rear.left.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "top view car with waves"
+    },
+    "car.top.radiowaves.rear.right": {
+      "fluent": "vehicle_car",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car with waves"
+    },
+    "car.top.radiowaves.rear.right.badge.exclamationmark": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "badge and waves missing"
+    },
+    "car.top.radiowaves.rear.right.badge.exclamationmark.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "badge and waves missing"
+    },
+    "car.top.radiowaves.rear.right.badge.xmark": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "badge and waves missing"
+    },
+    "car.top.radiowaves.rear.right.badge.xmark.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "badge and waves missing"
+    },
+    "car.top.radiowaves.rear.right.car.top.front": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "two top-view cars with waves"
+    },
+    "car.top.radiowaves.rear.right.car.top.front.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "two top-view cars with waves"
+    },
+    "car.top.radiowaves.rear.right.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "top view car with waves"
+    },
+    "car.top.rear.radiowaves.rear.left.and.rear.and.rear.right": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "rear radiowaves"
+    },
+    "car.top.rear.radiowaves.rear.left.and.rear.and.rear.right.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 35,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_profile_rtl"
+      ],
+      "note": "rear radiowaves"
+    },
+    "car.top.video.rear.left": {
+      "fluent": "vehicle_car",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "front-view car, no top view or camera"
+    },
+    "car.top.video.rear.left.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_rtl",
+        "vehicle_car_parking",
+        "vehicle_car_profile"
+      ],
+      "note": "front-view car, no top view or camera"
+    },
+    "car.top.video.rear.right": {
+      "fluent": "vehicle_car",
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "front-view car, no top view or camera"
+    },
+    "car.top.video.rear.right.fill": {
+      "fluent": "vehicle_car",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr",
+        "vehicle_car_parking"
+      ],
+      "note": "front-view car, no top view or camera"
+    },
+    "car.window.left": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "window",
+        "vehicle_car_profile_rtl",
+        "door"
+      ],
+      "note": "car window, no match"
+    },
+    "car.window.left.badge.exclamationmark": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "window",
+        "vehicle_car_profile_rtl",
+        "door"
+      ],
+      "note": "car window with badge"
+    },
+    "car.window.left.badge.lock": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "window",
+        "vehicle_car_profile_rtl",
+        "door"
+      ],
+      "note": "car window with lock"
+    },
+    "car.window.left.badge.xmark": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "window",
+        "vehicle_car_profile_rtl",
+        "door"
+      ],
+      "note": "car window with badge"
+    },
+    "car.window.left.exclamationmark": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "window",
+        "vehicle_car_profile_rtl",
+        "door"
+      ],
+      "note": "car window with exclamation"
+    },
+    "car.window.left.xmark": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "window",
+        "vehicle_car_profile_rtl",
+        "door"
+      ],
+      "note": "car window with x"
+    },
+    "car.window.right": {
+      "fluent": "vehicle_car",
+      "score": 35,
+      "alternatives": [
+        "window",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "car window, no match"
+    },
+    "car.window.right.badge.exclamationmark": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "window",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "car window with badge"
+    },
+    "car.window.right.badge.lock": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "window",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "car window with lock"
+    },
+    "car.window.right.badge.xmark": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "window",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "car window with badge"
+    },
+    "car.window.right.exclamationmark": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "window",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "car window with exclamation"
+    },
+    "car.window.right.xmark": {
+      "fluent": "vehicle_car",
+      "score": 30,
+      "alternatives": [
+        "window",
+        "vehicle_car_profile_ltr_clock",
+        "vehicle_car_profile_ltr"
+      ],
+      "note": "car window with x"
+    },
     "chevron.backward.circle": {
       "fluent": "chevron_circle_left",
       "score": 95,
@@ -1635,24 +3432,24 @@
     },
     "chevron.up.square": {
       "fluent": "chevron_circle_up",
-      "score": 72,
+      "score": 62,
       "alternatives": [
         "square",
         "arrow_square_up_right",
         "chevron_up"
       ],
-      "note": "circle, not square"
+      "note": "circle not square, like the other chevron squares"
     },
     "chevron.up.square.fill": {
       "fluent": "chevron_circle_up",
       "filled": true,
-      "score": 72,
+      "score": 62,
       "alternatives": [
         "square",
         "arrow_square_up_right",
         "chevron_up"
       ],
-      "note": "circle, not square"
+      "note": "circle not square, like the other chevron squares"
     },
     "figure.2.left.holdinghands": {
       "fluent": "people",
@@ -3935,6 +5732,2157 @@
         "person_running"
       ],
       "note": "yoga pose in a filled circle"
+    },
+    "inset.filled.bottomhalf.rectangle": {
+      "fluent": "panel_bottom",
+      "score": 65,
+      "alternatives": [
+        "panel_bottom_expand",
+        "panel_bottom_contract",
+        "layout_row_two_split_bottom"
+      ],
+      "note": "outline divider vs filled bottom bar"
+    },
+    "inset.filled.bottomhalf.rectangle.portrait": {
+      "fluent": "panel_bottom",
+      "score": 60,
+      "alternatives": [
+        "panel_bottom_expand",
+        "panel_bottom_contract",
+        "layout_row_two_split_bottom"
+      ],
+      "note": "SF portrait frame, filled bottom block"
+    },
+    "inset.filled.bottomhalf.tophalf.rectangle": {
+      "fluent": "layout_row_two",
+      "score": 70,
+      "alternatives": [
+        "panel_bottom",
+        "layout_row_two_split_top",
+        "layout_row_two_split_bottom"
+      ],
+      "note": "two rows, not filled"
+    },
+    "inset.filled.bottomleading.bottomtrailing.rectangle": {
+      "fluent": "panel_left",
+      "score": 40,
+      "alternatives": [
+        "panel_right",
+        "panel_bottom",
+        "panel_left_header"
+      ],
+      "note": "SF two filled squares at bottom corners"
+    },
+    "inset.filled.bottomleading.rectangle": {
+      "fluent": "panel_left",
+      "score": 45,
+      "alternatives": [
+        "panel_bottom",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": "SF small filled block bottom-left"
+    },
+    "inset.filled.bottomleading.rectangle.portrait": {
+      "fluent": "panel_left",
+      "score": 40,
+      "alternatives": [
+        "panel_bottom",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": "SF portrait, small block bottom-left"
+    },
+    "inset.filled.bottomleft.bottomright.rectangle": {
+      "fluent": "panel_left",
+      "score": 40,
+      "alternatives": [
+        "panel_right",
+        "panel_bottom",
+        "panel_left_header"
+      ],
+      "note": "SF two filled squares at bottom corners"
+    },
+    "inset.filled.bottomleft.rectangle": {
+      "fluent": "panel_left",
+      "score": 45,
+      "alternatives": [
+        "panel_bottom",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": "SF small filled block bottom-left"
+    },
+    "inset.filled.bottomleft.rectangle.portrait": {
+      "fluent": "panel_left",
+      "score": 40,
+      "alternatives": [
+        "panel_bottom",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": "SF portrait, small block bottom-left"
+    },
+    "inset.filled.bottomright.rectangle": {
+      "fluent": "panel_right",
+      "score": 45,
+      "alternatives": [
+        "panel_bottom",
+        "panel_right_add",
+        "panel_right_cursor"
+      ],
+      "note": "SF small filled block bottom-right"
+    },
+    "inset.filled.bottomright.rectangle.portrait": {
+      "fluent": "panel_right",
+      "score": 40,
+      "alternatives": [
+        "panel_bottom",
+        "panel_right_add",
+        "panel_right_cursor"
+      ],
+      "note": "SF portrait, small block bottom-right"
+    },
+    "inset.filled.bottomthird.rectangle": {
+      "fluent": "panel_bottom",
+      "score": 68,
+      "alternatives": [
+        "panel_bottom_expand",
+        "panel_bottom_contract",
+        "layout_row_two_split_bottom"
+      ],
+      "note": "outline divider vs filled bottom bar"
+    },
+    "inset.filled.bottomthird.rectangle.portrait": {
+      "fluent": "panel_bottom",
+      "score": 60,
+      "alternatives": [
+        "panel_bottom_expand",
+        "panel_bottom_contract",
+        "layout_row_two_split_bottom"
+      ],
+      "note": "SF portrait frame, filled bottom bar"
+    },
+    "inset.filled.bottomthird.square": {
+      "fluent": "panel_bottom",
+      "score": 65,
+      "alternatives": [
+        "panel_bottom_expand",
+        "panel_bottom_contract",
+        "layout_row_two_split_bottom"
+      ],
+      "note": "outline divider vs filled bottom bar"
+    },
+    "inset.filled.bottomtrailing.rectangle": {
+      "fluent": "panel_right",
+      "score": 45,
+      "alternatives": [
+        "panel_bottom",
+        "panel_right_add",
+        "panel_right_cursor"
+      ],
+      "note": "SF small filled block bottom-right"
+    },
+    "inset.filled.bottomtrailing.rectangle.portrait": {
+      "fluent": "panel_right",
+      "score": 40,
+      "alternatives": [
+        "panel_bottom",
+        "panel_right_add",
+        "panel_right_cursor"
+      ],
+      "note": "SF portrait, small block bottom-right"
+    },
+    "inset.filled.capsule": {
+      "fluent": "layout_infographic",
+      "score": 25,
+      "alternatives": [
+        "pill",
+        "person_pill",
+        "document_pill"
+      ],
+      "note": "no inset capsule"
+    },
+    "inset.filled.capsule.portrait": {
+      "fluent": "layout_infographic",
+      "score": 25,
+      "alternatives": [
+        "pill",
+        "person_pill",
+        "document_pill"
+      ],
+      "note": "no inset capsule"
+    },
+    "inset.filled.center.rectangle": {
+      "fluent": "slide_layout",
+      "score": 55,
+      "alternatives": [
+        "square",
+        "add_square",
+        "square_eraser"
+      ],
+      "note": "frame with inner rect, not filled"
+    },
+    "inset.filled.center.rectangle.badge.plus": {
+      "fluent": "panel_right_add",
+      "score": 45,
+      "alternatives": [
+        "panel_left_add",
+        "layout_add_above",
+        "layout_add_below"
+      ],
+      "note": "plus at bottom-right, SF plus bottom-left with filled center rect"
+    },
+    "inset.filled.center.rectangle.portrait": {
+      "fluent": "slide_layout",
+      "score": 30,
+      "alternatives": [
+        "layout_infographic",
+        "panel_left",
+        "panel_right"
+      ],
+      "note": "SF portrait frame with filled center rect"
+    },
+    "inset.filled.circle": {
+      "fluent": "record",
+      "score": 88,
+      "alternatives": [
+        "layout_infographic",
+        "circle",
+        "circle_off"
+      ],
+      "note": "record: ring with filled dot"
+    },
+    "inset.filled.circle.dashed": {
+      "fluent": "circle_hint",
+      "score": 50,
+      "alternatives": [
+        "layout_infographic",
+        "circle",
+        "circle_off"
+      ],
+      "note": "dashed circle, no filled center"
+    },
+    "inset.filled.circle.slash": {
+      "fluent": "circle_off",
+      "score": 65,
+      "alternatives": [
+        "layout_infographic",
+        "circle",
+        "person_circle_off"
+      ],
+      "note": "circle with slash, no inset fill"
+    },
+    "inset.filled.leadinghalf.arrow.leading.rectangle": {
+      "fluent": "panel_left_contract",
+      "score": 72,
+      "alternatives": [
+        "panel_left",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": "left arrow in panel, panel not filled"
+    },
+    "inset.filled.leadinghalf.rectangle": {
+      "fluent": "panel_left",
+      "score": 72,
+      "alternatives": [
+        "panel_left_header",
+        "panel_left_add",
+        "panel_left_key"
+      ],
+      "note": "filled inset sidebar vs outline divider"
+    },
+    "inset.filled.leadinghalf.rectangle.portrait": {
+      "fluent": "panel_left",
+      "score": 68,
+      "alternatives": [
+        "panel_left_header",
+        "panel_left_add",
+        "panel_left_key"
+      ],
+      "note": "portrait shape"
+    },
+    "inset.filled.leadinghalf.toptrailing.bottomtrailing.rectangle": {
+      "fluent": "panel_left",
+      "score": 58,
+      "alternatives": [
+        "panel_right",
+        "panel_bottom",
+        "panel_left_header"
+      ],
+      "note": "right side split into two boxes"
+    },
+    "inset.filled.leadinghalf.trailinghalf.rectangle": {
+      "fluent": "panel_left",
+      "score": 62,
+      "alternatives": [
+        "panel_right",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": "two filled halves"
+    },
+    "inset.filled.leadingthird.rectangle": {
+      "fluent": "layout_column_one_third_left",
+      "score": 72,
+      "alternatives": [
+        "panel_left",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": ""
+    },
+    "inset.filled.leadingthird.rectangle.portrait": {
+      "fluent": "layout_column_one_third_left",
+      "score": 68,
+      "alternatives": [
+        "panel_left",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": "portrait shape"
+    },
+    "inset.filled.leadingthird.square": {
+      "fluent": "layout_column_one_third_left",
+      "score": 70,
+      "alternatives": [
+        "panel_left",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": ""
+    },
+    "inset.filled.lefthalf.arrow.left.rectangle": {
+      "fluent": "panel_left_contract",
+      "score": 72,
+      "alternatives": [
+        "panel_left",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": "left arrow in panel, panel not filled"
+    },
+    "inset.filled.lefthalf.rectangle": {
+      "fluent": "panel_left",
+      "score": 72,
+      "alternatives": [
+        "panel_left_header",
+        "panel_left_add",
+        "panel_left_key"
+      ],
+      "note": ""
+    },
+    "inset.filled.lefthalf.rectangle.portrait": {
+      "fluent": "panel_left",
+      "score": 68,
+      "alternatives": [
+        "panel_left_header",
+        "panel_left_add",
+        "panel_left_key"
+      ],
+      "note": "portrait shape"
+    },
+    "inset.filled.lefthalf.righthalf.rectangle": {
+      "fluent": "panel_left",
+      "score": 62,
+      "alternatives": [
+        "panel_right",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": "two filled halves"
+    },
+    "inset.filled.lefthalf.topright.bottomright.rectangle": {
+      "fluent": "panel_left",
+      "score": 58,
+      "alternatives": [
+        "panel_right",
+        "panel_bottom",
+        "panel_left_header"
+      ],
+      "note": "right side split into two boxes"
+    },
+    "inset.filled.leftthird.middlethird.rightthird.rectangle": {
+      "fluent": "layout_column_three",
+      "score": 72,
+      "alternatives": [
+        "layout_column_one_third_left",
+        "layout_column_one_third_right",
+        "layout_column_one_third_right_hint"
+      ],
+      "note": "three columns, not filled"
+    },
+    "inset.filled.leftthird.rectangle": {
+      "fluent": "layout_column_one_third_left",
+      "score": 72,
+      "alternatives": [
+        "panel_left",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": ""
+    },
+    "inset.filled.leftthird.rectangle.portrait": {
+      "fluent": "layout_column_one_third_left",
+      "score": 68,
+      "alternatives": [
+        "panel_left",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": "portrait shape"
+    },
+    "inset.filled.leftthird.square": {
+      "fluent": "layout_column_one_third_left",
+      "score": 70,
+      "alternatives": [
+        "panel_left",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": ""
+    },
+    "inset.filled.oval": {
+      "fluent": "oval",
+      "score": 45,
+      "alternatives": [
+        "layout_infographic",
+        "panel_left",
+        "panel_right"
+      ],
+      "note": "capsule outline, no inset fill"
+    },
+    "inset.filled.oval.portrait": {
+      "fluent": "oval",
+      "score": 35,
+      "alternatives": [
+        "layout_infographic",
+        "panel_left",
+        "panel_right"
+      ],
+      "note": "horizontal outline, SF vertical oval"
+    },
+    "inset.filled.pano": {
+      "fluent": "layout_infographic",
+      "score": 25,
+      "alternatives": [
+        "panel_left",
+        "panel_right",
+        "panel_bottom"
+      ],
+      "note": "no panorama shape"
+    },
+    "inset.filled.rectangle": {
+      "fluent": "slide_layout",
+      "score": 55,
+      "alternatives": [
+        "square",
+        "add_square",
+        "square_eraser"
+      ],
+      "note": "frame with inner rect, not filled"
+    },
+    "inset.filled.rectangle.and.person.filled.circle": {
+      "fluent": "share_screen_person",
+      "score": 62,
+      "alternatives": [
+        "layout_infographic",
+        "share_screen_person_p",
+        "share_screen_person_overlay"
+      ],
+      "note": "screen with person, no outer circle"
+    },
+    "inset.filled.rectangle.and.person.filled.circle.fill": {
+      "fluent": "share_screen_person",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "layout_infographic",
+        "share_screen_person_p",
+        "share_screen_person_overlay"
+      ],
+      "note": "screen with person, no outer circle"
+    },
+    "inset.filled.rectangle.and.person.filled.slash": {
+      "fluent": "share_screen_person",
+      "score": 45,
+      "alternatives": [
+        "layout_infographic",
+        "share_screen_stop",
+        "share_screen_person_p"
+      ],
+      "note": "no slash, no outer circle"
+    },
+    "inset.filled.rectangle.and.pointer.arrow": {
+      "fluent": "panel_right_cursor",
+      "score": 62,
+      "alternatives": [
+        "layout_infographic",
+        "panel_left",
+        "panel_right"
+      ],
+      "note": "cursor on rectangle, no inset fill"
+    },
+    "inset.filled.rectangle.badge.record": {
+      "fluent": "slide_record",
+      "score": 62,
+      "alternatives": [
+        "layout_infographic",
+        "record",
+        "screenshot_record"
+      ],
+      "note": "rectangle with record badge, inner lines"
+    },
+    "inset.filled.rectangle.on.rectangle": {
+      "fluent": "layout_infographic",
+      "score": 30,
+      "alternatives": [
+        "radar_rectangle_multiple",
+        "arrow_routing_rectangle_multiple",
+        "arrow_flow_up_right_rectangle_multiple"
+      ],
+      "note": "no stacked rectangles"
+    },
+    "inset.filled.rectangle.portrait": {
+      "fluent": "tablet",
+      "score": 35,
+      "alternatives": [
+        "layout_infographic",
+        "phone_tablet",
+        "tablet_laptop"
+      ],
+      "note": "landscape tablet, SF portrait inset"
+    },
+    "inset.filled.righthalf.arrow.right.rectangle": {
+      "fluent": "panel_right_contract",
+      "score": 72,
+      "alternatives": [
+        "panel_right",
+        "panel_right_add",
+        "contract_up_right"
+      ],
+      "note": "right arrow in panel, panel not filled"
+    },
+    "inset.filled.righthalf.lefthalf.rectangle": {
+      "fluent": "panel_left",
+      "score": 62,
+      "alternatives": [
+        "panel_right",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": "two filled halves"
+    },
+    "inset.filled.righthalf.rectangle": {
+      "fluent": "panel_right",
+      "score": 72,
+      "alternatives": [
+        "panel_right_add",
+        "panel_right_cursor",
+        "panel_right_expand"
+      ],
+      "note": ""
+    },
+    "inset.filled.righthalf.rectangle.portrait": {
+      "fluent": "panel_right",
+      "score": 68,
+      "alternatives": [
+        "panel_right_add",
+        "panel_right_cursor",
+        "panel_right_expand"
+      ],
+      "note": "portrait shape"
+    },
+    "inset.filled.rightthird.rectangle": {
+      "fluent": "layout_column_one_third_right",
+      "score": 72,
+      "alternatives": [
+        "layout_column_one_third_right_hint",
+        "panel_right",
+        "panel_right_add"
+      ],
+      "note": ""
+    },
+    "inset.filled.rightthird.rectangle.portrait": {
+      "fluent": "layout_column_one_third_right",
+      "score": 66,
+      "alternatives": [
+        "layout_column_one_third_right_hint",
+        "panel_right",
+        "panel_right_add"
+      ],
+      "note": "portrait shape"
+    },
+    "inset.filled.rightthird.square": {
+      "fluent": "layout_column_one_third_right",
+      "score": 70,
+      "alternatives": [
+        "layout_column_one_third_right_hint",
+        "panel_right",
+        "panel_right_add"
+      ],
+      "note": ""
+    },
+    "inset.filled.square": {
+      "fluent": "stop",
+      "score": 45,
+      "alternatives": [
+        "layout_infographic",
+        "square",
+        "add_square"
+      ],
+      "note": "plain square, no inset fill"
+    },
+    "inset.filled.square.dashed": {
+      "fluent": "square",
+      "score": 40,
+      "alternatives": [
+        "layout_infographic",
+        "add_square",
+        "square_eraser"
+      ],
+      "note": "plain square, no dashed frame or fill"
+    },
+    "inset.filled.tophalf.bottomhalf.rectangle": {
+      "fluent": "panel_bottom",
+      "score": 62,
+      "alternatives": [
+        "panel_top_expand",
+        "panel_top_gallery",
+        "panel_top_contract"
+      ],
+      "note": "two filled rows vs single divider"
+    },
+    "inset.filled.tophalf.bottomleft.bottomright.rectangle": {
+      "fluent": "panel_bottom",
+      "score": 55,
+      "alternatives": [
+        "panel_left",
+        "panel_right",
+        "panel_left_header"
+      ],
+      "note": "top bar over two boxes"
+    },
+    "inset.filled.tophalf.rectangle": {
+      "fluent": "layout_row_two_split_top",
+      "score": 50,
+      "alternatives": [
+        "panel_top_expand",
+        "panel_top_gallery",
+        "panel_top_contract"
+      ],
+      "note": "top split instead of single top bar"
+    },
+    "inset.filled.tophalf.rectangle.portrait": {
+      "fluent": "layout_row_two_split_top",
+      "score": 45,
+      "alternatives": [
+        "panel_top_expand",
+        "panel_top_gallery",
+        "panel_top_contract"
+      ],
+      "note": "landscape, SF portrait top half"
+    },
+    "inset.filled.topleading.bottomleading.trailinghalf.rectangle": {
+      "fluent": "panel_left_header",
+      "score": 55,
+      "alternatives": [
+        "panel_left",
+        "panel_right",
+        "panel_bottom"
+      ],
+      "note": "mirrored layout"
+    },
+    "inset.filled.topleading.rectangle": {
+      "fluent": "panel_left_header",
+      "score": 50,
+      "alternatives": [
+        "panel_left",
+        "panel_left_add",
+        "panel_left_key"
+      ],
+      "note": "panel header layout, not a top-left block"
+    },
+    "inset.filled.topleading.rectangle.portrait": {
+      "fluent": "panel_left_header",
+      "score": 40,
+      "alternatives": [
+        "panel_left",
+        "panel_left_add",
+        "panel_left_key"
+      ],
+      "note": "portrait top-left box"
+    },
+    "inset.filled.topleft.bottomleft.righthalf.rectangle": {
+      "fluent": "panel_left_header",
+      "score": 55,
+      "alternatives": [
+        "panel_left",
+        "panel_right",
+        "panel_bottom"
+      ],
+      "note": "mirrored layout"
+    },
+    "inset.filled.topleft.rectangle": {
+      "fluent": "panel_left_header",
+      "score": 45,
+      "alternatives": [
+        "panel_left",
+        "panel_left_add",
+        "panel_left_key"
+      ],
+      "note": "top-left box"
+    },
+    "inset.filled.topleft.rectangle.portrait": {
+      "fluent": "panel_left_header",
+      "score": 40,
+      "alternatives": [
+        "panel_left",
+        "panel_left_add",
+        "panel_left_key"
+      ],
+      "note": "portrait top-left box"
+    },
+    "inset.filled.topleft.topright.bottomhalf.rectangle": {
+      "fluent": "layout_row_two_split_top",
+      "score": 70,
+      "alternatives": [
+        "panel_bottom",
+        "layout_row_two_split_bottom",
+        "layout_column_two_split_left"
+      ],
+      "note": "split top row, full bottom row, not filled"
+    },
+    "inset.filled.topleft.topright.bottomleft.bottomright.rectangle": {
+      "fluent": "grid",
+      "score": 60,
+      "alternatives": [
+        "panel_left",
+        "arrow_maximize_top_left_bottom_right",
+        "arrow_minimize_top_left_bottom_right"
+      ],
+      "note": "four cells without outer frame"
+    },
+    "inset.filled.topright.rectangle": {
+      "fluent": "panel_right",
+      "score": 55,
+      "alternatives": [
+        "panel_right_add",
+        "panel_top_expand",
+        "panel_top_gallery"
+      ],
+      "note": "split panel, no small inset block"
+    },
+    "inset.filled.topright.rectangle.portrait": {
+      "fluent": "panel_right",
+      "score": 38,
+      "alternatives": [
+        "panel_right_add",
+        "panel_top_expand",
+        "panel_top_gallery"
+      ],
+      "note": "portrait top-right box"
+    },
+    "inset.filled.topthird.middlethird.bottomthird.rectangle": {
+      "fluent": "layout_row_three",
+      "score": 70,
+      "alternatives": [
+        "panel_bottom",
+        "layout_row_two_split_top",
+        "layout_row_two_split_bottom"
+      ],
+      "note": "three rows, not filled"
+    },
+    "inset.filled.topthird.rectangle": {
+      "fluent": "panel_top_expand",
+      "score": 55,
+      "alternatives": [
+        "panel_left_header",
+        "panel_top_gallery",
+        "panel_top_contract"
+      ],
+      "note": "top panel with arrow, no inset bar"
+    },
+    "inset.filled.topthird.rectangle.portrait": {
+      "fluent": "panel_top_expand",
+      "score": 40,
+      "alternatives": [
+        "panel_top_gallery",
+        "panel_top_contract",
+        "layout_row_two_split_top"
+      ],
+      "note": "portrait top header"
+    },
+    "inset.filled.topthird.square": {
+      "fluent": "panel_top_expand",
+      "score": 45,
+      "alternatives": [
+        "panel_top_gallery",
+        "panel_top_contract",
+        "layout_row_two_split_top"
+      ],
+      "note": "top header without arrow"
+    },
+    "inset.filled.toptrailing.rectangle": {
+      "fluent": "panel_right",
+      "score": 55,
+      "alternatives": [
+        "panel_right_add",
+        "panel_top_expand",
+        "panel_top_gallery"
+      ],
+      "note": "split panel, no small inset block"
+    },
+    "inset.filled.toptrailing.rectangle.portrait": {
+      "fluent": "panel_right",
+      "score": 38,
+      "alternatives": [
+        "panel_right_add",
+        "panel_top_expand",
+        "panel_top_gallery"
+      ],
+      "note": "portrait top-right box"
+    },
+    "inset.filled.trailinghalf.arrow.trailing.rectangle": {
+      "fluent": "panel_right_contract",
+      "score": 72,
+      "alternatives": [
+        "panel_right",
+        "panel_right_add",
+        "contract_up_right"
+      ],
+      "note": "right arrow in panel, panel not filled"
+    },
+    "inset.filled.trailinghalf.leadinghalf.rectangle": {
+      "fluent": "panel_left",
+      "score": 62,
+      "alternatives": [
+        "panel_right",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": "two filled halves"
+    },
+    "inset.filled.trailinghalf.rectangle": {
+      "fluent": "panel_right",
+      "score": 72,
+      "alternatives": [
+        "panel_right_add",
+        "panel_right_cursor",
+        "panel_right_expand"
+      ],
+      "note": ""
+    },
+    "inset.filled.trailinghalf.rectangle.portrait": {
+      "fluent": "panel_right",
+      "score": 68,
+      "alternatives": [
+        "panel_right_add",
+        "panel_right_cursor",
+        "panel_right_expand"
+      ],
+      "note": "portrait shape"
+    },
+    "inset.filled.trailingthird.rectangle": {
+      "fluent": "layout_column_one_third_right",
+      "score": 72,
+      "alternatives": [
+        "layout_column_one_third_right_hint",
+        "panel_right",
+        "panel_right_add"
+      ],
+      "note": ""
+    },
+    "inset.filled.trailingthird.rectangle.portrait": {
+      "fluent": "layout_column_one_third_right",
+      "score": 66,
+      "alternatives": [
+        "layout_column_one_third_right_hint",
+        "panel_right",
+        "panel_right_add"
+      ],
+      "note": "portrait shape"
+    },
+    "inset.filled.trailingthird.square": {
+      "fluent": "layout_column_one_third_right",
+      "score": 70,
+      "alternatives": [
+        "layout_column_one_third_right_hint",
+        "panel_right",
+        "panel_right_add"
+      ],
+      "note": ""
+    },
+    "inset.filled.triangle": {
+      "fluent": "triangle",
+      "score": 55,
+      "alternatives": [
+        "layout_infographic",
+        "triangle_down",
+        "triangle_left"
+      ],
+      "note": "outline triangle, no inset fill"
+    },
+    "iphone.and.arrow.forward.inward": {
+      "fluent": "phone_arrow_right",
+      "score": 60,
+      "alternatives": [
+        "phone",
+        "phone_header_arrow_up",
+        "phone_footer_arrow_down"
+      ],
+      "note": "arrow in badge, SF arrow enters phone"
+    },
+    "iphone.and.arrow.forward.outward": {
+      "fluent": "phone_arrow_right",
+      "score": 68,
+      "alternatives": [
+        "phone",
+        "phone_header_arrow_up",
+        "phone_footer_arrow_down"
+      ],
+      "note": "arrow in circle badge"
+    },
+    "iphone.and.arrow.left.and.arrow.right.inward": {
+      "fluent": "phone",
+      "score": 50,
+      "alternatives": [
+        "phone_arrow_right",
+        "arrow_bidirectional_left_right",
+        "arrow_turn_left_right"
+      ],
+      "note": "plain phone, the inward arrows are missing"
+    },
+    "iphone.and.arrow.right.outward": {
+      "fluent": "phone_arrow_right",
+      "score": 68,
+      "alternatives": [
+        "phone",
+        "phone_header_arrow_up",
+        "phone_footer_arrow_down"
+      ],
+      "note": "arrow in circle badge"
+    },
+    "iphone.and.ipod": {
+      "fluent": "phone",
+      "score": 50,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "single phone, SF draws two devices"
+    },
+    "iphone.and.vision.pro": {
+      "fluent": "phone",
+      "score": 35,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no headset"
+    },
+    "iphone.app.switcher": {
+      "fluent": "stack",
+      "score": 60,
+      "alternatives": [
+        "phone",
+        "image_stack",
+        "square_multiple"
+      ],
+      "note": "stacked squares, not phones"
+    },
+    "iphone.badge.exclamationmark": {
+      "fluent": "phone",
+      "score": 60,
+      "alternatives": [
+        "phone_add",
+        "alert",
+        "alert_off"
+      ],
+      "note": "plain phone; phone_add's plus badge would say \"add\""
+    },
+    "iphone.badge.location": {
+      "fluent": "phone",
+      "score": 55,
+      "alternatives": [
+        "location",
+        "location_off",
+        "my_location"
+      ],
+      "note": "no location badge"
+    },
+    "iphone.badge.play": {
+      "fluent": "phone",
+      "score": 60,
+      "alternatives": [
+        "phone_add",
+        "play",
+        "slide_play"
+      ],
+      "note": "plain phone; phone_add's plus badge would say \"add\""
+    },
+    "iphone.crop.circle": {
+      "fluent": "phone",
+      "score": 55,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no circle"
+    },
+    "iphone.dock.motorized.viewfinder": {
+      "fluent": "phone",
+      "score": 20,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no dock"
+    },
+    "iphone.gen1.and.arrow.left": {
+      "fluent": "phone",
+      "score": 58,
+      "alternatives": [
+        "arrow_left",
+        "arrow_enter_left",
+        "text_grammar_arrow_left"
+      ],
+      "note": "no arrow"
+    },
+    "iphone.gen1.badge.location": {
+      "fluent": "phone",
+      "score": 55,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no location arrow"
+    },
+    "iphone.gen1.badge.play": {
+      "fluent": "phone",
+      "score": 60,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "plain phone; phone_add's plus badge would say \"add\""
+    },
+    "iphone.gen1.crop.circle": {
+      "fluent": "phone",
+      "score": 50,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no circle, older phone"
+    },
+    "iphone.gen1.crop.homebutton.circle": {
+      "fluent": "phone",
+      "score": 50,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no circle, home button phone"
+    },
+    "iphone.gen1.landscape": {
+      "fluent": "rectangle_landscape",
+      "score": 55,
+      "alternatives": [
+        "phone",
+        "phone_add",
+        "phone_key"
+      ],
+      "note": "landscape rect, no phone details"
+    },
+    "iphone.gen1.landscape.slash": {
+      "fluent": "rectangle_landscape_off",
+      "score": 70,
+      "alternatives": [
+        "phone",
+        "dismiss",
+        "phone_dismiss"
+      ],
+      "note": "slashed landscape rectangle, no phone details"
+    },
+    "iphone.gen1.motion": {
+      "fluent": "phone",
+      "score": 50,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "single phone, SF stacked"
+    },
+    "iphone.gen1.radiowaves.left.and.right.circle": {
+      "fluent": "phone_vibrate",
+      "score": 55,
+      "alternatives": [
+        "phone",
+        "phone_arrow_right",
+        "phone_shake"
+      ],
+      "note": "no circle, waves differ"
+    },
+    "iphone.gen1.radiowaves.left.and.right.circle.fill": {
+      "fluent": "phone_vibrate",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "phone",
+        "phone_arrow_right",
+        "phone_shake"
+      ],
+      "note": "no circle, waves differ"
+    },
+    "iphone.gen1.slash": {
+      "fluent": "phone",
+      "score": 50,
+      "alternatives": [
+        "dismiss",
+        "phone_dismiss",
+        "alert_off"
+      ],
+      "note": "no slash"
+    },
+    "iphone.gen1.slash.circle": {
+      "fluent": "phone",
+      "score": 40,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no slash or circle"
+    },
+    "iphone.gen1.slash.circle.fill": {
+      "fluent": "phone",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no slash or circle"
+    },
+    "iphone.gen2.and.arrow.left.and.arrow.right.inward": {
+      "fluent": "phone",
+      "score": 35,
+      "alternatives": [
+        "phone_arrow_right",
+        "phone_header_arrow_up",
+        "phone_footer_arrow_down"
+      ],
+      "note": "arrows pointing inward missing"
+    },
+    "iphone.gen2.badge.location": {
+      "fluent": "phone",
+      "score": 55,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no location arrow"
+    },
+    "iphone.gen2.badge.play": {
+      "fluent": "phone",
+      "score": 60,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "plain phone; phone_add's plus badge would say \"add\""
+    },
+    "iphone.gen2.crop.circle": {
+      "fluent": "phone",
+      "score": 55,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no circle"
+    },
+    "iphone.gen2.landscape": {
+      "fluent": "rectangle_landscape",
+      "score": 55,
+      "alternatives": [
+        "phone",
+        "phone_add",
+        "phone_key"
+      ],
+      "note": "landscape rect, no phone details"
+    },
+    "iphone.gen2.landscape.slash": {
+      "fluent": "phone",
+      "score": 35,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no slash, portrait"
+    },
+    "iphone.gen2.motion": {
+      "fluent": "phone",
+      "score": 50,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "single phone, SF stacked"
+    },
+    "iphone.gen2.radiowaves.left.and.right.circle": {
+      "fluent": "phone_vibrate",
+      "score": 55,
+      "alternatives": [
+        "phone",
+        "phone_arrow_right",
+        "phone_shake"
+      ],
+      "note": "no circle, waves differ"
+    },
+    "iphone.gen2.radiowaves.left.and.right.circle.fill": {
+      "fluent": "phone_vibrate",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "phone",
+        "phone_arrow_right",
+        "phone_shake"
+      ],
+      "note": "no circle, waves differ"
+    },
+    "iphone.gen2.slash": {
+      "fluent": "phone",
+      "score": 50,
+      "alternatives": [
+        "dismiss",
+        "phone_dismiss",
+        "alert_off"
+      ],
+      "note": "no slash"
+    },
+    "iphone.gen2.slash.circle": {
+      "fluent": "phone",
+      "score": 40,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no slash or circle"
+    },
+    "iphone.gen2.slash.circle.fill": {
+      "fluent": "phone",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no slash or circle"
+    },
+    "iphone.gen3.and.arrow.left.and.arrow.right.inward": {
+      "fluent": "phone",
+      "score": 35,
+      "alternatives": [
+        "phone_arrow_right",
+        "phone_header_arrow_up",
+        "phone_footer_arrow_down"
+      ],
+      "note": "arrows pointing inward missing"
+    },
+    "iphone.gen3.badge.location": {
+      "fluent": "phone",
+      "score": 55,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no location arrow"
+    },
+    "iphone.gen3.badge.play": {
+      "fluent": "phone",
+      "score": 60,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "plain phone; phone_add's plus badge would say \"add\""
+    },
+    "iphone.gen3.crop.circle": {
+      "fluent": "phone",
+      "score": 55,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no circle"
+    },
+    "iphone.gen3.landscape": {
+      "fluent": "phone",
+      "score": 50,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "portrait not landscape"
+    },
+    "iphone.gen3.landscape.slash": {
+      "fluent": "phone",
+      "score": 35,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no slash, portrait"
+    },
+    "iphone.gen3.motion": {
+      "fluent": "phone",
+      "score": 50,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "single phone, SF stacked"
+    },
+    "iphone.gen3.radiowaves.left.and.right.circle": {
+      "fluent": "phone_vibrate",
+      "score": 55,
+      "alternatives": [
+        "phone",
+        "phone_arrow_right",
+        "phone_shake"
+      ],
+      "note": "no circle, waves differ"
+    },
+    "iphone.gen3.radiowaves.left.and.right.circle.fill": {
+      "fluent": "phone_vibrate",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "phone",
+        "phone_arrow_right",
+        "phone_shake"
+      ],
+      "note": "no circle, waves differ"
+    },
+    "iphone.gen3.slash": {
+      "fluent": "phone",
+      "score": 50,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no slash"
+    },
+    "iphone.gen3.slash.circle": {
+      "fluent": "phone",
+      "score": 40,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no slash or circle"
+    },
+    "iphone.gen3.slash.circle.fill": {
+      "fluent": "phone",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no slash or circle"
+    },
+    "iphone.motion": {
+      "fluent": "phone",
+      "score": 50,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "single phone, SF stacked"
+    },
+    "iphone.pattern.diagonalline": {
+      "fluent": "phone",
+      "score": 55,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no diagonal pattern"
+    },
+    "iphone.pattern.diagonalline.on.rectangle.portrait.dashed": {
+      "fluent": "phone",
+      "score": 40,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no dashed second phone or pattern"
+    },
+    "iphone.radiowaves.left.and.right.circle": {
+      "fluent": "phone_vibrate",
+      "score": 55,
+      "alternatives": [
+        "phone",
+        "phone_arrow_right",
+        "phone_shake"
+      ],
+      "note": "no circle, waves differ"
+    },
+    "iphone.radiowaves.left.and.right.circle.fill": {
+      "fluent": "phone_vibrate",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "circle",
+        "arrow_circle_left",
+        "arrow_circle_right"
+      ],
+      "note": "vibrating phone, no circle"
+    },
+    "iphone.slash": {
+      "fluent": "phone",
+      "score": 50,
+      "alternatives": [
+        "dismiss",
+        "phone_dismiss",
+        "alert_off"
+      ],
+      "note": "no slash"
+    },
+    "iphone.slash.circle": {
+      "fluent": "phone",
+      "score": 40,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no slash or circle"
+    },
+    "iphone.slash.circle.fill": {
+      "fluent": "phone",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "no slash or circle"
+    },
+    "iphone.smartbatterycase.gen1": {
+      "fluent": "phone",
+      "score": 70,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "phone outline, SF has battery case bottom"
+    },
+    "iphone.smartbatterycase.gen2": {
+      "fluent": "phone",
+      "score": 72,
+      "alternatives": [
+        "phone_add",
+        "phone_key",
+        "phone_chat"
+      ],
+      "note": "phone outline, SF has battery case bottom"
+    },
+    "rectangle.3.group.bubble": {
+      "fluent": "chat",
+      "score": 50,
+      "alternatives": [
+        "rectangle_landscape",
+        "grid",
+        "chat_multiple"
+      ],
+      "note": "chat bubble, no grid of rectangles"
+    },
+    "rectangle.3.group.bubble.fill": {
+      "fluent": "chat",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "rectangle_landscape",
+        "grid",
+        "chat_multiple"
+      ],
+      "note": "chat bubble, no grid of rectangles"
+    },
+    "rectangle.3.group.dashed": {
+      "fluent": "rectangle_landscape",
+      "score": 30,
+      "alternatives": [
+        "group",
+        "rectangle_landscape_off",
+        "tab_group"
+      ],
+      "note": "no dashed rectangle group"
+    },
+    "rectangle.and.arrow.up.right.and.arrow.down.left.slash": {
+      "fluent": "rectangle_landscape_off",
+      "score": 55,
+      "alternatives": [
+        "desktop_arrow_down_off",
+        "document_arrow_down_off",
+        "rectangle_landscape_sync_off"
+      ],
+      "note": "slashed rectangle, no arrows"
+    },
+    "rectangle.and.pencil.and.ellipsis": {
+      "fluent": "rectangle_landscape",
+      "score": 45,
+      "alternatives": [
+        "edit",
+        "rename",
+        "textbox"
+      ],
+      "note": "no dots or pencil"
+    },
+    "rectangle.badge.minus": {
+      "fluent": "rectangle_landscape",
+      "score": 55,
+      "alternatives": [
+        "subtract",
+        "rectangle_landscape_off",
+        "call_rectangle_landscape"
+      ],
+      "note": "no minus badge"
+    },
+    "rectangle.badge.sparkles.fill": {
+      "fluent": "rectangle_landscape_sparkle",
+      "filled": true,
+      "score": 88,
+      "alternatives": [
+        "rectangle_landscape",
+        "rectangle_landscape_off",
+        "call_rectangle_landscape"
+      ],
+      "note": "rectangle with sparkles, sparkle placement differs"
+    },
+    "rectangle.badge.xmark": {
+      "fluent": "rectangle_landscape",
+      "score": 55,
+      "alternatives": [
+        "dismiss",
+        "rectangle_landscape_off",
+        "call_rectangle_landscape"
+      ],
+      "note": "no xmark badge"
+    },
+    "rectangle.bottomhalf.filled": {
+      "fluent": "panel_bottom",
+      "score": 70,
+      "alternatives": [
+        "rectangle_landscape",
+        "panel_bottom_expand",
+        "panel_bottom_contract"
+      ],
+      "note": "panel line, bottom half not filled"
+    },
+    "rectangle.connected.to.line.below": {
+      "fluent": "rectangle_landscape_line_horizontal",
+      "score": 50,
+      "alternatives": [
+        "desktop",
+        "line",
+        "connected"
+      ],
+      "note": "no connector line"
+    },
+    "rectangle.dashed": {
+      "fluent": "rectangle_landscape",
+      "score": 65,
+      "alternatives": [
+        "rectangle_landscape_off",
+        "call_rectangle_landscape",
+        "rectangle_landscape_sync"
+      ],
+      "note": "solid outline for dashed"
+    },
+    "rectangle.dashed.badge.record": {
+      "fluent": "screenshot_record",
+      "score": 65,
+      "alternatives": [
+        "rectangle_landscape",
+        "record",
+        "rectangle_landscape_off"
+      ],
+      "note": "corner brackets, not dashed outline"
+    },
+    "rectangle.fill.badge.minus": {
+      "fluent": "rectangle_landscape",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "subtract",
+        "rectangle_landscape_off",
+        "call_rectangle_landscape"
+      ],
+      "note": "filled rectangle, the minus badge is missing"
+    },
+    "rectangle.fill.badge.xmark": {
+      "fluent": "rectangle_landscape",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "dismiss",
+        "rectangle_landscape_off",
+        "call_rectangle_landscape"
+      ],
+      "note": "filled rectangle, the xmark badge is missing"
+    },
+    "rectangle.fill.on.rectangle.fill": {
+      "fluent": "copy",
+      "filled": true,
+      "score": 80,
+      "alternatives": [
+        "square_multiple",
+        "rectangle_landscape",
+        "rectangle_landscape_hint_copy"
+      ],
+      "note": "two overlapping filled rectangles"
+    },
+    "rectangle.grid.1x3": {
+      "fluent": "list",
+      "score": 50,
+      "alternatives": [
+        "rectangle_landscape",
+        "text_align_left",
+        "text_align_right"
+      ],
+      "note": "three lines, not three boxes"
+    },
+    "rectangle.grid.1x3.fill": {
+      "fluent": "list",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "rectangle_landscape",
+        "text_align_left",
+        "text_align_right"
+      ],
+      "note": "three lines, not three boxes"
+    },
+    "rectangle.grid.3x1": {
+      "fluent": "slide_grid",
+      "score": 55,
+      "alternatives": [
+        "rectangle_landscape",
+        "slide_multiple",
+        "slide_text_multiple"
+      ],
+      "note": "slide grid layout differs"
+    },
+    "rectangle.grid.3x1.fill": {
+      "fluent": "slide_grid",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "rectangle_landscape",
+        "slide_multiple",
+        "slide_text_multiple"
+      ],
+      "note": "slide grid layout differs"
+    },
+    "rectangle.landscape.rotate": {
+      "fluent": "orientation",
+      "score": 75,
+      "alternatives": [
+        "rectangle_landscape",
+        "phone",
+        "rectangle_landscape_off"
+      ],
+      "note": "dashed back rectangle, one rotate arrow"
+    },
+    "rectangle.landscape.rotate.slash": {
+      "fluent": "rectangle_landscape_off",
+      "score": 50,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "call_rectangle_landscape"
+      ],
+      "note": "slashed rectangle, no rotate arrows"
+    },
+    "rectangle.leadinghalf.filled": {
+      "fluent": "panel_left",
+      "score": 70,
+      "alternatives": [
+        "rectangle_landscape",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": "divided panel, half not filled"
+    },
+    "rectangle.lefthalf.filled": {
+      "fluent": "panel_left",
+      "score": 70,
+      "alternatives": [
+        "rectangle_landscape",
+        "panel_left_header",
+        "panel_left_add"
+      ],
+      "note": "divided panel, half not filled"
+    },
+    "rectangle.on.rectangle.button.angledtop.vertical.left": {
+      "fluent": "copy",
+      "score": 45,
+      "alternatives": [
+        "rectangle_landscape",
+        "rectangle_landscape_hint_copy",
+        "button"
+      ],
+      "note": "plain copy, no cut-corner card"
+    },
+    "rectangle.on.rectangle.button.angledtop.vertical.left.fill": {
+      "fluent": "copy",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "rectangle_landscape",
+        "rectangle_landscape_hint_copy",
+        "button"
+      ],
+      "note": "plain copy, no cut-corner card"
+    },
+    "rectangle.on.rectangle.circle": {
+      "fluent": "circle",
+      "score": 40,
+      "alternatives": [
+        "rectangle_landscape",
+        "circle_multiple_concentric",
+        "rectangle_landscape_hint_copy"
+      ],
+      "note": "empty circle, no stacked rectangles"
+    },
+    "rectangle.on.rectangle.circle.fill": {
+      "fluent": "circle",
+      "filled": true,
+      "score": 40,
+      "alternatives": [
+        "rectangle_landscape",
+        "circle_multiple_concentric",
+        "rectangle_landscape_hint_copy"
+      ],
+      "note": "filled circle, no stacked rectangles"
+    },
+    "rectangle.on.rectangle.dashed": {
+      "fluent": "copy",
+      "score": 65,
+      "alternatives": [
+        "rectangle_landscape",
+        "rectangle_landscape_hint_copy",
+        "copy_select"
+      ],
+      "note": "solid copy, SF back is dashed"
+    },
+    "rectangle.on.rectangle.slash": {
+      "fluent": "rectangle_landscape_off",
+      "score": 55,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "call_rectangle_landscape"
+      ],
+      "note": "single slashed rectangle for a pair"
+    },
+    "rectangle.on.rectangle.slash.circle": {
+      "fluent": "rectangle_landscape_off",
+      "score": 30,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "call_rectangle_landscape"
+      ],
+      "note": "slashed pair in a circle"
+    },
+    "rectangle.on.rectangle.slash.circle.fill": {
+      "fluent": "rectangle_landscape_off",
+      "filled": true,
+      "score": 30,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "call_rectangle_landscape"
+      ],
+      "note": "slashed pair in a circle"
+    },
+    "rectangle.on.rectangle.slash.fill": {
+      "fluent": "rectangle_landscape_off",
+      "filled": true,
+      "score": 55,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "call_rectangle_landscape"
+      ],
+      "note": "single slashed rectangle for a pair"
+    },
+    "rectangle.on.rectangle.square": {
+      "fluent": "square_multiple",
+      "score": 50,
+      "alternatives": [
+        "rectangle_landscape",
+        "square",
+        "add_square_multiple"
+      ],
+      "note": "stacked squares, no inner rectangles"
+    },
+    "rectangle.on.rectangle.square.fill": {
+      "fluent": "square_multiple",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "rectangle_landscape",
+        "square",
+        "add_square_multiple"
+      ],
+      "note": "stacked squares, no inner rectangles"
+    },
+    "rectangle.portrait.arrowtriangle.2.inward": {
+      "fluent": "rectangle_portrait",
+      "score": 50,
+      "alternatives": [
+        "phone",
+        "triangle",
+        "rectangle_landscape"
+      ],
+      "note": "plain rectangle, the triangles are missing"
+    },
+    "rectangle.portrait.arrowtriangle.2.outward": {
+      "fluent": "rectangle_portrait",
+      "score": 50,
+      "alternatives": [
+        "phone",
+        "triangle",
+        "rectangle_landscape"
+      ],
+      "note": "plain rectangle, the triangles are missing"
+    },
+    "rectangle.portrait.badge.plus": {
+      "fluent": "document_add",
+      "score": 70,
+      "alternatives": [
+        "rectangle_portrait",
+        "add",
+        "tablet"
+      ],
+      "note": "document with folded corner"
+    },
+    "rectangle.portrait.badge.plus.fill": {
+      "fluent": "document_add",
+      "filled": true,
+      "score": 70,
+      "alternatives": [
+        "rectangle_portrait",
+        "add",
+        "tablet"
+      ],
+      "note": "document with folded corner"
+    },
+    "rectangle.portrait.bottomhalf.filled": {
+      "fluent": "rectangle_portrait",
+      "score": 45,
+      "alternatives": [
+        "rectangle_landscape",
+        "rectangle_landscape_off",
+        "call_rectangle_landscape"
+      ],
+      "note": "no bottom half fill"
+    },
+    "rectangle.portrait.lefthalf.filled": {
+      "fluent": "rectangle_portrait",
+      "score": 40,
+      "alternatives": [
+        "rectangle_landscape",
+        "rectangle_landscape_off",
+        "call_rectangle_landscape"
+      ],
+      "note": "no left half fill"
+    },
+    "rectangle.portrait.on.rectangle.portrait": {
+      "fluent": "copy",
+      "score": 80,
+      "alternatives": [
+        "rectangle_portrait",
+        "rectangle_landscape_hint_copy",
+        "document"
+      ],
+      "note": "overlap direction differs"
+    },
+    "rectangle.portrait.on.rectangle.portrait.angled": {
+      "fluent": "copy",
+      "score": 72,
+      "alternatives": [
+        "rectangle_portrait",
+        "rectangle_landscape_hint_copy",
+        "rectangle_landscape"
+      ],
+      "note": "not angled"
+    },
+    "rectangle.portrait.on.rectangle.portrait.angled.fill": {
+      "fluent": "copy",
+      "filled": true,
+      "score": 72,
+      "alternatives": [
+        "rectangle_portrait",
+        "rectangle_landscape_hint_copy",
+        "rectangle_landscape"
+      ],
+      "note": "not angled"
+    },
+    "rectangle.portrait.on.rectangle.portrait.fill": {
+      "fluent": "copy",
+      "filled": true,
+      "score": 78,
+      "alternatives": [
+        "rectangle_portrait",
+        "rectangle_landscape_hint_copy",
+        "rectangle_landscape"
+      ],
+      "note": "overlap direction differs"
+    },
+    "rectangle.portrait.on.rectangle.portrait.slash": {
+      "fluent": "rectangle_landscape_off",
+      "score": 50,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "rectangle_portrait"
+      ],
+      "note": "landscape slashed single for portrait pair"
+    },
+    "rectangle.portrait.on.rectangle.portrait.slash.fill": {
+      "fluent": "rectangle_landscape_off",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "rectangle_portrait"
+      ],
+      "note": "landscape slashed single for portrait pair"
+    },
+    "rectangle.portrait.righthalf.filled": {
+      "fluent": "rectangle_portrait",
+      "score": 40,
+      "alternatives": [
+        "rectangle_landscape",
+        "rectangle_landscape_off",
+        "call_rectangle_landscape"
+      ],
+      "note": "no left half fill"
+    },
+    "rectangle.portrait.rotate.slash": {
+      "fluent": "rectangle_landscape_off",
+      "score": 45,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "rectangle_portrait"
+      ],
+      "note": "slashed rectangle, no rotate arrows"
+    },
+    "rectangle.portrait.slash": {
+      "fluent": "rectangle_landscape_off",
+      "score": 62,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "rectangle_portrait"
+      ],
+      "note": "slashed rectangle but landscape"
+    },
+    "rectangle.portrait.slash.fill": {
+      "fluent": "rectangle_landscape_off",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "rectangle_portrait"
+      ],
+      "note": "slashed rectangle but landscape"
+    },
+    "rectangle.portrait.split.2x1.slash": {
+      "fluent": "rectangle_landscape_off",
+      "score": 50,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "rectangle_portrait"
+      ],
+      "note": "landscape, no split line"
+    },
+    "rectangle.portrait.split.2x1.slash.fill": {
+      "fluent": "rectangle_landscape_off",
+      "filled": true,
+      "score": 50,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "rectangle_portrait"
+      ],
+      "note": "landscape, no split line"
+    },
+    "rectangle.portrait.tophalf.filled": {
+      "fluent": "rectangle_portrait",
+      "score": 45,
+      "alternatives": [
+        "rectangle_landscape",
+        "rectangle_landscape_off",
+        "call_rectangle_landscape"
+      ],
+      "note": "no top half fill"
+    },
+    "rectangle.righthalf.filled": {
+      "fluent": "panel_right",
+      "score": 70,
+      "alternatives": [
+        "rectangle_landscape",
+        "panel_right_add",
+        "panel_right_cursor"
+      ],
+      "note": "divided panel, half not filled"
+    },
+    "rectangle.slash": {
+      "fluent": "rectangle_landscape_off",
+      "score": 95,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "call_rectangle_landscape"
+      ],
+      "note": ""
+    },
+    "rectangle.slash.fill": {
+      "fluent": "rectangle_landscape_off",
+      "filled": true,
+      "score": 95,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "call_rectangle_landscape"
+      ],
+      "note": ""
+    },
+    "rectangle.split.2x1.slash": {
+      "fluent": "rectangle_landscape_off",
+      "score": 65,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "call_rectangle_landscape"
+      ],
+      "note": "no split line"
+    },
+    "rectangle.split.2x1.slash.fill": {
+      "fluent": "rectangle_landscape_off",
+      "filled": true,
+      "score": 65,
+      "alternatives": [
+        "rectangle_landscape_sync_off",
+        "rectangle_landscape",
+        "call_rectangle_landscape"
+      ],
+      "note": "no split line"
+    },
+    "rectangle.stack.badge.minus": {
+      "fluent": "stack",
+      "score": 50,
+      "alternatives": [
+        "rectangle_landscape",
+        "rectangle_landscape_off",
+        "call_rectangle_landscape"
+      ],
+      "note": "stack without minus badge"
+    },
+    "rectangle.stack.badge.person.crop": {
+      "fluent": "stack",
+      "score": 45,
+      "alternatives": [
+        "rectangle_landscape",
+        "rectangle_landscape_off",
+        "call_rectangle_landscape"
+      ],
+      "note": "stack without person badge"
+    },
+    "rectangle.stack.badge.person.crop.fill": {
+      "fluent": "stack",
+      "filled": true,
+      "score": 45,
+      "alternatives": [
+        "rectangle_landscape",
+        "rectangle_landscape_off",
+        "call_rectangle_landscape"
+      ],
+      "note": "stack without person badge"
+    },
+    "rectangle.stack.fill.badge.minus": {
+      "fluent": "subtract_square_multiple",
+      "filled": true,
+      "score": 62,
+      "alternatives": [
+        "stack",
+        "rectangle_landscape",
+        "rectangle_landscape_off"
+      ],
+      "note": "filled stack with a minus inside rather than in a badge"
+    },
+    "rectangle.tophalf.filled": {
+      "fluent": "panel_top_gallery",
+      "score": 58,
+      "alternatives": [
+        "rectangle_landscape",
+        "panel_top_expand",
+        "panel_top_contract"
+      ],
+      "note": "top divided into cells, not filled"
+    },
+    "rectangle.trailinghalf.filled": {
+      "fluent": "panel_right",
+      "score": 70,
+      "alternatives": [
+        "rectangle_landscape",
+        "panel_right_add",
+        "panel_right_cursor"
+      ],
+      "note": "divided panel, half not filled"
     }
   }
 }

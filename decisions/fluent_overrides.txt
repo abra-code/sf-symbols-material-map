@@ -1,0 +1,34 @@
+# Fluent overrides: name-keyed corrections to decisions/fluent_decisions.jsonl.
+# Format: <sf>  <fluent>[.fill|.nofill]  <score>  [| note]   (no @weight: Fluent has no weight axis)
+# Apply: python3 apply_overrides.py decisions/fluent_overrides.txt --target=fluent
+
+# 2026-11-19, lead review of batch 2 (cars, insets, rectangles, iPhones).
+# Same drawing, same score: chevron.up.square scored 72 while its four siblings scored 62.
+chevron.up.square  chevron_circle_up  62  | circle not square, like the other chevron squares
+chevron.up.square.fill  chevron_circle_up  62  | circle not square, like the other chevron squares
+# The waves are what these SF icons mean (sensors, alerts); a plain car does not stand in for them.
+car.front.waves.down  vehicle_car  55  | plain car, the waves carry the meaning
+car.front.waves.down.fill  vehicle_car  55  | plain car, the waves carry the meaning
+car.front.waves.left.and.right.and.up  vehicle_car  55  | plain car, the waves carry the meaning
+car.front.waves.left.and.right.and.up.fill  vehicle_car  55  | plain car, the waves carry the meaning
+car.front.waves.up  vehicle_car  55  | plain car, the waves carry the meaning
+car.front.waves.up.fill  vehicle_car  55  | plain car, the waves carry the meaning
+car.rear.waves.up  vehicle_car  55  | plain car, the waves carry the meaning
+car.rear.waves.up.fill  vehicle_car  55  | plain car, the waves carry the meaning
+# Scores that rose to 60 on the second pass with the same pick; the arrows are the meaning.
+iphone.and.arrow.left.and.arrow.right.inward  phone  50  | plain phone, the inward arrows are missing
+rectangle.portrait.arrowtriangle.2.inward  rectangle_portrait  50  | plain rectangle, the triangles are missing
+rectangle.portrait.arrowtriangle.2.outward  rectangle_portrait  50  | plain rectangle, the triangles are missing
+# phone_add draws a plus badge where SF has play or an exclamation mark: it says "add". The plain
+# phone misses the badge but misleads nobody.
+iphone.badge.exclamationmark  phone  60  | plain phone; phone_add's plus badge would say "add"
+iphone.badge.play  phone  60  | plain phone; phone_add's plus badge would say "add"
+iphone.gen1.badge.play  phone  60  | plain phone; phone_add's plus badge would say "add"
+iphone.gen2.badge.play  phone  60  | plain phone; phone_add's plus badge would say "add"
+iphone.gen3.badge.play  phone  60  | plain phone; phone_add's plus badge would say "add"
+# SF names with "fill" in the middle draw filled; batch 2 scored them against outline faces.
+# Re-rendered filled and judged by the lead.
+rectangle.fill.badge.minus  rectangle_landscape  55  | filled rectangle, the minus badge is missing
+rectangle.fill.badge.xmark  rectangle_landscape  55  | filled rectangle, the xmark badge is missing
+rectangle.fill.on.rectangle.fill  copy  80  | two overlapping filled rectangles
+rectangle.stack.fill.badge.minus  subtract_square_multiple  62  | filled stack with a minus inside rather than in a badge
