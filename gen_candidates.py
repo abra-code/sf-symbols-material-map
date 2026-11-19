@@ -238,7 +238,7 @@ FLUENT_SEED = {
     # figures: Fluent's only full-body people are accessibility, person_running, person_walking and
     # wheelchair_access (plain `sport` is two balls); sports otherwise match sport_<ball> by name
     "figure": ["accessibility", "person", "walking", "running"], "run": ["running"],
-    "walk": ["walking"], "roll": ["wheelchair", "accessibility"], "wave": ["wave", "hand"],
+    "walk": ["walking"], "roll": ["wheelchair", "accessibility"],
     "stand": ["person", "standing"],
     "fall": ["fall"], "american": ["american football"], "football": ["american football"],
     "soccer": ["soccer"], "basketball": ["basketball"], "baseball": ["baseball"],
@@ -246,8 +246,8 @@ FLUENT_SEED = {
     # insets: a filled region inside a frame is a Fluent panel or layout; SF says where it sits
     "inset": ["panel", "layout"], "rectangle": ["rectangle", "landscape"],
     "on.rectangle": ["multiple"], "stack": ["multiple", "stack"],
-    "lefthalf": ["left"], "leadinghalf": ["left"], "righthalf": ["right"], "trailinghalf": ["right"],
-    "tophalf": ["top"], "bottomhalf": ["bottom"], "leftthird": ["left", "third"],
+    "lefthalf": ["left", "panel"], "leadinghalf": ["left", "panel"], "righthalf": ["right", "panel"],
+    "trailinghalf": ["right", "panel"], "tophalf": ["top", "panel"], "bottomhalf": ["bottom", "panel"], "leftthird": ["left", "third"],
     "leadingthird": ["left", "third"], "rightthird": ["right", "third"],
     "trailingthird": ["right", "third"], "topthird": ["top"], "bottomthird": ["bottom"],
     "topleft": ["top", "left"], "topleading": ["top", "left"], "topright": ["top", "right"],
@@ -256,7 +256,19 @@ FLUENT_SEED = {
     "bottomtrailing": ["bottom", "right"],
     # cars and phones: Fluent's side view of a car is vehicle_car_profile; a phone with waves vibrates
     "side": ["profile"], "radiowaves": ["vibrate"],
+    # batch 3: clouds are Fluent weather icons; a lock is lock_closed (Fluent has no bare lock;
+    # ranked_for drops "closed" for open locks); SF's wave.3.* are signal arcs
+    "cloud": ["cloud", "weather"], "lock": ["lock", "closed"],
+    "light": ["lightbulb", "light"], "wave": ["wave", "wifi", "communication"],
+    "hexagongrid": ["hexagon", "grid"], "hexagonpath": ["hexagon"],
+    "cloud.bolt": ["thunderstorm"], "cloud.sun": ["partly", "cloudy", "day"],
+    "cloud.moon": ["partly", "cloudy", "night"], "sun": ["sunny"], "snow": ["snow", "snowflake"],
+    "exclamationmark": ["error", "warning", "alert"], "questionmark": ["question"],
 }
+
+# Words after circle./square. that modify the shape rather than name a thing inside it.
+ENCLOSED_MODIFIERS = DROP | STOP | {"filled", "dashed", "dotted", "lefthalf", "righthalf", "tophalf",
+                                    "bottomhalf", "bottomrighthalf", "slash", "fill"}
 
 # SF words that say nothing about a Fluent drawing.
 FLUENT_DROP = {"trianglehead", "compact", "filled", "gen1", "gen2", "gen3", "homebutton", "crop"}
@@ -367,8 +379,16 @@ def ranked_for(sf, pop, maxpop, tag_index, ok, target="material", extra=None):
         # the object word always counts, even one the shared DROP or FLUENT_DROP list treats as a
         # variant (rectangle.*, square.*, circle.* draw that shape; crop.rotate draws a crop)
         obj = expand(toks[0], [toks[0]], target) | ({toks[0]} if len(toks[0]) > 1 else set())
+        # circle.grid.3x3, square.split.2x1: the shape may be only the enclosure, so the next word
+        # (when it is a thing, not a modifier) is an object word too
+        if toks[0] in ("circle", "square") and len(toks) > 1 and toks[1] not in ENCLOSED_MODIFIERS \
+                and not toks[1].isdigit():
+            obj |= expand(toks[1], [toks[1]], target) | {toks[1]}
         if "portrait" in toks:
             obj.discard("landscape")      # the rectangle seed's landscape is for the plain rectangle
+        if "open" in toks and "closed" not in extra:
+            obj.discard("closed")         # an open lock is lock_open; lock_closed stays the plain
+            terms.discard("closed")       # lock and the fallback for lock.badge.*, lock.ipad, ...
         terms |= obj
 
     # How many query terms each candidate matches in its tags.
