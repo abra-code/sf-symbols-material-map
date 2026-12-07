@@ -223,6 +223,11 @@ def main():
                 extra[sf] = [w.strip(",;.") for w in rest.split("kw:", 1)[1].split()]
     else:
         names = [e["sf"] for e in json.load(open(os.path.join(render.BUILD_DIR, "candidates_big.json")))]
+    bad = [n for n in names if not render.is_sf_name(n)]
+    if bad:
+        for n in bad:
+            print("  ! not an SF name (lowercase letters and digits, joined by single dots): %r" % (n,), file=sys.stderr)
+        sys.exit("%d malformed SF name(s); fix the names file and re-run." % len(bad))
     build(names, prefix, only=only, careful=careful, target=target, extra=extra)
 
 

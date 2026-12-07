@@ -22,6 +22,7 @@ out/review-fluent/. The Material files are untouched.
 import datetime
 import json
 import os
+import sys
 
 import render
 import targets
@@ -90,6 +91,18 @@ def material_covered():
     return {d["sf"] for d in load_decisions(DECISIONS) if d.get("material") and d["score"] >= 60}
 
 
+def refuse_malformed_sf_names(names):
+    """Stop before writing a deliverable when a store row's SF name is malformed.
+
+    The keys become rows of ActionUI's space-separated map, where a key with a space or a line
+    break turns into a forged row, so a bad key is never written, not only warned about."""
+    bad = sorted(n for n in names if not render.is_sf_name(n))
+    if bad:
+        for n in bad:
+            print("  ! not an SF name (lowercase letters and digits, joined by single dots): %r" % (n,), file=sys.stderr)
+        sys.exit("%d store row(s) with a malformed SF name; nothing written." % len(bad))
+
+
 def main_fluent(target):
     """sf_to_fluent.json: the Fluent table, same shape as the Material one without the axes."""
     rows = {}
@@ -104,6 +117,7 @@ def main_fluent(target):
         entry["alternatives"] = d.get("alts", [])
         entry["note"] = d.get("note", "") or ""
         rows[d["sf"]] = entry
+    refuse_malformed_sf_names(rows)
     out = {
         "_meta": {
             "sf_symbols_version": SF_VERSION,
@@ -154,6 +168,7 @@ def main():
         entry["note"] = note
         mapping[sf] = entry
         rows.append((sf, mat, score, alts, note, fill, weight))
+    refuse_malformed_sf_names(mapping)
 
     out = {
         "_meta": {

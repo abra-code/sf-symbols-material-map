@@ -156,6 +156,10 @@ def main():
 
     applied = invalid = unknown = 0
     for sf, material, weight, fill, score, note in overrides:
+        if not render.is_sf_name(sf):
+            print("  ! INVALID sf name (lowercase letters and digits, joined by single dots): %r" % (sf,))
+            invalid += 1
+            continue
         # Handle null material (no match)
         is_null = material.lower() in ("none", "null")
         # explicit .fill/.nofill on the token wins; else auto-detect from SF name
@@ -207,7 +211,7 @@ def main():
 
     print("applied %d overrides  store now %d" % (applied, len(store)))
     if invalid:
-        print("  %d invalid (not renderable) - fix and re-run." % invalid)
+        print("  %d invalid (not renderable, or a malformed sf name) - fix and re-run." % invalid)
     if unknown:
         print("  %d sf names were not previously in the store." % unknown)
 

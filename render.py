@@ -8,6 +8,7 @@ sips honors the SVG faithfully (verified: rendered content bbox matches the
 glyph's viewBox), unlike qlmanage which anchors glyphs to the corner.
 """
 import os
+import re
 import subprocess
 from PIL import Image, ImageFont
 
@@ -29,6 +30,18 @@ FLUENT_SET = os.path.join(REPO, "sets", "fluent")
 # scripts run from this repo, so point it at the peer checkout unless the caller already did.
 _ENV = dict(os.environ)
 _ENV.setdefault("GLYPHSVG_MATERIAL_DIR", os.path.join(REPO, "material"))
+
+
+# The shape of an SF Symbols name: words of lowercase letters and digits joined by single dots, as
+# every one of the 7,007 is. ActionUI writes these names into a map of space-separated lines, so a
+# name with a space or a line break in it would become a forged row there; every script that takes
+# SF names from a file checks them with this.
+SF_NAME_RE = re.compile(r"[a-z0-9]+(?:\.[a-z0-9]+)*")
+
+
+def is_sf_name(name):
+    """True when name has the shape of an SF Symbols name (see SF_NAME_RE)."""
+    return isinstance(name, str) and SF_NAME_RE.fullmatch(name) is not None
 
 
 def _run(cmd):
