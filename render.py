@@ -44,12 +44,27 @@ def is_sf_name(name):
     return isinstance(name, str) and SF_NAME_RE.fullmatch(name) is not None
 
 
+# Any glyph name handed to glyphsvg, from any set: it starts with a letter or digit and holds only
+# letters, digits, dots and underscores (every SF, Material and Fluent name does). glyphsvg reads an
+# argument with an option prefix as an option wherever it stands and has no "--" marker, so a name
+# such as "--font-file=/some/path" would change what it loads; a name with "/" or ".." would point
+# the output file elsewhere.
+GLYPH_NAME_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9._]*")
+
+
+def is_glyph_name(name):
+    """True when name is safe to pass to glyphsvg and to use in a cache file name."""
+    return isinstance(name, str) and GLYPH_NAME_RE.fullmatch(name) is not None and ".." not in name
+
+
 def _run(cmd):
     return subprocess.run(cmd, capture_output=True, text=True, env=_ENV)
 
 
 def render_sf_svg(name, size=256, weight="regular"):
     """Extract an SF Symbol glyph to SVG. Returns svg path or None on failure."""
+    if not is_glyph_name(name):
+        return None
     out = os.path.join(SVG_DIR, "sf__" + name.replace("/", "_") + ".svg")
     r = _run([GLYPHSVG, name, weight, str(size), "--output=" + out])
     return out if (r.returncode == 0 and os.path.exists(out)) else None
@@ -60,6 +75,8 @@ def render_material_svg(name, size=256, style="rounded", weight=400, fill=0.0):
     weight (100-700) the wght axis. Returns svg path or None.
     Non-default axes are encoded in the filename so different weights/fills of
     the same glyph don't collide in the cache."""
+    if not is_glyph_name(name):
+        return None
     fsuf = "" if fill <= 0 else "__f%d" % int(round(fill * 100))
     wsuf = "" if weight == 400 else "__w%d" % weight
     out = os.path.join(SVG_DIR, "mat__%s__%s%s%s.svg" % (style, name, wsuf, fsuf))
@@ -74,6 +91,8 @@ def render_material_svg(name, size=256, style="rounded", weight=400, fill=0.0):
 def render_fluent_svg(name, filled=False, size=256):
     """Extract a Fluent System Icons glyph (Resizable family) to SVG. Fluent has no FILL axis: the
     filled drawing is a separate face of the same base name. Returns svg path or None."""
+    if not is_glyph_name(name):
+        return None
     face = "filled" if filled else "regular"
     out = os.path.join(SVG_DIR, "flu__%s__%s.svg" % (face, name))
     r = _run([GLYPHSVG, "--set=" + FLUENT_SET, "--face=" + face, name, str(size), "--output=" + out])
