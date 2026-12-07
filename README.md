@@ -18,7 +18,7 @@ produce and review it.
 
 ## Setup
 
-This repo depends on the **[glyphsvg](https://github.com/abracode/glyphsvg)** CLI tool as a peer
+This repo depends on the **[glyphsvg](https://github.com/abra-code/glyphsvg)** CLI tool as a peer
 directory, plus Material Symbols fonts and metadata. Run once to prepare everything:
 
 ```bash

@@ -76,20 +76,20 @@ else:
     print("  %s glyphsvg not found at %s" % (WARN, os.path.relpath(GLYPHSVG_DIR, ROOT)))
     git = shutil.which("git")
     if git:
-        print("  git is available. Cloning abracode/glyphsvg …")
-        r = subprocess.run([git, "clone", "https://github.com/abracode/glyphsvg.git",
+        print("  git is available. Cloning abra-code/glyphsvg …")
+        r = subprocess.run([git, "clone", "https://github.com/abra-code/glyphsvg.git",
                             GLYPHSVG_DIR])
         if r.returncode == 0:
             print("  %s cloned successfully." % OK)
         else:
             print("  %s git clone failed:\n%s" % (ERR, r.stderr.strip()))
             print("\n  Please clone manually:\n"
-                  "    git clone https://github.com/abracode/glyphsvg.git %s"
+                  "    git clone https://github.com/abra-code/glyphsvg.git %s"
                   % os.path.relpath(GLYPHSVG_DIR, ROOT))
             sys.exit(1)
     else:
         print("  git not found. Download the zip from:")
-        print("    https://github.com/abracode/glyphsvg/archive/refs/heads/main.zip")
+        print("    https://github.com/abra-code/glyphsvg/archive/refs/heads/main.zip")
         print("  and unzip it as: %s" % os.path.relpath(GLYPHSVG_DIR, ROOT))
         sys.exit(1)
 
