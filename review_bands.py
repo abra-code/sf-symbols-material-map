@@ -157,7 +157,7 @@ def nomatch_row(i, d):
     sf = d["sf"]
     fill = d.get("fill", sf.endswith(".fill"))
     # alts here are the candidates the generator *did* offer but were rejected.
-    alt = ", ".join(d.get("alts", [])) or "&mdash;"
+    alt = html.escape(", ".join(d.get("alts", []))) or "&mdash;"
     note = ('<div class="note">%s</div>' % html.escape(d["note"])) if d.get("note") else ""
     fb = '<span class="fill">fill</span>' if fill else ""
     return f"""

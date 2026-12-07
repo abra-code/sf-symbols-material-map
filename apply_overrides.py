@@ -205,7 +205,7 @@ def main():
         fnote = " +fill" if eff_fill else ""
         print("  %-32s %s -> %s%s%s  (%d)" % (sf, prev, material, wnote, fnote, score))
 
-    with open(DECISIONS, "w") as f:
+    with render.atomic_write(DECISIONS) as f:
         for sf in sorted(store):
             f.write(json.dumps(store[sf], ensure_ascii=False) + "\n")
 

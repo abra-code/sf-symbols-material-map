@@ -53,6 +53,8 @@ def svg_inline(kind, name, fill=0.0, weight=400):
     """Return inline <svg> markup for an SF or Material glyph, rendering if needed.
     fill (0-1) drives the Material FILL axis so .fill variants preview filled;
     weight (100-700) drives the Material wght axis."""
+    if not render.is_glyph_name(name):    # the same rule the renderers apply
+        return '<span class="missing">?</span>'
     if kind == "sf":
         path = os.path.join(render.SVG_DIR, "sf__" + name.replace("/", "_") + ".svg")
         if not os.path.exists(path):
@@ -131,7 +133,7 @@ def main_fluent(target):
         "map": dict(sorted(rows.items())),
     }
     os.makedirs(render.OUT_DIR, exist_ok=True)
-    with open(target["out"], "w") as f:
+    with render.atomic_write(target["out"]) as f:
         json.dump(out, f, indent=2)
     print("wrote %s (%d entries)" % (os.path.relpath(target["out"], render.ROOT), len(rows)))
     import review_bands
@@ -184,7 +186,7 @@ def main():
     }
     os.makedirs(render.OUT_DIR, exist_ok=True)
     out_path = os.path.join(render.OUT_DIR, "sf_to_material.json")
-    with open(out_path, "w") as f:
+    with render.atomic_write(out_path) as f:
         json.dump(out, f, indent=2)
     print("wrote out/sf_to_material.json (%d entries)" % len(rows))
 

@@ -103,7 +103,7 @@ python3 finalize.py                                          # refresh out/sf_to
 ```
 
 `--tier=strong` finalizes only the strong tier; the report tells you how many were auto-accepted, how
-many you adjusted, and **how many were deferred to `decisions/batches/deferred_strong.jsonl`** for Opus. Fix
+many you adjusted, and **how many were deferred to `build/batches/deferred_strong.jsonl`** for Opus. Fix
 any `INVALID`/`bad-pick` lines and re-run. Hand the batch off to Opus for its ambiguous sheets.
 
 ---

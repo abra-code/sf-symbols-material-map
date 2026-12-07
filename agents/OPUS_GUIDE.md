@@ -82,7 +82,7 @@ Read `build/sheets/deferred_ambiguous_*.png`. For each, in priority order:
    and misses cross-concept matches; you can query Google's metadata directly. This is how `gift →
    featured_seasonal_and_gifts` was found:
    ```bash
-   python3 -c "import json; m=json.load(open('material/material_symbols_metadata.json'))['icons']; \
+   python3 -c "import json; m=json.load(open('../glyphsvg/material/material_symbols_metadata.json'))['icons']; \
    print([i['name'] for i in m if 'binocular' in ' '.join(i.get('tags',[]))][:10])"
    ```
    If you find one, verify it's renderable and use a **name override**: `id score <material> | found via tag`.

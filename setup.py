@@ -64,6 +64,11 @@ except ImportError:
     else:
         print("  %s Pillow is required. Install it with:  pip install pillow" % ERR)
         sys.exit(1)
+try:
+    import numpy
+    print("  %s numpy %s" % (OK, numpy.__version__))
+except ImportError:
+    print("  %s numpy is not installed; only weight_calib.py needs it (pip install numpy)." % WARN)
 
 # ---------------------------------------------------------------------------
 # 2. glyphsvg repo
@@ -82,7 +87,7 @@ else:
         if r.returncode == 0:
             print("  %s cloned successfully." % OK)
         else:
-            print("  %s git clone failed:\n%s" % (ERR, r.stderr.strip()))
+            print("  %s git clone failed (exit %d); its messages are above." % (ERR, r.returncode))
             print("\n  Please clone manually:\n"
                   "    git clone https://github.com/abra-code/glyphsvg.git %s"
                   % os.path.relpath(GLYPHSVG_DIR, ROOT))

@@ -245,7 +245,8 @@ def _emit(items, header, prefix, n=8, rows_per_sheet=ROWS_PER_SHEET):
 
     manifest = build_strips(batch, prefix, rows_per_sheet)
     mpath = os.path.join(render.BUILD_DIR, "%s_manifest.json" % prefix)
-    json.dump(manifest, open(mpath, "w"), indent=2)
+    with render.atomic_write(mpath) as f:
+        json.dump(manifest, f, indent=2)
     print("wrote %s" % os.path.relpath(mpath, render.ROOT))
 
 

@@ -7,9 +7,12 @@ glyphsvg already scales each glyph to fit a square `size` box, so we only need:
 sips honors the SVG faithfully (verified: rendered content bbox matches the
 glyph's viewBox), unlike qlmanage which anchors glyphs to the corner.
 """
+import contextlib
 import os
 import re
 import subprocess
+import sys
+import tempfile
 from PIL import Image, ImageFont
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -30,6 +33,12 @@ FLUENT_SET = os.path.join(REPO, "sets", "fluent")
 # scripts run from this repo, so point it at the peer checkout unless the caller already did.
 _ENV = dict(os.environ)
 _ENV.setdefault("GLYPHSVG_MATERIAL_DIR", os.path.join(REPO, "material"))
+if "GLYPHSVG_MATERIAL_DIR" in os.environ:
+    print("note: Material set from GLYPHSVG_MATERIAL_DIR: %s" % os.environ["GLYPHSVG_MATERIAL_DIR"],
+          file=sys.stderr)
+
+# The longest a single glyphsvg or sips call may take. One glyph takes well under a second.
+RUN_TIMEOUT = 120
 
 
 # The shape of an SF Symbols name: words of lowercase letters and digits joined by single dots, as
@@ -58,7 +67,49 @@ def is_glyph_name(name):
 
 
 def _run(cmd):
-    return subprocess.run(cmd, capture_output=True, text=True, env=_ENV)
+    """Run a tool; a call that hangs past RUN_TIMEOUT counts as a failed call."""
+    try:
+        return subprocess.run(cmd, capture_output=True, text=True, env=_ENV, timeout=RUN_TIMEOUT)
+    except subprocess.TimeoutExpired:
+        return subprocess.CompletedProcess(cmd, -1, "", "timed out after %d s" % RUN_TIMEOUT)
+
+
+def _rendered(out, r):
+    """out when the call succeeded and wrote it, else None. A failed or timed-out call may leave
+    a partial file, and callers reuse any file that exists, so it is removed."""
+    if r.returncode == 0 and os.path.exists(out):
+        return out
+    try:
+        os.unlink(out)
+    except OSError:
+        pass
+    return None
+
+
+@contextlib.contextmanager
+def atomic_write(path):
+    """Open path for writing through a temporary file in the same folder, moved over path only
+    when the block finishes, so an interrupted run leaves the previous file whole. The new file
+    keeps the old one's permissions (or the usual ones for a new file)."""
+    folder = os.path.dirname(os.path.abspath(path))
+    fd, tmp = tempfile.mkstemp(dir=folder, prefix="." + os.path.basename(path) + ".", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w") as f:
+            try:
+                mode = os.stat(path).st_mode & 0o777
+            except FileNotFoundError:
+                umask = os.umask(0)
+                os.umask(umask)
+                mode = 0o666 & ~umask
+            os.fchmod(f.fileno(), mode)
+            yield f
+        os.replace(tmp, path)
+    except BaseException:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        raise
 
 
 def render_sf_svg(name, size=256, weight="regular"):
@@ -67,7 +118,7 @@ def render_sf_svg(name, size=256, weight="regular"):
         return None
     out = os.path.join(SVG_DIR, "sf__" + name.replace("/", "_") + ".svg")
     r = _run([GLYPHSVG, name, weight, str(size), "--output=" + out])
-    return out if (r.returncode == 0 and os.path.exists(out)) else None
+    return _rendered(out, r)
 
 
 def render_material_svg(name, size=256, style="rounded", weight=400, fill=0.0):
@@ -85,7 +136,7 @@ def render_material_svg(name, size=256, style="rounded", weight=400, fill=0.0):
         cmd.append("--fill=%g" % fill)
     cmd.append("--output=" + out)
     r = _run(cmd)
-    return out if (r.returncode == 0 and os.path.exists(out)) else None
+    return _rendered(out, r)
 
 
 def render_fluent_svg(name, filled=False, size=256):
@@ -96,7 +147,7 @@ def render_fluent_svg(name, filled=False, size=256):
     face = "filled" if filled else "regular"
     out = os.path.join(SVG_DIR, "flu__%s__%s.svg" % (face, name))
     r = _run([GLYPHSVG, "--set=" + FLUENT_SET, "--face=" + face, name, str(size), "--output=" + out])
-    return out if (r.returncode == 0 and os.path.exists(out)) else None
+    return _rendered(out, r)
 
 
 def render_target_svg(target, name, fill=False):

@@ -188,7 +188,8 @@ def build(names, prefix, only=None, careful=False, target=None, extra=None):
         "items": items,
     }
     mpath = target["manifest"]
-    json.dump(manifest, open(mpath, "w"), indent=1)
+    with render.atomic_write(mpath) as f:
+        json.dump(manifest, f, indent=1)
     print("\nmanifest: %s  (strong %d, ambiguous %d, none %d)" %
           (mpath, manifest["counts"]["strong"], manifest["counts"]["ambiguous"], len(nocand)))
     if nocand:
