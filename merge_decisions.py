@@ -42,8 +42,12 @@ DEFER_THRESHOLD = 80   # a `strong` match Sonnet scores below this is set aside 
 
 
 def parse_batch(path):
-    """Return {id: (score, material_or_None, pick_or_None, note)}."""
-    out = {}
+    """Return ({id: (score, material_or_None, pick_or_None, note)}, refused_ids, bad_lines).
+
+    A line whose score is outside 0-100 or unreadable is refused by id, so its icon is neither
+    stored nor given the default top pick; a line without a readable id or score is counted in
+    bad_lines."""
+    out, refused, bad_lines = {}, set(), 0
     for raw in open(path):
         line = raw.strip()
         if not line or line.startswith("//"):
@@ -51,14 +55,19 @@ def parse_batch(path):
         body, _, note = line.partition("|")
         note = note.strip()
         toks = body.split()
-        if len(toks) < 2:
-            print("  ! skipping unparseable line:", repr(raw.rstrip()))
-            continue
+        cid = score = None
         try:
             cid = int(toks[0].lstrip("#"))
             score = int(toks[1])
-        except ValueError:
+        except (IndexError, ValueError):
             print("  ! skipping unparseable line:", repr(raw.rstrip()))
+            bad_lines += 1
+            if cid is not None:     # a readable id with no readable score: no default either
+                refused.add(cid)
+            continue
+        if not 0 <= score <= 100:
+            print("  ! score outside 0-100, skipping:", repr(raw.rstrip()))
+            refused.add(cid)
             continue
         material, pick = None, None
         if len(toks) >= 3:
@@ -68,7 +77,7 @@ def parse_batch(path):
             else:
                 material = t
         out[cid] = (score, material, pick, note)
-    return out
+    return out, refused, bad_lines
 
 
 def resolve(item, override, ok, provisional):
@@ -112,7 +121,7 @@ def main():
     if not args:
         print(__doc__)
         return
-    batch = parse_batch(args[0])
+    batch, refused, bad_lines = parse_batch(args[0])
     manifest = json.load(open(manifest_path))
     items = {it["id"]: it for it in manifest["items"]}
     if manifest.get("target", "material") != tname:
@@ -138,6 +147,9 @@ def main():
             continue
         # validate against the face the manifest drew (what the scorer saw, and what is stored)
         ok = ok_filled if (tname == "fluent" and it["fill"]) else ok_all
+        if cid in refused and cid not in batch:     # its line was refused: no default either
+            invalid += 1
+            continue
         material, score, note, status = resolve(it, batch.get(cid), ok, provisional)
         if status == "MISSING":
             print("  ! MISSING score for %s #%d %s (candidates: %s)"
@@ -145,10 +157,11 @@ def main():
             missing += 1
             continue
         if status.startswith("INVALID") or status.startswith("bad-pick"):
+            # not stored (as apply_overrides.py does): a flagged row in the store would reach
+            # the deliverables if nobody fixed it; the line is fixed and the batch re-run instead
             print("  ! %s for #%d %s -> %s" % (status, cid, it["sf"], material))
             invalid += 1
-            # still record (so it's visible/fixable), but flag in note
-            note = (note + " [%s]" % status).strip()
+            continue
         # weak `strong` match: the script was name-confident but it doesn't look
         # alike -> hand to Opus instead of writing it into the map. A target without a provisional
         # score (Fluent) is scored carefully already, so nothing is deferred.
@@ -192,7 +205,11 @@ def main():
     if missing:
         print("  %d icons still UNSCORED - add lines and re-run." % missing)
     if invalid:
-        print("  %d invalid material/pick - fix and re-run." % invalid)
+        print("  %d invalid material/pick/score - not stored; fix and re-run." % invalid)
+    if bad_lines:
+        print("  %d unparseable lines - fix and re-run." % bad_lines)
+    if invalid or bad_lines or refused:     # refused: also a line another line overrode, or an unknown id
+        sys.exit(1)
 
 
 if __name__ == "__main__":

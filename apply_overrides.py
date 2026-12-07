@@ -131,6 +131,9 @@ def parse(path):
         except ValueError:
             print("  ! bad score, skipping:", repr(raw.rstrip()))
             continue
+        if not 0 <= score <= 100:
+            print("  ! score outside 0-100, skipping:", repr(raw.rstrip()))
+            continue
         out.append((sf, material, weight, fill, score, note))
     return out
 
